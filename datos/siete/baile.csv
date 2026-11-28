@@ -1,0 +1,507 @@
+respuesta;alias;nivel;orden_a_mano
+salsa;;1;1000000000
+flamenco;;1;999999999
+tango;;1;999999998
+vals;;1;999999997
+bachata;;1;999999996
+reguetón;reggaeton;1;999999995
+ballet;danza clásica;1;999999994
+sevillanas;;1;999999993
+merengue;;1;999999992
+hip hop;;1;999999991
+breakdance;break;1;999999990
+jota;;1;999999989
+swing;;1;999999988
+chachachá;;1;999999987
+zumba;;1;999999986
+twerking;twerk;1;999999985
+pasodoble;;1;999999984
+rock and roll;rock'n'roll;1;999999983
+kizomba;;2;1000000000
+cumbia;;2;999999999
+samba;;2;999999998
+rumba;;2;999999997
+mambo;;2;999999996
+lambada;;2;999999995
+macarena;;2;999999994
+danza del vientre;danza oriental|belly dance;2;999999993
+claqué;tap|tap dance;2;999999992
+contemporáneo;danza contemporánea;2;999999991
+jazz;jazz dance;2;999999990
+danza moderna;;2;999999989
+funky;;2;999999988
+street dance;baile urbano|danza urbana;2;999999987
+dancehall;;2;999999986
+voguing;vogue;2;999999985
+shuffle;;2;999999984
+moonwalk;;2;999999983
+robot;;2;999999982
+sardana;;2;999999981
+muiñeira;;2;999999980
+chotis;;2;999999979
+fandango;;2;999999978
+bulerías;;2;999999977
+alegrías;;2;999999976
+soleá;;2;999999975
+tanguillos;;2;999999974
+rumba flamenca;;2;999999973
+tango argentino;;2;999999972
+foxtrot;;2;999999971
+quickstep;;2;999999970
+polka;;2;999999969
+mazurca;;2;999999968
+charlestón;;2;999999967
+lindy hop;;2;999999966
+boogie woogie;;2;999999965
+twist;;2;999999964
+jive;;2;999999963
+conga;;2;999999962
+polonesa;;2;999999961
+minueto;;2;999999960
+can can;;2;999999959
+haka;;2;999999958
+danza del vientre egipcia;;2;999999957
+bailes de salón;baile de salón;2;999999956
+baile latino;;2;999999955
+pole dance;;2;999999954
+danza irlandesa;;2;999999953
+aurresku;;2;999999952
+muñeira;;2;999999951
+isa;;2;999999950
+sevillana;;2;999999949
+hula;hula hula;2;999999947
+axé;;2;999999946
+forró;;2;999999945
+perreo;;2;999999944
+popping;;2;999999943
+locking;;2;999999942
+krump;;2;999999941
+electro dance;tecktonik;2;999999940
+jumpstyle;;2;999999939
+sirtaki;;2;999999938
+kuduro;;2;999999937
+tektonik;;2;999999936
+line dance;baile en línea;2;999999935
+tango finlandés;;3;1000000000
+milonga;;3;999999999
+vals vienés;;3;999999998
+vals inglés;;3;999999997
+rumba cubana;;3;999999996
+son cubano;son;3;999999995
+danzón;;3;999999994
+chotis madrileño;;3;999999993
+seguidillas;seguiriyas;3;999999992
+malagueñas;;3;999999991
+verdiales;;3;999999990
+peteneras;;3;999999989
+farruca;;3;999999988
+garrotín;;3;999999987
+guajira;;3;999999986
+zapateado;;3;999999985
+jota aragonesa;;3;999999984
+jota navarra;;3;999999983
+jota valenciana;;3;999999982
+fandango de Huelva;;3;999999981
+rueda de casino;casino;3;999999980
+salsa en línea;;3;999999979
+salsa cubana;;3;999999978
+bachata sensual;;3;999999977
+zouk;;3;999999976
+semba;;3;999999975
+kompa;;3;999999974
+tarantela;;3;999999973
+saltarello;;3;999999972
+polca;;3;999999971
+schottische;;3;999999970
+ländler;;3;999999969
+cueca;;3;999999968
+chacarera;;3;999999967
+zamba;;3;999999966
+joropo;;3;999999965
+marinera;;3;999999964
+huayno;;3;999999963
+landó;;3;999999962
+festejo;;3;999999961
+plena;;3;999999960
+bomba;;3;999999959
+punta;;3;999999958
+garífuna;;3;999999957
+reggae;;3;999999956
+ska;;3;999999955
+pogo;;3;999999954
+headbanging;;3;999999953
+slam;;3;999999952
+gogó;;3;999999951
+disco;música disco;3;999999950
+hustle;;3;999999949
+mashed potato;;3;999999948
+madison;;3;999999947
+stroll;;3;999999946
+la yenka;;3;999999945
+el corro de la patata;;3;999999944
+sardana catalana;;3;999999943
+ball de bastons;;3;999999942
+ball pla;;3;999999941
+dansa;;3;999999940
+espata dantza;;3;999999939
+ezpatadantza;;3;999999938
+fandango vasco;;3;999999937
+arin-arin;;3;999999936
+trikitixa;;3;999999935
+pericote;;3;999999934
+xiringüelu;;3;999999933
+danza prima;;3;999999932
+baile vaqueiro;;3;999999931
+charrada;;3;999999930
+paloteo;;3;999999929
+picadillo;;3;999999928
+seguidilla manchega;;3;999999927
+bolero;;3;999999926
+isa canaria;;3;999999925
+folía;;3;999999924
+malagueña canaria;;3;999999923
+tajaraste;;3;999999922
+danza de las espadas;;3;999999921
+muñeiras;;3;999999920
+ribeirana;;3;999999919
+pandeirada;;3;999999918
+ballet clásico;;3;999999917
+ballet ruso;;3;999999916
+ballet contemporáneo;;3;999999915
+danza neoclásica;;3;999999914
+butoh;;3;999999913
+kathak;;3;999999912
+bharatanatyam;;3;999999911
+danza india;;3;999999910
+bollywood;;3;999999909
+kabuki;;3;999999908
+danza del león;;3;999999907
+danza del dragón;;3;999999906
+capoeira;;3;999999905
+frevo;;3;999999904
+maracatú;;3;999999903
+samba de gafieira;;3;999999902
+samba reggae;;3;999999901
+lundu;;3;999999900
+bossa nova;;3;999999899
+tango canyengue;;3;999999898
+tango salón;;3;999999897
+tango nuevo;;3;999999896
+west coast swing;;3;999999895
+east coast swing;;3;999999894
+balboa;;3;999999893
+shag;;3;999999892
+cakewalk;;3;999999891
+black bottom;;3;999999890
+shimmy;;3;999999889
+krumping;;3;999999888
+waacking;;3;999999887
+house dance;;3;999999886
+tutting;;3;999999885
+litefeet;;3;999999884
+footwork;;3;999999883
+jerkin;;3;999999882
+dougie;;3;999999881
+floss;;3;999999880
+dab;;3;999999879
+gangnam style;;3;999999878
+contradanza;;4;1000000000
+rigodón;;4;999999999
+cotillón;;4;999999998
+cuadrilla;;4;999999997
+gavota;;4;999999996
+pavana;;4;999999995
+gallarda;;4;999999994
+zarabanda;;4;999999993
+chacona;;4;999999992
+courante;corrente;4;999999991
+allemande;;4;999999990
+giga;;4;999999989
+branle;;4;999999988
+bourrée;;4;999999987
+passepied;;4;999999986
+rigaudon;;4;999999985
+farandola;;4;999999984
+morris dance;danza morris;4;999999983
+ceilidh;;4;999999982
+highland fling;;4;999999981
+sword dance;;4;999999980
+step dance;;4;999999979
+sean-nós;;4;999999978
+riverdance;;4;999999977
+clogging;;4;999999976
+square dance;;4;999999975
+contra dance;;4;999999974
+barn dance;;4;999999973
+two-step;;4;999999972
+cotton-eye joe;;4;999999971
+polka mexicana;;4;999999970
+jarabe tapatío;;4;999999969
+son jarocho;;4;999999968
+huapango;;4;999999967
+danza de los viejitos;;4;999999966
+danza del venado;;4;999999965
+conchero;;4;999999964
+cumbia sonidera;;4;999999963
+vallenato;;4;999999962
+mapalé;;4;999999961
+currulao;;4;999999960
+bambuco;;4;999999959
+pasillo;;4;999999958
+sanjuanito;;4;999999957
+saya;;4;999999956
+caporales;;4;999999955
+diablada;;4;999999954
+morenada;;4;999999953
+tinku;;4;999999952
+kullawa;;4;999999951
+llamerada;;4;999999950
+tobas;;4;999999949
+carnavalito;;4;999999948
+gato;;4;999999947
+malambo;;4;999999946
+escondido;;4;999999945
+chamamé;;4;999999944
+polca paraguaya;;4;999999943
+galopa;;4;999999942
+candombe;;4;999999941
+murga;;4;999999940
+cueca chilena;;4;999999939
+trote;;4;999999938
+sirilla;;4;999999937
+tamborito;;4;999999936
+punto guanacasteco;;4;999999935
+palo de mayo;;4;999999934
+merengue típico;;4;999999933
+bachata dominicana;;4;999999932
+salve;;4;999999931
+perico ripiao;;4;999999930
+rumba guaguancó;guaguancó;4;999999929
+yambú;;4;999999928
+columbia;;4;999999927
+mozambique;;4;999999926
+pilón;;4;999999925
+changüí;;4;999999924
+mambo cubano;;4;999999923
+pachanga;;4;999999922
+boogaloo;;4;999999921
+bomba puertorriqueña;;4;999999920
+seis;;4;999999919
+aguinaldo;;4;999999918
+mazurka;;4;999999917
+krakowiak;;4;999999916
+oberek;;4;999999915
+kujawiak;;4;999999914
+hopak;;4;999999913
+kazachok;;4;999999912
+trepak;;4;999999911
+czardas;csárdás;4;999999910
+verbunkos;;4;999999909
+hora;;4;999999908
+kolo;;4;999999907
+horo;;4;999999906
+syrtos;;4;999999905
+hasapiko;;4;999999904
+zeibekiko;;4;999999903
+tsamiko;;4;999999902
+kalamatianos;;4;999999901
+dabke;;4;999999900
+raqs sharqi;;4;999999899
+khaleegy;;4;999999898
+saidi;;4;999999897
+tanoura;;4;999999896
+derviches giróvagos;;4;999999895
+ahidous;;4;999999894
+gnawa;;4;999999893
+guedra;;4;999999892
+kizomba urbana;;4;999999891
+tarraxinha;;4;999999890
+coupé-décalé;;4;999999889
+azonto;;4;999999888
+gwara gwara;;4;999999887
+pantsula;;4;999999886
+gumboot;;4;999999885
+mapouka;;4;999999884
+ndombolo;;4;999999883
+soukous;;4;999999882
+sega;;4;999999881
+maloya;;4;999999880
+tamuré;;4;999999879
+siva;;4;999999878
+poi;;4;999999877
+otea;;4;999999876
+bon odori;;4;999999875
+eisa;;4;999999874
+nihon buyo;;4;999999873
+odissi;;4;999999872
+kuchipudi;;4;999999871
+manipuri;;4;999999870
+mohiniyattam;;4;999999869
+garba;;4;999999868
+dandiya;;4;999999867
+bhangra;;4;999999866
+lavani;;4;999999865
+kecak;;4;999999864
+legong;;4;999999863
+barong;;4;999999862
+cha-cha-cha cubano;;4;999999861
+ballroom;;4;999999860
+rumba de salón;;4;999999859
+samba de salón;;4;999999858
+paso doble de salón;;4;999999857
+vals lento;;4;999999855
+slow fox;;4;999999854
+baile de la cachucha;cachucha;5;1000000000
+el vito;;5;999999999
+zorongo;;5;999999998
+tirana;;5;999999997
+polo;;5;999999996
+caña;;5;999999995
+jaleo;;5;999999994
+panaderos;;5;999999993
+boleras;;5;999999992
+jácara;;5;999999991
+zarambeque;;5;999999990
+guineo;;5;999999989
+villano;;5;999999988
+españoleta;;5;999999987
+folía de la Gomera;;5;999999986
+baile de las cintas;;5;999999985
+danza de los zancos;;5;999999984
+danza de la muerte;;5;999999983
+jota de Calanda;;5;999999982
+jota de la Dolores;;5;999999981
+rondalla;;5;999999980
+baile de la botella;;5;999999979
+baile de la escoba;;5;999999978
+contrapás;;5;999999977
+ball de gitanes;;5;999999976
+ball de diables;;5;999999975
+ball de cavallets;;5;999999974
+moixiganga;;5;999999973
+castells;;5;999999972
+xàquera vella;;5;999999971
+l'U;dansa de l'U;5;999999970
+bolero mallorquín;;5;999999969
+mateixa;;5;999999968
+copeo;;5;999999967
+fandango de Ibiza;;5;999999966
+ball pagès;;5;999999965
+sa dansa;;5;999999964
+ingrata;;5;999999963
+dantza;;5;999999962
+axeri dantza;;5;999999961
+sagar dantza;;5;999999960
+kaxarranka;;5;999999959
+mutil dantza;;5;999999958
+makil dantza;;5;999999957
+zortziko;;5;999999956
+jauzi;;5;999999955
+soka-dantza;;5;999999954
+kontrapas;;5;999999953
+ingurutxo;;5;999999952
+baile de la rosca;;5;999999951
+danza de palos;;5;999999950
+paloteo de Yebra;;5;999999949
+danza de Ibio;;5;999999948
+picayos;;5;999999947
+pericotes;;5;999999946
+xota galega;;5;999999945
+maneo;;5;999999944
+foliada;;5;999999943
+carballesa;;5;999999942
+baile charro;;5;999999941
+ajechao;;5;999999940
+baile llano;;5;999999939
+rondeña;;5;999999938
+chacarrá;;5;999999937
+jota extremeña;;5;999999936
+perantón;;5;999999935
+sones de Huelva;;5;999999934
+fandango de Alosno;;5;999999933
+danza ritual de Anguiano;;5;999999932
+danza de los zancos de Anguiano;;5;999999931
+dance de Sena;;5;999999930
+troyano;;5;999999929
+danza prima asturiana;;5;999999928
+baile de cintas de Cantabria;;5;999999927
+pasacalles;;5;999999926
+pasodoble torero;;5;999999925
+cumbia villera;;5;999999924
+cumbia peruana;;5;999999923
+chicha;;5;999999922
+tecnocumbia;;5;999999921
+baile del perrito;;5;999999920
+payaso de rodeo;;5;999999919
+caballo dorado;;5;999999918
+quebradita;;5;999999917
+pasito duranguense;;5;999999916
+tribal guarachero;;5;999999915
+dembow;;5;999999914
+champeta;;5;999999913
+salsa choke;;5;999999912
+guaracha;;5;999999911
+chucu chucu;;5;999999910
+mbalax;;5;999999909
+sabar;;5;999999908
+sunu;;5;999999907
+kpanlogo;;5;999999906
+adowa;;5;999999905
+agbadza;;5;999999904
+ewe;;5;999999903
+makossa;;5;999999902
+bikutsi;;5;999999901
+kwassa kwassa;;5;999999900
+marrabenta;;5;999999899
+kuduro angolano;;5;999999898
+semba angolano;;5;999999897
+funaná;;5;999999896
+batuque;;5;999999895
+coladeira;;5;999999894
+mazurca de Cabo Verde;;5;999999893
+morna;;5;999999892
+tabanka;;5;999999891
+polca neoclásica;;5;999999890
+vals jota;;5;999999889
+schuhplattler;;5;999999888
+zwiefacher;;5;999999887
+polska;;5;999999885
+hambo;;5;999999884
+springar;;5;999999883
+halling;;5;999999882
+pols;;5;999999881
+reel;;5;999999880
+jig;;5;999999879
+hornpipe;;5;999999878
+strathspey;;5;999999877
+kathakali;;5;999999876
+yangge;;5;999999875
+buyeo;;5;999999874
+salpuri;;5;999999873
+ganggangsullae;;5;999999872
+apsara;;5;999999871
+ram vong;;5;999999870
+fon lep;;5;999999869
+ramwong;;5;999999868
+tinikling;;5;999999867
+cariñosa;;5;999999866
+singkil;;5;999999865
+sayaw sa bangko;;5;999999864
+joget;;5;999999863
+zapin;;5;999999862
+saman;;5;999999861
+tor-tor;;5;999999860
+jaipong;;5;999999859
+kecak balinés;;5;999999858
+haka maorí;;5;999999857
+siva samoa;;5;999999856
+fa'ataupati;;5;999999855
+meke;;5;999999854
+tapu;;5;999999853
+corroboree;;5;999999852
+sun dance;danza del sol;5;999999851
+danza de la lluvia;;5;999999850
+powwow;;5;999999849
+danza de la hierba;;5;999999848
+danza de los aros;;5;999999847
+ghost dance;danza de los espíritus;5;999999846

@@ -396,6 +396,13 @@ PREGUNTAS = [
     ("Nombra un pintor", "pintor"),
     ("Nombra un juego de patio de colegio", "juego_patio"),
     ("Nombra una ciudad o un pueblo de Galicia", "ciudad_galicia"),
+    ("Nombra un tipo de baile", "baile"),
+    ("Nombra una marca de coche", "marca_coche"),
+    ("Nombra una canción de Alejandro Sanz", "cancion_sanz"),
+    ("Nombra un personaje de Dragon Ball", "dragon_ball"),
+    ("Nombra una forma de decir «niño»", "forma_nino"),
+    ("Nombra algo que se abre con llave", "se_abre_llave"),
+    ("Nombra algo típico de la Navidad", "navidad_tipico"),
 ]
 
 # Desde el 31 de octubre de 2026 los niveles son más generosos: la gente veía casi imposible llegar a Muy raro y Sabihondo.

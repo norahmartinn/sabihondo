@@ -1,0 +1,325 @@
+respuesta;alias;nivel;orden_a_mano
+puerta;puertas;1;1000000000
+coche;;1;999999999
+candado;;1;999999998
+caja fuerte;;1;999999997
+taquilla;;1;999999996
+buzón;;1;999999995
+cajón;;1;999999994
+armario;;1;999999993
+maleta;;1;999999992
+casa;;1;999999991
+cerradura;;1;999999990
+diario;;1;999999989
+cofre;;1;999999988
+portal;;1;999999987
+puerta de casa;;2;1000000000
+puerta del coche;;2;999999999
+maletero;;2;999999998
+garaje;puerta del garaje;2;999999997
+trastero;;2;999999996
+cuarto;;2;999999995
+habitación;;2;999999994
+despacho;;2;999999993
+oficina;;2;999999992
+tienda;;2;999999991
+local;;2;999999990
+nave;;2;999999989
+almacén;;2;999999988
+bodega;;2;999999987
+sótano;;2;999999986
+desván;;2;999999985
+verja;;2;999999984
+cancela;;2;999999983
+portón;;2;999999982
+valla;;2;999999981
+reja;;2;999999980
+persiana metálica;persiana;2;999999979
+cierre metálico;;2;999999978
+caja de caudales;;2;999999977
+caja de seguridad;;2;999999976
+joyero;;2;999999975
+baúl;;2;999999974
+arcón;;2;999999973
+archivador;;2;999999972
+mueble bar;;2;999999971
+vitrina;;2;999999970
+escritorio;;2;999999969
+secreter;;2;999999968
+cajonera;;2;999999967
+taquilla del gimnasio;;2;999999966
+taquilla del colegio;;2;999999965
+consigna;;2;999999964
+buzón de correos;;2;999999963
+apartado de correos;;2;999999962
+moto;;2;999999961
+bici;bicicleta;2;999999960
+motocicleta;;2;999999959
+camión;;2;999999958
+furgoneta;;2;999999957
+caravana;;2;999999956
+autocaravana;;2;999999955
+barco;;2;999999954
+contador de la luz;contador;2;999999953
+cuadro eléctrico;;2;999999952
+puerta blindada;;2;999999951
+cámara acorazada;;2;999999950
+caja de herramientas;;2;999999949
+maletín;;2;999999948
+botiquín;;2;999999947
+puerta trasera;;2;999999946
+esposas;;2;999999945
+grilletes;;2;999999944
+celda;;2;999999943
+calabozo;;2;999999942
+cárcel;;2;999999941
+hucha;;2;999999940
+alcancía;;2;999999939
+ventana;;2;999999938
+cerrojo;;2;999999937
+pestillo;;2;999999936
+piso;;2;999999935
+apartamento;;2;999999934
+chalé;chalet;2;999999933
+iglesia;;2;999999932
+guantera;;2;999999931
+depósito de gasolina;tapón de la gasolina;2;999999930
+ascensor;;2;999999929
+caja registradora;;2;999999928
+tractor;;2;999999927
+cofre del tesoro;;2;999999926
+mesilla;;2;999999925
+cómoda;;2;999999924
+cajón de la mesilla;;2;999999923
+tocador;;2;999999922
+aparador;;2;999999921
+alhajero;;3;1000000000
+armario eléctrico;;3;999999999
+puerta acorazada;;3;999999998
+mochila con candado;;3;999999997
+armero;;3;999999996
+vestuario;;3;999999995
+terraza;;3;999999994
+azotea;;3;999999993
+buhardilla;;3;999999992
+cobertizo;;3;999999991
+caseta;;3;999999990
+invernadero;;3;999999989
+caja de música;;3;999999988
+libro con candado;;3;999999987
+diario con candado;;3;999999986
+carpeta con candado;;3;999999985
+portafolios;;3;999999984
+maleta rígida;;3;999999983
+candado de bici;;3;999999982
+candado de maleta;;3;999999981
+cable antirrobo;;3;999999980
+antirrobo;;3;999999979
+cadena;;3;999999978
+bloqueo de volante;;3;999999977
+barra antirrobo;;3;999999976
+arranque del coche;contacto;3;999999975
+lancha;;3;999999974
+yate;;3;999999973
+velero;;3;999999972
+avioneta;;3;999999971
+quad;;3;999999970
+puerta de jardín;;3;999999969
+portillo;;3;999999968
+barrera;;3;999999967
+máquina expendedora;;3;999999966
+máquina de tabaco;;3;999999965
+máquina recreativa;;3;999999964
+tragaperras;;3;999999963
+futbolín;;3;999999962
+parquímetro;;3;999999961
+arqueta;;3;999999960
+caja de contadores;;3;999999959
+armario de contadores;;3;999999958
+cuarto de contadores;;3;999999957
+rack;armario rack;3;999999956
+caja fuerte de hotel;;3;999999955
+minibar;;3;999999954
+urna;;3;999999953
+cepillo de la iglesia;;3;999999952
+sagrario;;3;999999951
+relicario;;3;999999950
+cripta;;3;999999949
+panteón;;3;999999948
+mausoleo;;3;999999947
+castillo;;3;999999946
+mazmorra;;3;999999945
+faro;;3;999999944
+capilla;;3;999999943
+convento;;3;999999942
+ayuntamiento;;3;999999941
+colegio;;3;999999940
+aula;;3;999999939
+gimnasio;;3;999999938
+polideportivo;;3;999999937
+vestuarios;;3;999999936
+baño;;3;999999935
+aseo;;3;999999934
+cuarto de calderas;;3;999999933
+sala de máquinas;;3;999999932
+cuarto de basuras;;3;999999931
+cuadra;;3;999999930
+establo;;3;999999929
+corral;;3;999999928
+gallinero;;3;999999927
+granero;;3;999999926
+pajar;;3;999999925
+jaula;;3;999999924
+perrera;;3;999999923
+garaje comunitario;;3;999999922
+trastero comunitario;;3;999999921
+caja de fusibles;;3;999999920
+alarma;;3;999999919
+armario de medicinas;;3;999999918
+botiquín de casa;;3;999999917
+vitrina de trofeos;;3;999999916
+librería;;3;999999915
+biblioteca;;3;999999914
+cajita;;3;999999913
+estuche;;3;999999912
+cajetín de llaves;caja de llaves;3;999999911
+cajón del escritorio;;3;999999910
+taquilla del trabajo;;3;999999909
+buzón del portal;;3;999999908
+habitación de hotel;;3;999999907
+archivo;;3;999999906
+bóveda;;3;999999905
+búnker;;3;999999904
+armería;;3;999999903
+vitrina de armas;;3;999999902
+armario de armas;;3;999999901
+polvorín;;3;999999900
+contenedor;;3;999999899
+contenedor marítimo;;3;999999898
+remolque;;3;999999897
+tráiler;;3;999999896
+vagón;;3;999999895
+furgón;;3;999999894
+cisterna;;3;999999893
+escotilla;;3;999999892
+trampilla;;3;999999891
+compuerta;;3;999999890
+puerta de seguridad;;4;1000000000
+puerta de emergencia;;4;999999999
+salida de emergencia;;4;999999998
+llave de paso;;4;999999997
+depósito de agua;;4;999999996
+aljibe;;4;999999995
+pozo;;4;999999994
+caseta del perro;;4;999999993
+caseta de herramientas;;4;999999992
+caseta de obra;;4;999999991
+depósito de gasoil;;4;999999990
+surtidor;;4;999999989
+cuadro de contadores;;4;999999988
+centro de transformación;;4;999999987
+caseta de la luz;;4;999999986
+armario de telecomunicaciones;;4;999999985
+armario de fibra;;4;999999984
+buzón de sugerencias;;4;999999983
+urna electoral;;4;999999982
+caja de donativos;;4;999999981
+cepillo de las ánimas;;4;999999980
+custodia;;4;999999979
+tabernáculo;;4;999999978
+registro;;4;999999977
+archivo histórico;;4;999999976
+caja de munición;;4;999999975
+cepo;;4;999999974
+cepo de la grúa;;4;999999973
+disco antirrobo;;4;999999972
+tuerca antirrobo;;4;999999971
+techo solar;;4;999999970
+cofre de techo;;4;999999969
+portabicis;;4;999999968
+portaesquís;;4;999999967
+baúl de moto;;4;999999966
+top case;;4;999999965
+maleta de moto;;4;999999964
+asiento de la moto;;4;999999963
+bloqueo de dirección;;4;999999962
+puerta del ascensor;;4;999999961
+cuarto de ascensores;;4;999999960
+lavandería;;4;999999959
+piscina comunitaria;;4;999999958
+pista de pádel;;4;999999957
+pista de tenis;;4;999999956
+finca;;4;999999955
+parcela;;4;999999954
+cortijo;;4;999999953
+masía;;4;999999952
+vestidor;;4;999999951
+armario empotrado;;4;999999950
+altillo;;4;999999949
+cajón secreto;;4;999999948
+compartimento secreto;;4;999999947
+puerta secreta;;4;999999946
+doble fondo;;4;999999945
+consigna de la estación;;4;999999944
+taquilla de la estación;;4;999999943
+bargueño;;4;999999942
+caja de puros;;4;999999941
+licorera;;4;999999940
+frigorífico con llave;;4;999999939
+nevera con llave;;4;999999938
+caja de costura;;4;999999937
+costurero;;4;999999936
+quiosco;kiosco;5;1000000000
+puesto del mercado;;5;999999999
+caseta de feria;;5;999999998
+barraca;;5;999999997
+chiringuito;;5;999999996
+cámara frigorífica;;5;999999995
+congelador industrial;;5;999999994
+guardajoyas;;5;999999993
+relojero;;5;999999992
+caja de relojes;;5;999999991
+monedero;;5;999999990
+petaca;;5;999999989
+pitillera;;5;999999988
+taquilla de Amazon;Amazon Locker;5;999999987
+taquilla inteligente;;5;999999986
+Citypaq;;5;999999985
+consigna automática;;5;999999984
+punto de recogida;;5;999999983
+candado Kensington;;5;999999982
+cabina del tren;;5;999999981
+cabina del maquinista;;5;999999980
+cabina del camión;;5;999999979
+cabina del avión;;5;999999978
+bodega del avión;;5;999999977
+camarote;;5;999999976
+campanario;;5;999999975
+torre del reloj;;5;999999974
+órgano;;5;999999973
+piano;;5;999999972
+vitrina de museo;;5;999999971
+urna de museo;;5;999999970
+escaparate;;5;999999969
+expositor;;5;999999968
+vitrina de joyería;;5;999999967
+mostrador;;5;999999966
+camerino;;5;999999965
+cabina de proyección;;5;999999964
+guardarropa;;5;999999963
+ropero;;5;999999962
+zapatero;;5;999999961
+baúl de viaje;;5;999999960
+boca de incendios;;5;999999959
+hidrante;;5;999999958
+tapa de alcantarilla;;5;999999957
+bolardo;;5;999999956
+pilona;;5;999999955
+cajero automático;;5;999999954
+datáfono;;5;999999953
+cancilla;;5;999999952
+esclusa;;5;999999951
+válvula;;5;999999950
+grifo de jardín;;5;999999949
+fuente pública;;5;999999948
+cajón del dinero;;5;999999947
