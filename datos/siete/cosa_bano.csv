@@ -1,0 +1,412 @@
+respuesta;alias;nivel;orden_a_mano
+váter;wáter|inodoro|retrete|WC|taza|taza del váter;1;1000000000
+lavabo;;1;999999999
+ducha;;1;999999998
+bañera;bañera de hidromasaje;1;999999997
+espejo;;1;999999996
+toalla;toallas;1;999999995
+papel higiénico;papel de váter|papel;1;999999994
+cepillo de dientes;cepillos de dientes;1;999999993
+pasta de dientes;dentífrico|pasta dentífrica;1;999999992
+jabón;;1;999999991
+champú;;1;999999990
+bidé;;1;999999989
+grifo;;1;999999988
+secador;secador de pelo;1;999999987
+gel;gel de ducha;1;999999986
+peine;;1;999999985
+cortina de ducha;cortina;1;999999984
+alfombrilla;alfombra de baño|alfombra;1;999999983
+mampara;;2;1000000000
+esponja;;2;999999999
+desodorante;;2;999999998
+colonia;perfume;2;999999997
+cepillo;cepillo de pelo;2;999999996
+escobilla;escobilla del váter;2;999999995
+toallero;;2;999999994
+portarrollos;;2;999999993
+armario;armarito|mueble de baño;2;999999992
+báscula;peso;2;999999991
+cisterna;;2;999999990
+tapa del váter;tapa;2;999999989
+papelera;;2;999999988
+ambientador;;2;999999987
+crema;cremas;2;999999986
+acondicionador;suavizante;2;999999985
+maquinilla;cuchilla|maquinilla de afeitar|cuchillas|afeitadora;2;999999984
+espuma de afeitar;;2;999999983
+colutorio;enjuague bucal;2;999999982
+hilo dental;;2;999999981
+bastoncillos;bastoncillos de algodón;2;999999980
+algodón;;2;999999979
+compresas;;2;999999978
+tampones;;2;999999977
+cepillo eléctrico;;2;999999976
+plancha de pelo;plancha;2;999999975
+rizador;;2;999999974
+laca;;2;999999973
+gomina;;2;999999972
+cera;;2;999999971
+crema hidratante;;2;999999970
+protector solar;crema solar;2;999999969
+maquillaje;;2;999999968
+desmaquillante;;2;999999967
+neceser;;2;999999966
+cesto de la ropa sucia;cesto|cesta de la ropa sucia|cubo de la ropa sucia;2;999999965
+albornoz;;2;999999964
+zapatillas;;2;999999963
+radiador;toallero eléctrico;2;999999962
+calefactor;;2;999999961
+ventana;;2;999999960
+extractor;;2;999999959
+azulejos;baldosas|azulejo|baldosa;2;999999958
+desagüe;;2;999999957
+sumidero;;2;999999956
+tapón;;2;999999955
+alcachofa;alcachofa de la ducha|teléfono de la ducha|rociador;2;999999954
+jabonera;;2;999999953
+dosificador;dispensador de jabón;2;999999952
+vaso;;2;999999951
+cortaúñas;;2;999999950
+tijeras;;2;999999949
+pinzas;;2;999999948
+lima;;2;999999947
+pañuelos;kleenex;2;999999946
+toallitas;toallitas húmedas;2;999999945
+enchufe;;2;999999944
+luz;;2;999999943
+interruptor;;2;999999942
+bata;;2;999999941
+lejía;;2;999999940
+limpiador;;2;999999939
+desatascador;;2;999999938
+botiquín;;2;999999937
+medicinas;medicamentos;2;999999936
+tiritas;;2;999999935
+termómetro;;2;999999934
+sales de baño;;2;999999933
+bomba de baño;;2;999999932
+velas;;2;999999931
+revistas;;2;999999930
+libro;;2;999999929
+patito de goma;patito;2;999999928
+juguetes;;2;999999927
+gorro de ducha;;2;999999926
+jabón líquido;;2;999999925
+pastilla de jabón;;2;999999924
+mascarilla;;2;999999923
+exfoliante;;2;999999922
+champú seco;;2;999999921
+tinte;;2;999999920
+pinzas de depilar;;2;999999919
+depiladora;;2;999999918
+cera depilatoria;;2;999999917
+pintaúñas;esmalte;2;999999916
+quitaesmalte;;2;999999915
+perchero;percha|perchas;2;999999914
+gancho;;2;999999913
+estantería;estante|balda;2;999999912
+repisa;;2;999999911
+taburete;;2;999999910
+cubo;;2;999999909
+fregona;;2;999999908
+termo;calentador;2;999999907
+urinario;;2;999999906
+espejo de aumento;;3;1000000000
+colgador;;3;999999999
+organizador;;3;999999998
+cesta;;3;999999997
+caldera;;3;999999996
+monomando;;3;999999995
+llave de paso;;3;999999994
+sifón;;3;999999993
+bote sifónico;;3;999999992
+junta;;3;999999991
+silicona;;3;999999990
+rejilla;;3;999999989
+ventilador;;3;999999988
+ducha de mano;;3;999999987
+rociador de techo;ducha de lluvia;3;999999986
+columna de ducha;;3;999999985
+hidromasaje;jacuzzi;3;999999984
+plato de ducha;;3;999999983
+asiento de ducha;;3;999999982
+barra de apoyo;asidero;3;999999981
+alfombrilla antideslizante;;3;999999980
+mingitorio;;3;999999979
+secamanos;;3;999999978
+dispensador de papel;;3;999999977
+papel de manos;;3;999999976
+toalla de manos;;3;999999975
+toalla de baño;;3;999999974
+toalla de cara;;3;999999973
+manopla;;3;999999972
+guante de crin;;3;999999971
+piedra pómez;;3;999999970
+sérum;;3;999999969
+tónico;;3;999999968
+agua micelar;;3;999999967
+discos de algodón;;3;999999966
+aceite corporal;;3;999999965
+loción;;3;999999964
+aftershave;;3;999999963
+brocha de afeitar;;3;999999962
+recortadora;;3;999999961
+crema depilatoria;;3;999999960
+rulos;;3;999999959
+coleteros;gomas del pelo|gomas;3;999999958
+horquillas;;3;999999957
+pasadores;;3;999999956
+diadema;;3;999999955
+agua de colonia;;3;999999953
+talco;polvos de talco;3;999999952
+vaselina;;3;999999951
+crema de manos;;3;999999950
+cacao;protector labial;3;999999949
+lentillas;;3;999999948
+líquido de lentillas;;3;999999947
+gafas;;3;999999946
+cepillo interdental;;3;999999945
+irrigador dental;;3;999999944
+tirador de la cisterna;pulsador|botón de la cisterna;3;999999943
+cadena;;3;999999942
+lámpara;aplique;3;999999941
+foco;;3;999999940
+claraboya;;3;999999939
+persiana;;3;999999938
+estor;;3;999999937
+encimera;;3;999999936
+lavamanos;;3;999999935
+pila;;3;999999934
+portacepillos;vaso de cepillos;3;999999933
+portajabones;;3;999999932
+escobillero;;3;999999931
+cubo de basura;;3;999999930
+bolsas de basura;;3;999999929
+limpiacristales;;3;999999928
+rascador;;3;999999927
+escobilla de mampara;;3;999999926
+quitacal;antical;3;999999925
+salfumán;;3;999999924
+amoniaco;;3;999999923
+estropajo;;3;999999922
+bayeta;;3;999999921
+guantes;;3;999999920
+ambientador eléctrico;;3;999999919
+incienso;;3;999999918
+difusor;;3;999999917
+popurrí;;3;999999916
+planta;;3;999999915
+cuadro;;3;999999914
+reloj;;3;999999913
+radio;;3;999999912
+altavoz;;3;999999911
+báscula digital;;3;999999910
+barra de cortina;;3;999999909
+anillas;;3;999999908
+ventosas;;3;999999907
+turbante;toalla de pelo;3;999999906
+cepillo de espalda;;3;999999905
+esponja vegetal;lufa;3;999999904
+jabón de Marsella;;3;999999903
+gel íntimo;;3;999999902
+copa menstrual;;3;999999901
+salvaslip;;3;999999900
+pañales;;3;999999899
+cambiador;;3;999999898
+orinal;;3;999999897
+reductor de váter;adaptador del váter;3;999999896
+escalón;;3;999999895
+bañera de bebé;;3;999999894
+termómetro de baño;;3;999999893
+juguetes de bañera;;3;999999892
+champú anticaspa;;3;999999891
+mascarilla de pelo;;3;999999890
+aceite de pelo;;3;999999889
+espuma de pelo;;3;999999888
+protector térmico;;3;999999887
+sérum de pelo;;3;999999886
+uñas postizas;;3;999999884
+pestañas postizas;;3;999999883
+rímel;;3;999999882
+pintalabios;;3;999999881
+base de maquillaje;;3;999999880
+corrector;;3;999999879
+colorete;;3;999999878
+sombra de ojos;;3;999999877
+eyeliner;;3;999999876
+brochas;brochas de maquillaje;3;999999875
+esponja de maquillaje;;3;999999874
+crema antiarrugas;;3;999999873
+contorno de ojos;;3;999999872
+cuchilla de afeitar desechable;;3;999999871
+rebosadero;;4;1000000000
+aireador;;4;999999999
+válvula;;4;999999998
+latiguillo;;4;999999997
+flotador de la cisterna;;4;999999996
+mecanismo de descarga;;4;999999995
+ojo de buey;;4;999999994
+ventanuco;;4;999999993
+celosía;;4;999999992
+rodapié;;4;999999991
+zócalo;;4;999999990
+gresite;;4;999999989
+mármol;;4;999999988
+columna de lavabo;pie de lavabo;4;999999987
+seno;;4;999999986
+válvula clic-clac;;4;999999985
+grifo termostático;;4;999999984
+toallero de anillo;;4;999999983
+papelera con pedal;;4;999999982
+pegatinas antideslizantes;;4;999999981
+rascador de espalda;;4;999999980
+esponja de mar;;4;999999979
+cesta de mimbre;;4;999999978
+revistero;;4;999999977
+mesita;;4;999999976
+silla;;4;999999975
+banqueta;;4;999999974
+tendedero;;4;999999973
+pinzas de la ropa;;4;999999972
+toallero de pie;;4;999999971
+toallero de puerta;;4;999999970
+gancho de puerta;;4;999999969
+pestillo;;4;999999968
+cerrojo;;4;999999967
+cerradura;;4;999999966
+llave;;4;999999965
+puerta corredera;;4;999999964
+cortina de baño;;4;999999963
+espejo con luz;;4;999999962
+espejo antivaho;;4;999999961
+armario con espejo;;4;999999960
+cajonera;;4;999999959
+botes;;4;999999958
+frascos;;4;999999957
+tarros;;4;999999956
+ampollas;;4;999999955
+parches;;4;999999954
+cremas de pies;;4;999999953
+lima de pies;;4;999999952
+piedra de pies;;4;999999951
+cortacallos;;4;999999950
+callicida;;4;999999949
+plantillas;;4;999999948
+antimosquitos;;4;999999947
+repelente;;4;999999946
+aftersun;;4;999999945
+autobronceador;;4;999999944
+cuchillas de depilar;;4;999999943
+maquinilla eléctrica;;4;999999942
+cortapelos;máquina de cortar el pelo;4;999999941
+tijeras de pelo;;4;999999940
+cepillo de cerdas;;4;999999939
+cepillo redondo;;4;999999938
+peine de púas;;4;999999937
+lendrera;;4;999999936
+champú antipiojos;;4;999999935
+difusor de pelo;;4;999999934
+moldeador;;4;999999933
+tenacillas;;4;999999932
+cepillo alisador;;4;999999931
+rulos térmicos;;4;999999930
+redecilla;;4;999999929
+gorro de baño;;4;999999928
+gafas de piscina;;4;999999927
+bañador;;4;999999926
+chanclas;;4;999999925
+zapatillas de ducha;;4;999999924
+alfombrilla de ducha;;4;999999923
+calzador;;4;999999922
+cuña;;4;999999921
+tapón de oídos;tapones;4;999999920
+gotas para los ojos;;4;999999919
+colirio;;4;999999918
+suero fisiológico;;4;999999917
+aspirador nasal;;4;999999916
+termómetro digital;;4;999999915
+tensiómetro;;4;999999914
+pastillero;;4;999999913
+jeringuilla;;4;999999912
+inhalador;;4;999999911
+crema solar facial;;4;999999910
+bálsamo;;4;999999909
+aloe vera;;4;999999908
+árnica;;4;999999907
+mercromina;;4;999999906
+agua oxigenada;;4;999999905
+alcohol;;4;999999904
+yodo;betadine;4;999999903
+gasas;;4;999999902
+esparadrapo;;4;999999901
+vendas;;4;999999900
+cortacutículas;;4;999999898
+palito de naranjo;;4;999999897
+llave de corte;;5;1000000000
+sifón de lavabo;;5;999999999
+sifón de bañera;;5;999999998
+desagüe de la ducha;;5;999999997
+plato de ducha extraplano;;5;999999996
+mampara abatible;;5;999999995
+mampara corredera;;5;999999994
+cortina antimoho;;5;999999993
+barra telescópica;;5;999999992
+inodoro suspendido;váter suspendido;5;999999991
+inodoro japonés;;5;999999990
+bidé japonés;;5;999999989
+washlet;;5;999999988
+tapa amortiguada;;5;999999987
+cisterna empotrada;;5;999999986
+pulsador de doble descarga;;5;999999985
+urinario sin agua;;5;999999984
+lavabo sobre encimera;;5;999999983
+lavabo de pie;;5;999999982
+lavabo suspendido;;5;999999981
+grifo de cascada;;5;999999980
+grifo de pared;;5;999999979
+grifo con sensor;;5;999999978
+ducha de vapor;;5;999999977
+sauna;;5;999999976
+baño turco;;5;999999975
+bañera exenta;;5;999999974
+bañera con patas;;5;999999973
+bañera de esquina;;5;999999972
+bañera con puerta;;5;999999971
+ducha de obra;;5;999999970
+banco de ducha;;5;999999969
+hornacina;;5;999999968
+nicho de ducha;;5;999999967
+mosaico;;5;999999966
+microcemento;;5;999999965
+resina;;5;999999964
+vinilo;;5;999999963
+papel pintado;;5;999999962
+pintura antimoho;;5;999999961
+deshumidificador;;5;999999960
+higrómetro;;5;999999959
+ventilación;;5;999999958
+rejilla de ventilación;;5;999999957
+extractor de humos;;5;999999956
+calefacción por suelo radiante;suelo radiante;5;999999955
+toallero calefactable;;5;999999954
+lámpara de infrarrojos;;5;999999953
+espejo de maquillaje;;5;999999952
+aro de luz;;5;999999951
+enchufe de afeitadora;;5;999999950
+regleta;;5;999999949
+cargador;;5;999999948
+cepillo de dientes de viaje;;5;999999947
+portacepillos de pared;;5;999999946
+dispensador de pasta;;5;999999945
+exprimidor de pasta de dientes;;5;999999944
+organizador de maquillaje;;5;999999943
+joyero;;5;999999942
+bandeja;;5;999999941
+cesta de toallas;;5;999999940
+toallas de invitados;;5;999999939
+toallas de visita;;5;999999938
+toalla de pies;;5;999999937
+alfombrilla de pies;;5;999999936
+tapete;;5;999999935
+felpudo;;5;999999934

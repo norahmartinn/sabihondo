@@ -1,0 +1,442 @@
+respuesta;alias;nivel;orden_a_mano
+olla;ollas;1;1000000000
+cazuela;;1;999999999
+cacerola;;1;999999998
+sartén;;1;999999997
+botella;;1;999999996
+bote;;1;999999995
+caja;;1;999999994
+váter;wáter|inodoro|retrete|taza del váter;1;999999993
+tarro;;1;999999992
+frasco;;1;999999991
+libro;libros;1;999999990
+táper;tupper|tupperware|tuper;1;999999989
+termo;;1;999999988
+cubo de basura;basura|papelera|cubo;1;999999987
+piano;;1;999999986
+bolígrafo;boli|bolígrafos;1;999999985
+rotulador;;1;999999984
+lata;;1;999999983
+cofre;;1;999999982
+baúl;;1;999999981
+cazo;;2;1000000000
+arcón;;2;999999999
+ataúd;féretro;2;999999998
+alcantarilla;;2;999999997
+pozo;;2;999999996
+ordenador portátil;portátil;2;999999995
+móvil;teléfono;2;999999994
+mando;mando a distancia;2;999999993
+lavadora;;2;999999992
+yogur;yogures|yogurt;2;999999991
+bote de mermelada;tarro de mermelada;2;999999990
+botella de agua;;2;999999989
+cantimplora;;2;999999988
+tetera;;2;999999987
+cafetera;cafetera italiana;2;999999986
+jarra;;2;999999985
+olla exprés;olla express|olla a presión;2;999999984
+freidora;;2;999999983
+Thermomix;;2;999999982
+batidora de vaso;;2;999999981
+licuadora;;2;999999980
+tarro de cristal;;2;999999979
+bote de pastillas;;2;999999978
+pastillero;;2;999999977
+joyero;;2;999999976
+caja de música;;2;999999975
+caja de zapatos;;2;999999974
+caja de herramientas;;2;999999973
+caja de galletas;lata de galletas;2;999999972
+tubo de pasta de dientes;pasta de dientes;2;999999971
+crema;bote de crema;2;999999970
+desodorante;;2;999999969
+pintalabios;barra de labios|pintalabio;2;999999968
+rímel;;2;999999967
+colonia;perfume;2;999999966
+pegamento;barra de pegamento;2;999999965
+cola;;2;999999964
+típex;;2;999999963
+subrayador;;2;999999962
+pendrive;lápiz de memoria|memoria USB;2;999999961
+cámara;cámara de fotos|objetivo;2;999999960
+cuaderno;libreta;2;999999959
+carpeta;;2;999999958
+agenda;;2;999999957
+estuche;;2;999999956
+funda de gafas;estuche de gafas;2;999999955
+contenedor;contenedor de basura;2;999999954
+depósito;;2;999999953
+cisterna;;2;999999952
+fiambrera;;2;999999951
+tartera;;2;999999950
+vaso térmico;;2;999999949
+vaso de café para llevar;vaso de café;2;999999948
+azucarero;;2;999999947
+mantequillera;;2;999999946
+sopera;;2;999999945
+salero;;2;999999944
+puchero;;2;999999943
+sandwichera;;2;999999942
+hucha;;2;999999941
+nevera portátil;nevera de playa;2;999999940
+móvil de tapa;teléfono de concha|móvil de concha;2;999999939
+Pringles;bote de Pringles|lata de Pringles;2;999999938
+Cola Cao;bote de Cola Cao;2;999999937
+Nesquik;;2;999999936
+Nutella;bote de Nutella;2;999999935
+bote de café;;2;999999934
+lata de pintura;bote de pintura;2;999999933
+caja de bombones;;2;999999932
+champú;bote de champú;2;999999931
+gel;bote de gel;2;999999930
+ketchup;bote de ketchup;2;999999929
+mayonesa;;2;999999928
+mostaza;;2;999999927
+biberón;;2;999999926
+hervidor;hervidor de agua;2;999999925
+polvera;;2;999999924
+maquillaje compacto;polvos compactos;2;999999923
+cacao;bálsamo labial|protector labial;2;999999922
+tarro de miel;;2;999999921
+wok;;2;999999920
+cuaderno de tapas duras;;2;999999919
+caja de cartón;;2;999999918
+caja de regalo;;2;999999917
+capó;capó del coche;3;1000000000
+mechero zippo;zippo|mechero;3;999999999
+reloj de bolsillo;reloj de tapa|saboneta;3;999999998
+Nintendo DS;Nintendo 3DS|DS;3;999999997
+lavadora de carga superior;;3;999999996
+congelador;congelador horizontal;3;999999995
+arcón congelador;;3;999999994
+potito;tarro de comida de bebé;3;999999993
+bote de leche en polvo;;3;999999992
+cesta de picnic;;3;999999991
+costurero;caja de costura;3;999999990
+pupitre;;3;999999989
+canapé;cama canapé;3;999999988
+caja de juguetes;;3;999999987
+lata de sardinas;lata de atún|lata de conserva|conserva;3;999999986
+natillas;;3;999999985
+flan;;3;999999984
+tarrina;tarrina de helado|helado;3;999999983
+tarrina de mantequilla;;3;999999982
+queso de untar;Philadelphia;3;999999981
+pluma;pluma estilográfica;3;999999980
+pintaúñas;esmalte de uñas;3;999999979
+botiquín;;3;999999978
+caja de primeros auxilios;;3;999999977
+estuche de lentillas;caja de lentillas;3;999999976
+estuche de los AirPods;AirPods|funda de auriculares|cascos inalámbricos;3;999999975
+bidón;;3;999999974
+garrafa;;3;999999973
+barril;;3;999999972
+panera;;3;999999971
+quesera;;3;999999970
+cubo de fregar;;3;999999969
+cajetilla de tabaco;paquete de tabaco;3;999999968
+pitillera;;3;999999967
+petaca;;3;999999966
+tabaquera;;3;999999965
+caja de puros;;3;999999964
+bote de aceitunas;;3;999999963
+frasco de perfume;;3;999999962
+bote de crema solar;crema solar;3;999999961
+tubo de crema;;3;999999960
+paleta de sombras;sombra de ojos;3;999999959
+colorete;;3;999999958
+vaselina;;3;999999957
+tayín;tajine;3;999999956
+cuscusera;;3;999999955
+vaporera;;3;999999954
+cocotte;cocotera;3;999999953
+olla de cocción lenta;slow cooker;3;999999952
+gofrera;;3;999999951
+barbacoa;;3;999999950
+tostadora de sándwiches;;3;999999949
+arrocera;;3;999999948
+yogurtera;;3;999999947
+especiero;;3;999999946
+pimentero;;3;999999945
+bombonera;;3;999999944
+caja fuerte;;3;999999943
+urna;;3;999999942
+urna funeraria;;3;999999941
+sarcófago;;3;999999940
+arqueta;;3;999999939
+tapa de registro;registro;3;999999938
+depósito de agua;aljibe;3;999999937
+depósito de gasolina;depósito del coche;3;999999936
+termo de café;;3;999999935
+tarro de galletas;galletero;3;999999934
+caja de té;;3;999999933
+lata de té;;3;999999932
+bote de basura;;3;999999931
+pedal de basura;cubo de pedal;3;999999930
+papelera con tapa;;3;999999929
+buzón de correos;;3;999999928
+cenicero;;3;999999927
+carcasa del móvil;funda del móvil;3;999999926
+tapa de la batería;;3;999999925
+mando de la tele;;3;999999924
+calculadora;;3;999999923
+ordenador;;3;999999922
+torre del ordenador;;3;999999921
+consola;;3;999999920
+caja de CD;CD;3;999999919
+DVD;caja de DVD;3;999999918
+videojuego;;3;999999917
+caja de pañuelos;;3;999999916
+toallitas;paquete de toallitas;3;999999915
+bote de toallitas;;3;999999914
+botella de vino;;3;999999913
+tarro de cristal con tapa;;3;999999912
+tinaja;;3;999999911
+vasija;;3;999999910
+cántaro;;3;999999909
+cubo de pintura;;3;999999908
+piscina;cubierta de la piscina;3;999999907
+jacuzzi;;3;999999906
+bañera de hidromasaje;;3;999999905
+pozo de agua;;3;999999904
+alcantarilla de la calle;;3;999999903
+boca de incendios;;3;999999902
+zapato de tacón;tacón|tacones|tapa del tacón;4;1000000000
+enchufe;tapa del enchufe;4;999999999
+cuadro eléctrico;caja de fusibles;4;999999998
+secreter;buró|escritorio de tapa;4;999999997
+banco con arcón;banco baúl;4;999999996
+puf baúl;puf con almacenaje;4;999999995
+sombrerera;;4;999999994
+compostador;;4;999999993
+tonel;;4;999999992
+Biblia;;4;999999991
+diccionario;;4;999999990
+enciclopedia;;4;999999989
+libro de tapa dura;;4;999999988
+libro de tapa blanda;;4;999999987
+cómic;tebeo;4;999999986
+álbum de fotos;;4;999999985
+álbum de cromos;;4;999999984
+carpeta de anillas;;4;999999983
+archivador;;4;999999982
+portafolios;;4;999999981
+cartapacio;;4;999999980
+chupete;capuchón del chupete;4;999999979
+bote de pegamento;;4;999999978
+bote de témperas;témpera;4;999999977
+caja de acuarelas;acuarelas;4;999999976
+caja de lápices de colores;;4;999999975
+plumier;;4;999999974
+caja de ceras;;4;999999973
+termo de sopa;;4;999999972
+olla de barro;;4;999999971
+olla de cobre;;4;999999970
+marmita;;4;999999969
+perol;;4;999999968
+caldero;;4;999999967
+cazuela de barro;;4;999999966
+paellera con tapa;;4;999999965
+quesera de cristal;;4;999999964
+sopera de porcelana;;4;999999963
+tetera china;;4;999999962
+samovar;;4;999999961
+chocolatera;;4;999999960
+lechera;;4;999999959
+azucarero de porcelana;;4;999999958
+jarra de cerveza;jarra con tapa|jarra bávara;4;999999957
+cubitera;;4;999999956
+coctelera;;4;999999955
+bote de cocina;;4;999999954
+bote de especias;;4;999999953
+molinillo de pimienta;;4;999999952
+robot de cocina;;4;999999951
+olla programable;;4;999999950
+horno holandés;;4;999999949
+nevera de camping;cooler;4;999999948
+termo de camping;;4;999999947
+bidón de agua;;4;999999946
+cuba;;4;999999945
+depósito de gasoil;;4;999999944
+cisterna de camión;;4;999999943
+contenedor de reciclaje;;4;999999942
+contenedor amarillo;;4;999999941
+contenedor azul;;4;999999940
+contenedor verde;;4;999999939
+contenedor marrón;;4;999999938
+contenedor de vidrio;;4;999999937
+contenedor de pilas;;4;999999936
+papelera de reciclaje;;4;999999935
+iglú de vidrio;;4;999999934
+alcorque;;4;999999933
+sumidero;;4;999999932
+tapa de alcantarilla;;4;999999931
+imbornal;;4;999999930
+boca de riego;;4;999999929
+pozo negro;;4;999999928
+fosa séptica;;4;999999927
+tumba;lápida;4;999999926
+osario;;4;999999925
+relicario;;4;999999924
+píxide;;4;999999923
+copón;;4;999999922
+incensario;;4;999999921
+cofre del tesoro;;4;999999920
+arqueta de madera;;4;999999919
+caja de caudales;;4;999999918
+caja registradora;;4;999999917
+buzón de casa;;4;999999916
+caja de música con bailarina;;4;999999915
+guardajoyas;;4;999999914
+polvera antigua;;4;999999913
+perfumero;;4;999999912
+frasco de sales;;4;999999911
+bote de bastoncillos;;4;999999910
+caja de tiritas;;4;999999909
+bote de vitaminas;;4;999999908
+bote de jarabe;jarabe;4;999999907
+frasco de medicina;;4;999999906
+inhalador;;4;999999905
+colirio;;4;999999904
+estuche del termómetro;;4;999999903
+estuche de gafas de sol;;4;999999902
+estuche de joyas;;4;999999901
+estuche de reloj;;4;999999900
+estuche de violín;funda de violín;4;999999899
+estuche de guitarra;funda de guitarra;4;999999898
+estuche de trompeta;;4;999999897
+clavecín;clave;4;999999896
+armonio;;4;999999895
+caja de herramientas metálica;;4;999999894
+caja de pesca;;4;999999893
+caja de cebos;;4;999999892
+caja de aparejos;;4;999999891
+nevera de pesca;;4;999999890
+botiquín de viaje;;4;999999889
+maleta rígida;;4;999999888
+cofre de techo;cofre de coche;4;999999887
+maletero de moto;baúl de moto|top case;4;999999886
+alforjas;;4;999999885
+depósito de la moto;;4;999999884
+tapa de la gasolina;;4;999999883
+tapa del radiador;;4;999999882
+tapa del aceite;;4;999999881
+depósito del limpiaparabrisas;;4;999999880
+batería del coche;;4;999999879
+cántara;;5;1000000000
+botijo;;5;999999999
+lebrillo;;5;999999998
+olla ferroviaria;;5;999999997
+puchero de barro;;5;999999996
+quesera de mármol;;5;999999995
+mantequera;;5;999999994
+salsera;;5;999999993
+compotera;;5;999999992
+frutero con tapa;;5;999999991
+caramelera;;5;999999990
+galletera de lata;;5;999999989
+caja de lata;;5;999999988
+bote de Nocilla;Nocilla;5;999999987
+Danone;;5;999999985
+Petit Suisse;;5;999999984
+Danonino;;5;999999983
+Actimel;;5;999999982
+caja de Ferrero Rocher;Ferrero Rocher;5;999999981
+Mon Chéri;;5;999999980
+caja de Lacasitos;Lacasitos;5;999999979
+Tic Tac;caja de Tic Tac;5;999999978
+Smints;;5;999999977
+caja de chicles;;5;999999976
+Pez;dispensador Pez;5;999999975
+Kinder sorpresa;huevo Kinder;5;999999974
+Kinder Joy;;5;999999973
+Game Boy Advance SP;;5;999999972
+Nintendo 3DS XL;;5;999999971
+MacBook;;5;999999970
+Chromebook;;5;999999969
+ordenador antiguo;;5;999999968
+máquina de escribir;funda de la máquina de escribir;5;999999967
+tocadiscos;;5;999999966
+radiocasete;pletina;5;999999965
+reproductor de CD;discman;5;999999964
+walkman;;5;999999963
+cámara analógica;;5;999999962
+caja de diapositivas;;5;999999961
+proyector;;5;999999960
+prismáticos;;5;999999959
+telescopio;;5;999999958
+objetivo de cámara;;5;999999957
+webcam;tapa de la webcam;5;999999956
+ratón inalámbrico;;5;999999955
+mando de consola;;5;999999954
+mando de la Wii;;5;999999953
+termo eléctrico;;5;999999952
+caldera;;5;999999951
+contador de agua;;5;999999950
+contador de luz;;5;999999949
+caja de registro;;5;999999948
+caja de empalmes;;5;999999947
+enchufe de exterior;;5;999999946
+linterna;;5;999999945
+reloj de pulsera;reloj con tapa;5;999999944
+caja de reloj;;5;999999943
+saboneta de oro;;5;999999942
+guardapelo;medallón;5;999999941
+relicario de cuello;;5;999999940
+colgante con foto;;5;999999939
+anillo con tapa;anillo veneno;5;999999938
+polvera de plata;;5;999999937
+perfumero antiguo;;5;999999936
+pastillero de plata;;5;999999935
+caja de rapé;;5;999999934
+tabaquera de plata;;5;999999933
+mechero de gasolina;;5;999999932
+encendedor;;5;999999931
+pitillera de plata;;5;999999930
+petaca de whisky;;5;999999929
+botella de licor;;5;999999928
+decantador;;5;999999927
+licorera;;5;999999926
+frasca;;5;999999925
+damajuana;;5;999999924
+garrafón;;5;999999923
+bidón de leche;;5;999999922
+cántara de leche;;5;999999921
+lechera de aluminio;;5;999999920
+olla de lentejas;;5;999999919
+fiambrera de aluminio;;5;999999918
+tartera metálica;;5;999999917
+bocadillera;;5;999999916
+portabocadillos;;5;999999915
+sandwichera de plástico;;5;999999914
+porta tortillas;;5;999999913
+vuelve tortillas;tapa de la tortilla;5;999999912
+quesera de corcho;;5;999999911
+hielera;;5;999999910
+termo de hielo;;5;999999909
+termo de leche;;5;999999908
+porta biberones;;5;999999907
+esterilizador de biberones;;5;999999906
+calientabiberones;;5;999999905
+potito de fruta;;5;999999904
+tarrito;;5;999999903
+bote de papilla;;5;999999902
+orinal;bacinilla;5;999999901
+silla con orinal;;5;999999900
+caja de pañales;;5;999999899
+cubo de pañales;;5;999999898
+contenedor de pañales;;5;999999897
+cubo de compost;;5;999999896
+vermicompostador;;5;999999895
+depósito de lluvia;;5;999999894
+aljibe de lluvia;;5;999999893
+pozo de registro;;5;999999892
+pozo artesiano;;5;999999891
+aljibe árabe;;5;999999890
+tapa de la cisterna;;5;999999889
+bote sifónico;;5;999999888
+sumidero de ducha;;5;999999887
+desagüe;;5;999999886
+rejilla;;5;999999885
+sumidero de terraza;;5;999999884
