@@ -1,0 +1,302 @@
+respuesta;alias;nivel;orden_a_mano
+coche;automóvil|carro;1;1000000000
+moto;motocicleta;1;999999999
+avión;;1;999999998
+barco;;1;999999997
+camión;;1;999999996
+autobús;bus;1;999999995
+tren;;1;999999994
+helicóptero;;1;999999993
+lancha;lancha motora|motora;1;999999992
+tractor;;1;999999991
+cortacésped;cortacéspedes|cortadora de césped;1;999999990
+ciclomotor;motillo|moto pequeña;1;999999989
+furgoneta;;1;999999988
+nevera;frigorífico;1;999999987
+lavadora;;1;999999986
+avioneta;;2;1000000000
+barco de motor;;2;999999999
+yate;;2;999999998
+moto de agua;jet ski;2;999999997
+quad;;2;999999996
+scooter;vespa;2;999999995
+patinete eléctrico;;2;999999994
+bicicleta eléctrica;bici eléctrica;2;999999993
+motosierra;;2;999999992
+batidora;;2;999999991
+licuadora;;2;999999990
+secador;secador de pelo;2;999999989
+aspiradora;;2;999999988
+ventilador;;2;999999987
+taladro;;2;999999986
+lavavajillas;;2;999999985
+secadora;;2;999999984
+microondas;;2;999999983
+robot de cocina;Thermomix;2;999999982
+robot aspirador;Roomba;2;999999981
+ascensor;;2;999999980
+escalera mecánica;;2;999999979
+grúa;;2;999999978
+excavadora;;2;999999977
+apisonadora;;2;999999976
+cosechadora;;2;999999975
+carretilla elevadora;;2;999999974
+cohete;;2;999999973
+nave espacial;;2;999999972
+submarino;;2;999999971
+tanque;;2;999999970
+metro;;2;999999969
+tranvía;;2;999999968
+ambulancia;;2;999999967
+coche de bomberos;camión de bomberos;2;999999966
+taxi;;2;999999965
+autocaravana;;2;999999964
+kart;;2;999999963
+coche teledirigido;;2;999999962
+dron;;2;999999961
+maquinilla de afeitar;maquinilla;2;999999960
+cepillo de dientes eléctrico;;2;999999959
+impresora;;2;999999958
+puerta de garaje;;2;999999957
+persiana eléctrica;;2;999999956
+bomba de agua;;2;999999955
+generador;;2;999999954
+compresor;;2;999999953
+hormigonera;;2;999999952
+quitanieves;;2;999999951
+camión de la basura;;2;999999950
+todoterreno;4x4;2;999999949
+deportivo;;2;999999948
+Fórmula 1;F1|coche de Fórmula 1;2;999999947
+limusina;;2;999999946
+segway;;2;999999945
+hoverboard;;2;999999944
+silla de ruedas eléctrica;;2;999999943
+scalextric;;2;999999942
+montaña rusa;;2;999999941
+noria;;2;999999940
+telesilla;;2;999999939
+teleférico;;2;999999938
+funicular;;2;999999937
+cinta de correr;;2;999999936
+aire acondicionado;;2;999999935
+campana extractora;extractor;2;999999934
+picadora;;2;999999933
+amasadora;;2;999999932
+desbrozadora;;2;999999931
+sopladora;soplador de hojas;2;999999930
+cortasetos;;2;999999929
+motocultor;;2;999999928
+ferry;;2;999999927
+crucero;;2;999999926
+motocarro;;2;999999925
+locomotora;;2;999999924
+AVE;;2;999999923
+jet;avión a reacción;2;999999922
+caza;avión de combate;2;999999921
+frigo;;2;999999920
+congelador;;2;999999919
+lavaplatos;;2;999999918
+hidroavión;;3;1000000000
+ultraligero;;3;999999999
+paramotor;;3;999999998
+autogiro;;3;999999997
+dirigible;zepelín|zeppelin;3;999999996
+aerodeslizador;hovercraft;3;999999995
+motonieve;;3;999999994
+máquina pisanieves;pisapistas;3;999999993
+buggy;;3;999999992
+trimoto;;3;999999991
+sidecar;;3;999999990
+minimoto;;3;999999989
+moto de cross;;3;999999988
+camión cisterna;;3;999999987
+bulldozer;;3;999999986
+retroexcavadora;;3;999999985
+motoniveladora;;3;999999984
+dumper;;3;999999983
+toro mecánico;;3;999999982
+grúa torre;;3;999999981
+montacargas;;3;999999980
+cinta transportadora;;3;999999979
+torno;;3;999999978
+fresadora;;3;999999977
+sierra circular;;3;999999976
+radial;amoladora;3;999999975
+lijadora;;3;999999974
+batidora de varillas;;3;999999973
+disco duro;;3;999999972
+tocadiscos;;3;999999971
+reproductor de CD;;3;999999970
+vídeo;VHS;3;999999969
+ordenador;;3;999999968
+PlayStation;;3;999999967
+impresora 3D;;3;999999966
+toldo motorizado;;3;999999965
+cama articulada;;3;999999964
+sillón relax;;3;999999963
+sillón de masaje;;3;999999962
+masajeador;;3;999999961
+depiladora;;3;999999960
+cortapelos;máquina de cortar el pelo;3;999999959
+velero;;3;999999958
+catamarán;;3;999999957
+transatlántico;;3;999999956
+barco pesquero;pesquero;3;999999955
+remolcador;;3;999999954
+petrolero;;3;999999953
+portaaviones;;3;999999952
+portacontenedores;;3;999999951
+zódiac;lancha neumática;3;999999950
+Boeing;;3;999999949
+Airbus;;3;999999948
+Concorde;;3;999999947
+jumbo;;3;999999946
+Ferrari;;3;999999945
+Tesla;;3;999999944
+Seat;;3;999999943
+furgón;;3;999999942
+monovolumen;;3;999999941
+berlina;;3;999999940
+descapotable;;3;999999939
+todocamino;SUV;3;999999938
+pick-up;;3;999999937
+camioneta;;3;999999936
+caravana con motor;;3;999999935
+tren de alta velocidad;;3;999999934
+cercanías;;3;999999933
+monorraíl;;3;999999932
+tuk-tuk;;3;999999931
+mototaxi;;3;999999930
+Furby;;3;999999929
+tren eléctrico de juguete;tren eléctrico;3;999999928
+Lego Technic;;3;999999927
+robot;;3;999999926
+coche de juguete;;3;999999925
+molinillo de café eléctrico;molinillo eléctrico;3;999999924
+exprimidor eléctrico;;3;999999923
+panificadora;;3;999999922
+heladera;;3;999999921
+extractor de zumo;;3;999999920
+centrifugadora;;3;999999919
+deshumidificador;;3;999999918
+purificador de aire;;3;999999917
+calefactor;;3;999999916
+secamanos;;3;999999915
+trituradora de papel;destructora de papel;3;999999914
+abrelatas eléctrico;;3;999999913
+cuchillo eléctrico;;3;999999912
+ventilador de techo;;3;999999911
+motor fueraborda;fueraborda;4;1000000000
+karting;;4;999999999
+dragster;;4;999999998
+monster truck;;4;999999997
+Batmóvil;;4;999999996
+DeLorean;;4;999999995
+Herbie;;4;999999994
+Rayo McQueen;;4;999999993
+Mate;;4;999999992
+grupo electrógeno;;4;999999991
+turbina;;4;999999990
+bomba de achique;;4;999999989
+depuradora de piscina;depuradora;4;999999988
+limpiafondos;;4;999999987
+salvaescaleras;;4;999999986
+plataforma elevadora;;4;999999985
+transpaleta eléctrica;;4;999999984
+robot industrial;brazo robótico;4;999999983
+escáner;;4;999999982
+plotter;;4;999999981
+sacacorchos eléctrico;;4;999999980
+mecedora eléctrica;;4;999999979
+hamaca para bebé;;4;999999978
+coches de choque;autos de choque;4;999999977
+tiovivo;carrusel;4;999999976
+atracción de feria;;4;999999975
+tren de la bruja;;4;999999974
+atornillador;destornillador eléctrico;4;999999973
+martillo neumático;;4;999999972
+empacadora;;4;999999971
+motobomba;;4;999999970
+ordeñadora;máquina de ordeñar;4;999999969
+pasillo rodante;;4;999999968
+puerta automática;;4;999999967
+barrera de parking;;4;999999966
+cancela automática;;4;999999965
+máquina de coser;;4;999999964
+casete;radiocasete;4;999999963
+videoconsola;;4;999999962
+ventilador de ordenador;;4;999999961
+proyector;;4;999999960
+cinta de equipaje;;4;999999959
+lavadero de coches;túnel de lavado;4;999999958
+máquina de café;;4;999999957
+máquina expendedora;;4;999999956
+cajero automático;;4;999999955
+cortadora de fiambre;cortafiambres;4;999999954
+picadora de carne;;4;999999953
+rotavator;;4;999999952
+motoazada;;4;999999951
+máquina barredora;barredora;4;999999950
+limpiadora de suelos;fregadora;4;999999949
+motovelero;;4;999999948
+planeador con motor;;4;999999947
+motor de cohete;;5;1000000000
+Saturno V;;5;999999999
+Falcon 9;;5;999999998
+transbordador espacial;lanzadera espacial;5;999999997
+rover marciano;Curiosity|Perseverance;5;999999996
+batiscafo;;5;999999995
+torpedo;;5;999999994
+misil;;5;999999993
+dron submarino;;5;999999992
+satélite;;5;999999991
+estación espacial;ISS;5;999999990
+móvil;teléfono móvil;5;999999989
+mando de consola;;5;999999988
+cámara réflex;cámara de fotos;5;999999987
+reloj de cuarzo;;5;999999986
+lector de DVD;;5;999999985
+disquetera;;5;999999984
+videojuego;motor gráfico;5;999999983
+telescopio motorizado;;5;999999982
+limpiaparabrisas;;5;999999981
+elevalunas;;5;999999980
+motor de arranque;;5;999999979
+cerradura electrónica;;5;999999978
+cepillo eléctrico;;5;999999977
+irrigador dental;;5;999999976
+aspirador de mano;;5;999999975
+minipimer;;5;999999974
+mezcladora;;5;999999973
+centrifugadora de laboratorio;;5;999999972
+sierra de calar;;5;999999971
+ingletadora;;5;999999970
+cepilladora;;5;999999969
+taladro de columna;;5;999999968
+compresor de aire;;5;999999967
+pistola de pintura;;5;999999966
+hidrolimpiadora;Kärcher;5;999999965
+bote salvavidas;;5;999999964
+aerobote;;5;999999963
+hidroala;;5;999999962
+ekranoplano;;5;999999961
+vespino;;5;999999960
+Mobylette;;5;999999959
+Derbi;;5;999999958
+Montesa;;5;999999957
+Bultaco;;5;999999956
+Sanglas;;5;999999955
+Seiscientos;Seat 600;5;999999954
+Biscúter;;5;999999953
+Pegaso;;5;999999952
+Ebro;;5;999999951
+Barreiros;;5;999999950
+Talgo;;5;999999949
+Mercedes;;5;999999948
+BMW;;5;999999947
+Renault;;5;999999946
+Ford;;5;999999945
+Toyota;;5;999999944
+Volkswagen;;5;999999943
+Fiat;;5;999999942

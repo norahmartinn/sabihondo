@@ -1,0 +1,362 @@
+respuesta;alias;nivel;orden_a_mano
+leche;;1;1000000000
+huevos;huevo;1;999999999
+yogur;yogures|yogurt;1;999999998
+queso;;1;999999997
+mantequilla;;1;999999996
+jamón;jamón de York|jamón cocido;1;999999995
+fruta;;1;999999994
+verdura;verduras;1;999999993
+carne;;1;999999992
+pescado;;1;999999991
+agua;;1;999999990
+cerveza;cervezas;1;999999989
+refresco;refrescos;1;999999988
+embutido;embutidos;1;999999987
+zumo;;1;999999986
+lechuga;;2;1000000000
+tomate;tomates;2;999999999
+zanahoria;zanahorias;2;999999998
+pollo;;2;999999997
+salchichas;;2;999999996
+bacon;beicon;2;999999995
+chorizo;;2;999999994
+fiambre;;2;999999993
+pavo;;2;999999992
+mayonesa;;2;999999991
+ketchup;;2;999999990
+mostaza;;2;999999989
+salsas;salsa;2;999999988
+nata;;2;999999987
+margarina;;2;999999986
+natillas;;2;999999985
+flan;;2;999999984
+postres;postre;2;999999983
+tarta;;2;999999982
+sobras;restos;2;999999981
+tupper;tupperware|táper;2;999999980
+comida;;2;999999979
+medicamentos;medicinas;2;999999978
+insulina;;2;999999977
+vacunas;vacuna;2;999999976
+vino blanco;vino;2;999999975
+cava;;2;999999974
+champán;;2;999999973
+hielo;;2;999999972
+helado;helados;2;999999971
+congelados;;2;999999970
+pizza;;2;999999969
+gazpacho;;2;999999968
+salmorejo;;2;999999967
+tortilla;tortilla de patatas;2;999999966
+ensalada;;2;999999965
+fresas;;2;999999964
+uvas;;2;999999963
+limón;limones;2;999999962
+pepino;;2;999999961
+pimiento;;2;999999960
+calabacín;;2;999999959
+mermelada;;2;999999958
+hummus;;2;999999957
+guacamole;;2;999999956
+aceitunas;;2;999999955
+pepinillos;;2;999999954
+anchoas;;2;999999953
+atún;;2;999999952
+mejillones;;2;999999951
+gambas;;2;999999950
+marisco;;2;999999949
+salmón;;2;999999948
+merluza;;2;999999947
+filetes;;2;999999946
+carne picada;;2;999999945
+hamburguesas;;2;999999944
+lomo;;2;999999943
+salami;;2;999999942
+fuet;;2;999999941
+mortadela;;2;999999940
+queso fresco;;2;999999939
+requesón;;2;999999938
+queso rallado;;2;999999937
+kéfir;;2;999999936
+bebida de avena;leche de avena;2;999999935
+batido;batidos;2;999999934
+horchata;;2;999999933
+Coca-Cola;;2;999999932
+Red Bull;;2;999999931
+latas;;2;999999930
+masa de pizza;;2;999999929
+hojaldre;masa de hojaldre;2;999999928
+levadura fresca;levadura;2;999999927
+chocolate;;2;999999926
+tofu;;2;999999925
+setas;;2;999999924
+champiñones;;2;999999923
+espárragos;;2;999999922
+brócoli;;2;999999921
+coliflor;;2;999999920
+espinacas;;2;999999919
+apio;;2;999999918
+puerro;;2;999999917
+cebolleta;;2;999999916
+leche materna;;3;1000000000
+masa madre;;3;999999999
+caldo;;3;999999998
+sopa;;3;999999997
+cocido;;3;999999996
+lentejas;;3;999999995
+arroz cocido;;3;999999994
+pasta cocida;;3;999999993
+puré;;3;999999992
+croquetas;;3;999999991
+empanadillas;;3;999999990
+lasaña;;3;999999989
+canelones;;3;999999988
+paella;;3;999999987
+albóndigas;;3;999999986
+salsa de tomate;tomate frito;3;999999985
+pesto;;3;999999984
+salsa barbacoa;;3;999999983
+alioli;;3;999999982
+salsa rosa;;3;999999981
+tzatziki;;3;999999980
+foie;;3;999999979
+paté;;3;999999978
+sobrasada;;3;999999977
+morcilla;;3;999999976
+longaniza;;3;999999975
+butifarra;;3;999999974
+cecina;;3;999999973
+pechuga de pavo;;3;999999972
+carpaccio;;3;999999971
+sushi;;3;999999970
+surimi;palitos de cangrejo;3;999999969
+gulas;;3;999999968
+boquerones en vinagre;boquerones;3;999999967
+salmón ahumado;;3;999999966
+huevas;;3;999999965
+caviar;;3;999999964
+ostras;;3;999999963
+almejas;;3;999999962
+nata montada;;3;999999961
+nata para cocinar;;3;999999960
+leche condensada;;3;999999959
+crema pastelera;;3;999999958
+profiteroles;;3;999999957
+tiramisú;;3;999999956
+tarta de queso;cheesecake;3;999999955
+gelatina;;3;999999954
+arroz con leche;;3;999999953
+cuajada;;3;999999952
+petit suisse;Danonino;3;999999951
+Actimel;;3;999999950
+Danone;;3;999999949
+yogur griego;;3;999999948
+mousse;;3;999999947
+kombucha;;3;999999946
+agua con gas;;3;999999945
+tónica;;3;999999944
+gaseosa;;3;999999943
+zumo de naranja;;3;999999942
+sidra;;3;999999941
+vermut;;3;999999940
+sangría;;3;999999939
+tinto de verano;;3;999999938
+melón;;3;999999937
+sandía;;3;999999936
+piña;;3;999999935
+mango;;3;999999934
+kiwi;;3;999999933
+cerezas;;3;999999932
+frutos rojos;;3;999999931
+arándanos;;3;999999930
+frambuesas;;3;999999929
+moras;;3;999999928
+ciruelas;;3;999999927
+melocotón;;3;999999926
+nectarina;;3;999999925
+pera;;3;999999924
+manzana;manzanas;3;999999923
+naranja;;3;999999922
+mandarina;;3;999999921
+aguacate;;3;999999920
+berenjena;;3;999999919
+judías verdes;;3;999999918
+guisantes;;3;999999917
+alcachofas;;3;999999916
+rábanos;;3;999999915
+remolacha;;3;999999914
+col;repollo;3;999999913
+lombarda;;3;999999912
+acelgas;;3;999999911
+rúcula;;3;999999910
+canónigos;;3;999999909
+perejil;;3;999999908
+cilantro;;3;999999907
+albahaca;;3;999999906
+hierbabuena;;3;999999905
+jengibre;;3;999999904
+ensaladilla rusa;ensaladilla;3;999999903
+pimientos asados;;3;999999902
+escalivada;;3;999999901
+pulpo;;3;999999900
+calamares;;3;999999899
+sepia;;3;999999898
+langostinos;;3;999999897
+bogavante;;3;999999896
+cigalas;;3;999999895
+nécoras;;3;999999894
+percebes;;3;999999893
+navajas;;3;999999892
+mozzarella;;3;999999891
+burrata;;3;999999890
+ricotta;;3;999999889
+mascarpone;;3;999999888
+parmesano;;3;999999887
+brie;;3;999999886
+camembert;;3;999999885
+roquefort;;3;999999884
+feta;;3;999999883
+queso de cabra;;3;999999882
+queso crema;Philadelphia;3;999999881
+gouda;;3;999999880
+emmental;;3;999999879
+manchego;;3;999999878
+Babybel;;3;999999877
+quesitos;La vaca que ríe;3;999999876
+antibiótico;;4;1000000000
+jarabe;;4;999999999
+colirio;;4;999999998
+probióticos;;4;999999997
+potitos;;4;999999996
+papilla;;4;999999995
+biberón;;4;999999994
+bicarbonato;;4;999999993
+medio limón;;4;999999992
+medio aguacate;;4;999999991
+lata abierta;;4;999999990
+botella de agua;;4;999999989
+botella de vino;;4;999999988
+pizza fría;;4;999999987
+tortilla de ayer;;4;999999986
+masa de croissant;;4;999999985
+mordedor;;4;999999984
+bolsa de gel frío;gel frío;4;999999983
+acumuladores de frío;placas de hielo;4;999999982
+cubitos de hielo;cubitos;4;999999981
+mascarilla facial;;4;999999980
+contorno de ojos;;4;999999979
+cremas;crema facial;4;999999978
+aloe vera;;4;999999977
+rodajas de pepino;;4;999999976
+antifaz de gel;;4;999999975
+esmalte de uñas;;4;999999974
+carretes de fotos;carrete;4;999999973
+cebo;cebo de pesca;4;999999972
+gusanos para pescar;;4;999999971
+chupitos;;4;999999970
+vodka;;4;999999969
+licor de hierbas;;4;999999968
+orujo;;4;999999967
+limoncello;;4;999999966
+Jägermeister;;4;999999965
+pacharán;;4;999999964
+gin;ginebra;4;999999963
+cerveza sin alcohol;;4;999999962
+Aquarius;;4;999999961
+Fanta;;4;999999960
+Nestea;;4;999999959
+café frío;;4;999999958
+café en lata;;4;999999957
+leche de almendras;;4;999999956
+bebida de soja;leche de soja;4;999999955
+leche sin lactosa;;4;999999954
+leche desnatada;;4;999999953
+nata líquida;;4;999999952
+crème fraîche;;4;999999951
+yogur líquido;;4;999999950
+bífidus;;4;999999949
+Yakult;;4;999999948
+Petit;;4;999999947
+Danet;;4;999999946
+Dhul;;4;999999945
+Natillas Danone;;4;999999944
+flan de huevo;;4;999999943
+flan chino;;4;999999942
+mousse de chocolate;;4;999999941
+panna cotta;;4;999999940
+wasabi;;4;999999939
+kimchi;;5;1000000000
+chucrut;;5;999999999
+miso;;5;999999998
+tahini;;5;999999997
+mochi;;5;999999996
+edamame;;5;999999995
+ghee;;5;999999994
+manteca;;5;999999993
+tocino;;5;999999992
+panceta;;5;999999991
+pancetta;;5;999999990
+guanciale;;5;999999989
+prosciutto;;5;999999988
+pastrami;;5;999999987
+entrecot;;5;999999986
+solomillo;;5;999999985
+costillas;;5;999999984
+conejo;;5;999999983
+cordero;;5;999999982
+cochinillo;;5;999999981
+pato;;5;999999980
+codornices;;5;999999979
+hígado;;5;999999978
+callos;;5;999999977
+mollejas;;5;999999976
+riñones;;5;999999975
+sesos;;5;999999974
+carrilleras;;5;999999973
+rabo de toro;;5;999999972
+chuletas;;5;999999971
+chuletón;;5;999999970
+secreto ibérico;;5;999999969
+presa ibérica;;5;999999968
+pluma ibérica;;5;999999967
+magret de pato;;5;999999966
+foie gras;;5;999999965
+steak tartar;;5;999999964
+ceviche;;5;999999963
+poke;;5;999999962
+gyozas;;5;999999961
+rollitos de primavera;;5;999999960
+masa de empanadillas;obleas;5;999999959
+tortillas mexicanas;tortillas de trigo;5;999999958
+nachos con queso;;5;999999957
+salsa de queso;;5;999999956
+sriracha;;5;999999955
+salsa César;;5;999999954
+vinagreta;;5;999999953
+harina de almendra;;5;999999952
+chocolate negro;;5;999999951
+bombones;;5;999999950
+roscón de Reyes;;5;999999949
+leche fresca;;5;999999948
+leche de cabra;;5;999999947
+queso azul;;5;999999946
+cabrales;;5;999999945
+idiazábal;;5;999999944
+torta del Casar;;5;999999943
+tetilla;;5;999999942
+mahón;;5;999999941
+San Simón;;5;999999940
+zamorano;;5;999999939
+payoyo;;5;999999938
+queso de Burgos;;5;999999937
+mató;;5;999999936
+kéfir de agua;;5;999999935
+tempeh;;5;999999934
+seitán;;5;999999933
+hamburguesa vegetal;;5;999999932
+Heura;;5;999999931
+salchichas de Frankfurt;;5;999999930
+salchichón;;5;999999929
+cabeza de jabalí;;5;999999928
+chistorra;;5;999999927

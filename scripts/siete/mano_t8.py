@@ -2875,3 +2875,239 @@ MANO.update({
  5: "Guisval, Payá=juguetes Payá, Rico, Jesmar, Airgam Boys, Juguetes Famosa, Lesly, Pepona, muñeca Pepona, muñeca de cartón, muñeca de trapo, muñeca de papel, mariquitas recortables, zootropo, taumatropo, linterna mágica, cinematógrafo de juguete, bilboquet, piñata, aro y palo, zancos, pídola, chapas de corredores, cochecitos de chapa, coche de hojalata, juguete de hojalata, juguete de cuerda, ranas de cuerda, mono de los platillos, perro que ladra, pájaro de agua=pájaro bebedor, péndulo de Newton, bola de plasma, lámpara de lava, ojos locos, pelotas de malabares, mazas, cariocas, palo del diablo, devil stick, pelota de tenis, pelota de fútbol, raqueta, pala de playa, palas, bate, guante de béisbol, canasta, portería, diana, dardos, ballesta, cerbatana, pistola de fulminantes, fulminantes, pistola de corcho, peonza de madera, trompo de madera, canica de cristal, bolindre, boliche de madera, cubilete, dados, baraja, naipes, cartas, chapas de fútbol, futbolín, billar, ping pong, air hockey, hockey de mesa, Scattergories, Hundir la flota, Cluedo, Trivial, Risk, Catan, Party & Co=Party, Tabú, Jungle Speed, Dobble, Virus, Exploding Kittens, UNO, Mikado, Cromos de fútbol, Panini"
 },
 })
+
+# ── 1 de diciembre de 2026 (automático) ──
+MANO.update({
+"forma_morir": {
+ 1: "morir=morirse=muerte, palmarla=palmar=palmarse=la palmó, estirar la pata, fallecer=fallecimiento, irse al otro barrio=irse para el otro barrio, criar "
+    "malvas=estar criando malvas=irse a criar malvas, pasar a mejor vida, diñarla=diñar, espichar=espicharla, cascarla=cascar, hincar el pico=clavar el "
+    "pico, fenecer, perecer, expirar, irse al cielo=subir al cielo",
+ 2: "dejar de existir, irse=se fue=se nos fue, dejar este mundo=abandonar este mundo=irse de este mundo, descansar en paz=que en paz descanse=QEPD=Q.E.P.D.=descanse en "
+    "paz=DEP=D.E.P., quedarse tieso, quedarse seco, quedarse en el sitio, irse al hoyo=ir al hoyo=acabar en el hoyo, pasar a otra vida=pasar a la otra "
+    "vida, partir, defunción, óbito, deceso, dar el último suspiro=exhalar el último suspiro=exhalar=el último suspiro, entregar el alma, rendir el alma=dar el "
+    "alma a Dios, irse con Dios, reunirse con el Señor, irse al más allá=el más allá, ir al otro mundo=irse al otro mundo, sucumbir, apagarse, extinguirse, "
+    "caer muerto=caer redondo, quedarse pajarito, cruzar al otro lado=pasar al otro lado, llegarle la hora=le llegó la hora=le llegó su hora, salir con los "
+    "pies por delante=con los pies por delante, irse para siempre, dormir el sueño eterno=el sueño eterno, descansar, cerrar los ojos para siempre, estar "
+    "bajo tierra=estar enterrado, ser pasto de los gusanos=criar gusanos, irse con los angelitos=estar con los angelitos, no despertar, dejar de respirar, "
+    "dejarnos=nos ha dejado=nos dejó, perder la vida, fallecido, difunto, muerto, irse al cementerio, morder el polvo, kaput=kaputt, RIP=R.I.P.",
+ 3: "doblar la servilleta, liar el petate, pringarla, finar, finado, occiso, desaparecer, perder la batalla, emprender el último viaje=el último viaje, "
+    "hacer el último viaje, cruzar la laguna Estigia=pasar la laguna Estigia, pagar a Caronte, ver a San Pedro=llamar a la puerta de San Pedro, reunirse "
+    "con sus antepasados, abandonar el mundo de los vivos, dejar de latir=se le paró el corazón, pasar a peor vida, ir al otro barrio, volver al polvo, "
+    "polvo eres, ser llamado por Dios=Dios lo llamó a su lado, irse al infierno, caer en combate=caer en el campo de batalla, morir con las botas puestas, "
+    "las últimas boqueadas, irse apagando, despedirse, decir adiós=adiós, irse al otro lado, tener muerte cerebral=muerte cerebral, encefalograma plano, "
+    "sin constantes vitales, game over, in memoriam, requiescat in pace, en paz descanse, descanse en la gloria, irse a la tumba=bajar a la tumba, quedarse "
+    "en el camino",
+ 4: "desencarnar, trascender, transitar, petatearse, colgar los tenis, entregar el equipo, el sueño de los justos=dormir el sueño de los justos, despedirse "
+    "de este mundo, partir al encuentro del Señor, ser llamado a la casa del Padre=casa del Padre, gozar de la presencia de Dios, entrar en la gloria, "
+    "ganar el cielo, estar en la gloria, pasar a la eternidad=la eternidad, nacer para el cielo, reventar",
+ 5: "die=to die, mourir, morire, sterben, morrer, hil, dead, muerte súbita, mors, thanatos=tánatos, óbito fetal, exitus=éxitus, exitus letalis, causar "
+    "baja, pasar el Jordán, ser fiambre=fiambre, estar fiambre, quedarse fiambre, quedarse como un pajarito, cantar el gorigori, tocar a muerto, doblar las "
+    "campanas",
+},
+"tiene_motor": {
+ 1: "coche=automóvil=carro, moto=motocicleta, avión, barco, camión, autobús=bus, tren, helicóptero, lancha=lancha motora=motora, tractor, "
+    "cortacésped=cortacéspedes=cortadora de césped, ciclomotor=motillo=moto pequeña, furgoneta, nevera=frigorífico, lavadora",
+ 2: "avioneta, barco de motor, yate, moto de agua=jet ski, quad, scooter=vespa, patinete eléctrico, bicicleta eléctrica=bici eléctrica, motosierra, "
+    "batidora, licuadora, secador=secador de pelo, aspiradora, ventilador, taladro, lavavajillas, secadora, microondas, robot de cocina=Thermomix, robot "
+    "aspirador=Roomba, ascensor, escalera mecánica, grúa, excavadora, apisonadora, cosechadora, carretilla elevadora, cohete, nave espacial, submarino, "
+    "tanque, metro, tranvía, ambulancia, coche de bomberos=camión de bomberos, taxi, autocaravana, kart, coche teledirigido, dron, maquinilla de "
+    "afeitar=maquinilla, cepillo de dientes eléctrico, impresora, puerta de garaje, persiana eléctrica, bomba de agua, generador, compresor, hormigonera, "
+    "quitanieves, camión de la basura, todoterreno=4x4, deportivo, Fórmula 1=F1=coche de Fórmula 1, limusina, segway, hoverboard, silla de ruedas "
+    "eléctrica, scalextric, montaña rusa, noria, telesilla, teleférico, funicular, cinta de correr, aire acondicionado, campana extractora=extractor, "
+    "picadora, amasadora, desbrozadora, sopladora=soplador de hojas, cortasetos, motocultor, ferry, crucero, motocarro, locomotora, AVE, jet=avión a "
+    "reacción, caza=avión de combate, frigo, congelador, lavaplatos",
+ 3: "hidroavión, ultraligero, paramotor, autogiro, dirigible=zepelín=zeppelin, aerodeslizador=hovercraft, motonieve=moto de nieve, máquina "
+    "pisanieves=pisapistas, buggy, trimoto, sidecar, minimoto, moto de cross, camión cisterna, bulldozer, retroexcavadora, motoniveladora, dumper, toro "
+    "mecánico, grúa torre, montacargas, cinta transportadora, torno, fresadora, sierra circular, radial=amoladora, lijadora, batidora de varillas, disco "
+    "duro, tocadiscos, reproductor de CD, vídeo=VHS, ordenador, PlayStation, impresora 3D, toldo motorizado, cama articulada, sillón relax, sillón de "
+    "masaje, masajeador, depiladora, cortapelos=máquina de cortar el pelo, velero, catamarán, transatlántico, barco pesquero=pesquero, remolcador, "
+    "petrolero, portaaviones, portacontenedores, zódiac=lancha neumática, Boeing, Airbus, Concorde, jumbo, Ferrari, Tesla, Seat, furgón, monovolumen, "
+    "berlina, descapotable, todocamino=SUV, pick-up, camioneta, caravana con motor, tren de alta velocidad, cercanías, monorraíl, tuk-tuk, mototaxi, Furby, "
+    "tren eléctrico de juguete=tren eléctrico, Lego Technic, robot, coche de juguete, molinillo de café eléctrico=molinillo eléctrico, exprimidor "
+    "eléctrico, panificadora, heladera, extractor de zumo, centrifugadora, deshumidificador, purificador de aire, calefactor, secamanos, trituradora de "
+    "papel=destructora de papel, abrelatas eléctrico, cuchillo eléctrico, ventilador de techo",
+ 4: "motor fueraborda=fueraborda, karting, dragster, monster truck, Batmóvil, DeLorean, Herbie, Rayo McQueen, Mate, grupo electrógeno, turbina, bomba de "
+    "achique, depuradora de piscina=depuradora, limpiafondos, salvaescaleras, plataforma elevadora, transpaleta eléctrica, robot industrial=brazo robótico, "
+    "escáner, plotter, sacacorchos eléctrico, mecedora eléctrica, hamaca para bebé, coches de choque=autos de choque, tiovivo=carrusel, atracción de feria, "
+    "tren de la bruja, atornillador=destornillador eléctrico, martillo neumático, empacadora, motobomba, ordeñadora=máquina de ordeñar, pasillo rodante, "
+    "puerta automática, barrera de parking, cancela automática, máquina de coser, casete=radiocasete, videoconsola, ventilador de ordenador, proyector, "
+    "cinta de equipaje, lavadero de coches=túnel de lavado, máquina de café, máquina expendedora, cajero automático, cortadora de fiambre=cortafiambres, "
+    "picadora de carne, rotavator, motoazada, máquina barredora=barredora, limpiadora de suelos=fregadora, motovelero, planeador con motor",
+ 5: "motor de cohete, Saturno V, Falcon 9, transbordador espacial=lanzadera espacial, rover marciano=Curiosity=Perseverance, batiscafo, torpedo, misil, "
+    "dron submarino, satélite, estación espacial=ISS, móvil=teléfono móvil, mando de consola, cámara réflex=cámara de fotos, reloj de cuarzo, lector de "
+    "DVD, disquetera, videojuego=motor gráfico, telescopio motorizado, limpiaparabrisas, elevalunas, motor de arranque, cerradura electrónica, cepillo "
+    "eléctrico, irrigador dental, aspirador de mano, minipimer, mezcladora, centrifugadora de laboratorio, sierra de calar, ingletadora, cepilladora, "
+    "taladro de columna, compresor de aire, pistola de pintura, hidrolimpiadora=Kärcher, bote salvavidas, aerobote, hidroala, ekranoplano, vespino, "
+    "Mobylette, Derbi, Montesa, Bultaco, Sanglas, Seiscientos=Seat 600, Biscúter, Pegaso, Ebro, Barreiros, Talgo, Mercedes, BMW, Renault, Ford, Toyota, "
+    "Volkswagen, Fiat",
+},
+"cancion_mj": {
+ 1: "Thriller, Billie Jean, Beat It, Bad, Smooth Criminal=Annie Are You OK, Black or White, Man in the Mirror, Heal the World, Don't Stop 'Til You Get "
+    "Enough=Don't Stop Till You Get Enough, Earth Song, They Don't Care About Us, Dangerous, Rock with You, Remember the Time, You Are Not Alone, The Way "
+    "You Make Me Feel",
+ 2: "Wanna Be Startin' Somethin'=Wanna Be Starting Something, Human Nature, P.Y.T.=PYT=Pretty Young Thing, Off the Wall, Leave Me Alone, Dirty Diana, Speed "
+    "Demon, Liberian Girl, Another Part of Me, Jam, In the Closet, Who Is It, Give In to Me, Will You Be There, Scream, Childhood, Stranger in Moscow, "
+    "Ghosts, Blood on the Dance Floor, HIStory=History, You Rock My World, Butterflies, Cry, Hold My Hand, Love Never Felt So Good, Ben, Rockin' Robin, Got "
+    "to Be There, I Want You Back, ABC, I'll Be There, The Love You Save, Can You Feel It, Shake Your Body=Shake Your Body Down to the Ground, Blame It on "
+    "the Boogie, We Are the World, Say Say Say, The Girl Is Mine, She's Out of My Life, Workin' Day and Night=Working Day and Night, This Is It, Xscape, I "
+    "Just Can't Stop Loving You, Gone Too Soon, Keep the Faith, Unbreakable, Invincible, Behind the Mask, Hollywood Tonight, Breaking News, A Place with No "
+    "Name, Slave to the Rhythm, Chicago, Smile, Come Together, Never Can Say Goodbye, Dancing Machine",
+ 3: "Do You Know Where Your Children Are, Blue Gangsta, Morphine, Is It Scary, 2 Bad, Heaven Can Wait, Whatever Happens, Threatened, Speechless, Privacy, "
+    "Break of Dawn, Don't Walk Away, The Lost Children, 2000 Watts, Heartbreaker, Why You Wanna Trip on Me, She Drives Me Wild, Can't Let Her Get Away, "
+    "Little Susie, Money, Tabloid Junkie, This Time Around, D.S., Just Good Friends, Get on the Floor, Burn This Disco Out, I Can't Help It, It's the "
+    "Falling in Love, Girlfriend, Baby Be Mine, The Lady in My Life, One Day in Your Life, Music and Me, Farewell My Summer Love, Happy, Mama's Pearl, Ease "
+    "on Down the Road, State of Shock, Torture, Eaten Alive, Much Too Soon, Best of Joy, (I Like) The Way You Love Me=The Way You Love Me, Monster, Keep "
+    "Your Head Up, Loving You, Todo mi amor eres tú, Cinderella Stay Awhile, Lookin' Through the Windows, Doggin' Around, Sugar Daddy, Maybe Tomorrow, "
+    "Goin' Back to Indiana, Lovely One, Heartbreak Hotel=This Place Hotel, Enjoy Yourself, Show You the Way to Go, Walk Right Now, Wait, Can You Remember, "
+    "Superfly Sister, Elizabeth I Love You, Fly Away, Streetwalker, For All Time, Carousel, (I Can't Make It) Another Day, Abortion Papers, Sunset Driver",
+ 4: "Someone in the Dark, We've Had Enough, You Are My Life, Don't Matter to Me, Whatzupwitu, Scared of the Moon, On the Line, Beautiful Girl, We Are Here "
+    "to Change the World, Someone Put Your Hand Out, Got the Hots, Al Capone, Price of Fame, Chicago 1945, Muscles, Centipede, Mind Is the Magic, Little "
+    "Christmas Tree, Santa Claus Is Coming to Town, Give Love on Christmas Day, Rudolph the Red-Nosed Reindeer, Frosty the Snowman, Up on the House Top, I "
+    "Saw Mommy Kissing Santa Claus, You've Got a Friend, Ain't No Sunshine, With a Child's Heart, Too Young, We're Almost There, Just a Little Bit of You, "
+    "People Make the World Go Round, All the Things You Are, Morning Glow, Johnny Raven, Love Is Here and Now You're Gone",
+ 5: "Blues Away, Can't Get Outta the Rain, Bless His Soul, Different Kind of Lady, Things I Do for You, Everybody, Time Waits for No One, Push Me Away, "
+    "Your Ways, Wondering Who, Body, One More Chance, Cheater, We Be Ballin', Fall Again, In the Back, Shout, Monkey Business, Who's Lovin' You, "
+    "Zip-a-Dee-Doo-Dah, Stand, Born to Love You, I Found That Girl, Darling Dear, Little Bitty Pretty One, Corner of the Sky, Hallelujah Day, Skywriter, "
+    "Get It Together, It's Too Late to Change the Time, Forever Came Today, I Am Love, Body Language, Whatever You Got I Want, Living Together, Man of War, "
+    "Dreamer, Goin' Places, Even Though You're Gone, Be Not Always, Time Out for the Burglar, Tell Me I'm Not Dreamin', You Can't Win, A Brand New Day, "
+    "2300 Jackson Street",
+},
+"personaje_sda": {
+ 1: "Frodo=Frodo Bolsón=Frodo Baggins, Gandalf=Gandalf el Gris=Gandalf el Blanco=Mithrandir, Gollum=Sméagol=Smeagol, Aragorn=Trancos=Elessar=Estel, "
+    "Legolas, Gimli, Sam=Samsagaz=Samsagaz Gamyi=Samwise Gamgee=Sam Gamyi, Bilbo=Bilbo Bolsón=Bilbo Baggins, Sauron=el Ojo=Ojo de Sauron, Saruman, "
+    "Merry=Meriadoc=Meriadoc Brandigamo, Pippin=Peregrin=Peregrin Tuk, Boromir, Arwen, Galadriel, Elrond",
+ 2: "Éowyn=Eowyn, Théoden=Theoden=rey Théoden, Faramir, Denethor, Gríma=Grima=Lengua de Serpiente, Éomer=Eomer, Rey Brujo=Rey Brujo de Angmar=Brujo de "
+    "Angmar, Nazgûl=Nazgul=Espectros del Anillo=jinetes negros, Ella-Laraña=Ella Laraña=Shelob, Bárbol=Barbol=Treebeard, Tom Bombadil, Radagast=Radagast el "
+    "Pardo, Thorin=Thorin Escudo de Roble, Smaug, Bardo=Bard, Balrog, Celeborn, Haldir, Isildur, Elendil, Gothmog, Lurtz, Azog, Bolg, Uglúk=Ugluk, Shagrat, "
+    "Gorbag, Rosita Coto=Rosie=Rosita, Glorfindel, Thranduil, Tauriel, Kíli=Kili, Fíli=Fili, Balin, Dwalin, Bombur, Bofur, Bifur, Óin=Oin, Glóin=Gloin, Dori, "
+    "Nori, Ori, Beorn, Sombragris=Shadowfax, Ents, orcos=orco, Uruk-hai, hobbits=hobbit, elfos=elfo, enanos=enano, trolls=troll, águilas, Boca de Sauron, "
+    "Rey de los Muertos=ejército de los muertos, Morgoth=Melkor, Gil-galad, Lobelia=Lobelia Sacovilla-Bolsón, Déagol=Deagol, Cebadilla Mantecona=Mantecona, "
+    "Bill el poni, Háma, Gamling, Théodred, Grishnákh=Grishnak, Gran Trasgo, Necromante=Nigromante, wargos=huargos",
+ 3: "Hamfast Gamyi=Tío Gamyi=el Tío, Granjero Maggot=Maggot, Fredegar Bolger=Gordo Bolger, Gildor, Bregalad=Ramaviva=Quickbeam, Ghân-buri-Ghân, Beregond, "
+    "Bergil, Imrahil, Ioreth, Halbarad, Elladan, Elrohir, Erkenbrand, Baya de Oro=Goldberry, Viejo Hombre Sauce=Old Man Willow, tumularios, Guardián del "
+    "Agua, Mauhúr, Snaga, Durin, Daño de Durin, Celebrimbor, Ilúvatar=Eru, Varda=Elbereth, Círdan, Anárion, Lúthien, Beren, Fëanor, Thingol, Melian, Túrin, "
+    "Ungoliant, Glaurung, Eärendil, Elros, Lotho, Tom Coto, Folco, Thráin, Thrór, Dáin=Dáin Pie de Hierro, Bert Tom y Guillermo=trolls de piedra, Alfrid, "
+    "Gobernador de la Ciudad del Lago=Señor de la Ciudad del Lago, Sigrid, Tilda, Bain, Olórin, Curunír, Khamûl, Señor de los Nazgûl, Brego, Hasufel, Arod, "
+    "Snowmane=Crinblanca, Ted Arenas, Otho Sacovilla-Bolsón, Primula Brandigamo, Drogo Bolsón, Belladonna Tuk, Gerontius Tuk=Viejo Tuk, Bandobras "
+    "Tuk=Bramadoro, Paladin Tuk, Saradoc Brandigamo, Esmeralda Tuk, Bill Helechal, Harry Madreselva, Nob, Bob, Landroval, Huorns=ucornos, Radbug",
+ 4: "Galdor, Erestor, Ar-Pharazôn, Míriel, Tar-Míriel, Elros Tar-Minyatur, Amandil, Meneldil, Ohtar, Valandil, Arvedui, Eärnur, Ecthelion, Turgon, "
+    "Fingolfin, Fingon, Maedhros, Maglor, Celegorm, Curufin, Caranthir, Amrod, Amras, Finrod, Finarfin, Aegnor, Angrod, Gwindor, Beleg, Mablung, Húrin, "
+    "Huor, Tuor, Idril, Maeglin, Eöl, Aredhel, Morwen, Ancalagon, Carcharoth, Huan, Draugluin, Thuringwethil, Manwë, Ulmo, Aulë, Yavanna, Mandos=Námo, "
+    "Nienna, Oromë, Tulkas, Lórien=Irmo, Estë, Vairë, Vána, Nessa, Uinen, Ossë, Elwing",
+ 5: "Halbrand, Adar, Arondir, Nori Brandigamo=Nori Brandyfoot, Poppy Proudfellow, Durin IV, Disa, Bronwyn, Theo, Pharazôn, Eärien, el Extraño, Sadoc "
+    "Brandyfoot, Largo Brandyfoot, Marigold, Kemen, Tar-Palantir, Elendur, Aratan, Ciryon, Thorondor, Gwaihir, Meneldor, Fram, "
+    "Scatha, Eorl, Helm=Helm Mano de Hierro, Fréaláf, Brego hijo de Eorl, Baldor, Folcwine, Thengel, Fengel, Morwen de Lossarnach, Grimbold, Elfhelm, "
+    "Dúnhere, Déorwine, Guthláf, Hirgon, Angbor, Forlong, Duinhir, Derufin, Dervorin, Golasgil, Hirluin, Iorlas, Ingold, Damrod, Anborn, Targon, Húrin de "
+    "las Llaves, Alatar, Pallando, magos azules=Ithryn Luin, Istari, Maiar, Valar, Grimbeorn, Ufthak, Lagduf, Muzgash",
+},
+"ciudad_valencia": {
+ 1: "Valencia=València, Alicante=Alacant, Castellón=Castellón de la Plana=Castelló=Castelló de la Plana, Elche=Elx, Benidorm, Torrevieja, Gandía=Gandia, "
+    "Orihuela, Dénia=Denia, Xàtiva=Játiva=Xativa, Alcoy=Alcoi, Sagunto=Sagunt, Vila-real=Villarreal=Villareal, Requena, Peñíscola=Peníscola",
+ 2: "Torrent, Paterna, Burjassot=Burjasot, Manises, Mislata, Alzira=Alcira, Sueca, Cullera, Ontinyent=Onteniente, Elda, Petrer=Petrel, Villena, "
+    "Benicàssim=Benicasim, Vinaròs=Vinaroz, Benicarló, Burriana=Borriana, Onda, La Vall d'Uixó=Vall de Uxó=Vall d'Uixó, Morella, Altea, Jávea=Xàbia, "
+    "Calpe=Calp, Villajoyosa=La Vila Joiosa, El Campello, San Vicente del Raspeig=Sant Vicent del Raspeig, Santa Pola, Crevillent=Crevillente, Novelda, "
+    "Ibi, Almoradí, Callosa de Segura, Guardamar del Segura=Guardamar, Pilar de la Horadada, Alboraya=Alboraia, Catarroja, Aldaia, Alaquàs, Quart de "
+    "Poblet, Xirivella, Alfafar, Silla, Picassent, Algemesí, Carcaixent, Llíria, Bétera, Puçol=Puzol, El Puig=Puig, Paiporta, Riba-roja de Túria=Ribarroja, "
+    "L'Eliana, La Pobla de Vallbona, Buñol, Chiva, Cheste, Utiel, Oliva, Tavernes de la Valldigna=Tavernes, Bocairent, Cocentaina, Jijona=Xixona, Guadalest=El "
+    "Castell de Guadalest, La Nucía, L'Alfàs del Pi=Alfaz del Pi, Finestrat, Moraira, Pego, Almassora=Almazora, Nules, Oropesa del Mar=Orpesa=Oropesa, "
+    "Alcossebre=Alcocéber, Segorbe, Aspe, San Juan de Alicante=Sant Joan d'Alacant, Muchamiel=Mutxamel, Rojales, Godella, Moncada=Montcada, Benetússer, "
+    "Massanassa, Sedaví, Picanya, Canals, Albal",
+ 3: "Polop, Benissa, Teulada, Ondara, Pedreguer, Gata de Gorgos, Xaló=Jalón, Callosa d'en Sarrià, Alcalà de Xivert=Alcalá de Chivert, Jérica, Vilafamés, "
+    "Lucena del Cid, l'Alcora=Alcora, Betxí, Borriol, Cabanes, Torreblanca, Moncofa, Sant Mateu=San Mateo, Montanejos, Navajas, Altura, Chilches=Xilxes, "
+    "Almenara, Canet d'en Berenguer, Massamagrell, Rafelbunyol, Meliana, Foios, Tavernes Blanques, Almàssera, Rocafort, Náquera, Serra, Olocau, Villar del "
+    "Arzobispo, Chelva, Ademuz, Siete Aguas, Godelleta, Turís, Carlet, L'Alcúdia, Benifaió, Alginet, Almussafes, Sollana, Guadassuar, Albalat de la Ribera, "
+    "Corbera, Xeraco, Xeresa, Daimús, Bellreguard, Piles, Miramar, Albaida, Aielo de Malferit, Agullent, Moixent=Mogente, La Font de la Figuera, Vallada, "
+    "Montesa, Navarrés, Enguera, Ayora, Cofrentes, Cortes de Pallás, Banyeres de Mariola=Bañeres, Castalla, Onil, Tibi, Sax, Biar, Pinoso=El Pinós, "
+    "Monóvar=Monòver, Agost, Monforte del Cid, Busot, Albatera, Cox, Redován, Bigastro, Catral, Dolores, San Fulgencio, Los Montesinos, San Miguel de "
+    "Salinas, Orihuela Costa, El Palmar, El Saler, El Perelló, Tabarca=isla de Tabarca, Benitachell=Poble Nou de Benitatxell, Els Poblets, El "
+    "Verger=Vergel, Muro de Alcoy=Muro d'Alcoi, Puerto de Sagunto=Port de Sagunt, Grau de Castelló=El Grao, Massalfassar, Albuixech, Emperador, Vinalesa, "
+    "Museros, Albalat dels Sorells, Bonrepòs i Mirambell, Alfara del Patriarca",
+ 4: "Forcall, Vilafranca, Ares del Maestre=Ares del Maestrat, Culla, Vistabella del Maestrat, Viver, La Llosa, Ayódar, Fanzara, Villahermosa del Río, "
+    "Zucaina, Castellfort, Cinctorres, Portell de Morella, Todolella, Olocau del Rey, Vallibona, Rossell, Sant Jordi, Càlig, Cervera del Maestre, Canet lo "
+    "Roig, La Jana, Xert=Chert, Catí, Tírig, Albocàsser, Benassal, Atzeneta del Maestrat, Vall d'Alba, Vilanova d'Alcolea, Sierra Engarcerán, La Pobla "
+    "Tornesa=Puebla Tornesa, Almedíjar, Eslida, Artana, Tales, Ribesalbes, Suera=Sueras, Gátova, Marines, Casinos, Tuéjar, Titaguas, Alpuente, Aras de los "
+    "Olmos, Castielfabib, Torrebaja, Caudete de las Fuentes, Camporrobles, Sinarcas, Venta del Moro, Montserrat, Montroy, Real, Llombai, Catadau, Alfarp, "
+    "Benimodo, Polinyà de Xúquer, Riola, Fortaleny, Llaurí, Favara, Guardamar de la Safor, Palmera, Real de Gandía, Villalonga, Ador, Beniarjó, Potries, "
+    "Rafelcofer, Simat de la Valldigna, Benifairó de la Valldigna, Barx, Quatretonda, Llutxent, Pinet, Benicolet, Alfafara, Fontanars dels Alforins, "
+    "L'Alcúdia de Crespins, Bolbaite, Chella, Anna, Estubeny, Quesa, Bicorp, Millares, Dos Aguas, Jalance, Jarafuel, Teresa de Cofrentes, Zarra, Mareny de "
+    "Barraquetes, Pinedo, El Perellonet",
+ 5: "Aigües, Relleu, Orxeta, Sella, Penàguila, Benifallim, Alcoleja, Tárbena, Bolulla, Confrides, Benimantell, Beniardá, Benifato, Castell de Castells, La "
+    "Vall de Laguar, Benigembla, Parcent, Alcalalí, Llíber, Senija, Beniarbeig, Sanet y Negrals, Benimeli, El Ràfol d'Almúnia, Tormos, Sagra, Orba, Murla, "
+    "La Vall d'Alcalà, La Vall de Gallinera, La Vall d'Ebo, Planes, Gorga, Benilloba, Alcocer de Planes, Gaianes, Beniarrés, L'Orxa=Lorcha, Agres, Salinas, "
+    "Algueña, La Romana, Hondón de las Nieves, Hondón de los Frailes, San Isidro, Granja de Rocamora, Rafal, Benejúzar, Jacarilla, Benferri, Algorfa, "
+    "Benijófar, Formentera del Segura, Daya Nueva, Daya Vieja, Torremanzanas=La Torre de les Maçanes, Beneixama=Benejama, Cañada, Camp de Mirra, Benafer, "
+    "Benlloch, Les Coves de Vinromà, Traiguera, Montán, Pavías, Torralba del Pinar, Higueras, Pina de Montalgrao, Barracas, El Toro, Bejís, Teresa, Matet, "
+    "Gaibiel, Sot de Ferrer, Soneja, Azuébar, Chóvar, Algimia de Almonacid, Vall de Almonacid, Castellnovo, Geldo",
+},
+"pajaro": {
+ 1: "paloma, gorrión, águila, loro, canario, cuervo, búho, golondrina, periquito, pato, gaviota, cigüeña, colibrí, halcón, mirlo, lechuza, buitre",
+ 2: "urraca, jilguero, petirrojo, ruiseñor, búho real, cacatúa, guacamayo, tucán, pavo real, pavo, gallina, gallo, pollo, codorniz, perdiz, faisán, garza, "
+    "grulla, cisne, ganso=oca, cormorán, pelícano, albatros, cóndor, quebrantahuesos, milano, gavilán, cernícalo, azor, ratonero, abubilla, carbonero, "
+    "herrerillo, pinzón, verderón, verdecillo, estornino, tórtola, vencejo, avión común, abejaruco, martín pescador, pájaro carpintero, pito real=pito, tordo, "
+    "cuco=cuclillo, alondra, colirrojo, lavandera, chochín, avutarda, emú, kiwi, ñandú, casuario, pingüino=pingüino emperador, frailecillo, mochuelo, "
+    "autillo, cárabo, flamenco, avestruz, ibis, focha, ánade real=ánade, cotorra, agapornis=inseparable, ninfa, diamante mandarín, cardenal, grajo, "
+    "corneja, perico, pájaro bobo, cucaburra=kookaburra, quetzal",
+ 3: "piquituerto, camachuelo, escribano, triguero, bisbita, collalba, roquero solitario, mirlo acuático, trepador azul, agateador, reyezuelo, curruca, "
+    "carricero, zarcero, oropéndola, alcaudón, rabilargo, arrendajo, grajilla, chova piquirroja, lúgano, pardillo, gorrión molinero, pinzón real, "
+    "picogordo, colirrojo tizón, tarabilla, papamoscas, mito, herrerillo capuchino, carbonero garrapinos, golondrina dáurica, avión roquero, vencejo real, "
+    "carraca, torcecuello, pico picapinos, pito negro, chorlito, chorlitejo, avefría, agachadiza, becada=chocha perdiz, zarapito, aguja colinegra, "
+    "archibebe, andarríos, correlimos, vuelvepiedras, ostrero, alca, arao, pardela, paíño, alcatraz, buitre leonado, buitre negro, alimoche, águila real, "
+    "águila imperial=águila imperial ibérica, águila perdicera, águila calzada, águila culebrera=culebrera, aguilucho, milano real, milano negro, halcón "
+    "peregrino, esmerejón, alcotán, cernícalo primilla, búho chico, búho nival, lechuza común, sisón, ganga, ortega, grulla común, calamón, rascón, polla "
+    "de agua, somormujo, zampullín, garcilla bueyera, martinete, espátula, morito, cigüeñuela, avoceta, cerceta, porrón, ánsar, págalo, charrán, gaviota "
+    "patiamarilla, chotacabras, mainá, cotorra argentina, cotorra de Kramer, ave del paraíso, cálao, marabú, pájaro secretario=secretario, ave lira, pájaro "
+    "campana, arrendajo azul, sinsonte, tejedor, jabirú, kakapo, kea, dodo, pájaro moscón",
+ 4: "acentor, mosquitero, buscarla, cistícola=buitrón, ruiseñor bastardo, alzacola, colirrojo real, roquero rojo, zorzal, zorzal charlo, zorzal real, mirlo "
+    "capiblanco, bigotudo, escribano soteño, escribano montesino, escribano palustre, escribano hortelano, cogujada, calandria, terrera, totovía, alondra "
+    "ricotí, bisbita alpino, lavandera boyera, lavandera cascadeña, gorrión chillón, gorrión alpino, verderón serrano, serín, camachuelo trompetero, "
+    "cascanueces, chova piquigualda, alcaudón dorsirrojo, alcaudón real, alcaudón común, estornino negro, estornino pinto, pico mediano, pico menor, pito "
+    "real ibérico, abejero=halcón abejero, elanio azul, águila pescadora, águila moteada, aguilucho lagunero, aguilucho cenizo, aguilucho pálido, halcón de "
+    "Eleonora, halcón borní, cernícalo vulgar, perdiz pardilla, perdiz moruna, faisán vulgar, urogallo, lagópodo alpino=perdiz nival, grévol, polluela, "
+    "guion de codornices, focha moruna, malvasía, cerceta pardilla, pato colorado, porrón pardo, tarro blanco, tarro canelo, silbón, ánade friso, ánade "
+    "rabudo, cuchara=pato cuchara, ánsar común, barnacla, eider, negrón, serreta, colimbo",
+ 5: "hoatzín, ave martillo, picozapato, kagú, tinamú, zopilote, aura, caracara, harpía=águila harpía, águila filipina, buitre moteado, buitre orejudo, "
+    "buitre de Rüppell, cóndor de California, serpentario, ave fragata=rabihorcado, piquero, piquero patiazul, rabijunco, pingüino rey, pingüino de "
+    "Humboldt, pingüino barbijo, pingüino adelia, pingüino de Magallanes, petrel, fulmar, pardela cenicienta, pardela balear, paíño europeo, albatros "
+    "errante, alcatraz atlántico, cormorán moñudo, cormorán grande, anhinga, avetoro, avetorillo, garcilla cangrejera, garceta, garza real, garza imperial, "
+    "garceta grande, morito común, espátula común, flamenco rosa, flamenco enano, cigüeña negra, cigüeña blanca, marabú africano, tántalo, ibis eremita, "
+    "ibis escarlata, ibis sagrado, grulla coronada, grulla canadiense, grulla damisela, avutarda hubara, sisón común, alcaraván, corredor, canastera, "
+    "guácharo, nictibio, trogón, momoto, jacamar, barbudo, tucán toco, pájaro paraguas, saltarín, cotinga, pitta, ave lira soberbia, pergolero, maluro, "
+    "suimanga, nectarina, viuda, estrilda, capuchino, bengalí, gorrión de Java, pinzón de Darwin, pinzón cebra, canario silvestre, kiwi pardo, moa, ave "
+    "elefante, alca gigante, paloma migratoria, solitario de Rodrigues, takahe",
+},
+"en_nevera": {
+ 1: "leche, huevos=huevo, yogur=yogures=yogurt, queso, mantequilla, jamón=jamón de York=jamón cocido, fruta, verdura=verduras, carne, pescado, agua, "
+    "cerveza=cervezas, refresco=refrescos, embutido=embutidos, zumo",
+ 2: "lechuga, tomate=tomates, zanahoria=zanahorias, pollo, salchichas, bacon=beicon, chorizo, fiambre, pavo, mayonesa, ketchup=kétchup, mostaza, "
+    "salsas=salsa, nata, margarina, natillas, flan, postres=postre, tarta, sobras=restos, tupper=tupperware=táper, comida, medicamentos=medicinas, "
+    "insulina, vacunas=vacuna, vino blanco=vino, cava, champán, hielo, helado=helados, congelados, pizza, gazpacho, salmorejo, tortilla=tortilla de "
+    "patatas, ensalada, fresas, uvas, limón=limones, pepino, pimiento, calabacín, mermelada, hummus, guacamole, aceitunas, pepinillos, anchoas, atún, "
+    "mejillones, gambas, marisco, salmón, merluza, filetes, carne picada, hamburguesas, lomo, salami, fuet, mortadela, queso fresco, requesón, queso "
+    "rallado, kéfir, bebida de avena=leche de avena, batido=batidos, horchata, Coca-Cola=coca cola, Red Bull, latas, masa de pizza, hojaldre=masa de "
+    "hojaldre, levadura fresca=levadura, chocolate, tofu, setas, champiñones, espárragos, brócoli, coliflor, espinacas, apio, puerro, cebolleta",
+ 3: "leche materna, masa madre, caldo, sopa, cocido, lentejas, arroz cocido, pasta cocida, puré, croquetas, empanadillas, lasaña, canelones, paella, "
+    "albóndigas, salsa de tomate=tomate frito, pesto, salsa barbacoa, alioli, salsa rosa, tzatziki, foie, paté, sobrasada, morcilla, longaniza, butifarra, "
+    "cecina, pechuga de pavo, carpaccio, sushi, surimi=palitos de cangrejo, gulas, boquerones en vinagre=boquerones, salmón ahumado, huevas, caviar, "
+    "ostras, almejas, nata montada, nata para cocinar, leche condensada, crema pastelera, profiteroles, tiramisú, tarta de queso=cheesecake, gelatina, "
+    "arroz con leche, cuajada, petit suisse=Danonino, Actimel, Danone, yogur griego, mousse, kombucha, agua con gas, tónica, gaseosa, zumo de naranja, "
+    "sidra, vermut, sangría, tinto de verano, melón, sandía, piña, mango, kiwi, cerezas, frutos rojos, arándanos, frambuesas, moras, ciruelas, melocotón, "
+    "nectarina, pera, manzana=manzanas, naranja, mandarina, aguacate, berenjena, judías verdes, guisantes, alcachofas, rábanos, remolacha, col=repollo, "
+    "lombarda, acelgas, rúcula, canónigos, perejil, cilantro, albahaca, hierbabuena, jengibre, ensaladilla rusa=ensaladilla, pimientos asados, escalivada, "
+    "pulpo, calamares, sepia, langostinos, bogavante, cigalas, nécoras, percebes, navajas, mozzarella, burrata, ricotta, mascarpone, parmesano, brie, "
+    "camembert, roquefort, feta, queso de cabra, queso crema=Philadelphia, gouda, emmental, manchego, Babybel, quesitos=La vaca que ríe",
+ 4: "antibiótico, jarabe, colirio, probióticos, potitos, papilla, biberón, bicarbonato, medio limón, medio aguacate, lata abierta, botella de agua, botella "
+    "de vino, pizza fría, tortilla de ayer, masa de croissant, mordedor, bolsa de gel frío=gel frío, acumuladores de frío=placas de hielo, cubitos de "
+    "hielo=cubitos, mascarilla facial, contorno de ojos, cremas=crema facial, aloe vera, rodajas de pepino, antifaz de gel, esmalte de uñas, carretes de "
+    "fotos=carrete, cebo=cebo de pesca, gusanos para pescar, chupitos, vodka, licor de hierbas, orujo, limoncello, Jägermeister, pacharán, gin=ginebra, "
+    "cerveza sin alcohol, Aquarius, Fanta, Nestea, café frío, café en lata, leche de almendras, bebida de soja=leche de soja, leche sin lactosa, leche "
+    "desnatada, nata líquida, crème fraîche, yogur líquido, bífidus, Yakult, Petit, Danet, Dhul, Natillas Danone, flan de huevo, flan chino, mousse de "
+    "chocolate, panna cotta, wasabi",
+ 5: "kimchi, chucrut, miso, tahini, mochi, edamame, ghee, manteca, tocino, panceta, pancetta, guanciale, prosciutto, pastrami, entrecot, solomillo, "
+    "costillas, conejo, cordero, cochinillo, pato, codornices, hígado, callos, mollejas, riñones, sesos, carrilleras, rabo de toro, chuletas, chuletón, "
+    "secreto ibérico, presa ibérica, pluma ibérica, magret de pato, foie gras, steak tartar, ceviche, poke, gyozas, rollitos de primavera, masa de "
+    "empanadillas=obleas, tortillas mexicanas=tortillas de trigo, nachos con queso, salsa de queso, sriracha, salsa César, vinagreta, harina de almendra, "
+    "chocolate negro, bombones, roscón de Reyes, leche fresca, leche de cabra, queso azul, cabrales, idiazábal, torta del Casar, tetilla, mahón, San Simón, "
+    "zamorano, payoyo, queso de Burgos, mató, kéfir de agua, tempeh, seitán, hamburguesa vegetal, Heura, salchichas de Frankfurt, salchichón, cabeza de "
+    "jabalí, chistorra",
+},
+})

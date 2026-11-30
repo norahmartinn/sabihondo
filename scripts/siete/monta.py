@@ -410,6 +410,13 @@ PREGUNTAS = [
     ("Nombra una ciudad o un pueblo de Cataluña", "ciudad_cataluna"),
     ("Nombra algo que hay en un cuarto de baño", "cosa_bano"),
     ("Nombra un juguete", "juguete"),
+    ("Nombra una forma de decir «morir»", "forma_morir"),
+    ("Nombra algo que tenga motor", "tiene_motor"),
+    ("Nombra una canción de Michael Jackson", "cancion_mj"),
+    ("Nombra un personaje de El Señor de los Anillos", "personaje_sda"),
+    ("Nombra una ciudad o un pueblo de la Comunidad Valenciana", "ciudad_valencia"),
+    ("Nombra un pájaro", "pajaro"),
+    ("Nombra algo que se guarda en la nevera", "en_nevera"),
 ]
 
 # Desde el 31 de octubre de 2026 los niveles son más generosos: la gente veía casi imposible llegar a Muy raro y Sabihondo.
