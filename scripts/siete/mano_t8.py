@@ -3111,3 +3111,195 @@ MANO.update({
     "jabalí, chistorra",
 },
 })
+
+# ── 2 de diciembre de 2026 (automático) ──
+MANO.update({
+"forma_trabajo": {
+ 1: "trabajo=trabajar, curro=currar=currelo=currele=curre, empleo, tajo, chamba=chambear, laburo=laburar, faena, oficio, puesto de trabajo=puesto, "
+    "profesión, tarea=tareas, labor=labores, ocupación, currito",
+ 2: "quehacer=quehaceres, menester=menesteres, ganarse el pan=ganarse la vida=ganarse las habichuelas=ganarse los garbanzos, ganarse el sueldo, "
+    "brega=bregar, trajín=trajinar, obligación=obligaciones, deber=deberes, cargo, plaza, función, actividad, encargo, misión, dedicación, chapuza=chapu, "
+    "trabajillo=trabajito, currillo, bolo=bolos, chollo, la oficina, el despacho, la fábrica, la mina, dar el callo, doblar el lomo, partirse el lomo=romperse "
+    "el lomo, deslomarse, sudar la gota gorda, echar horas, arrimar el hombro, pencar=apencar, pringar, jornada=jornada laboral, turno, contrato, "
+    "negocio, sustento, pluriempleo, ocupación laboral, actividad laboral, vida laboral, carrera profesional, desempeño, servicio, gestión, cometido, "
+    "empeño, esfuerzo, pega, jale, camello, brete",
+ 3: "fajina, afán=afanes, lidia, tráfago, ajetreo, tute=darse un tute, pegarse un tute, currazo, curradas=currada, matarse a trabajar, "
+    "trabajar como un burro=trabajar como una mula, sacar adelante, ganapán, el pan nuestro de cada día, el día a día, el yugo, "
+    "galeras=remar en galeras, explotación, esclavitud, la rutina, labranza, laboreo, faenar, maniobra, operación, obra, producción, rendimiento, "
+    "industria, oficio y beneficio, mester, artesanía, vocación, chiringuito, bisnes=business, freelance=autónomo, emprendimiento, teletrabajo, prácticas, "
+    "becario=beca, chamba chica, changa, changuita, pituto, cachuelo, chambita, chance",
+ 4: "job, work, travail, lavoro, Arbeit, trabalho, feina, treball, traballo, lan=lana, ofizio, labour",
+ 5: "ergástula, gleba, mita, encomienda, corvea, prestación personal, sextaferia, hacendera, andecha, tornapeón, auzolan, minga, tequio, faena comunal, "
+    "jornal, peonada, destajo=a destajo, sudor de la frente=con el sudor de tu frente",
+},
+"tiene_muelle": {
+ 1: "colchón=colchón de muelles=colchones, bolígrafo=boli=bolígrafo retráctil, cama elástica=trampolín, sofá, grapadora, pinza=pinza de la ropa=pinzas, "
+    "somier, ratonera=trampa para ratones=trampa, coche, bicicleta=bici, sillón, cama, juguete de muelle=muelle arcoíris=slinky, amortiguador=amortiguadores",
+ 2: "suspensión, silla de oficina=silla giratoria, moto, patinete, caja sorpresa=caja de sorpresas=jack in the box, pinza de pelo=pinza del pelo, "
+    "cortaúñas, tijeras de podar, alicates, tostadora, interruptor, botón=botones, teclado, mando a distancia=mando, pistola de juguete, pistola de agua, "
+    "pistola, escopeta, reloj de cuerda=reloj mecánico=reloj, despertador, cerradura, candado, pestillo, picaporte=manilla=manivela, persiana, cinta "
+    "métrica=metro=flexómetro, báscula=balanza=peso, dinamómetro, caja de música, pogo saltarín=palo saltarín=saltador, columpio de muelle=balancín de "
+    "muelle, mechero=encendedor, portaminas, perforadora=taladradora de papel, puerta de garaje, paraguas, linterna, pulverizador=spray, dispensador "
+    "de jabón=dosificador, juguete de cuerda=coche de cuerda, pinball=máquina de pinball=flipper, sillón reclinable, olla exprés=olla a presión, embrague, "
+    "freno, pedal, gatillo, cerrojo, válvula=válvulas, máquina de escribir, metrónomo, carrete de pesca=carrete, navaja automática=navaja=navaja de muelle, mosquetón, pinza de "
+    "cocodrilo, pinza de cocina, clip=clip de pelo, puerta, cierrapuertas, carrito de bebé, tren de aterrizaje, motor, cisterna",
+ 3: "pinza sujetapapeles, pinza de papelería, llavero retráctil=llavero, enrollador, cinturón de seguridad, retractor, cerradura de puerta, "
+    "pulsador=timbre, bolígrafo BIC, tapón de bañera=tapón clic, cajón de cierre suave=cajón, bisagra, "
+    "bisagra de cazoleta, pinzas de barbacoa, grapadora de tapicero=grapadora de tapicería, "
+    "remachadora, pistola de clavos, tensor, ballesta de camión=ballesta, muelle real, volante de reloj, cronómetro, "
+    "temporizador de cocina=temporizador, reloj de pared, reloj de bolsillo, cuco=reloj de cuco, arma de "
+    "fuego, rifle, revólver, cargador, pistola de aire comprimido, escopeta de feria, rifle de aire, fusil, horquilla de bicicleta=horquilla, sillín, "
+    "bicicleta de montaña, coche de carreras, tren, vagón, ascensor, máquina expendedora, tragaperras=máquina "
+    "muñeco de muelle, cabezón=muñeco cabezón, perrito de coche=perrito que mueve la "
+    "cabeza, flexo=lámpara de flexo=flexo de escritorio=lámpara articulada, micrófono con brazo, brazo articulado, "
+    "teclado mecánico, ratón=ratón del ordenador, joystick, mando de consola=mando de la play, gamepad, "
+    "cama plegable, sofá cama",
+ 4: "válvula de seguridad, barómetro aneroide, sismógrafo, galvanómetro, amperímetro, voltímetro, "
+    "relé, contactor, disyuntor, diferencial, cerradura de seguridad, bombín, cilindro de cerradura, cerradura de "
+    "golpe, resbalón, cerradero, barra antipánico, picaporte de embutir, tirador de cajón, acordeón, piano, "
+    "pedal de piano, pedal de batería, charles=hi-hat, caja=caja de batería, guitarra con trémolo=trémolo, puente flotante, clarinete, "
+    "saxofón, trompeta, pistones, flauta travesera, oboe, fagot, crimpadora, pelador de cables, "
+    "trampa para osos, cepo, sacacorchos de palanca, "
+    "tenacillas, plancha de pelo, cepillo de "
+    "dientes eléctrico, rizador de pestañas, sacacorchos",
+ 5: "regulador de buceo, pistola de buceo=fusil submarino, arpón, carabina, paracaídas, extractor de paracaídas, eyector, asiento eyectable, "
+    "sismómetro, gravímetro, galvanómetro de d'Arsonval, grapadora quirúrgica, "
+    "aparato de ortodoncia=ortodoncia=brackets, expansor de paladar, rodillera articulada, ortesis, "
+    ""
+    "electroválvula, solenoide, inyector, bomba de gasolina, carburador, distribuidor, frenos de disco, "
+    "pinza de freno, zapata, tensor de cadena, cambio de marchas=cambio, desviador, tija telescópica, horquilla de suspensión, "
+    "amortiguador trasero, ballesta de tractor, tractor, asiento de camión",
+},
+"cancion_mecano": {
+ 1: "Hijo de la luna=Figlio della luna=Fils de la lune, Me cuesta tanto olvidarte, Cruz de navajas, Hoy no me puedo levantar, La fuerza del destino, "
+    "Mujer contra mujer=Femme contre femme, Me colé en una fiesta, Un año más, Aire, Maquillaje, Barco a Venus, Una rosa es una rosa",
+ 2: "El 7 de septiembre=7 de septiembre=El siete de septiembre, Dalai Lama, Naturaleza muerta, Hawaii-Bombay=Hawaii Bombay=Hawai Bombay, Laika, "
+    "Los amantes, No es serio este cementerio, Perdido en mi habitación, Quiero vivir en la ciudad, Japón, Busco algo barato, "
+    "Sólo soy una persona=Solo soy una persona, Héroes de la Antártida, Eungenio Salvador Dalí=Eugenio Salvador Dalí=Dalí, "
+    "Dónde está el país de las hadas=El país de las hadas",
+ 3: "El cine, Stereosexual, Bailando salsa, Ay qué pesado=Ay que pesado, El uno el dos el tres, 1917, Tú, No hay marcha en Nueva York, Te busqué, "
+    "Ya viene el sol",
+ 4: "Quédate en Madrid, El blues del esclavo, Hermano sol hermana luna, El lago artificial, El fallo positivo, Cuerpo y corazón",
+ 5: "Por la cara, El peón del rey de negras, Boda en Londres, Napoleón",
+},
+"personaje_asterix": {
+ 1: "Astérix=Asterix, Obélix=Obelix, Idéfix=Idefix=Dogmatix=el perro, Panorámix=Panoramix=Getafix=el druida, Julio César=César, "
+    "Abraracúrcix=Abraracourcix=Vitalstatistix=el jefe, Cleopatra",
+ 2: "Asurancetúrix=Assurancetourix=Cacofonix=el bardo, Edadepiedrix=Agecanonix=Geriatrix=el anciano, "
+    "Ordenalfabétix=Ordralfabétix=Unhygienix=el pescadero, Esautomátix=Cétautomatix=Fulliautomatix=el herrero, los romanos=romanos, "
+    "legionarios=legionario, los piratas=piratas, Barbarroja=Barbe-Rouge=Redbeard, Falbalá=Panacea",
+ 3: "Karabella=Bonemine=Impedimenta, Bruto, Numerobis=Numérobis, Amonbofis, Vercingétorix=Vercingetorix, Tragicómix=Tragicomix, Baba, "
+    "los jabalíes=jabalí, el centurión=centurión",
+ 4: "Detritus=Tulius Detritus=Tullius Detritus, Yelosubmarine=Iélosubmarine, Pepe",
+ 5: "Ocatarinetabelachitchix",
+},
+"dinosaurio": {
+ 1: "tiranosaurio=Tyrannosaurus rex=Tyrannosaurus=T-Rex=T. rex=tiranosaurio rex=rex, velociraptor=raptor, triceratops, diplodocus=diplodoco, "
+    "brontosaurio=brontosaurus, estegosaurio=stegosaurus, braquiosaurio=brachiosaurus, iguanodón=iguanodon, espinosaurio=spinosaurus, "
+    "anquilosaurio=ankylosaurus, alosaurio=allosaurus, parasaurolophus=parasaurolofus=parasaurio",
+ 2: "carnotaurus=carnotauro, giganotosaurus=giganotosaurio, apatosaurio=apatosaurus, paquicefalosaurio=pachycephalosaurus, deinonychus=deinonico, "
+    "compsognathus=compsognato, gallimimus, dilofosaurio=dilophosaurus, argentinosaurus=argentinosaurio, baryonyx=barionix, protoceratops, oviraptor, "
+    "troodon, maiasaura, hadrosaurio=hadrosaurus, ceratosaurio=ceratosaurus, megalosaurio=megalosaurus, styracosaurus=estiracosaurio, "
+    "therizinosaurus=terizinosaurio, microraptor, utahraptor, mamenchisaurus, plateosaurio=plateosaurus, celofisis=coelophysis, archaeopteryx=arqueoptérix, "
+    "suchomimus, edmontosaurus, corythosaurus, ornithomimus, albertosaurus, titanosaurio=titanosaurus=titanosaurios, saltasaurus, camarasaurus, "
+    "supersaurus, amargasaurus, dreadnoughtus, psittacosaurus=psittacosaurio, pachyrhinosaurus, torosaurus, chasmosaurus, centrosaurus, pentaceratops, "
+    "acrocanthosaurus, carcharodontosaurus, mapusaurus, majungasaurus, abelisaurio=abelisaurus, eoraptor, herrerasaurus, nodosaurio=nodosaurus, "
+    "kentrosaurus, euoplocephalus, stygimoloch, dracorex, lambeosaurus, saurolophus, daspletosaurus, tarbosaurus, yutyrannus, sinosauropteryx, "
+    "concavenator=Pepito, aragosaurus, turiasaurus=turiasaurio",
+ 3: "cryolophosaurus, irritator, guanlong, dilong, staurikosaurus, einiosaurus, sauropelta, minmi, leaellynasaura, tyrannotitan, mononykus, "
+    "shuvuuia, alvarezsaurus, struthiomimus, dromiceiomimus, deinocheirus, gigantoraptor, citipati, caudipteryx, anchiornis, sinornithosaurus, "
+    "dromaeosaurus, saurornitholestes, bambiraptor, austroraptor, buitreraptor, unenlagia, rugops, ekrixinatosaurus, aucasaurus, skorpiovenator, "
+    "rajasaurus, masiakasaurus, noasaurus, elaphrosaurus, limusaurus, sinraptor, yangchuanosaurus, monolophosaurus, torvosaurus, afrovenator, "
+    "eustreptospondylus, neovenator, fukuiraptor, australovenator, megaraptor, aerosteon, ouranosaurus, muttaburrasaurus, tenontosaurus, "
+    "hypsilophodon, dryosaurus, camptosaurus, leptoceratops, zuniceratops, diabloceratops, kosmoceratops, nasutoceratops, regaliceratops, "
+    "brachylophosaurus, gryposaurus, shantungosaurus, tsintaosaurus, olorotitan, charonosaurus, hypacrosaurus, prosaurolophus, scelidosaurus, "
+    "scutellosaurus, gargoyleosaurus, gastonia, polacanthus, edmontonia, huayangosaurus, tuojiangosaurus, miragaia, "
+    "dacentrurus, lusotitan, dinheirosaurus, lourinhanosaurus, nigersaurus, rebbachisaurus, brachytrachelopan, dicraeosaurus, barosaurus, "
+    "europasaurus, giraffatitan, sauroposeidon, paralititan, patagotitan, puertasaurus, futalognkosaurus, alamosaurus, ampelosaurus, "
+    "isisaurus, rapetosaurus, nemegtosaurus, opisthocoelicaudia, shunosaurus, omeisaurus, cetiosaurus, vulcanodon, massospondylus, "
+    "riojasaurus, lufengosaurus, anchisaurus, thecodontosaurus, efraasia, saturnalia, pisanosaurus, lesothosaurus, heterodontosaurus, "
+    "fruitadens, tianyulong, kulindadromeus, yinlong, zuul, wendiceratops, spinophorosaurus",
+ 4: "pelecanimimus, europelta, demandasaurus, galvesaurus, losillasaurus, tastavinsaurus, arenysaurus, blasisaurus, pararhabdodon, lirainosaurus, "
+    "morelladon, proa=proa valdearinnoensis, garumbatitan, qunkasaura, iberospinus, vallibonavenatrix, camarillasaurus, delapparentia, "
+    "magnamanus, iguanodon bernissartensis, mantellisaurus, barilium, hypselospinus, valdosaurus, eotyrannus, neovenator salerii, "
+    "riparovenator, ceratosuchops, vectaerovenator, iberomesornis, concornis, eoalulavis, noguerornis, aves=ave=pájaro=pájaros",
+ 5: "dinosaurios avianos, terópodo=terópodos, saurópodo=saurópodos, ornitópodo=ornitópodos, ceratopsio=ceratópsidos, hadrosáuridos, "
+    "anquilosáuridos, estegosáuridos, dromeosáuridos, tiranosáuridos, abelisáuridos, espinosáuridos, carcarodontosáuridos, "
+    "prosaurópodos, saurisquios, ornitisquios, nanotyrannus, tyrannosaurus bataar, velociraptor mongoliensis, spinosaurus aegyptiacus, "
+    "megalosaurus bucklandii",
+},
+"ciudad_eeuu": {
+ 1: "Nueva York=New York=NY=NYC, Los Ángeles=Los Angeles=LA, Chicago, Miami, San Francisco, Las Vegas, Washington=Washington D.C.=Washington DC, "
+    "Boston, Houston, Orlando, Seattle, Nueva Orleans=New Orleans, Filadelfia=Philadelphia, Dallas, Detroit",
+ 2: "San Diego, Atlanta, Denver, Phoenix, Austin, San Antonio, Nashville, Memphis, Baltimore, Pittsburgh, Cleveland, Minneapolis, Saint Louis=San "
+    "Luis=St. Louis, Kansas City, Portland, Salt Lake City, Sacramento, San José=San Jose, Oakland, Honolulu, Anchorage, Indianápolis=Indianapolis, "
+    "Milwaukee, Cincinnati, Columbus, Charlotte, Tampa, Jacksonville, Fort Lauderdale, Cayo Hueso=Key West, Santa Mónica=Santa Monica, Malibú=Malibu, "
+    "Beverly Hills, Pasadena, Santa Fe, Albuquerque, Tucson, El Paso, Oklahoma City, Buffalo, Newark, Atlantic City, Miami Beach, Palm Beach, Hollywood, "
+    "Springfield, Scranton, Fort Worth, Long Beach, Anaheim, Berkeley, Palo Alto, Cupertino, Santa Bárbara=Santa Barbara, Palm Springs, Reno, "
+    "Boise, Tallahassee, Charleston, Savannah, Richmond, Raleigh, Louisville, Omaha, Des Moines, Albany, Princeton, Cambridge, Hartford, Providence, "
+    "Annapolis, Aspen, Boulder, Colorado Springs, Daytona Beach, Cabo Cañaveral=Cape Canaveral, Roswell, Juneau, Fresno, Tulsa, Birmingham, Little Rock",
+ 3: "Spokane, Tacoma, Toledo, Dayton, Akron, Arlington, Plano, Corpus Christi, Laredo, Lubbock, Amarillo, Galveston, Wichita, Jackson, Montgomery, "
+    "Mobile, Baton Rouge, Shreveport, Knoxville, Chattanooga, Columbia, Greenville, Durham, Chapel Hill, Wilmington, Dover, Trenton, Salem, Rochester, "
+    "Syracuse, Ithaca, Burlington, Augusta, Concord, Manchester, Worcester, Madison, Green Bay, Ann Arbor, Grand Rapids, Lansing, Flint, Fort Wayne, "
+    "South Bend, Peoria, Rockford, Aurora, Naperville, Cedar Rapids, Sioux Falls, Fargo, Bismarck, Billings, Cheyenne, Helena, Fairbanks, Hilo, "
+    "Carson City, Henderson, Mesa, Scottsdale, Tempe, Flagstaff, Sedona, Vail, Monterey, Napa, Sausalito, San Luis Obispo, Bakersfield, Riverside, "
+    "San Bernardino, Irvine, Santa Ana, Stockton, Modesto, Eugene, Olympia, Bellevue, Redmond, Missoula, Laramie, Provo, Ogden, Las Cruces, Taos, "
+    "Lincoln, Topeka, Jefferson City, Frankfort, Harrisburg, Allentown, Erie, Hershey, Gettysburg, Lancaster, Camden, Jersey City, Hoboken, Yonkers, "
+    "New Haven, Stamford, Bridgeport, Mountain View, Sunnyvale, Santa Clara, Fort Myers, Naples, Sarasota, St. Petersburg=Saint Petersburg, Pensacola, "
+    "Gainesville, Clearwater, Boca Ratón=Boca Raton, Hialeah, Coral Gables, Kissimmee, Biloxi, Tuscaloosa, Huntsville, Macon, Athens, Asheville, "
+    "Myrtle Beach, Virginia Beach, Alexandria, Norfolk, Williamsburg, Charlottesville, Lexington, Duluth, Saint Paul=St. Paul, Iowa City, Davenport, "
+    "Branson, Waco, Brownsville, McAllen, Midland, Odessa, Abilene, Beaumont, Denton, Frisco, Irving, Norman, Yuma, Tombstone, Deadwood, Rapid City, "
+    "Park City, Moab, Bozeman, Sitka, Ketchikan, Lahaina, San Agustín=St. Augustine=Saint Augustine, Los Álamos=Los Alamos, Santa Cruz, Sonoma, "
+    "Carmel=Carmel-by-the-Sea, Santa Rosa, Fremont, Glendale, Burbank, Torrance, Inglewood, Compton, Huntington Beach, Newport Beach, Laguna Beach, "
+    "Oceanside, Chula Vista, Durango, Key Largo, Islamorada, Nantucket",
+ 4: "Evanston, Joliet, Champaign, Bloomington, Gary, Evansville, Youngstown, Canton, Dubuque, Sioux City, Independence, Hot Springs, Fayetteville, "
+    "Bentonville, Texarkana, Killeen, Round Rock, Garland, Lawton, Laughlin, Nogales, St. George, Coeur d'Alene, Pocatello, Great Falls, Kalispell, "
+    "Kodiak, Nome, Kahului, Kailua, Pearl City, Chico, Redding, Eureka, Vallejo, Hayward, Alameda, Ontario, Pomona, Palmdale, Victorville, Barstow, "
+    "Needles, Temecula, Escondido, Paterson, Elizabeth, Lowell, Somerville, Quincy, Plymouth, Newport, "
+    "Portsmouth, Bangor, Montpelier, Pierre, Roanoke, Lynchburg, Morgantown, Wheeling, Huntington, Greensboro, Winston-Salem, "
+    "Spartanburg, Valdosta, Ocala, Lakeland, Panama City, Destin, "
+    "Key Biscayne, Homestead, Doral, Aventura, Weston",
+ 5: "Truth or Consequences, Intercourse, Boring, Hell, Santa Claus, Paris Texas, Roma Texas, Madrid Nuevo México, "
+    "Cordova, Mesquite, Pflugerville, Hialeah Gardens, Sweetwater, Opa-locka, Tamiami, "
+    "Kalamazoo, Walla Walla, Punxsutawney, Kennebunkport, Cooperstown, Woodstock, Bethlehem, Nazareth, Lititz",
+},
+"en_colegio": {
+ 1: "pizarra=encerado, tiza=tizas, pupitre=pupitres=mesa=mesas, silla=sillas, profesor=profesora=profe=maestro=maestra=profesores, alumno=alumnos=niños="
+    "estudiantes, libro=libros=libros de texto, cuaderno=libreta, mochila, lápiz, bolígrafo=boli, goma=goma de borrar, patio, recreo, clase=aula=aulas, "
+    "director=directora, deberes, examen=exámenes",
+ 2: "estuche, sacapuntas, regla, compás, tijeras, pegamento, rotuladores, ceras=ceras de colores, lápices de colores=pinturas, plastilina, mapa=mapas, "
+    "globo terráqueo=bola del mundo, papelera, perchas=percha, gimnasio, pista de fútbol=campo de fútbol, canasta=canastas, porterías=portería, "
+    "columpios, tobogán, comedor, cocina, biblioteca, laboratorio, secretaría, conserje=conserjería, sala de profesores, jefe de estudios, baños=aseos="
+    "lavabos=servicios=váter, fuente, timbre=sirena, reloj, ordenador=ordenadores, pizarra digital=pizarra electrónica, proyector, uniforme, chándal, "
+    "bocadillo=almuerzo, merienda, notas=boletín de notas, agenda, horario, compañeros=compis, amigos, tutor=tutora, orientador=orientadora, excursión=excursiones, "
+    "extraescolares, castigo, enfermería, botiquín, pasillo, escaleras, ascensor, taquillas, corcho=tablón de anuncios, murales, calendario, bandera, "
+    "fotocopiadora, fotocopias, folios, cartulina, papel, típex=corrector, subrayador=fluorescente, borrador, carpeta, archivador, diccionario, "
+    "calculadora, flauta=flauta dulce, balón=pelota, colchonetas, asignaturas, matemáticas, lengua, inglés, educación física=gimnasia, música, "
+    "plástica=dibujo, religión, piojos, chicles=chicle, padres, ventanas, puerta",
+ 3: "plinto, potro, espalderas, cuerdas, conos, aros, comba=cuerda de saltar, huerto=huerto escolar, arenero, valla, verja, parking, autobús escolar=ruta, "
+    "monitor de comedor=monitora de comedor=monitores, cocinera, limpiadora, AMPA, bancos=banco, salón de actos, escenario, auditorio, pabellón, polideportivo, "
+    "vestuarios, duchas, frontón, porche, aula de música, aula de informática, aula de plástica, logopeda, PT=pedagogía terapéutica, AL=audición y lenguaje, "
+    "secretario, inspector, claustro, consejo escolar, delegado=delegada, subdelegado, orla, graduación, carnet de estudiante, fiesta de fin de curso, "
+    "función de Navidad, belén, carnaval, semana cultural, mesa del profesor, tarima, ábaco, regletas, mapas mudos, esqueleto, microscopio, probetas, "
+    "maqueta, chinchetas, celo, grapadora, clips, perforadora, pañuelos, jabón, papel higiénico, gel hidroalcohólico, extintor, salida de emergencia, "
+    "simulacro, alarma, objetos perdidos, trofeos, vitrina, radiador=calefacción, persianas, cortinas, plantas, fila=filas, lista=pasar lista, "
+    "cuadernillos Rubio=Rubio, ciencias, ciencias naturales=naturales, ciencias sociales=sociales, historia, geografía, francés, valenciano, catalán, "
+    "gallego, euskera, tecnología, física, química, biología, filosofía, latín, informática, tutoría, matón=matones=abusón, empollón, el gracioso de la clase, "
+    "capilla, crucifijo, cura=monja=monjas, psicólogo, cuidador, director pedagógico, rincón de lectura, asamblea, "
+    "pizarra blanca, rotuladores de pizarra, mesa de ping-pong, futbolín, máquina expendedora, cantina, bar, cafetería, kiosco, chuches",
+ 4: "matraz, mechero Bunsen, tubo de ensayo, bata de laboratorio, gafas de protección, lupa, tabla periódica, póster de los planetas, mapa de España, "
+    "letras imantadas, abecedario, cuadro de honor, libro de escolaridad, expediente, boletín de faltas, parte=partes=parte de incidencias, "
+    "expulsión, jefatura, buzón de sugerencias, olimpiadas, convivencias, viaje de fin de curso=viaje de estudios, granja escuela, colonias, "
+    "campamento, recuperación=recuperaciones, selectividad, evaluación, trimestre, boletín, reunión de padres=tutoría con padres, carné de biblioteca, "
+    "préstamo de libros, banco de libros, comedor escolar, menú del día, bandeja, cubiertos, lavavajillas, cocinero, conserje de noche, "
+    "sereno, vigilante, cámaras de vigilancia, aparcabicis, patinetes, bicicletas, mochila de ruedas=trolley, taquilla con candado, "
+    "cuarto de limpieza, almacén, cuarto de calderas, sótano, azotea, gradas, pista de atletismo, foso de arena, valla de salto, vallas, testigo, "
+    "cronómetro, silbato, pito, petos, picas, ladrillos de psicomotricidad, sala de psicomotricidad, rincones",
+ 5: "orla de graduación, anuario, himno del colegio, escudo del colegio, lema, patrón del colegio, fiesta del patrón, san José de Calasanz, "
+    "agustinos, escolapios, maristas, jesuitas, salesianos, teresianas, ursulinas, "
+    "plan de convivencia, mediadores, "
+    "alumno ayudante, consejo de delegados, comisión de convivencia, plan lector, proyecto educativo, cuaderno del profesor, "
+    "Séneca, Raíces, Educamos, iPasen, ClassDojo, Google Classroom=Classroom, Moodle, Aula Virtual, Snappet, Smile and Learn, libro digital, "
+    "tablet=tableta=tabletas, Chromebook, carro de portátiles",
+},
+})

@@ -1,0 +1,373 @@
+respuesta;alias;nivel;orden_a_mano
+Nueva York;New York|NY|NYC;1;1000000000
+Los Ángeles;LA;1;999999999
+Chicago;;1;999999998
+Miami;;1;999999997
+San Francisco;;1;999999996
+Las Vegas;;1;999999995
+Washington;Washington D.C.;1;999999994
+Boston;;1;999999993
+Houston;;1;999999992
+Orlando;;1;999999991
+Seattle;;1;999999990
+Nueva Orleans;New Orleans;1;999999989
+Filadelfia;Philadelphia;1;999999988
+Dallas;;1;999999987
+Detroit;;1;999999986
+San Diego;;2;1000000000
+Atlanta;;2;999999999
+Denver;;2;999999998
+Phoenix;;2;999999997
+Austin;;2;999999996
+San Antonio;;2;999999995
+Nashville;;2;999999994
+Memphis;;2;999999993
+Baltimore;;2;999999992
+Pittsburgh;;2;999999991
+Cleveland;;2;999999990
+Minneapolis;;2;999999989
+Saint Louis;San Luis|St. Louis;2;999999988
+Kansas City;;2;999999987
+Portland;;2;999999986
+Salt Lake City;;2;999999985
+Sacramento;;2;999999984
+San José;;2;999999983
+Oakland;;2;999999982
+Honolulu;;2;999999981
+Anchorage;;2;999999980
+Indianápolis;;2;999999979
+Milwaukee;;2;999999978
+Cincinnati;;2;999999977
+Columbus;;2;999999976
+Charlotte;;2;999999975
+Tampa;;2;999999974
+Jacksonville;;2;999999973
+Fort Lauderdale;;2;999999972
+Cayo Hueso;Key West;2;999999971
+Santa Mónica;;2;999999970
+Malibú;;2;999999969
+Beverly Hills;;2;999999968
+Pasadena;;2;999999967
+Santa Fe;;2;999999966
+Albuquerque;;2;999999965
+Tucson;;2;999999964
+El Paso;;2;999999963
+Oklahoma City;;2;999999962
+Buffalo;;2;999999961
+Newark;;2;999999960
+Atlantic City;;2;999999959
+Miami Beach;;2;999999958
+Palm Beach;;2;999999957
+Hollywood;;2;999999956
+Springfield;;2;999999955
+Scranton;;2;999999954
+Fort Worth;;2;999999953
+Long Beach;;2;999999952
+Anaheim;;2;999999951
+Berkeley;;2;999999950
+Palo Alto;;2;999999949
+Cupertino;;2;999999948
+Santa Bárbara;;2;999999947
+Palm Springs;;2;999999946
+Reno;;2;999999945
+Boise;;2;999999944
+Tallahassee;;2;999999943
+Charleston;;2;999999942
+Savannah;;2;999999941
+Richmond;;2;999999940
+Raleigh;;2;999999939
+Louisville;;2;999999938
+Omaha;;2;999999937
+Des Moines;;2;999999936
+Albany;;2;999999935
+Princeton;;2;999999934
+Cambridge;;2;999999933
+Hartford;;2;999999932
+Providence;;2;999999931
+Annapolis;;2;999999930
+Aspen;;2;999999929
+Boulder;;2;999999928
+Colorado Springs;;2;999999927
+Daytona Beach;;2;999999926
+Cabo Cañaveral;Cape Canaveral;2;999999925
+Roswell;;2;999999924
+Juneau;;2;999999923
+Fresno;;2;999999922
+Tulsa;;2;999999921
+Birmingham;;2;999999920
+Little Rock;;2;999999919
+Spokane;;3;1000000000
+Tacoma;;3;999999999
+Toledo;;3;999999998
+Dayton;;3;999999997
+Akron;;3;999999996
+Arlington;;3;999999995
+Plano;;3;999999994
+Corpus Christi;;3;999999993
+Laredo;;3;999999992
+Lubbock;;3;999999991
+Amarillo;;3;999999990
+Galveston;;3;999999989
+Wichita;;3;999999988
+Jackson;;3;999999987
+Montgomery;;3;999999986
+Mobile;;3;999999985
+Baton Rouge;;3;999999984
+Shreveport;;3;999999983
+Knoxville;;3;999999982
+Chattanooga;;3;999999981
+Columbia;;3;999999980
+Greenville;;3;999999979
+Durham;;3;999999978
+Chapel Hill;;3;999999977
+Wilmington;;3;999999976
+Dover;;3;999999975
+Trenton;;3;999999974
+Salem;;3;999999973
+Rochester;;3;999999972
+Syracuse;;3;999999971
+Ithaca;;3;999999970
+Burlington;;3;999999969
+Augusta;;3;999999968
+Concord;;3;999999967
+Manchester;;3;999999966
+Worcester;;3;999999965
+Madison;;3;999999964
+Green Bay;;3;999999963
+Ann Arbor;;3;999999962
+Grand Rapids;;3;999999961
+Lansing;;3;999999960
+Flint;;3;999999959
+Fort Wayne;;3;999999958
+South Bend;;3;999999957
+Peoria;;3;999999956
+Rockford;;3;999999955
+Aurora;;3;999999954
+Naperville;;3;999999953
+Cedar Rapids;;3;999999952
+Sioux Falls;;3;999999951
+Fargo;;3;999999950
+Bismarck;;3;999999949
+Billings;;3;999999948
+Cheyenne;;3;999999947
+Helena;;3;999999946
+Fairbanks;;3;999999945
+Hilo;;3;999999944
+Carson City;;3;999999943
+Henderson;;3;999999942
+Mesa;;3;999999941
+Scottsdale;;3;999999940
+Tempe;;3;999999939
+Flagstaff;;3;999999938
+Sedona;;3;999999937
+Vail;;3;999999936
+Monterey;;3;999999935
+Napa;;3;999999934
+Sausalito;;3;999999933
+San Luis Obispo;;3;999999932
+Bakersfield;;3;999999931
+Riverside;;3;999999930
+San Bernardino;;3;999999929
+Irvine;;3;999999928
+Santa Ana;;3;999999927
+Stockton;;3;999999926
+Modesto;;3;999999925
+Eugene;;3;999999924
+Olympia;;3;999999923
+Bellevue;;3;999999922
+Redmond;;3;999999921
+Missoula;;3;999999920
+Laramie;;3;999999919
+Provo;;3;999999918
+Ogden;;3;999999917
+Las Cruces;;3;999999916
+Taos;;3;999999915
+Lincoln;;3;999999914
+Topeka;;3;999999913
+Jefferson City;;3;999999912
+Frankfort;;3;999999911
+Harrisburg;;3;999999910
+Allentown;;3;999999909
+Erie;;3;999999908
+Hershey;;3;999999907
+Gettysburg;;3;999999906
+Lancaster;;3;999999905
+Camden;;3;999999904
+Jersey City;;3;999999903
+Hoboken;;3;999999902
+Yonkers;;3;999999901
+New Haven;;3;999999900
+Stamford;;3;999999899
+Bridgeport;;3;999999898
+Mountain View;;3;999999897
+Sunnyvale;;3;999999896
+Santa Clara;;3;999999895
+Fort Myers;;3;999999894
+Naples;;3;999999893
+Sarasota;;3;999999892
+St. Petersburg;Saint Petersburg;3;999999891
+Pensacola;;3;999999890
+Gainesville;;3;999999889
+Clearwater;;3;999999888
+Boca Ratón;;3;999999887
+Hialeah;;3;999999886
+Coral Gables;;3;999999885
+Kissimmee;;3;999999884
+Biloxi;;3;999999883
+Tuscaloosa;;3;999999882
+Huntsville;;3;999999881
+Macon;;3;999999880
+Athens;;3;999999879
+Asheville;;3;999999878
+Myrtle Beach;;3;999999877
+Virginia Beach;;3;999999876
+Alexandria;;3;999999875
+Norfolk;;3;999999874
+Williamsburg;;3;999999873
+Charlottesville;;3;999999872
+Lexington;;3;999999871
+Duluth;;3;999999870
+Saint Paul;St. Paul;3;999999869
+Iowa City;;3;999999868
+Davenport;;3;999999867
+Branson;;3;999999866
+Waco;;3;999999865
+Brownsville;;3;999999864
+McAllen;;3;999999863
+Midland;;3;999999862
+Odessa;;3;999999861
+Abilene;;3;999999860
+Beaumont;;3;999999859
+Denton;;3;999999858
+Frisco;;3;999999857
+Irving;;3;999999856
+Norman;;3;999999855
+Yuma;;3;999999854
+Tombstone;;3;999999853
+Deadwood;;3;999999852
+Rapid City;;3;999999851
+Park City;;3;999999850
+Moab;;3;999999849
+Bozeman;;3;999999848
+Sitka;;3;999999847
+Ketchikan;;3;999999846
+Lahaina;;3;999999845
+San Agustín;St. Augustine|Saint Augustine;3;999999844
+Los Álamos;;3;999999843
+Santa Cruz;;3;999999842
+Sonoma;;3;999999841
+Carmel;Carmel-by-the-Sea;3;999999840
+Santa Rosa;;3;999999839
+Fremont;;3;999999838
+Glendale;;3;999999837
+Burbank;;3;999999836
+Torrance;;3;999999835
+Inglewood;;3;999999834
+Compton;;3;999999833
+Huntington Beach;;3;999999832
+Newport Beach;;3;999999831
+Laguna Beach;;3;999999830
+Oceanside;;3;999999829
+Chula Vista;;3;999999828
+Durango;;3;999999827
+Key Largo;;3;999999826
+Islamorada;;3;999999825
+Nantucket;;3;999999824
+Evanston;;4;1000000000
+Joliet;;4;999999999
+Champaign;;4;999999998
+Bloomington;;4;999999997
+Gary;;4;999999996
+Evansville;;4;999999995
+Youngstown;;4;999999994
+Canton;;4;999999993
+Dubuque;;4;999999992
+Sioux City;;4;999999991
+Independence;;4;999999990
+Hot Springs;;4;999999989
+Fayetteville;;4;999999988
+Bentonville;;4;999999987
+Texarkana;;4;999999986
+Killeen;;4;999999985
+Round Rock;;4;999999984
+Garland;;4;999999983
+Lawton;;4;999999982
+Laughlin;;4;999999981
+Nogales;;4;999999980
+St. George;;4;999999979
+Coeur d'Alene;;4;999999978
+Pocatello;;4;999999977
+Great Falls;;4;999999976
+Kalispell;;4;999999975
+Kodiak;;4;999999974
+Nome;;4;999999973
+Kahului;;4;999999972
+Kailua;;4;999999971
+Pearl City;;4;999999970
+Chico;;4;999999969
+Redding;;4;999999968
+Eureka;;4;999999967
+Vallejo;;4;999999966
+Hayward;;4;999999965
+Alameda;;4;999999964
+Ontario;;4;999999963
+Pomona;;4;999999962
+Palmdale;;4;999999961
+Victorville;;4;999999960
+Barstow;;4;999999959
+Needles;;4;999999958
+Temecula;;4;999999957
+Escondido;;4;999999956
+Paterson;;4;999999955
+Elizabeth;;4;999999954
+Lowell;;4;999999953
+Somerville;;4;999999952
+Quincy;;4;999999951
+Plymouth;;4;999999950
+Newport;;4;999999949
+Portsmouth;;4;999999948
+Bangor;;4;999999947
+Montpelier;;4;999999946
+Pierre;;4;999999945
+Roanoke;;4;999999944
+Lynchburg;;4;999999943
+Morgantown;;4;999999942
+Wheeling;;4;999999941
+Huntington;;4;999999940
+Greensboro;;4;999999939
+Winston-Salem;;4;999999938
+Spartanburg;;4;999999937
+Valdosta;;4;999999936
+Ocala;;4;999999935
+Lakeland;;4;999999934
+Panama City;;4;999999933
+Destin;;4;999999932
+Key Biscayne;;4;999999931
+Homestead;;4;999999930
+Doral;;4;999999929
+Aventura;;4;999999928
+Weston;;4;999999927
+Truth or Consequences;;5;1000000000
+Intercourse;;5;999999999
+Boring;;5;999999998
+Hell;;5;999999997
+Santa Claus;;5;999999996
+Paris Texas;;5;999999995
+Roma Texas;;5;999999994
+Madrid Nuevo México;;5;999999993
+Cordova;;5;999999992
+Mesquite;;5;999999991
+Pflugerville;;5;999999990
+Hialeah Gardens;;5;999999989
+Sweetwater;;5;999999988
+Opa-locka;;5;999999987
+Tamiami;;5;999999986
+Kalamazoo;;5;999999985
+Walla Walla;;5;999999984
+Punxsutawney;;5;999999983
+Kennebunkport;;5;999999982
+Cooperstown;;5;999999981
+Woodstock;;5;999999980
+Bethlehem;;5;999999979
+Nazareth;;5;999999978
+Lititz;;5;999999977

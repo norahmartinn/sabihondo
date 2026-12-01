@@ -1,0 +1,329 @@
+respuesta;alias;nivel;orden_a_mano
+pizarra;encerado;1;1000000000
+tiza;tizas;1;999999999
+pupitre;pupitres|mesa|mesas;1;999999998
+silla;sillas;1;999999997
+profesor;profesora|profe|maestro|maestra|profesores;1;999999996
+alumno;alumnos|niños|estudiantes;1;999999995
+libro;libros|libros de texto;1;999999994
+cuaderno;libreta;1;999999993
+mochila;;1;999999992
+lápiz;;1;999999991
+bolígrafo;boli;1;999999990
+goma;goma de borrar;1;999999989
+patio;;1;999999988
+recreo;;1;999999987
+clase;aula|aulas;1;999999986
+director;directora;1;999999985
+deberes;;1;999999984
+examen;exámenes;1;999999983
+estuche;;2;1000000000
+sacapuntas;;2;999999999
+regla;;2;999999998
+compás;;2;999999997
+tijeras;;2;999999996
+pegamento;;2;999999995
+rotuladores;;2;999999994
+ceras;ceras de colores;2;999999993
+lápices de colores;pinturas;2;999999992
+plastilina;;2;999999991
+mapa;mapas;2;999999990
+globo terráqueo;bola del mundo;2;999999989
+papelera;;2;999999988
+perchas;percha;2;999999987
+gimnasio;;2;999999986
+pista de fútbol;campo de fútbol;2;999999985
+canasta;canastas;2;999999984
+porterías;portería;2;999999983
+columpios;;2;999999982
+tobogán;;2;999999981
+comedor;;2;999999980
+cocina;;2;999999979
+biblioteca;;2;999999978
+laboratorio;;2;999999977
+secretaría;;2;999999976
+conserje;conserjería;2;999999975
+sala de profesores;;2;999999974
+jefe de estudios;;2;999999973
+baños;aseos|lavabos|servicios|váter;2;999999972
+fuente;;2;999999971
+timbre;sirena;2;999999970
+reloj;;2;999999969
+ordenador;ordenadores;2;999999968
+pizarra digital;pizarra electrónica;2;999999967
+proyector;;2;999999966
+uniforme;;2;999999965
+chándal;;2;999999964
+bocadillo;almuerzo;2;999999963
+merienda;;2;999999962
+notas;boletín de notas;2;999999961
+agenda;;2;999999960
+horario;;2;999999959
+compañeros;compis;2;999999958
+amigos;;2;999999957
+tutor;tutora;2;999999956
+orientador;orientadora;2;999999955
+excursión;excursiones;2;999999954
+extraescolares;;2;999999953
+castigo;;2;999999952
+enfermería;;2;999999951
+botiquín;;2;999999950
+pasillo;;2;999999949
+escaleras;;2;999999948
+ascensor;;2;999999947
+taquillas;;2;999999946
+corcho;tablón de anuncios;2;999999945
+murales;;2;999999944
+calendario;;2;999999943
+bandera;;2;999999942
+fotocopiadora;;2;999999941
+fotocopias;;2;999999940
+folios;;2;999999939
+cartulina;;2;999999938
+papel;;2;999999937
+típex;corrector;2;999999936
+subrayador;fluorescente;2;999999935
+borrador;;2;999999934
+carpeta;;2;999999933
+archivador;;2;999999932
+diccionario;;2;999999931
+calculadora;;2;999999930
+flauta;flauta dulce;2;999999929
+balón;pelota;2;999999928
+colchonetas;;2;999999927
+asignaturas;;2;999999926
+matemáticas;;2;999999925
+lengua;;2;999999924
+inglés;;2;999999923
+educación física;gimnasia;2;999999922
+música;;2;999999921
+plástica;dibujo;2;999999920
+religión;;2;999999919
+piojos;;2;999999918
+chicles;chicle;2;999999917
+padres;;2;999999916
+ventanas;;2;999999915
+puerta;;2;999999914
+plinto;;3;1000000000
+potro;;3;999999999
+espalderas;;3;999999998
+cuerdas;;3;999999997
+conos;;3;999999996
+aros;;3;999999995
+comba;cuerda de saltar;3;999999994
+huerto;huerto escolar;3;999999993
+arenero;;3;999999992
+valla;;3;999999991
+verja;;3;999999990
+parking;;3;999999989
+autobús escolar;ruta;3;999999988
+monitor de comedor;monitora de comedor|monitores;3;999999987
+cocinera;;3;999999986
+limpiadora;;3;999999985
+AMPA;;3;999999984
+bancos;banco;3;999999983
+salón de actos;;3;999999982
+escenario;;3;999999981
+auditorio;;3;999999980
+pabellón;;3;999999979
+polideportivo;;3;999999978
+vestuarios;;3;999999977
+duchas;;3;999999976
+frontón;;3;999999975
+porche;;3;999999974
+aula de música;;3;999999973
+aula de informática;;3;999999972
+aula de plástica;;3;999999971
+logopeda;;3;999999970
+PT;pedagogía terapéutica;3;999999969
+AL;audición y lenguaje;3;999999968
+secretario;;3;999999967
+inspector;;3;999999966
+claustro;;3;999999965
+consejo escolar;;3;999999964
+delegado;delegada;3;999999963
+subdelegado;;3;999999962
+orla;;3;999999961
+graduación;;3;999999960
+carnet de estudiante;;3;999999959
+fiesta de fin de curso;;3;999999958
+función de Navidad;;3;999999957
+belén;;3;999999956
+carnaval;;3;999999955
+semana cultural;;3;999999954
+mesa del profesor;;3;999999953
+tarima;;3;999999952
+ábaco;;3;999999951
+regletas;;3;999999950
+mapas mudos;;3;999999949
+esqueleto;;3;999999948
+microscopio;;3;999999947
+probetas;;3;999999946
+maqueta;;3;999999945
+chinchetas;;3;999999944
+celo;;3;999999943
+grapadora;;3;999999942
+clips;;3;999999941
+perforadora;;3;999999940
+pañuelos;;3;999999939
+jabón;;3;999999938
+papel higiénico;;3;999999937
+gel hidroalcohólico;;3;999999936
+extintor;;3;999999935
+salida de emergencia;;3;999999934
+simulacro;;3;999999933
+alarma;;3;999999932
+objetos perdidos;;3;999999931
+trofeos;;3;999999930
+vitrina;;3;999999929
+radiador;calefacción;3;999999928
+persianas;;3;999999927
+cortinas;;3;999999926
+plantas;;3;999999925
+fila;filas;3;999999924
+lista;pasar lista;3;999999923
+cuadernillos Rubio;Rubio;3;999999922
+ciencias;;3;999999921
+ciencias naturales;naturales;3;999999920
+ciencias sociales;sociales;3;999999919
+historia;;3;999999918
+geografía;;3;999999917
+francés;;3;999999916
+valenciano;;3;999999915
+catalán;;3;999999914
+gallego;;3;999999913
+euskera;;3;999999912
+tecnología;;3;999999911
+física;;3;999999910
+química;;3;999999909
+biología;;3;999999908
+filosofía;;3;999999907
+latín;;3;999999906
+informática;;3;999999905
+tutoría;;3;999999904
+matón;matones|abusón;3;999999903
+empollón;;3;999999902
+el gracioso de la clase;;3;999999901
+capilla;;3;999999900
+crucifijo;;3;999999899
+cura;monja|monjas;3;999999898
+psicólogo;;3;999999897
+cuidador;;3;999999896
+director pedagógico;;3;999999895
+rincón de lectura;;3;999999894
+asamblea;;3;999999893
+pizarra blanca;;3;999999892
+rotuladores de pizarra;;3;999999891
+mesa de ping-pong;;3;999999890
+futbolín;;3;999999889
+máquina expendedora;;3;999999888
+cantina;;3;999999887
+bar;;3;999999886
+cafetería;;3;999999885
+kiosco;;3;999999884
+chuches;;3;999999883
+matraz;;4;1000000000
+mechero Bunsen;;4;999999999
+tubo de ensayo;;4;999999998
+bata de laboratorio;;4;999999997
+gafas de protección;;4;999999996
+lupa;;4;999999995
+tabla periódica;;4;999999994
+póster de los planetas;;4;999999993
+mapa de España;;4;999999992
+letras imantadas;;4;999999991
+abecedario;;4;999999990
+cuadro de honor;;4;999999989
+libro de escolaridad;;4;999999988
+expediente;;4;999999987
+boletín de faltas;;4;999999986
+parte;partes|parte de incidencias;4;999999985
+expulsión;;4;999999984
+jefatura;;4;999999983
+buzón de sugerencias;;4;999999982
+olimpiadas;;4;999999981
+convivencias;;4;999999980
+viaje de fin de curso;viaje de estudios;4;999999979
+granja escuela;;4;999999978
+colonias;;4;999999977
+campamento;;4;999999976
+recuperación;recuperaciones;4;999999975
+selectividad;;4;999999974
+evaluación;;4;999999973
+trimestre;;4;999999972
+boletín;;4;999999971
+reunión de padres;tutoría con padres;4;999999970
+carné de biblioteca;;4;999999969
+préstamo de libros;;4;999999968
+banco de libros;;4;999999967
+comedor escolar;;4;999999966
+menú del día;;4;999999965
+bandeja;;4;999999964
+cubiertos;;4;999999963
+lavavajillas;;4;999999962
+cocinero;;4;999999961
+conserje de noche;;4;999999960
+sereno;;4;999999959
+vigilante;;4;999999958
+cámaras de vigilancia;;4;999999957
+aparcabicis;;4;999999956
+patinetes;;4;999999955
+bicicletas;;4;999999954
+mochila de ruedas;trolley;4;999999953
+taquilla con candado;;4;999999952
+cuarto de limpieza;;4;999999951
+almacén;;4;999999950
+cuarto de calderas;;4;999999949
+sótano;;4;999999948
+azotea;;4;999999947
+gradas;;4;999999946
+pista de atletismo;;4;999999945
+foso de arena;;4;999999944
+valla de salto;;4;999999943
+vallas;;4;999999942
+testigo;;4;999999941
+cronómetro;;4;999999940
+silbato;;4;999999939
+pito;;4;999999938
+petos;;4;999999937
+picas;;4;999999936
+ladrillos de psicomotricidad;;4;999999935
+sala de psicomotricidad;;4;999999934
+rincones;;4;999999933
+orla de graduación;;5;1000000000
+anuario;;5;999999999
+himno del colegio;;5;999999998
+escudo del colegio;;5;999999997
+lema;;5;999999996
+patrón del colegio;;5;999999995
+fiesta del patrón;;5;999999994
+san José de Calasanz;;5;999999993
+agustinos;;5;999999992
+escolapios;;5;999999991
+maristas;;5;999999990
+jesuitas;;5;999999989
+salesianos;;5;999999988
+teresianas;;5;999999987
+ursulinas;;5;999999986
+plan de convivencia;;5;999999985
+mediadores;;5;999999984
+alumno ayudante;;5;999999983
+consejo de delegados;;5;999999982
+comisión de convivencia;;5;999999981
+plan lector;;5;999999980
+proyecto educativo;;5;999999979
+cuaderno del profesor;;5;999999978
+Séneca;;5;999999977
+Raíces;;5;999999976
+Educamos;;5;999999975
+iPasen;;5;999999974
+ClassDojo;;5;999999973
+Google Classroom;Classroom;5;999999972
+Moodle;;5;999999971
+Aula Virtual;;5;999999970
+Snappet;;5;999999969
+Smile and Learn;;5;999999968
+libro digital;;5;999999967
+tablet;tableta|tabletas;5;999999966
+Chromebook;;5;999999965
+carro de portátiles;;5;999999964
