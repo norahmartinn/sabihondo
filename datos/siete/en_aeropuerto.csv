@@ -1,0 +1,311 @@
+respuesta;alias;nivel;orden_a_mano
+avión;aviones;1;1000000000
+pista;pista de aterrizaje;1;999999999
+maleta;maletas;1;999999998
+equipaje;;1;999999997
+control de seguridad;seguridad|control;1;999999996
+pasaporte;;1;999999995
+billete;billete de avión;1;999999994
+tarjeta de embarque;;1;999999993
+puerta de embarque;puerta;1;999999992
+terminal;;1;999999991
+piloto;;1;999999990
+azafata;azafatas|auxiliar de vuelo|tripulante de cabina;1;999999989
+facturación;mostrador de facturación|facturar;1;999999988
+cinta de equipaje;cinta|cinta transportadora;1;999999987
+duty free;tienda libre de impuestos;1;999999986
+torre de control;;1;999999985
+pasajeros;pasajero;1;999999984
+aduana;;1;999999983
+mostrador;mostradores;2;1000000000
+pantallas;pantalla de salidas|panel de salidas|paneles;2;999999999
+salidas;;2;999999998
+llegadas;;2;999999997
+embarque;;2;999999996
+sala de embarque;;2;999999995
+retrasos;retraso;2;999999994
+cancelaciones;;2;999999993
+tiendas;;2;999999992
+restaurantes;;2;999999991
+cafetería;;2;999999990
+bar;;2;999999989
+baños;aseos|servicios;2;999999988
+policía;;2;999999987
+guardia civil;;2;999999986
+guardias;;2;999999985
+controlador aéreo;controladores;2;999999984
+escáner;escáner de rayos X|rayos X;2;999999983
+arco de seguridad;detector de metales;2;999999982
+bandejas;;2;999999981
+carrito;carritos|carrito de maletas;2;999999980
+cinta mecánica;pasillo rodante;2;999999979
+escaleras mecánicas;;2;999999978
+ascensor;;2;999999977
+finger;pasarela;2;999999976
+autobús;bus;2;999999975
+lanzadera;;2;999999974
+parking;aparcamiento;2;999999973
+taxis;taxi;2;999999972
+metro;;2;999999971
+tren;;2;999999970
+alquiler de coches;rent a car;2;999999969
+oficina de cambio;cambio de moneda|casa de cambio;2;999999968
+cajero;cajero automático;2;999999967
+información;punto de información;2;999999966
+objetos perdidos;;2;999999965
+sala VIP;VIP lounge|lounge;2;999999964
+hangar;;2;999999963
+helicóptero;;2;999999962
+avioneta;;2;999999961
+jet privado;;2;999999960
+megafonía;anuncios por megafonía;2;999999959
+reloj;;2;999999958
+plastificar maletas;plastificadora;2;999999957
+bolsa de plástico;;2;999999956
+líquidos;bote de 100 ml;2;999999955
+perros policía;perros;2;999999954
+sillas;asientos;2;999999953
+enchufes;;2;999999952
+wifi;;2;999999951
+colas;cola;2;999999950
+Burger King;;2;999999949
+McDonald's;;2;999999948
+Starbucks;;2;999999947
+Relay;;2;999999946
+Hudson;;2;999999945
+Mango;;2;999999944
+farmacia;;2;999999943
+fast track;;2;999999942
+control de pasaportes;control de fronteras|fronteras;2;999999941
+visado;;2;999999940
+comandante;;2;999999939
+copiloto;;2;999999938
+mecánicos;;2;999999937
+personal de tierra;;2;999999936
+maleteros;;2;999999935
+vehículos de pista;;2;999999934
+escalera;escalerilla;2;999999933
+combustible;queroseno;2;999999932
+camión cisterna;;2;999999931
+viento;manga de viento|manga;2;999999930
+luces de pista;;2;999999929
+radar;;2;999999928
+Iberia;;2;999999927
+Ryanair;;2;999999926
+Vueling;;2;999999925
+Easyjet;;2;999999924
+Air Europa;;2;999999923
+Barajas;Madrid-Barajas;2;999999922
+El Prat;;2;999999921
+pasarela de embarque;;3;1000000000
+jardinera;;3;999999999
+tractor de arrastre;remolcador|pushback;3;999999998
+follow me;coche follow me;3;999999997
+carro de equipaje;;3;999999996
+cinta de carga;;3;999999995
+plataforma;apron;3;999999994
+calle de rodaje;;3;999999993
+umbral;;3;999999992
+ILS;;3;999999991
+VOR;;3;999999990
+balizas;;3;999999989
+PAPI;;3;999999988
+cono de viento;;3;999999987
+estación meteorológica;;3;999999986
+bomberos;parque de bomberos;3;999999985
+camión de bomberos;;3;999999984
+ambulancia;;3;999999983
+enfermería;;3;999999982
+capilla;sala de oración;3;999999981
+sala de lactancia;;3;999999980
+zona infantil;;3;999999979
+zona de fumadores;;3;999999978
+consigna;;3;999999977
+taquillas;;3;999999976
+guardarropa;;3;999999975
+peluquería;;3;999999974
+spa;;3;999999973
+hotel;;3;999999972
+cápsulas para dormir;;3;999999971
+gimnasio;;3;999999970
+slots;;3;999999969
+operadores;;3;999999968
+handling;;3;999999967
+Aena;;3;999999966
+Aena SME;;3;999999965
+servicio de asistencia;PMR|asistencia PMR;3;999999964
+silla de ruedas;;3;999999963
+carrito de golf;;3;999999962
+báscula;balanza;3;999999961
+medidor de equipaje;;3;999999960
+equipaje de mano;;3;999999959
+mochila;;3;999999958
+maleta de cabina;;3;999999957
+equipaje especial;;3;999999956
+equipaje sobredimensionado;;3;999999955
+maletas perdidas;equipaje perdido|reclamación de equipaje;3;999999954
+hoja de reclamaciones;;3;999999953
+cinta de reclamación;;3;999999952
+mostrador de la aerolínea;;3;999999951
+self check-in;check-in|quiosco de facturación|autofacturación;3;999999950
+quiosco;;3;999999949
+kiosco;;3;999999948
+prensa;;3;999999947
+revistas;;3;999999946
+libros;;3;999999945
+peluches;;3;999999944
+souvenirs;;3;999999943
+perfumes;;3;999999942
+tabaco;;3;999999941
+alcohol;;3;999999940
+chocolate;;3;999999939
+Toblerone;;3;999999938
+gafas de sol;;3;999999937
+auriculares;;3;999999936
+almohada de viaje;cojín de viaje;3;999999935
+adaptador;;3;999999934
+cargador;;3;999999933
+agua;;3;999999932
+botella de agua;;3;999999931
+fuente de agua;;3;999999930
+máquina de vending;máquina expendedora;3;999999929
+cafés;;3;999999928
+bocadillos;;3;999999927
+sándwiches;;3;999999926
+zona de recogida;Kiss and Fly|kiss and ride;3;999999925
+abrazos;;3;999999924
+despedidas;;3;999999923
+carteles con nombres;cartel;3;999999922
+chófer;;3;999999921
+conductor de VTC;Uber|Cabify;3;999999920
+turistas;;3;999999919
+ejecutivos;;3;999999918
+mochileros;;3;999999917
+influencers;;3;999999916
+pasaporte electrónico;puertas automáticas;3;999999915
+eGates;;3;999999914
+ABC;;3;999999913
+policía nacional;;3;999999912
+guardia civil de fronteras;;3;999999911
+agentes de aduanas;;3;999999910
+cacheo;;3;999999909
+perro antidroga;;3;999999908
+perro detector;;3;999999907
+rayos X de equipaje;;3;999999906
+body scanner;escáner corporal;3;999999905
+guantes;;3;999999904
+sanitizante;;3;999999903
+vuelos;;3;999999902
+horarios;;3;999999901
+conexiones;escala|escalas;3;999999900
+tránsito;;3;999999899
+transbordo;;3;999999898
+vuelo nacional;;3;999999897
+vuelo internacional;;3;999999896
+vuelo low cost;;3;999999895
+terminal satélite;;3;999999894
+satélite;;3;999999893
+tren interterminal;;3;999999892
+puente aéreo;;3;999999891
+Schengen;;3;999999890
+no Schengen;;3;999999889
+radar meteorológico;;4;1000000000
+SMR;;4;999999999
+NOTAM;;4;999999998
+ATIS;;4;999999997
+centro de control de área;;4;999999996
+frecuencias;;4;999999995
+transpondedor;;4;999999994
+código squawk;;4;999999993
+luces de aproximación;;4;999999992
+luces de borde;;4;999999991
+luces de eje;;4;999999990
+marcas de pista;;4;999999989
+número de pista;;4;999999988
+cabecera;;4;999999987
+rodadura;;4;999999986
+hangar de mantenimiento;;4;999999985
+talleres;;4;999999984
+motores;;4;999999983
+APU;;4;999999982
+GPU;planta eléctrica;4;999999981
+aire acondicionado de tierra;;4;999999980
+toma de combustible;;4;999999979
+hidrante;;4;999999978
+deshielo;descongelador|antihielo;4;999999977
+glicol;;4;999999976
+quitanieves;;4;999999975
+barredora;;4;999999974
+aves;pájaros;4;999999973
+halcones;cetrería;4;999999972
+halconero;;4;999999971
+espantapájaros;;4;999999970
+cañones de gas;;4;999999969
+catering;;4;999999968
+camión de catering;;4;999999967
+camión de aguas residuales;;4;999999966
+camión de agua potable;;4;999999965
+cargo;terminal de carga;4;999999964
+carga aérea;;4;999999963
+contenedores ULD;;4;999999962
+palets;;4;999999961
+mercancías;;4;999999960
+correo;;4;999999959
+paquetería;;4;999999958
+DHL;;4;999999957
+FedEx;;4;999999956
+UPS;;4;999999955
+museo aeronáutico;;4;999999954
+mirador;terraza de spotters;4;999999953
+spotters;;4;999999952
+aviones de época;;4;999999951
+avión presidencial;;4;999999950
+Falcon;;4;999999949
+detector de explosivos;;4;999999948
+swab;hisopo;4;999999947
+tarjeta de acceso;;4;999999946
+acreditaciones;;4;999999945
+chalecos reflectantes;;4;999999944
+orejeras;protectores auditivos;4;999999943
+señaleros;señalero;4;999999942
+raquetas de señalización;;4;999999941
+calzos;;4;999999940
+conos;;4;999999939
+barreras;;4;999999938
+vallas;;4;999999937
+garitas;;4;999999936
+controles de acceso;;4;999999935
+aerostación;;5;1000000000
+aeródromo;;5;999999999
+helipuerto;;5;999999998
+pista de vuelo;;5;999999997
+zona de seguridad de extremo de pista;RESA;5;999999996
+pista de pruebas de motores;;5;999999995
+zona de espera;;5;999999994
+punto de espera;;5;999999993
+apartaderos;;5;999999992
+plataforma de deshielo;;5;999999991
+zona de cuarentena;;5;999999990
+sanidad exterior;;5;999999989
+PIF;;5;999999988
+PCF;;5;999999987
+puesto de inspección fronteriza;;5;999999986
+fitosanitario;;5;999999985
+centro de internamiento;;5;999999984
+sala de inadmitidos;;5;999999983
+sala de asilo;;5;999999982
+ventanilla de devolución de IVA;tax free|devolución del IVA;5;999999981
+DIVA;;5;999999980
+global blue;;5;999999979
+flota;;5;999999978
+matrícula;;5;999999977
+librea;;5;999999976
+alerón;;5;999999975
+tren de aterrizaje;;5;999999974
+reactores;;5;999999973
+turbinas;;5;999999972
+cabina;;5;999999971
+bodega;;5;999999970
+galley;;5;999999969
+sobrecargo;;5;999999968
+catering a bordo;;5;999999967

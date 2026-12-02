@@ -424,6 +424,13 @@ PREGUNTAS = [
     ("Nombra una ciudad de Estados Unidos", "ciudad_eeuu"),
     ("Nombra un dinosaurio", "dinosaurio"),
     ("Nombra algo que hay en un colegio", "en_colegio"),
+    ("Nombra una forma de decir «dormir»", "forma_dormir"),
+    ("Nombra algo que tenga mango", "tiene_mango"),
+    ("Nombra una canción de Estopa", "cancion_estopa"),
+    ("Nombra un personaje de Aquí no hay quien viva", "personaje_anhqv"),
+    ("Nombra una ciudad o un pueblo de Castilla y León", "ciudad_cyl"),
+    ("Nombra un reptil", "reptil"),
+    ("Nombra algo que hay en un aeropuerto", "en_aeropuerto"),
 ]
 
 # Desde el 31 de octubre de 2026 los niveles son más generosos: la gente veía casi imposible llegar a Muy raro y Sabihondo.

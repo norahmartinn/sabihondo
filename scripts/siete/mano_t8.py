@@ -3303,3 +3303,235 @@ MANO.update({
     "tablet=tableta=tabletas, Chromebook, carro de portátiles",
 },
 })
+
+MANO.update({
+"forma_dormir": {
+ 1: "dormir, sobar=sobarla=sobando, echar una siesta=siesta=siestecita=echarse la siesta, echar una cabezada=cabezada=cabezadita=echar una cabezadita, "
+    "descansar=descanso, planchar la oreja=planchar oreja, roncar, echarse=echarse un rato, acostarse, irse a la cama=ir a la cama, dormirse=quedarse "
+    "dormido=quedarse frito=frito, quedarse sopa=sopa, mimir=a mimir=hacer mimir, sueño, reposar=reposo, dormitar, sestear, echarse a dormir, meterse "
+    "en la cama",
+ 2: "estar frito, caer rendido=caer redondo=caer como un tronco, dormir como un tronco=como un tronco, dormir como un lirón=como un lirón, dormir como "
+    "un bebé=como un bebé, dormir como una marmota=como una marmota, dormir a pierna suelta=a pierna suelta, irse al sobre=sobre, meterse en el sobre, "
+    "irse a la piltra=piltra, irse al catre=catre, irse a la camita, hacer nono=nono, ronquido=ronquidos, dar una cabezada, pegar una cabezada, dar una "
+    "cabezadita, echar una siestita, siesta del carnero, siesta de pijama y orinal=siesta de pijama, power nap, echar un sueñecito=sueñecito, pegar "
+    "ojo, cerrar los ojos, conciliar el sueño, coger el sueño, caer en los brazos de Morfeo=brazos de Morfeo=Morfeo, estar en los brazos de Morfeo, "
+    "echarse a la bartola=a la bartola, tumbarse, recostarse, hibernar=hibernación, pernoctar, roncar como un oso, frito en el sofá, quedarse "
+    "traspuesto=traspuesto, dar cabezadas, cabecear, amodorrarse=modorra, adormilarse=adormilado, adormecerse, aletargarse=letargo, sopor, duermevela, "
+    "estar k.o.=k.o.=KO, apagarse, zzz=zzzz, estar sobado=sobado, quedarse sobado, dormido, dormilón, ir a dormir, a dormir, a la cama",
+ 3: "sornar=sorna, clapar=clapar un rato, la cama me llama, echar un sueño, coger la postura, dormir la mona=la mona, dormir la siesta, siesta canaria, "
+    "siesta express, cabezada de autobús, dormir con los angelitos=con los angelitos=soñar con los angelitos, contar ovejas=contar ovejitas, irse a "
+    "soñar, soñar, apalancarse, quedarse roque=roque, estar roque, quedarse grogui=grogui, quedarse pajarito, dormir del tirón=del tirón, dormir como "
+    "un ceporro=como un ceporro, ceporro, dormir como un leño=como un leño, dormir como un santo, dormir como un angelito, dormir como un niño, dormir "
+    "como un oso, dormir como una piedra=como una piedra, dormir como un cesto, hacer la meridiana=meridiana, yacer, encamarse, guardar cama, "
+    "reclinarse, transpuesto, adormilarse un rato, dormir de pie, dormir con un ojo abierto, la camita, al sobre, al catre, a la piltra, buenas noches, "
+    "apagar la luz",
+ 4: "estar en el quinto sueño=quinto sueño, estar en el séptimo sueño=séptimo sueño, sueño profundo, sueño reparador, sueño de los justos=dormir el "
+    "sueño de los justos, fase REM=REM, microsueño=microsueños, sueño ligero, estar KO, cabeceo, modorrear, sestear la comida, remolonear=remolonear en "
+    "la cama, roncar como un tractor, dormir más que las ovejas=más que las ovejas, encamado",
+ 5: "irse con la almohada=consultar con la almohada, consultarlo con la almohada, entregarse a Morfeo, abrazar a Morfeo, rendirse al sueño, caer en el "
+    "sopor, hacer noche=hacer noche en, dormir al raso=al raso, dormir a la intemperie, vivaquear=vivac, hacer vivac, dormir la siesta del borrego, "
+    "siesta del borrego, siesta del perro, siesta del canónigo, dormir en el Señor=dormirse en el Señor, descansar en paz",
+},
+"tiene_mango": {
+ 1: "sartén=sarten=sartenes, cuchillo=cuchillos, cazo, paraguas, martillo, escoba, fregona, raqueta, destornillador, cuchara, tenedor, hacha, pala, "
+    "cepillo de dientes=cepillo, espátula, cucharón, peine",
+ 2: "cafetera, sacacorchos, abrebotellas, pelador, rallador, colador, batidor=varillas, rodillo, cuchilla, navaja, tijeras, sierra, serrucho, lima, "
+    "llave inglesa, alicates, tenazas, maza, mazo, piqueta, pico, azada, rastrillo, horca, guadaña, hoz, machete, espada, sable, florete, katana, "
+    "puñal, daga, bate de béisbol=bate, palo de golf, palo de hockey=stick, pala de pádel=pala de padel, pala de ping-pong=raqueta de ping-pong=pala de "
+    "pimpón, cepillo del pelo, secador=secador de pelo, plancha, plancha del pelo=plancha de pelo, rizador=tenacillas, maquinilla=cuchilla de "
+    "afeitar=maquinilla de afeitar, brocha, pincel, rodillo de pintar, espumadera, cuchara de palo=cuchara de madera, pinzas de cocina, tabla de "
+    "cortar, mortero, mano del mortero, cortapizzas, paleta, llana, paleta de albañil, recogedor, plumero, desatascador, escobilla=escobilla del váter, "
+    "mopa, bastón, látigo, fusta, antorcha, linterna, lupa, espejo de mano, matamoscas, cazamariposas, red, salabre, caña de pescar=caña, palanca de "
+    "cambios=palanca, taladro, lijadora, soldador, pistola de silicona, pala de nieve, sacho, escardillo, podadera=tijeras de podar, cuchillo jamonero, "
+    "cuchillo de cocina, hacha de cocina",
+ 3: "escoplo, formón, gubia, cincel, buril, punzón, berbiquí, barrena, garlopa, cepillo de carpintero, martillo de carpintero, mazo de goma, maceta, "
+    "almádena, marra, porra, cachiporra, porra de policía, nunchaku, tomahawk, alabarda, lanza, tridente, mazo de croquet, palo de polo, palo de "
+    "lacrosse, bate de críquet, raqueta de bádminton, raqueta de squash, raqueta de frontenis, pala de playa, palas, cesta punta=xistera, maza de "
+    "malabares=mazas, bastón de esquí, piolet, bate de softball, palo de hurling, wok, cazo de leche, cacillo=cacito, cucharón de sopa, cazo para "
+    "servir, pinzas de barbacoa, tenedor de barbacoa, pasapurés, prensa de ajos=prensa ajos, exprimidor manual, cuchara de helado=cuchara heladera, "
+    "afilador, chaira, cuchillo de pan, cuchillo de untar, cuchillo de mantequilla, hachuela, cuchilla de carnicero=macheta, mano de almirez=almirez, "
+    "majadero, pilón, batidora de mano=minipimer, rallador de queso, mandolina, cepillo de ropa, cepillo de baño, esponja con mango, rascador de "
+    "espalda=rascador, calzador, cepillo de uñas, plancha de vapor, escoba de bruja, cepillo barrendero, haragán, limpiacristales, rasqueta, espátula "
+    "de pintor, sartén eléctrica, sartén de hierro, mazo de juez=martillo de juez, mazo de subasta, cetro, maza ceremonial, varita, báculo, cayado, "
+    "tirachinas, cimitarra, estoque, machete de cocina, cuchillo de caza, hacha de leñador, motosierra",
+ 4: "azuela, hachuela de carnicero, tranchete, chaveta, cizalla, cortafrío, sacabocados, remachadora, grapadora de tapicero, pistola de calor, pistola "
+    "de pintura=pulverizador, soplete, llave de vaso, carraca, llave dinamométrica, destornillador de estrella, destornillador plano, sacaclavos, pata "
+    "de cabra=palanqueta, desbrozadora, cortasetos, azadón, binadora, plantador, trasplantador, laya, bieldo, horquilla, garabato, gancho, bichero, "
+    "arpón, salabardo, remo, bomba de bicicleta=bomba de inflar, inflador, sartén de asar castañas, tostador de castañas, parrilla con mango, cuchara "
+    "de servir, cuchara de pasta, cuchara sopera, cucharilla, tenedor de trinchar, cuchillo de trinchar, palita de tartas=pala de tarta, pala de "
+    "pescado, pala de pizza, pala de horno, batidor de globo, rasera, colador de té, filtro de café, cafetera italiana=moka, cafetera de émbolo, jarra "
+    "medidora, cucharón de ponche, cucharón de helado, paleta de pintor, brocha de afeitar, peine de púas, cardador, carda, estrigilo, cepillo de "
+    "caballo=bruza, almohaza, fusta de jockey, vara, garrote, palo de escoba, porra extensible, tonfa, espada láser=sable láser, Mjolnir, martillo de "
+    "Thor",
+ 5: "bisturí, fórceps, espéculo, depresor, otoscopio, martillo de reflejos, oftalmoscopio, laringoscopio, abrebocas, espejo de dentista, sonda de "
+    "dentista, cureta, escalpelo, lanceta, cauterio, estilete, bayoneta, hacha de bombero=hacha de incendios, alabarda de guardia suizo, mangual, maza "
+    "de armas, martillo de guerra, kukri, tantō, wakizashi, gladio, falcata, espadón, mandoble, khopesh, kama, sai, badil, atizador, fuelle, pala de "
+    "chimenea, tenazas de chimenea, calentador de cama, plancha de carbón, apagavelas, matacandelas, bastón de mando, sonajero, maraca=maracas, mazo de "
+    "bombo, campanilla",
+},
+"cancion_estopa": {
+ 1: "La raja de tu falda=Por la raja de tu falda, Como Camarón, Tu calorro, Me falta el aliento, Vino tinto, Pastillas de freno, Partiendo la pana",
+ 2: "Ya no me acuerdo, Cacho a cacho, El del medio de los Chichos, Exiliado en el lavabo, Suma y sigue, Poquito a poco, Hemicraneal, Fuente de energía, "
+    "Run run=Run run run, Malabares, Destrangis in the night=Destrangis, Fuego, Tragicomedia, Cuando amanece, Gafas de rosa, Vacaciones",
+ 3: "",
+ 4: "",
+ 5: "",
+},
+"personaje_anhqv": {
+ 1: "Emilio=Emilio Delgado=el portero, Belén, Juan Cuesta=Juan=el presidente, Paloma=Paloma Hurtado, Mauri=Mauricio, Vicenta, Marisa, Concha=Doña "
+    "Concha, Mariano=Mariano Delgado, Lucía, Roberto, Alicia=Alicia Sanz, Fernando=Fernando Navarro",
+ 2: "Natalia=Natalia Cuesta, José María=Josemi=José Mari=José María Cuesta, Armando, Paco=el del videoclub, Andrés=Andrés Guerra, Isabel=Isabel la Pija",
+ 3: "",
+ 4: "",
+ 5: "",
+},
+"ciudad_cyl": {
+ 1: "Valladolid, Burgos, León, Salamanca, Segovia, Ávila=Avila, Soria, Palencia, Zamora, Ponferrada, Miranda de Ebro, Aranda de Duero, Medina del "
+    "Campo, Astorga",
+ 2: "San Andrés del Rabanedo, Laguna de Duero, Béjar, Ciudad Rodrigo, Benavente, Toro, La Bañeza, Villablino, Bembibre, Medina de Rioseco, Tordesillas, "
+    "Peñafiel, Arroyo de la Encomienda, Simancas, Íscar=Iscar, Cuéllar=Cuellar, El Espinar, San Ildefonso=La Granja=La Granja de San Ildefonso, "
+    "Sepúlveda, Pedraza, Riaza, Ayllón, Coca, Arévalo, Las Navas del Marqués, El Barco de Ávila, Arenas de San Pedro, Piedrahíta, Madrigal de las Altas "
+    "Torres, Almazán, El Burgo de Osma=Burgo de Osma, San Leonardo de Yagüe, Ágreda, Medinaceli, Covarrubias, Lerma, Briviesca, Villarcayo, Medina de "
+    "Pomar, Frías, Santo Domingo de Silos=Silos, Atapuerca, Salas de los Infantes, Guardo, Aguilar de Campoo, Saldaña, Venta de Baños, Dueñas, Carrión "
+    "de los Condes, Villamuriel de Cerrato, Frómista, Villalpando, Puebla de Sanabria, Fermoselle, Alba de Tormes, La Alberca, Candelario, Ledesma, "
+    "Guijuelo, Peñaranda de Bracamonte, Santa Marta de Tormes, Villares de la Reina, Carbajosa de la Sagrada, Riaño, Sahagún, Valencia de Don Juan, "
+    "Villafranca del Bierzo, Cacabelos, Valderas, Mansilla de las Mulas, Boñar, La Robla, Cistierna, Sabero, Villaquilambre, Urueña, Olmedo, Portillo, "
+    "Tudela de Duero, Cigales, Zaratán, Rueda, Nava del Rey, Mayorga, Villalón de Campos, Villanubla",
+ 3: "Valverde del Majano, Palazuelos de Eresma, La Lastrilla, Nava de la Asunción, Carbonero el Mayor, Cantalejo, Navafría, Villacastín, Turégano, "
+    "Maderuelo, Fuentepelayo, Navas de Oro, Sotosalbos, Torrecaballeros, La Losa, Ortigosa del Monte, Otero de Herreros, Martín Muñoz de las Posadas, "
+    "Santa María la Real de Nieva, Bernardos, Candeleda, Sotillo de la Adrada, La Adrada, Piedralaves, Cebreros, El Tiemblo, Mombeltrán, Guisando, "
+    "Navaluenga, Burgohondo, Fontiveros, Bonilla de la Sierra, Navarredonda de Gredos, Hoyos del Espino, Solana de Ávila, El Hornillo, Muñana, "
+    "Muñogalindo, Covaleda, Duruelo de la Sierra, Navaleno, Vinuesa, Garray, Calatañazor, Berlanga de Duero, Gormaz, Langa de Duero, Ólvega, Ucero, "
+    "Golmayo, Los Rábanos, Abejar, Castilruiz, Retortillo de Soria, Morón de Almazán, Arcos de Jalón, Santa María de Huerta, Deza, Belorado, "
+    "Castrojeriz, Sasamón, Oña, Poza de la Sal, Espinosa de los Monteros, Orbaneja del Castillo, Puentedey, Peñaranda de Duero, Roa, Gumiel de Izán, "
+    "Quintanar de la Sierra, Huerta de Rey, Villadiego, Melgar de Fernamental, Pancorbo, Valle de Mena, Trespaderne, Quintanilla de las Viñas, "
+    "Villasandino, Pradoluengo, Ibeas de Juarros, Villalbilla de Burgos, Quintanadueñas, Tardajos, Cardeña, Paredes de Nava, Becerril de Campos, "
+    "Osorno, Herrera de Pisuerga, Cervera de Pisuerga, Velilla del Río Carrión, Baltanás, Astudillo, Ampudia, Torquemada, Villada, Villarramiel, "
+    "Grijota, Magaz de Pisuerga, Barruelo de Santullán, Monzón de Campos, Palenzuela, Camarzana de Tera, Santibáñez de Vidriales, Morales del Vino, "
+    "Fuentesaúco, Villaralbo, Moraleja del Vino, Bermillo de Sayago, Alcañices, Tábara, San Cebrián de Castrotorafe, Villanueva del Campo, Castronuevo, "
+    "Corrales del Vino, Galende, Ribadelago, Vitigudino, Lumbrales, Mogarraz, Miranda del Castañar, San Martín del Castañar, Sequeros, Linares de "
+    "Riofrío, Tamames, Macotera, Cantalapiedra, Babilafuente, Doñinos de Salamanca, Cabrerizos, Terradillos, Castellanos de Moriscos, Aldeatejada, "
+    "Fuenteguinaldo, Martiago, Herguijuela de la Sierra, Valero, Monleón, Garcibuey, La Fuente de San Esteban, Calvarrasa de Abajo, Molinaseca, Fabero, "
+    "Toreno, Toral de los Vados, Camponaraya, Carracedelo, Villadecanes, Las Médulas, Castrillo de los Polvazares, Hospital de Órbigo, Veguellina de "
+    "Órbigo, Santa María del Páramo, Villamañán, Villarejo de Órbigo, Carrizo de la Ribera, Trobajo del Camino, Navatejera, La Virgen del Camino, "
+    "Valverde de la Virgen, Onzonilla, Santovenia de la Valdoncina, Sariegos, Vegacervera, La Pola de Gordón, Matallana de Torío, Puebla de Lillo, "
+    "Burón, Prioro, Oseja de Sajambre, Posada de Valdeón, Caín, Laguna de Negrillos, Valdevimbre, Ardón, Gradefes, Grajal de Campos, Villalobos, "
+    "Fuensaldaña, Mucientes, Renedo de Esgueva, Boecillo, La Cistérniga, Santovenia de Pisuerga, Viana de Cega, Aldeamayor de San Martín, Pedrajas de "
+    "San Esteban, Mojados, Serrada, La Seca, Pollos, Castronuño, Alaejos, Villalar de los Comuneros, Wamba, Montealegre de Campos, Castromonte, Valoria "
+    "la Buena, Quintanilla de Onésimo, Pesquera de Duero, Valbuena de Duero, Curiel de Duero, Torrelobatón, Villanueva de Duero, Matapozuelos, "
+    "Villabrágima, Tiedra, Bocigas, Fuente el Sol",
+ 4: "Ojos Albos, Pajares de Adaja, Gotarrendura, Mingorría, Hoyocasero, Navalperal de Pinares, Peguerinos, Santa Cruz de Pinares, Navalosa, "
+    "Serranillos, Pedro Bernardo, Lanzahíta, Casavieja, Gavilanes, Mijares, Villarejo del Valle, Cuevas del Valle, San Esteban del Valle, Santa Cruz "
+    "del Valle, Poyales del Hoyo, Yanguas, Vozmediano, Montenegro de Cameros, Villar del Río, San Pedro Manrique, Almarza, Molinos de Duero, Salduero, "
+    "Caracena, Rello, Montejo de Tiermes, Recuerda, Andaluz, Fuentepinilla, Quintana Redonda, Tardelcuende, Matamala de Almazán, Hontoria del Pinar, "
+    "Neila, Barbadillo del Mercader, Canicosa de la Sierra, Regumiel de la Sierra, Palacios de la Sierra, Vilviestre del Pinar, Mecerreyes, Tordómar, "
+    "Santa María del Campo, Pampliega, Hontanas, Itero del Castillo, Villasilos, Lantadilla, Villasana de Mena, Valle de Tobalina, Quintana Martín "
+    "Galíndez, Cillaperlata, Arija, Soncillo, Valle de Valdebezana, Mave, Olleros de Pisuerga, Brañosera, Lebanza, San Salvador de Cantamuda, Triollo, "
+    "Cardaño de Arriba, Alba de Cerrato, Cevico de la Torre, Hornillos de Cerrato, Tariego de Cerrato, Villaviudas, Antigüedad, Cordovilla la Real, "
+    "Hérmedes de Cerrato, Calzada de Valdunciel, Aldealengua, Villamayor, Pelabravo, Carrascal de Barregas, Monterrubio de Armuña, San Felices de los "
+    "Gallegos, Hinojosa de Duero, La Fregeneda, Vilvestre, Saucelle, Aldeadávila de la Ribera, Masueco, Pereña de la Ribera, Sobradillo, Puerto Seguro, "
+    "El Payo, Navasfrías, Peñaparda, Agallas, El Cabaco, Nava de Francia, Trefacio, San Martín de Castañeda, Vigo de Sanabria, Lubián, Hermisende, "
+    "Porto, Pedralba de la Pradería, Muelas del Pan, Ricobayo, Villardiegua de la Ribera, Fariza, Torregamones, Moral de Sayago, Pereruela, Almeida de "
+    "Sayago, Villafáfila, Tapioles, San Agustín del Pozo, Manganeses de la Lampreana, Granja de Moreruela, Santa Croya de Tera, Mózar, Peñausende, "
+    "Bóveda de Toro, Villabuena del Puente, Morales de Toro, Venialbo, Fuentelapeña, Vadillo de la Guareña, El Pego",
+ 5: "Villabaruz de Campos, Villagarcía de Campos, Castroverde de Campos, Villarrín de Campos, Villanueva del Campillo, Becilla de Valderaduey, Cuenca "
+    "de Campos, Villafrechós, Melgar de Arriba, Villacid de Campos, Barcial de la Loma, Aguilar de Campos, Gordaliza del Pino, Cabrillanes, Murias de "
+    "Paredes, Riello, Soto y Amío, Las Omañas, Valdesamario, Lucillo, Truchas, Encinedo, Castrocontrigo, Quintana del Castillo, Villagatón, Brazuelo, "
+    "Santiago Millas, Val de San Lorenzo, Luyego, Santa Colomba de Somoza, Rabanal del Camino, Foncebadón, Peñalba de Santiago, San Esteban de "
+    "Valdueza, Priaranza del Bierzo, Borrenes, Puente de Domingo Flórez, Sobrado, Oencia, Trabadelo, Vega de Valcarce, Balboa, Barjas, Candín, "
+    "Peranzanes, Páramo del Sil, Palacios del Sil, Igüeña, Noceda del Bierzo, Folgoso de la Ribera, Torre del Bierzo, Albares de la Ribera, Congosto, "
+    "Cubillos del Sil, Arganza, Sancedo, Paradaseca, Barrios de Luna, Sena de Luna, Los Barrios de Luna, San Emiliano, Villamanín, Cármenes, "
+    "Valdelugueros, Valdepiélago, Crémenes, Valderrueda, Prado de la Guzpeña, Cebanico, Almanza, Villazanzo de Valderaduey, Joarilla de las Matas, "
+    "Gordoncillo, Castrocalbón, Destriana, Riego de la Vega, Soto de la Vega, Regueras de Arriba, Villamontán de la Valduerna, Palacios de la "
+    "Valduerna, San Román de Hornija, Villalbarba, Torrecilla de la Abadesa, Castrillo-Tejeriego, Olivares de Duero, Sardón de Duero, Traspinedo, "
+    "Villabáñez, Castronuevo de Esgueva, Encinas de Esgueva, Canillas de Esgueva, Villafuerte, Esguevillas de Esgueva, Villaco, Amusquillo, Piñel de "
+    "Abajo, Piñel de Arriba, Bahabón, Cogeces del Monte, Fompedraza, Montemayor de Pililla, Langayo, San Miguel del Arroyo, Chañe, Fresneda de Cuéllar, "
+    "Vallelado, Sanchonuño, Gomezserracín, Navalmanzano, Zarzuela del Pinar, Fuentesoto, Sacramenia, Fuentidueña, Castro de Fuentidueña, Calabazas de "
+    "Fuentidueña, Valtiendas, Aldeanueva de la Serrezuela, Montejo de la Vega de la Serrezuela, Carrascal del Río, Castrojimeno, Sebúlcor, Urueñas, "
+    "Castroserracín, Grajera, Boceguillas, Cerezo de Abajo, Cerezo de Arriba, Castillejo de Mesleón, Santo Tomé del Puerto, Prádena, Arcones, "
+    "Matabuena, Gallegos, Collado Hermoso, Pelayos del Arroyo, Brieva, Basardilla, Espirdo, Tizneros, Valseca, Bernuy de Porreros, Hontanares de "
+    "Eresma, Abades, Garcillán, Martín Miguel, Marugán, Labajos, Muñopedro, Etreros, Juarros de Voltoya",
+},
+"reptil": {
+ 1: "serpiente=serpientes=culebra, cocodrilo, lagarto, tortuga, lagartija, iguana, camaleón=camaleon, caimán, dragón de Komodo, víbora=vibora, cobra, "
+    "pitón=piton, anaconda, boa, salamanquesa, gecko=geco",
+ 2: "aligátor=alligator=aligator, galápago, tortuga marina, tortuga boba, tortuga laúd, tortuga de tierra=tortuga terrestre, tortuga gigante=tortuga de "
+    "las Galápagos, cascabel=serpiente de cascabel, cobra real, mamba=mamba negra, mamba verde, coral=serpiente coral, boa constrictor, pitón "
+    "reticulada, pitón bola, víbora áspid=áspid, víbora hocicuda, culebra bastarda, culebra de escalera, culebra de agua=culebra viperina, culebra de "
+    "collar, eslizón, lución, varano, monstruo de Gila, dragón barbudo=pogona, basilisco, clamidosaurio=lagarto de gorguera, gavial, cocodrilo del "
+    "Nilo, cocodrilo marino, lagarto ocelado, lagarto verde, lagarto gigante de El Hierro, salamanquesa común, tuátara=tuatara, anfisbena=culebrilla "
+    "ciega, taipán, crótalo, víbora del Gabón, cabeza de cobre=cabeza de lanza, dragón de agua, dragón volador, iguana marina, iguana verde, tortuga de "
+    "Florida, tortuga mora, tortuga mediterránea, tortuga verde, tortuga carey=carey, tortuga caimán, tortuga mordedora, tortuga de orejas rojas",
+ 3: "cocodrilo americano, cocodrilo de Cuba, cocodrilo enano, caimán de anteojos=yacaré, yacaré, caimán negro, falso gavial, gavial del Ganges, "
+    "aligátor chino, cocodrilo de Morelet, cocodrilo del Orinoco, galápago leproso, galápago europeo, tortuga estrellada, tortuga de espolones, tortuga "
+    "leopardo, tortuga rusa, tortuga griega, tortuga de caja, tortuga matamata=matamata, tortuga de cuello de serpiente, tortuga lora, tortuga golfina, "
+    "tortuga plana, tortuga de Aldabra, tortuga del desierto, tortuga pintada, tortuga almizclera, tortuga blanda, tortuga de nariz de cerdo, geco "
+    "leopardo, geco tokay=tokay, geco crestado, geco diurno, salamanquesa rosada, eslizón tridáctilo, eslizón de lengua azul, lagartija colilarga, "
+    "lagartija ibérica, lagartija de Bocage, lagartija ibicenca, lagartija balear, lagartija roquera, lagartija colirroja, lagarto canario, lagarto "
+    "tizón, lagarto de Gran Canaria, lagarto atigrado, lagarto armadillo, lagarto cornudo=camaleón cornudo, moloch=diablo espinoso, eslizón gigante, "
+    "varano del Nilo, varano acuático, varano de la sabana, varano arborícola, iguana rinoceronte, iguana del desierto, iguana de cola "
+    "espinosa=garrobo, chuckwalla, anolis, abaniquillo, jesucristo=lagarto Jesucristo, camaleón común, camaleón pantera, camaleón velado=camaleón del "
+    "Yemen, camaleón de Jackson, culebra de herradura, culebra lisa, culebra lisa europea, culebra lisa meridional, culebra de cogulla, culebra rayada, "
+    "culebra del maíz=serpiente del maíz, serpiente rey, serpiente lechera, serpiente de jardín, serpiente ratonera, serpiente nariz de cerdo, "
+    "serpiente arborícola, serpiente marina, serpiente de mar, serpiente látigo, serpiente tigre, serpiente voladora, serpiente de ojos de gato, "
+    "serpiente ciega, víbora de Lataste, víbora cornuda, víbora de cuernos, víbora del desierto, víbora bufadora, víbora de Russell, víbora europea, "
+    "víbora de pestañas, víbora de foseta, víbora rinoceronte, cobra escupidora, cobra egipcia, cobra de anteojos, krait, búngaro, mamba de Jameson, "
+    "boomslang, taipán del interior, serpiente marrón, serpiente parda oriental, serpiente tigre australiana, cascabel diamante, cascabel cornuda, "
+    "mocasín, mocasín de agua, cantil, nauyaca=terciopelo, bushmaster=surucucú, jararaca, boa arcoíris, boa esmeralda, boa arborícola, boa de arena, "
+    "anaconda verde, anaconda amarilla, pitón birmana, pitón de roca, pitón de la India, pitón verde, pitón alfombra, pitón real",
+ 4: "dinosaurio=dinosaurios, dragón de agua chino, dragón de agua australiano, dragón de bosque, agama, agama común, agama de colores, uromastyx=lagarto de cola espinosa, "
+    "lagarto de collar, lagarto de cristal, lagarto de lava, lagarto cocodrilo, lagarto caimán, lagarto de Gila, lagarto moteado mexicano, heloderma, "
+    "tegu, tegu argentino, ameiva, cordylus, lagarto perentie, tiliqua, eslizón de cola de prensil, eslizón de cinco líneas, culebrilla, anfisbena "
+    "ibérica, culebrilla ciega, pigopódido, lagarto sin patas, salamanquesa de muros, gecko de Madagascar, gecko de cola de hoja, gecko satánico de "
+    "cola de hoja, gecko volador, gecko de dedos de hoja, camaleón de Parson, camaleón enano, brookesia, camaleón de las Seychelles, camaleón africano, "
+    "rincocéfalo, tortuga de las Seychelles, tortuga radiada, tortuga de Hermann, tortuga de Kleinmann, tortuga araña, tortuga de Bell, tortuga "
+    "carbonaria, tortuga de patas rojas, tortuga de patas amarillas, tortuga gopher, tortuga de pantano, tortuga de Kemp, tortuga oliva, galápago de "
+    "Florida, galápago de orejas amarillas, tortuga de vientre rojo, tortuga de río, tortuga de cuello lateral",
+ 5: "lagarto de Bocage, lagarto verdinegro, lagarto pirenaico, lagartija serrana, lagartija pirenaica, lagartija carpetana, lagartija de Valverde, "
+    "lagartija cenicienta, lagartija de Carbonell, lagartija de Guadarrama, lagartija aranesa, lagarto de La Gomera, lagarto gigante de La Gomera, "
+    "lagarto de Tenerife, lagarto moteado canario, perenquén, perenquén de Delalande, eslizón canario, lisa, lisneja, salamanquesa de Tenerife, culebra "
+    "viperina, culebra de Esculapio, culebra de Montpellier, víbora seoane, víbora de Seoane, víbora aspid, víbora de Orsini, culebrilla de cristal",
+},
+"en_aeropuerto": {
+ 1: "avión=aviones, pista=pista de aterrizaje, maleta=maletas, equipaje, control de seguridad=seguridad=control, pasaporte, billete=billete de avión, "
+    "tarjeta de embarque, puerta de embarque=puerta, terminal, piloto, azafata=azafatas=auxiliar de vuelo=tripulante de cabina, facturación=mostrador "
+    "de facturación=facturar, cinta de equipaje=cinta=cinta transportadora, duty free=tienda libre de impuestos, torre de control, pasajeros=pasajero, "
+    "aduana",
+ 2: "mostrador=mostradores, pantallas=pantalla de salidas=panel de salidas=paneles, salidas, llegadas, embarque, sala de embarque, retrasos=retraso, cancelaciones, tiendas, "
+    "restaurantes, cafetería, bar, baños=aseos=servicios, policía, guardia civil, guardias, controlador aéreo=controladores, escáner=escáner de rayos "
+    "X=rayos X, arco de seguridad=detector de metales, bandejas, carrito=carritos=carrito de maletas, cinta mecánica=pasillo rodante, escaleras "
+    "mecánicas, ascensor, finger=pasarela, autobús=bus, lanzadera, parking=aparcamiento, taxis=taxi, metro, tren, alquiler de coches=rent a car, "
+    "oficina de cambio=cambio de moneda=casa de cambio, cajero=cajero automático, información=punto de información, objetos perdidos, sala VIP=VIP "
+    "lounge=lounge, hangar, helicóptero, avioneta, jet privado, megafonía=anuncios por megafonía, reloj, plastificar maletas=plastificadora, bolsa de "
+    "plástico, líquidos=bote de 100 ml, perros policía=perros, sillas=asientos, enchufes, wifi, colas=cola, Burger King, McDonald's, Starbucks, Relay, "
+    "Hudson, Mango, farmacia, fast track, control de pasaportes=control de fronteras=fronteras, visado, comandante, copiloto, mecánicos, personal de "
+    "tierra, maleteros, vehículos de pista, escalera=escalerilla, combustible=queroseno, camión cisterna, viento=manga de viento=manga, luces de pista, "
+    "radar, Iberia, Ryanair, Vueling, Easyjet, Air Europa, Barajas=Madrid-Barajas, El Prat",
+ 3: "pasarela de embarque, jardinera, tractor de arrastre=remolcador=pushback, follow me=coche follow me, carro de equipaje, cinta de carga, "
+    "plataforma=apron, calle de rodaje, umbral, ILS, VOR, balizas, PAPI, cono de viento, estación meteorológica, bomberos=parque de bomberos, camión de "
+    "bomberos, ambulancia, enfermería, capilla=sala de oración, sala de lactancia, zona infantil, zona de fumadores, consigna, taquillas, guardarropa, "
+    "peluquería, spa, hotel, cápsulas para dormir, gimnasio, slots, operadores, handling, Aena, Aena SME, servicio de asistencia=PMR=asistencia PMR, "
+    "silla de ruedas, carrito de golf, báscula=balanza, medidor de equipaje, equipaje de mano, mochila, maleta de cabina, equipaje especial, equipaje "
+    "sobredimensionado, maletas perdidas=equipaje perdido=reclamación de equipaje, hoja de reclamaciones, cinta de reclamación, mostrador de la "
+    "aerolínea, self check-in=check-in=quiosco de facturación=autofacturación, quiosco, kiosco, prensa, revistas, libros, peluches, souvenirs, "
+    "perfumes, tabaco, alcohol, chocolate, Toblerone, gafas de sol, auriculares, almohada de viaje=cojín de viaje, adaptador, cargador, agua, botella "
+    "de agua, fuente de agua, máquina de vending=máquina expendedora, cafés, bocadillos, sándwiches, zona de recogida=Kiss and Fly=kiss and ride, "
+    "abrazos, despedidas, carteles con nombres=cartel, chófer, conductor de VTC=Uber=Cabify, turistas, ejecutivos, mochileros, influencers, pasaporte "
+    "electrónico=puertas automáticas, eGates, ABC, policía nacional, guardia civil de fronteras, agentes de aduanas, cacheo, perro antidroga, perro "
+    "detector, rayos X de equipaje, body scanner=escáner corporal, guantes, sanitizante, vuelos, horarios, conexiones=escala=escalas, tránsito, "
+    "transbordo, vuelo nacional, vuelo internacional, vuelo low cost, terminal satélite, satélite, tren interterminal, puente aéreo, Schengen, no "
+    "Schengen",
+ 4: "radar meteorológico, SMR, NOTAM, ATIS, centro de control de área, frecuencias, transpondedor, código squawk, luces de aproximación, luces de "
+    "borde, luces de eje, marcas de pista, número de pista, cabecera, rodadura, hangar de mantenimiento, talleres, motores, APU, GPU=planta eléctrica, "
+    "aire acondicionado de tierra, toma de combustible, hidrante, deshielo=descongelador=antihielo, glicol, quitanieves, barredora, aves=pájaros, "
+    "halcones=cetrería, halconero, espantapájaros, cañones de gas, catering, camión de catering, camión de aguas residuales, camión de agua potable, "
+    "cargo=terminal de carga, carga aérea, contenedores ULD, palets, mercancías, correo, paquetería, DHL, FedEx, UPS, museo aeronáutico, "
+    "mirador=terraza de spotters, spotters, aviones de época, avión presidencial, Falcon, detector de explosivos, swab=hisopo, tarjeta de acceso, "
+    "acreditaciones, chalecos reflectantes, orejeras=protectores auditivos, señaleros=señalero, raquetas de señalización, calzos, conos, barreras, "
+    "vallas, garitas, controles de acceso",
+ 5: "aerostación, aeródromo, helipuerto, pista de vuelo, zona de seguridad de extremo de pista=RESA, pista de pruebas de motores, zona de espera, punto "
+    "de espera, apartaderos, plataforma de deshielo, zona de cuarentena, sanidad exterior, PIF, PCF, puesto de inspección fronteriza, fitosanitario, "
+    "centro de internamiento, sala de inadmitidos, sala de asilo, ventanilla de devolución de IVA=tax free=devolución del IVA, DIVA, global blue, "
+    "flota, matrícula, librea, alerón, tren de aterrizaje, reactores, turbinas, cabina, bodega, galley, sobrecargo, catering a bordo",
+},
+})
