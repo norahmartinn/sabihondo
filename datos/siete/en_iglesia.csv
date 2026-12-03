@@ -1,0 +1,318 @@
+respuesta;alias;nivel;orden_a_mano
+altar;;1;1000000000
+cruz;crucifijo;1;999999999
+bancos;banco;1;999999998
+velas;vela;1;999999997
+cura;sacerdote|párroco;1;999999996
+confesionario;;1;999999995
+campana;campanas;1;999999994
+Biblia;;1;999999993
+agua bendita;;1;999999992
+pila bautismal;;1;999999991
+vidrieras;vidriera;1;999999990
+santos;imágenes|estatuas;1;999999989
+Virgen;;1;999999988
+órgano;;1;999999987
+Jesucristo;Cristo|Jesús;1;999999986
+púlpito;;1;999999985
+campanario;;2;1000000000
+retablo;;2;999999999
+cáliz;;2;999999998
+hostia;hostias|obleas;2;999999997
+vino;;2;999999996
+sagrario;;2;999999995
+custodia;;2;999999994
+incienso;;2;999999993
+incensario;botafumeiro;2;999999992
+misal;;2;999999991
+atril;;2;999999990
+ambón;;2;999999989
+cirio;;2;999999988
+cirio pascual;;2;999999987
+lamparilla;;2;999999986
+candelabro;;2;999999985
+rosario;;2;999999984
+cepillo;limosnas|cepillo de las limosnas;2;999999983
+monaguillo;;2;999999982
+sacristán;;2;999999981
+sacristía;;2;999999980
+coro;;2;999999979
+feligreses;fieles|creyentes;2;999999978
+misa;;2;999999977
+comunión;;2;999999976
+bautizo;;2;999999975
+boda;;2;999999974
+funeral;;2;999999973
+nave;;2;999999972
+nave central;;2;999999971
+cúpula;;2;999999970
+columnas;;2;999999969
+bóveda;;2;999999968
+arcos;;2;999999967
+capillas;capilla;2;999999966
+cripta;;2;999999965
+claustro;;2;999999964
+torre;;2;999999963
+pórtico;porche;2;999999962
+puerta;;2;999999961
+estampas;;2;999999960
+hojas parroquiales;hoja parroquial;2;999999959
+cantorales;;2;999999958
+libro de cantos;;2;999999957
+guitarra;;2;999999956
+coro parroquial;;2;999999955
+reclinatorio;;2;999999954
+Via Crucis;estaciones del Via Crucis;2;999999953
+belén;;2;999999952
+nacimiento;;2;999999951
+flores;;2;999999950
+mantel del altar;;2;999999949
+monja;monjas;2;999999948
+obispo;;2;999999947
+diácono;;2;999999946
+catequista;;2;999999945
+catequesis;;2;999999944
+beata;beatas;2;999999943
+señoras mayores;;2;999999942
+ataúd;;2;999999941
+novios;;2;999999940
+padrinos;;2;999999939
+bebé;;2;999999938
+mantilla;;2;999999937
+sotana;;2;999999936
+casulla;;2;999999935
+estola;;2;999999934
+alba;;2;999999933
+palio;;2;999999932
+cruz procesional;;2;999999931
+pasos;paso;2;999999930
+Cristo crucificado;;2;999999929
+la Virgen María;;2;999999928
+San José;;2;999999927
+ángel;ángeles;2;999999926
+querubines;;2;999999925
+frescos;pinturas;2;999999924
+cuadros;;2;999999923
+presbiterio;;3;1000000000
+crucero;;3;999999999
+transepto;;3;999999998
+ábside;;3;999999997
+girola;;3;999999996
+deambulatorio;;3;999999995
+triforio;;3;999999994
+rosetón;;3;999999993
+tímpano;;3;999999992
+arquivolta;;3;999999991
+contrafuertes;;3;999999990
+arbotantes;;3;999999989
+pináculos;;3;999999988
+gárgolas;;3;999999987
+linterna;;3;999999986
+espadaña;;3;999999985
+atrio;;3;999999984
+nártex;;3;999999983
+baptisterio;;3;999999982
+osario;;3;999999981
+sepulcros;tumbas;3;999999980
+lápidas;;3;999999979
+patena;;3;999999978
+copón;;3;999999977
+vinajeras;;3;999999976
+purificador;;3;999999975
+corporal;;3;999999974
+palia;;3;999999973
+manutergio;;3;999999972
+acetre;;3;999999971
+hisopo;;3;999999970
+naveta;;3;999999969
+lavabo;;3;999999968
+custodia procesional;;3;999999967
+ostensorio;;3;999999966
+relicario;;3;999999965
+reliquias;;3;999999964
+exvotos;;3;999999963
+ofrendas;;3;999999962
+velas votivas;velas eléctricas;3;999999961
+lampadario;;3;999999960
+lámpara del Santísimo;lámpara del sagrario;3;999999959
+sillería del coro;;3;999999958
+facistol;;3;999999957
+cantoral;;3;999999956
+órgano de tubos;;3;999999955
+tribuna;;3;999999954
+coro alto;;3;999999953
+celosía;;3;999999952
+confesor;;3;999999951
+penitente;;3;999999950
+penitencia;;3;999999949
+absolución;;3;999999948
+sermón;homilía;3;999999947
+evangelio;;3;999999946
+lecturas;;3;999999945
+salmo;;3;999999944
+leccionario;;3;999999943
+evangeliario;;3;999999942
+breviario;;3;999999941
+catecismo;;3;999999940
+devocionario;;3;999999939
+misal romano;;3;999999938
+cíngulo;;3;999999937
+amito;;3;999999936
+dalmática;;3;999999935
+capa pluvial;;3;999999934
+roquete;;3;999999933
+sobrepelliz;;3;999999932
+solideo;;3;999999931
+mitra;;3;999999930
+báculo;;3;999999929
+anillo episcopal;;3;999999928
+humeral;;3;999999927
+paño de hombros;;3;999999926
+ornamentos;;3;999999925
+vestiduras;;3;999999924
+Cristo yacente;;3;999999923
+Dolorosa;;3;999999922
+Piedad;;3;999999921
+Inmaculada;;3;999999920
+Sagrado Corazón;;3;999999919
+Niño Jesús;;3;999999918
+santo patrón;;3;999999917
+patrona;;3;999999916
+pila de agua bendita;benditera;3;999999915
+aguabenditera;;3;999999914
+hachones;;3;999999913
+candeleros;;3;999999912
+ciriales;;3;999999911
+cruz alzada;;3;999999910
+mesa de ofrendas;;3;999999909
+buzón de intenciones;;3;999999908
+libro de firmas;;3;999999907
+tablón de anuncios;;3;999999906
+horario de misas;;3;999999905
+megafonía;;3;999999904
+micrófono;;3;999999903
+calefacción;;3;999999902
+ventiladores;;3;999999901
+datáfono;;3;999999900
+folletos;;3;999999899
+palomas;;3;999999898
+murciélagos;;3;999999897
+silencio;;3;999999896
+eco;;3;999999895
+frío;;3;999999894
+olor a incienso;;3;999999893
+cancel;;4;1000000000
+cancela;;4;999999999
+verja;;4;999999998
+reja;;4;999999997
+comulgatorio;;4;999999996
+barandilla del presbiterio;;4;999999995
+sede;;4;999999994
+cátedra;;4;999999993
+credencia;;4;999999992
+templete;;4;999999991
+baldaquino;;4;999999990
+ciborio;;4;999999989
+tabernáculo;;4;999999988
+retablo mayor;;4;999999987
+retablo barroco;;4;999999986
+predela;;4;999999985
+banco del retablo;;4;999999984
+ático;;4;999999983
+camarín;;4;999999982
+trasaltar;;4;999999981
+trascoro;;4;999999980
+capilla mayor;;4;999999979
+capilla del Santísimo;;4;999999978
+capilla bautismal;;4;999999977
+capilla de los pies;;4;999999976
+sacristía mayor;;4;999999975
+antesacristía;;4;999999974
+cajonería;;4;999999973
+ropero de ornamentos;;4;999999972
+archivo parroquial;;4;999999971
+libros de bautismo;libro de bautismos;4;999999970
+partidas de nacimiento;;4;999999969
+libro de difuntos;;4;999999968
+esquilón;;4;999999967
+matraca;;4;999999966
+carraca;;4;999999965
+carillón;;4;999999964
+reloj de la torre;reloj;4;999999963
+veleta;;4;999999962
+cigüeñas;nido de cigüeñas;4;999999961
+gallo de la veleta;;4;999999960
+pararrayos;;4;999999959
+campanero;;4;999999958
+palmas;;4;999999957
+ramos de olivo;;4;999999956
+ceniza;;4;999999955
+cenizas del Miércoles de Ceniza;;4;999999954
+aceite;óleos;4;999999953
+santos óleos;;4;999999952
+crisma;;4;999999951
+monumento de Jueves Santo;monumento;4;999999950
+sepulcro de Viernes Santo;;4;999999949
+paso de palio;;4;999999948
+costaleros;;4;999999947
+capirotes;;4;999999946
+nazarenos;;4;999999945
+cofradía;hermandad;4;999999944
+estandarte;;4;999999943
+guion;;4;999999942
+pendón;;4;999999941
+cruz de guía;;4;999999940
+bacalao;;4;999999939
+varas;;4;999999938
+misa del gallo;;4;999999937
+cantos gregorianos;gregoriano;4;999999936
+villancicos;;4;999999935
+Aleluya;;4;999999934
+Gloria;;4;999999933
+Ave María;;4;999999932
+Padre Nuestro;;4;999999931
+Credo;;4;999999930
+lipsanoteca;;5;1000000000
+ara;;5;999999999
+piedra de ara;;5;999999998
+mesa de altar;;5;999999997
+frontal de altar;;5;999999996
+antipendio;;5;999999995
+sacras;;5;999999994
+conopeo;;5;999999993
+velo del sagrario;;5;999999992
+velo humeral;;5;999999991
+purificadores;;5;999999990
+cubrecáliz;;5;999999989
+bolsa de corporales;;5;999999988
+pila de abluciones;;5;999999987
+lavatorio;;5;999999986
+sacrarium;;5;999999985
+piscina litúrgica;;5;999999984
+cimborrio;;5;999999983
+linterna gótica;;5;999999982
+trompas;;5;999999981
+pechinas;;5;999999980
+nervaduras;;5;999999979
+claves de bóveda;;5;999999978
+triforios;;5;999999977
+clerestorio;claristorio;5;999999976
+jambas;;5;999999975
+mainel;parteluz;5;999999974
+columnas salomónicas;;5;999999973
+estípites;;5;999999972
+rocalla;;5;999999971
+churrigueresco;;5;999999970
+plateresco;;5;999999969
+mudéjar;;5;999999968
+artesonado;;5;999999967
+alfarje;;5;999999966
+armadura de par y nudillo;;5;999999965
+coro de los beneficiados;;5;999999964
+misericordias;;5;999999963
+sitiales;;5;999999962
+tenebrario;;5;999999961
+candelero de tinieblas;;5;999999960
+triángulo de tinieblas;;5;999999959
+cirio de tinieblas;;5;999999958
+matracas de Semana Santa;;5;999999957

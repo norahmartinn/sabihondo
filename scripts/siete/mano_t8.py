@@ -3535,3 +3535,245 @@ MANO.update({
     "flota, matrícula, librea, alerón, tren de aterrizaje, reactores, turbinas, cabina, bodega, galley, sobrecargo, catering a bordo",
 },
 })
+
+MANO.update({
+"forma_fiesta": {
+ 1: "juerga, fiestón=fiestón padre, farra, parranda, marcha, botellón=botellona=botelleo, fiesta, guateque, sarao, jarana, cachondeo, "
+    "party=parti, rave, fiestuqui=fiestuki",
+ 2: "jolgorio, verbena, juerguecita=juerguita, desmadre, desfase, jaleo, movida, pachanga, rumba, after=afterhours=after hours, tardeo, "
+    "previa=pre=preparty=prefiesta, cumple=cumpleaños, bailoteo, bailongo, baile, discoteca=disco=dis, discotequeo, farreo, "
+    "francachela, bacanal, orgía, cuchipanda, comilona, cena de empresa=cena de Navidad, despedida=despedida de soltero=despedida de "
+    "soltera, celebración, festejo, festival, feria, romería, fiesta mayor, fiestas del pueblo=fiesta de pueblo, verbena popular, kermés=kermesse, gala, "
+    "convite, banquete, ágape, cóctel=cocktail, vermú=vermut, picoteo, merendola, chocolatada, sardinada, barbacoa=barbacoa con amigos, "
+    "chuletada, paellada, calçotada, macrofiesta, fiesta temática, fiesta de disfraces, fiesta de pijamas, fiesta sorpresa, fiesta de "
+    "espuma, fiesta de la espuma, noche de fiesta, salir de fiesta, salir, salir de marcha, irse de juerga, irse de farra, de parranda, "
+    "darlo todo, liarla=liarse, lío, lío padre, fiesta loca, fiesta universitaria, cachondeo padre",
+ 3: "jarana gorda, holgorio, bullanga, bulla, bureo, tiberio, zambra, zarabanda, juerga flamenca, juerga de las buenas, "
+    "chundachunda=chunda chunda, fiestorro, fiestorra, fiestichola, festichola, pachangueo, perreo, perreíto, reggaetoneo, "
+    "juerguecilla, farrita, fiestecita, fiestilla, guatequito, discomóvil=disco móvil, charanga, peña=peñas, fiesta de peñas, "
+    "chupinazo, cohetada, mascletà, cremà, sanjuanada=noche de San Juan, nochevieja, cotillón, fin de fiesta, garden party, pool party, "
+    "beach party, house party, fiesta en casa, quedada, kedada, inauguración, housewarming, baby shower, gender reveal, bautizo, "
+    "comunión, boda, puesta de largo, baile de graduación=graduación=prom, baile de fin de curso, cena de fin de curso, carnaval, "
+    "carnavales, entroido, bajada, cabalgata, procesión, fallas, Sanfermines, tomatina, Feria de Abril, fiesta rave, free party, "
+    "macrobotellón, sesión, sesión vermú, matinal, desparrame, despiporre, desmelene, desenfreno, desmadre total, cachondeo general, "
+    "gozadera",
+ 4: "jolgorio padre, juerga padre, trapisonda, trápala, jarandina, guateque yeyé, farándula, festolina, chirigota, cachupinada, "
+    "comistraje, banquetazo, fiestorrón, botellódromo, fiesta de la cerveza=Oktoberfest, fiesta de la vendimia, fiesta de la "
+    "matanza=matanza, fiesta de quintos=quintos, verbena de la Paloma, fiesta en el campo, sanmiguelada, romería rociera, rocío=El "
+    "Rocío, zambomba, belén viviente, villancicos, aguinaldo, fandango, jam session, fiesta privada, fiesta blanca, fiesta "
+    "ibicenca=fiesta ad lib=ad lib, fiesta flower power, fiesta hawaiana, fiesta de los 80",
+ 5: "jácara, zahora, zambra gitana, sarao palaciego, festín, bacanales, saturnales, lupercales, juegos florales, carnestolendas, "
+    "mojiganga, mascarada, baile de máscaras, jira=gira campestre=merienda campestre, pícnic=picnic, convivencia, quedada de clase, "
+    "cena de quintos, fiesta patronal, función, verbena de San Antonio, verbena de San Juan, verbena de San Pedro, encierro, capea, "
+    "vaquillas, fiesta de guardar, festividad, solemnidad, conmemoración, aniversario, jubileo, joda, rumbón, parrandón, bonche, "
+    "rumbita, carrete",
+},
+"tiene_agujas": {
+ 1: "reloj=relojes, brújula=brujula, pino=pinos, cactus, jeringuilla=jeringa=jeringuillas, erizo, puercoespín=puerco espín, máquina de "
+    "coser, acerico, costurero, tocadiscos, abeto",
+ 2: "reloj de pared, reloj de cuco, reloj analógico, reloj de pulsera, despertador, cronómetro, manómetro, barómetro, velocímetro, "
+    "cuentakilómetros, cuentarrevoluciones=tacómetro, termómetro, báscula, peso, balanza, gramófono, vinilo, árbol de Navidad, cedro, "
+    "ciprés, alerce, pinsapo, tejo, enebro, sabina, conífera=coníferas, pinar, acupuntura, máquina de tatuar=tatuaje=tatuador, vacuna, "
+    "inyección, gotero, vía, enfermera=enfermero, hospital, agujas de tejer=punto=tejer, ganchillo, bordado, costurera=costura, sastre, "
+    "modista, alfiletero, kit de costura, chumbera, nopal, pez globo, erizo de mar, equidna, muñeco vudú=vudú, insulina=boli de "
+    "insulina, piercing, estudio de tatuajes, catedral, campanario, torre de reloj, salpicadero, cuadro de mandos, coche, avión, cabina "
+    "de avión, vía de tren=vía férrea=vías del tren, estación de tren, ferrocarril, tren",
+ 3: "reloj de Puerta del Sol, Big Ben, reloj de ajedrez, reloj de bolsillo, metrónomo, sismógrafo, polígrafo, electrocardiógrafo, "
+    "amperímetro, voltímetro, galvanómetro, higrómetro, altímetro, indicador de gasolina=indicador de combustible, panel de mandos, "
+    "medidor de presión, tensiómetro, olla exprés, olla a presión, giradiscos, plato del tocadiscos, aguja del tocadiscos, cambio de "
+    "agujas, desvío, guardagujas, pinocha, pino piñonero, pino silvestre, pino carrasco, abeto rojo, araucaria, secuoya, puercoespín de "
+    "dibujos, Sonic, pez erizo, pez aguja, alfiler, alfileres, imperdible, chincheta, dardo, telar, tricotosa, máquina de bordar, "
+    "remalladora=overlock, máquina de coser industrial, aguja hipodérmica, catéter, cánula, análisis de sangre=extracción de sangre, "
+    "donación de sangre, banco de sangre, biopsia, epidural, anestesia, punción lumbar, mesoterapia, bótox=botox, relleno de labios, "
+    "ácido hialurónico, microblading, higo chumbo, saguaro, compás, centro de salud, ambulatorio, consulta del dentista=dentista, "
+    "veterinario, farmacia, jardín de cactus, invernadero, vivero",
+ 4: "esfigmomanómetro, anemómetro, caudalímetro, dinamómetro, aguja de marear, rosa de los vientos, sextante, cuentarrevoluciones de "
+    "moto, tablero de instrumentos, aguja de Cleopatra, obelisco, Space Needle, aguja gótica, pináculo, chapitel, Montserrat, aguja de "
+    "mechar, aguja de colchonero, aguja de lana, aguja de crochet, aguja circular, lanzadera, rueca, huso, dedal, pez espada, marlín, "
+    "agujón, pez aguja azul, Pinhead, la Bella Durmiente=Aurora, dermapen, microneedling, electrólisis, depilación eléctrica, tatuaje "
+    "de henna, micropigmentación, jeringa de insulina, bolígrafo de insulina, pluma de insulina, autoinyector, EpiPen, tenrec, ratón "
+    "espinoso, erizo africano, erizo pigmeo, puercoespín crestado, coendú",
+ 5: "galvanómetro de aguja, oscilógrafo, barógrafo, termógrafo, aguja magnética, declinatorio, teodolito, acícula=acículas, pinaza, "
+    "pino de Douglas=abeto de Douglas, picea, cedro del Líbano, pino laricio, pino negro, pino canario, Aiguille du Midi, Agujas de "
+    "Chamonix, Agujas de Ansabère, aguja de Veress, aguja de Tuohy, trocar, lanceta, palomita=mariposa, aguja de biopsia",
+},
+"cancion_coldplay": {
+ 1: "Viva la Vida, Yellow, The Scientist, Fix You, Clocks, Paradise, A Sky Full of Stars, Hymn for the Weekend, Something Just Like "
+    "This, My Universe, Adventure of a Lifetime, Higher Power",
+ 2: "Speed of Sound, Trouble, In My Place, Shiver, Talk, Every Teardrop Is a Waterfall=Every Teardrop, Princess of China, Magic, Orphans, Up&Up=Up and "
+    "Up, Violet Hill, Lovers in Japan, Lost=Lost!, Charlie Brown, Christmas Lights, Feels Like I'm Falling in "
+    "Love=feelslikeimfallinginlove, We Pray, Daddy, Life in Technicolor, Strawberry Swing, Midnight, Ink, True Love, Atlas, Don't "
+    "Panic, Sparks, Politik, God Put a Smile upon Your Face, Warning Sign, Amsterdam, Green Eyes, Daylight, The Hardest Part, Swallowed "
+    "in the Sea, What If, White Shadows, X&Y=X and Y, Square One, Fun, Everglow, Birds, Army of One, Up in Flames, Us Against the "
+    "World, Hurts Like Heaven, Champion of the World, Biutyful, Coloratura, Let Somebody Go, Humankind, Infinity Sign, Music of the "
+    "Spheres, All My Love, Good Feelings, Jupiter, Aeterna, A Head Full of Dreams, Amazing Day, Kaleidoscope, Miracles, Hypnotised",
+ 3: "Spies, Parachutes, High Speed, Everything's Not Lost, Help Is Round the Corner, We Never Change, Brothers & Sisters=Brothers and "
+    "Sisters, Only Superstition, A Rush of Blood to the Head, A Whisper, Twisted Logic, A Message, Low, Til Kingdom Come=Kingdom Come, "
+    "Gravity, How You See the World, Cemeteries of London, Reign of Love, Yes, Death and All His Friends, 42, Glass of Water, Mylo "
+    "Xyloto, Major Minus, U.F.O.=UFO, Up with the Birds, M.M.I.X.=MMIX, A Hopeful Transmission, Don't Let It Break Your Heart, Always "
+    "in My Head, Ghost Story, Another's Arms, Oceans, O, Colour Spectrum, Sunrise, Church, Arabesque, Guns, Trouble in Town, Cry Cry "
+    "Cry, Èkó=Eko, Old Friends, BrokEn=Broken, People of the Pride, Human Heart, One World, iAAM, Moon Music, Life Is for Living, Rainy "
+    "Day, Postcards from Far Away, Prospekt's March, Poppyfields, Moses, When I Need a Friend, All I Can Think About Is You, Aliens=A L "
+    "I E N S, E-Lo, Flags, Bigger Stronger, Easy to Please, Ode to Deodorant",
+ 4: "No More Keeping My Feet on the Ground, Such a Rush, Careful Where You Stand, For You, Crests of Waves, Animals, Pour Me, See You "
+    "Soon, Things I Don't Understand, How You See the World No. 2, Proof, The World Turned Upside Down, Lhuna, Now My Feet Won't Touch "
+    "the Ground, Miracles (Someone Special)=Miracles Someone Special, I Bloom Blaum, 1.36, Murder, Moving to Mars, Lost+=Lost Plus, "
+    "Life in Technicolor ii=Life in Technicolor 2, The Goldrush, Safety",
+ 5: "Everyday Life, Viva la Vida or Death and All His Friends, Bani Adam, WOTW/POTP=WOTW POTP",
+},
+"personaje_stranger": {
+ 1: "Once=Eleven=011=El=Jane=Jane Hopper=Jane Ives, Mike=Mike Wheeler, Dustin=Dustin Henderson, Lucas=Lucas Sinclair, Will=Will Byers, "
+    "Max=Max Mayfield, Steve=Steve Harrington, Hopper=Jim Hopper=Jefe Hopper=Jim, Joyce=Joyce Byers, Nancy=Nancy Wheeler, "
+    "Jonathan=Jonathan Byers, Vecna=Henry Creel=Henry=Uno=One=001, Demogorgon=Demogorgón=Demogorgo",
+ 2: "Eddie=Eddie Munson, Robin=Robin Buckley, Billy=Billy Hargrove, Erica=Erica Sinclair, Barb=Barbara Holland=Barbara, Murray=Murray "
+    "Bauman, Bob=Bob Newby, Brenner=Doctor Brenner=Dr. Brenner=Martin Brenner=Papá, Owens=Doctor Owens=Dr. Owens=Sam Owens, "
+    "Kali=Ocho=Eight=008, Argyle, Suzie=Susie, Ted=Ted Wheeler, Karen=Karen Wheeler, Holly=Holly Wheeler, Azotamentes=Mind "
+    "Flayer=Desuellamentes=Desollador de mentes=Flagelador mental, Demoperro=Demoperros=Demodog=Demodogs, Chrissy=Chrissy Cunningham, "
+    "Jason=Jason Carver, Benny=Benny Hammond, Alexei, Enzo=Dmitri=Dmitri Antonov, Yuri, Carol, Tommy=Tommy H, Heather=Heather Holloway, "
+    "Clarke=señor Clarke=profesor Clarke=Scott Clarke, Lonnie=Lonnie Byers, Neil=Neil Hargrove, Dart, Mews, "
+    "Demobat=Demobats=Demomurciélagos, Kline=alcalde Kline=Larry Kline",
+ 3: "Dos=Two=002, Becky=Becky Ives, Terry=Terry Ives, Angela, Fred=Fred Benson, Patrick=Patrick McKinney, Wayne=Wayne Munson, "
+    "Sullivan=coronel Sullivan=Jack Sullivan, Victor Creel=Victor, Grigori, Ozerov, Bruce=Bruce Lowe, Tom Holloway, Janet Holloway, "
+    "Doris Driscoll=señora Driscoll, Troy, James, Gareth, Jeff, Claudia Henderson=Claudia=señora Henderson, Susan Hargrove=Susan, "
+    "Hellfire=Club Hellfire=Hellfire Club, Diez=Ten=010",
+ 4: "Connie Frazier=Frazier=agente Frazier, Shepard, Callahan=agente Callahan, Powell=agente Powell, Florence, Donald Melvald=Melvald, "
+    "Virginia Creel, Alice Creel, Sue Sinclair, Charles Sinclair, Funshine, Mick, Axel, Dottie, Andy, Dr. Kay=Kay=doctora Kay, "
+    "Akers=teniente Akers, Derek=Derek Turnbow, Lenora Hopper=Lenora, Sara Hopper=Sara=Sarah",
+ 5: "Dr. Hatch=Hatch, Vickie, Tina, Keith",
+},
+"ciudad_clm": {
+ 1: "Toledo, Cuenca, Albacete, Ciudad Real, Guadalajara, Talavera de la Reina=Talavera, Puertollano, Almagro, Consuegra, Tomelloso, "
+    "Valdepeñas, Alcázar de San Juan=Alcazar de San Juan, Sigüenza, Hellín",
+ 2: "Villarrobledo, Almansa, Azuqueca de Henares=Azuqueca, Illescas, Seseña, Manzanares, Daimiel, La Roda, Tarancón, Quintanar de la "
+    "Orden, Madridejos, Mora, Sonseca, Torrijos, Oropesa, Campo de Criptana, Socuéllamos, Herencia, Pedro Muñoz, La Solana, Villanueva "
+    "de los Infantes, Almadén, Miguelturra, Argamasilla de Alba, El Toboso, Belmonte, San Clemente, Motilla del Palancar, Las "
+    "Pedroñeras, Mota del Cuervo, Caudete, Tobarra, Ocaña, Esquivias, Bargas, Fuensalida, Escalona, Lagartera, Los Yébenes, Villacañas, "
+    "Cabanillas del Campo, Marchamalo, El Casar, Alovera, Pastrana, Brihuega, Molina de Aragón, Atienza, Sacedón, Chinchilla de "
+    "Monte-Aragón=Chinchilla, Alcaraz, Riópar, Valdeganga, Membrilla, Malagón, Almodóvar del Campo, Bolaños de Calatrava, Quero, Yepes, "
+    "Orgaz, Olías del Rey, Nambroca, Mocejón, Añover de Tajo, Méntrida, Yuncos, Yeles, Ugena, Numancia de la Sagra, Huete, Priego, "
+    "Villanueva de la Jara, Iniesta, Quintanar del Rey, Cifuentes, Jadraque, Mondéjar, Horche, Trillo, Tembleque, Corral de Almaguer, "
+    "Lillo, Puebla de Montalbán=La Puebla de Montalbán, El Puente del Arzobispo=Puente del Arzobispo, Navahermosa",
+ 3: "Argamasilla de Calatrava, Moral de Calatrava, Calzada de Calatrava, Aldea del Rey, Granátula de Calatrava, Valenzuela de "
+    "Calatrava, Carrión de Calatrava, Torralba de Calatrava, Pozuelo de Calatrava, Ballesteros de Calatrava, Cañada de Calatrava, "
+    "Corral de Calatrava, Fuente el Fresno, Villarrubia de los Ojos, Villarta de San Juan, Arenas de San Juan, Puerto Lápice, Santa "
+    "Cruz de Mudela, Viso del Marqués=El Viso del Marqués, Torrenueva, Castellar de Santiago, Villamanrique, Torre de Juan Abad, "
+    "Villahermosa, Alhambra, Carrizosa, Ruidera, Ossa de Montiel, Montiel, Fuenllana, Cózar, Terrinches, Albaladejo, Almedina, Puebla "
+    "del Príncipe, Abenójar, Almadenejos, Chillón, Saceruela, Agudo, Piedrabuena, Porzuna, Fernán Caballero, Picón, Alcolea de "
+    "Calatrava, Luciana, Horcajo de los Montes, Retuerta del Bullaque, El Robledo, Brazatortas, Mestanza, Hinojosas de Calatrava, "
+    "Solana del Pino, Fuencaliente, Elche de la Sierra, Ayna, Letur, Yeste, Nerpio, Molinicos, Liétor, Socovos, Férez, Ontur, Albatana, "
+    "Fuente-Álamo, Montealegre del Castillo, Madrigueras, Tarazona de la Mancha, Casas-Ibáñez, Mahora, Alcalá del Júcar, Jorquera, "
+    "Alpera, Bonete, Higueruela, Pozo Cañada, El Bonillo, Munera, Lezuza, Balazote, Barrax, Fuensanta, Minaya, Villalgordo del Júcar, "
+    "La Gineta, Tinajeros, Villamalea, Fuentealbilla, Abengibre, Cenizate, Golosalvo, Navas de Jorquera, Motilleja, Hoya-Gonzalo, "
+    "Corral-Rubio, Gerindote, Novés, Maqueda, Santa Olalla, Almorox, Cadalso, Hormigos, Camarena, Casarrubios del Monte, Valmojado, Las "
+    "Ventas de Retamosa, Recas, Yunclillos, Cedillo del Condado, Pantoja, Alameda de la Sagra, Cobeja, Villaluenga de la Sagra, Magán, "
+    "Villaseca de la Sagra, Burguillos de Toledo, Cobisa, Argés, Layos, Ajofrín, Almonacid de Toledo, Mascaraque, Villaminaya, "
+    "Mazarambroz, Polán, Gálvez, Menasalbas, San Pablo de los Montes, Los Navalmorales, Los Navalucillos, Belvís de la Jara, Sevilleja "
+    "de la Jara, Calera y Chozas, Velada, Navalcán, El Real de San Vicente, La Iglesuela, Almendral de la Cañada, Cebolla, Malpica de "
+    "Tajo, Carpio de Tajo=El Carpio de Tajo, Mesegar de Tajo, Villarejo de Montalbán, Noez, Totanés, Pulgar, Villanueva de Alcardete, "
+    "Villamuelas, Villasequilla, Huerta de Valdecarábanos, Dosbarrios, Noblejas, Villarrubia de Santiago, Santa Cruz de la Zarza, "
+    "Cabezamesada, El Romeral, La Guardia, Miguel Esteban, Villafranca de los Caballeros, Camuñas, Urda, Villamayor de Santiago, "
+    "Horcajo de Santiago, Pozorrubio de Santiago, Uclés, Saelices, Villarejo de Fuentes, Carrascosa del Campo, Cañete, Beteta, "
+    "Tragacete, Uña, Valdemeca, Villalba de la Sierra, Las Majadas, Mariana, Landete, Moya, Salvacañete, Cardenete, Almodóvar del "
+    "Pinar, Minglanilla, Campillo de Altobuey, Buenache de Alarcón, Alarcón, El Provencio, Sisante, Casasimarro, Tébar, Honrubia, "
+    "Castillo de Garcimuñoz, Santa María del Campo Rus, Villaescusa de Haro, Torrubia del Campo, Huelves, Barajas de Melo, Leganiel, "
+    "Almonacid de Zorita, Zorita de los Canes, Albalate de Zorita, Chiloeches, Torija, Valdeavellano, Yunquera de Henares, Fontanar, "
+    "Humanes, Mohernando, Tamajón, Valverde de los Arroyos, Majaelrayo, Campillo de Ranas, Hiendelaencina, Galve de Sorbe, Cogolludo, "
+    "Villanueva de la Torre, Quer, Torrejón del Rey, Uceda, El Cubillo de Uceda, Pioz, Pozo de Guadalajara, Yebes, Valdeluz, Loranca de "
+    "Tajuña, Fuentelencina, Budia, Durón, Auñón, Alocén, Peñalver, Romanones, Tendilla, Lupiana, Aranzueque, Armuña de Tajuña, Hita, "
+    "Torre del Burgo, Matarrubia, Medinaceli, Alcolea del Pinar, Maranchón, Mazarete, Checa, Orea, Peralejos de las Truchas, Zaorejas, "
+    "Taravilla, Villel de Mesa, Milmarcos, Embid, Tartanedo, Anquela del Ducado, Luzón, Ciruelos del Pinar",
+ 4: "Valverde de Júcar, Belmontejo, Castillejo de Iniesta, Ledaña, Graja de Iniesta, Villagarcía del Llano, El Peral, Valhermoso de la "
+    "Fuente, Olivares de Júcar, Atalaya del Cañavate, Cervera del Llano, La Almarcha, Hontanaya, El Pedernoso, Las Mesas, San Lorenzo "
+    "de la Parrilla, Montalbo, Puebla de Almenara, Villar de Cañas, Zafra de Záncara, Fuente de Pedro Naharro, Tribaldos, Rozalén del "
+    "Monte, Paredes, Vellisca, Saceda-Trasierra, Valdeolivas, Albalate de las Nogueras, Cañaveras, Villaconejos de Trabaque, Arcas, "
+    "Villar de Olalla, Fuentes, Chillarón de Cuenca, Sotos, Villalba del Rey, Buendía, Alcocer, Pareja, Escamilla, Valdeconcha, "
+    "Chillarón del Rey, El Olivar, Millana, Salmerón, Alique, Almonacid del Marquesado, Hinojosa de San Vicente, Navamorcuende, Sotillo "
+    "de las Palomas, Marrupe, Nuño Gómez, Montesclaros, Mejorada, Segurilla, Cervera de los Montes, Pepino, Lucillos, Montearagón, "
+    "Cazalegas, Alcabón, Torrico, Valdeverdeja, Azután, Alcolea de Tajo, Aldeanueva de Barbarroya, La Nava de Ricomalillo, Puerto de "
+    "San Vicente, Aldeanueva de San Bartolomé, Mohedas de la Jara, Retamoso de la Jara, Espinoso del Rey, Robledo del Mazo, Hontanar, "
+    "Navalmoralejo, Los Cerralbos, La Pueblanueva, Erustes, Carriches, Domingo Pérez, Otero, Santo Domingo-Caudilla, Escalonilla, "
+    "Burujón, Albarreal de Tajo, Rielves, Barcience, Huecas, Portillo de Toledo, Villamiel de Toledo, Arcicóllar, Camarenilla, Chozas "
+    "de Canales, Lominchar, Palomeque, El Viso de San Juan, Carranque, Cabañas de la Sagra, Borox, Torralba de Oropesa, Alcañizo, "
+    "Caleruela, Herreruela de Oropesa, La Calzada de Oropesa, Arroba de los Montes, Navalpino, Puebla de Don Rodrigo, Alcoba, "
+    "Valdemanco del Esteras, Las Labores, Llanos del Caudillo, Villanueva de San Carlos, Cabezarados, Cabezarrubias del Puerto, "
+    "Villamayor de Calatrava, Anchuras, Navas de Estena, Alamillo, Guadalmez, Villanueva de la Fuente, Peñas de San Pedro, Pozohondo, "
+    "Casas de Juan Núñez, Alatoz, Carcelén, Villa de Ves, Casas de Ves, Balsa de Ves, Villatoya, La Recueja, Cotillas, Bogarra, Paterna "
+    "del Madera, Vianos, Salobre, Villapalacios, Bienservida, Villaverde de Guadalimar, Masegoso, Peñascosa, Robledo, Viveros, El "
+    "Ballestero, Povedilla, Alcadozo, San Pedro, Casas de Lázaro, Pétrola, Montalvos, La Herrera",
+ 5: "Valdesotos, Retiendas, Puebla de Valles, Palazuelos, Carabias, Imón, Rienda, Santamera, Bustares, La Huerce, El Ordial, Umbralejo, "
+    "La Vereda, Robleluengo, Campillejo, Condemios de Arriba, Condemios de Abajo, Albendiego, Somolinos, Prádena de Atienza, Villares "
+    "de Jadraque, Alcorlo, Congostrina, Membrillera, Huérmeces del Cerro, Riba de Saelices, Ablanque, Huertahernando, Canales de "
+    "Molina, Megina, Terzaguilla, Valsalobre, Poveda de la Sierra, Huélamo, Vega del Codorno, Masegosa, Lagunaseca, Santa María del "
+    "Val, Cueva del Hierro, Castejón, Puente de Vadillos, Fresneda de la Sierra, Portilla, Zarzuela, Sotorribas, Ribagorda, Torralba, "
+    "Albendea, Arandilla del Arroyo, Alcohujate, Castillo-Albaráñez, Cañamares, Cañizares, Carrascosa, Fuertescusa, Poyatos, "
+    "Valdemoro-Sierra, Tejadillos, Zafrilla, Boniches, Pajaroncillo, Cañada del Hoyo, Campillos-Paravientos, Algarra, Aliaguilla, "
+    "Garaballa, Talayuelas, Mira, Enguídanos, Paracuellos, Monteagudo de las Salinas, Narboneta, Henarejos, Yémeda",
+},
+"animal_sabana": {
+ 1: "león=leones=leona, cebra=cebras, jirafa=jirafas, elefante=elefantes=elefante africano, ñu=ñus, hiena=hienas, guepardo=guepardos, "
+    "rinoceronte=rinocerontes, hipopótamo=hipopotamo=hipopótamos, leopardo=leopardos, búfalo=búfalos=búfalo africano, gacela=gacelas, "
+    "avestruz=avestruces, suricato=suricata=suricatos, jabalí verrugoso=facóquero=Pumba",
+ 2: "impala, antílope=antílopes, chacal, buitre=buitres, cocodrilo=cocodrilo del Nilo, babuino=babuinos, mono, chimpancé, licaón=perro "
+    "salvaje africano, mangosta, marabú, flamenco, termita=termitas, hormiga, escarabajo pelotero, serpiente, mamba negra=mamba, cobra, "
+    "pitón, águila, águila marcial, halcón, serval, caracal, gacela de Thomson, gacela de Grant, kudú=kudu, órice=órix=oryx, "
+    "eland=eland común, topi, dik-dik, springbok, cálao, pájaro secretario=secretario, garza, cigüeña, pelícano, grulla coronada, "
+    "jabalí, puercoespín, oso hormiguero=cerdo hormiguero=oricteropo, lagarto, tortuga, rata topo, liebre, insectos, mosca tse-tse, "
+    "mosquito, langosta, saltamontes, escorpión, araña, mariposa, rinoceronte blanco, rinoceronte negro, elefante de sabana",
+ 3: "ñu azul, cebra de Grevy, cebra de llanura, jirafa reticulada, jirafa masai, antílope sable, antílope ruano, cobo=cobo de agua, "
+    "redunca, impala de cara negra, gerenuk=gacela jirafa, alcéfalo=búbalo, damalisco, oribí, duiker, steenbok, klipspringer, nyala, "
+    "kudú menor, gran kudú, eland gigante, búfalo cafre, hiena manchada, hiena parda, hiena rayada, proteles=lobo de tierra, zorro "
+    "orejudo, chacal de lomo negro, gato montés africano, gineta, civeta, ratel=tejón de la miel, mangosta rayada, damán, galago, mono "
+    "vervet=vervet, mono verde, babuino oliva, buitre leonado, buitre dorsiblanco, buitre orejudo, águila volatinera, águila rapaz, "
+    "milano, aguilucho, alimoche, avutarda, avutarda kori, pintada, francolín, abejaruco, carraca, tejedor=pájaro tejedor, picabueyes, "
+    "estornino, garcilla bueyera, marabú africano, tántalo, ibis, jabirú, ave martillo, picozapato, turaco, cálao terrestre, agama, "
+    "varano del Nilo=varano, tortuga leopardo, víbora bufadora, boomslang, cobra escupidora, pitón de roca, mamba verde, mantis, "
+    "termitero, hormiga legionaria, garrapata, rinoceronte de labios cuadrados",
+ 4: "hirola, topi del Serengueti, tsessebe, alcéfalo rojo, búbalo de Lichtenstein, cobo de Lechwe=lechwe, puku, redunca común, antílope "
+    "jeroglífico, impala común, órix de El Cabo=gemsbok, órix beisa, dik-dik de Kirk, antílope real, facóquero común, licaón pintado, "
+    "gato de patas negras, mangosta enana, mangosta de cola blanca, ardilla terrestre, liebre saltadora=liebre saltarina, pangolín, "
+    "musaraña elefante, erizo africano, cigüeña de Abdim, cigüeña lanuda, grulla carunculada, avestruz somalí, sisón, ganga, corredor, "
+    "alcaraván, chorlito, tejedor de Lichtenstein, viuda, bulbul, bucerótido, cálao piquigualdo, cálao piquirrojo, águila de Wahlberg, "
+    "águila culebrera, gavilán, cernícalo, halcón lanario, buitre cabeciblanco, buitre torgo",
+ 5: "beira, dibatag, gacela de Speke, gacela de Soemmerring, gacela dama, dorcas, rinoceronte negro oriental, jirafa de Rothschild, "
+    "jirafa de Kordofán, jirafa nubia, cebra de montaña, zorro de El Cabo, zorro de Rüppell, otocion, ictonix, gineta de El Cabo, "
+    "civeta africana, mangosta de Selous, mangosta amarilla, mangosta lanuda, grulla coronada cuelligrís, sisón moñudo, búho lechoso, "
+    "búho real africano, autillo, chotacabras, camaleón de Jackson, gecko, eslizón",
+},
+"en_iglesia": {
+ 1: "altar, cruz=crucifijo, bancos=banco, velas=vela, cura=sacerdote=párroco, confesionario, campana=campanas, Biblia, agua bendita, "
+    "pila bautismal, vidrieras=vidriera, santos=imágenes=estatuas, Virgen, órgano, Jesucristo=Cristo=Jesús, púlpito",
+ 2: "campanario, retablo, cáliz, hostia=hostias=obleas, vino, sagrario, custodia, incienso, incensario=botafumeiro, misal, atril, "
+    "ambón, cirio, cirio pascual, lamparilla, candelabro, rosario, cepillo=limosnas=cepillo de las limosnas, monaguillo, sacristán, "
+    "sacristía, coro, feligreses=fieles=creyentes, misa, comunión, bautizo, boda, funeral, nave, nave central, cúpula, columnas, "
+    "bóveda, arcos, capillas=capilla, cripta, claustro, torre, pórtico=porche, puerta, estampas, hojas parroquiales=hoja parroquial, "
+    "cantorales, libro de cantos, guitarra, coro parroquial, reclinatorio, Via Crucis=estaciones del Via Crucis, belén, nacimiento, "
+    "flores, mantel del altar, monja=monjas, obispo, diácono, catequista, catequesis, beata=beatas, señoras mayores, ataúd, novios, "
+    "padrinos, bebé, mantilla, sotana, casulla, estola, alba, palio, cruz procesional, pasos=paso, Cristo crucificado, la Virgen María, "
+    "San José, ángel=ángeles, querubines, frescos=pinturas, cuadros",
+ 3: "presbiterio, crucero, transepto, ábside, girola, deambulatorio, triforio, rosetón, tímpano, arquivolta, contrafuertes, arbotantes, "
+    "pináculos, gárgolas, linterna, espadaña, atrio, nártex, baptisterio, osario, sepulcros=tumbas, lápidas, patena, copón, vinajeras, "
+    "purificador, corporal, palia, manutergio, acetre, hisopo, naveta, lavabo, custodia procesional, ostensorio, relicario, reliquias, "
+    "exvotos, ofrendas, velas votivas=velas eléctricas, lampadario, lámpara del Santísimo=lámpara del sagrario, sillería del coro, "
+    "facistol, cantoral, órgano de tubos, tribuna, coro alto, celosía, confesor, penitente, penitencia, absolución, sermón=homilía, "
+    "evangelio, lecturas, salmo, leccionario, evangeliario, breviario, catecismo, devocionario, misal romano, cíngulo, amito, "
+    "dalmática, capa pluvial, roquete, sobrepelliz, solideo, mitra, báculo, anillo episcopal, humeral, paño de hombros, ornamentos, "
+    "vestiduras, Cristo yacente, Dolorosa, Piedad, Inmaculada, Sagrado Corazón, Niño Jesús, santo patrón, patrona, pila de agua "
+    "bendita=benditera, aguabenditera, hachones, candeleros, ciriales, cruz alzada, mesa de ofrendas, buzón de intenciones, libro de "
+    "firmas, tablón de anuncios, horario de misas, megafonía, micrófono, calefacción, ventiladores, datáfono, folletos, palomas, "
+    "murciélagos, silencio, eco, frío, olor a incienso",
+ 4: "cancel, cancela, verja, reja, comulgatorio, barandilla del presbiterio, sede, cátedra, credencia, templete, baldaquino, ciborio, "
+    "tabernáculo, retablo mayor, retablo barroco, predela, banco del retablo, ático, camarín, trasaltar, trascoro, capilla mayor, "
+    "capilla del Santísimo, capilla bautismal, capilla de los pies, sacristía mayor, antesacristía, cajonería, ropero de ornamentos, "
+    "archivo parroquial, libros de bautismo=libro de bautismos, partidas de nacimiento, libro de difuntos, esquilón, matraca, carraca, "
+    "carillón, reloj de la torre=reloj, veleta, cigüeñas=nido de cigüeñas, gallo de la veleta, pararrayos, campanero, palmas, ramos de olivo, "
+    "ceniza, cenizas del Miércoles de Ceniza, aceite=óleos, santos óleos, crisma, monumento de Jueves Santo=monumento, sepulcro de Viernes Santo, "
+    "paso de palio, costaleros, capirotes, nazarenos, cofradía=hermandad, estandarte, guion, pendón, cruz de guía, bacalao, varas, misa "
+    "del gallo, cantos gregorianos=gregoriano, villancicos, Aleluya, Gloria, Ave María, Padre Nuestro=Padrenuestro, Credo",
+ 5: "lipsanoteca, ara, piedra de ara, mesa de altar, frontal de altar, antipendio, sacras, conopeo, velo del sagrario, velo humeral, "
+    "purificadores, cubrecáliz, bolsa de corporales, pila de abluciones, lavatorio, sacrarium, piscina litúrgica, cimborrio, linterna "
+    "gótica, trompas, pechinas, nervaduras, claves de bóveda, triforios, clerestorio=claristorio, jambas, mainel=parteluz, columnas "
+    "salomónicas, estípites, rocalla, churrigueresco, plateresco, mudéjar, artesonado, alfarje, armadura de par y nudillo, coro de los "
+    "beneficiados, misericordias, sitiales, tenebrario, candelero de tinieblas, triángulo de tinieblas, cirio de tinieblas, matracas de "
+    "Semana Santa",
+},
+})
