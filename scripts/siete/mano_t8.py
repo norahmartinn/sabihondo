@@ -3777,3 +3777,202 @@ MANO.update({
     "Semana Santa",
 },
 })
+
+MANO.update({
+"forma_comer": {
+ 1: "zampar=zamparse=zampárselo, jalar=jalarse, jamar=jamarse, papear, devorar, engullir, tragar=tragarse, manducar, picar=picar algo, "
+    "ponerse las botas, ponerse morado, atiborrarse, comer como una lima, mover el bigote, llenar la panza=llenar la tripa, darse un atracón=pegarse un atracón=atracón",
+ 2: "picotear, mordisquear, mascar=masticar, roer, saborear, degustar, catar, probar, tomar, ingerir, alimentarse, nutrirse, almorzar, desayunar, merendar, "
+    "cenar, tapear, ir de tapas=ir de tapeo, ir de pinchos=pinchar, picar entre horas, matar el gusanillo, llenar el buche, llenar el estómago, "
+    "atracarse, hartarse=darse un hartazgo, empacharse=darse un empacho, hincharse=hincharse a comer=ponerse hasta arriba, ponerse como el Quico, "
+    "ponerse ciego=ponerse ciego de comer, ponerse fino, ponerse tibio, comer a dos carrillos, comer como un cerdo, comer como un animal, "
+    "comer como un pajarito, comer hasta reventar=comer a reventar, comer como si no hubiera un mañana=como si no hubiera un mañana, "
+    "hincar el diente, darle al diente=dar al diente, echar un bocado=tomar un bocado=un bocado=llevarse algo a la boca, "
+    "comer algo, echarse algo al cuerpo=echarse algo entre pecho y espalda=entre pecho y espalda, pegarse una comilona=comilona, "
+    "pegarse un banquete=banquete, pegarse un festín=festín, pegarse un homenaje=homenaje, no dejar ni las migas, limpiar el plato=dejar el plato limpio, "
+    "rebañar=rebañar el plato, mojar pan=mojar, ñam ñam=hacer ñam ñam=ñam, comérselo todo, papeo=ir a papear, jalancia=jalandria, manduca, "
+    "zampabollos, glotonear, gulusmear, merendola, comida, deglutir, embuchar=embucharse, llenarse=quedarse lleno",
+ 3: "yantar, embaular, apiparse, llenar la andorga=andorga, sopear, chupar, lamer, sorber, chupetear, relamerse, golosinear, golosear, "
+    "mandar al buche, echarse al coleto=echar al coleto, trincar, menear el bigote, darle al bigote, darle a la mandíbula=mover la mandíbula, "
+    "darle a la sin hueso, morfar, morfi, jartarse, ponerse hasta las cejas, ponerse hasta las trancas, ponerse tibio de comer, ponerse como un cerdo, "
+    "comer como un león=comer como una fiera, comer como un regimiento=comer por cuatro=comer por dos=comer por tres, comer de gorra=gorronear, "
+    "comer de tenedor, comer de cuchara, comer a la carta, comer de picoteo, hacer una comida=hacer las comidas, hacer un pica pica=pica pica, "
+    "hacer un piscolabis=piscolabis, tentempié, refrigerio, bocata=echar un bocata, avituallarse, repostar, hacer acopio, recargar pilas, "
+    "matar el hambre=quitarse el hambre=saciar el hambre=saciarse, saciar, satisfacer el apetito, reponer fuerzas, cebarse, engordar, "
+    "ir de comilona, dar buena cuenta, hacer los honores, aprovisionarse, triturar, zamparse un plato, papar",
+ 4: "manducatoria, condumio, pitanza, almorzar fuerte, hacer penitencia, engolosinarse, regalarse, banquetear, ingurgitar, manyar, jamancia, "
+    "comer a dos manos, comer con los ojos, comer a mesa puesta, comer a la sopa boba=vivir de la sopa boba",
+ 5: "",
+},
+"tiene_puertas": {
+ 1: "casa=una casa=vivienda, coche=automóvil, armario, nevera=frigorífico=frigo, horno, microondas, lavadora, avión, autobús=bus, tren, metro, ascensor, "
+    "habitación=cuarto, edificio, garaje, tienda",
+ 2: "lavavajillas=lavaplatos, secadora, congelador, taxi, furgoneta, camión, ambulancia, coche de bomberos, coche patrulla=coche de policía, tranvía, "
+    "vagón, autocaravana=caravana, helicóptero, barco, crucero, ferry, yate, submarino, nave espacial, cohete, tanque, tractor, limusina, carruaje=carroza, "
+    "castillo, palacio, catedral, iglesia, ermita, capilla, templo, mezquita, sinagoga, museo, colegio=escuela, instituto, universidad, hospital, oficina, "
+    "hotel, banco, cárcel=prisión, celda, calabozo, mazmorra, estadio, cine, teatro, discoteca, bar, restaurante, centro comercial, supermercado, "
+    "farmacia, ayuntamiento, piso, chalet, ático, sótano, buhardilla=desván, trastero, despensa, baño=cuarto de baño, cocina, salón, dormitorio, "
+    "portal, granja, establo, cuadra, granero, gallinero, cabaña, caseta, chiringuito, quiosco, cabina telefónica=cabina, ducha=cabina de ducha=mampara, "
+    "probador, fotomatón, caja fuerte, cámara acorazada, jaula, transportín, casa de muñecas=casa de Barbie, calendario de Adviento, reloj de cuco=cuco, "
+    "taquilla, consigna, buzón, vitrina, aparador, alacena, mueble bar, armario empotrado, vestidor, mesilla=mesita de noche, mueble de baño, "
+    "botiquín, zapatero, estufa de leña=estufa, chimenea, caldera, valla, muralla, ciudad amurallada, tienda de campaña",
+ 3: "montacargas, telecabina=cabina del teleférico, teleférico, funicular, monorraíl, autobús urbano, autocar, minibús, monovolumen, todoterreno, "
+    "deportivo, descapotable, cabina de camión, cabina del avión=cabina del piloto, carlinga, cápsula espacial, estación espacial, nave, Tardis, "
+    "armario de Narnia, caballo de Troya, arca de Noé, Bolsón Cerrado, casa de jengibre, carroza de Cenicienta, "
+    "pajarera=casa de pájaros, palomar, conejera, perrera, caseta del perro, cochera, cobertizo, almacén, nave industrial, hangar, búnker, refugio, "
+    "albergue, casa rural, mansión, rascacielos, mausoleo, panteón, cripta, sagrario=tabernáculo, confesionario, tríptico, "
+    "horno de leña, horno de pan, horno de pizza, barbacoa, vinoteca=vinera, cava, bodega, camerino, sauna, baño turco, cámara frigorífica, "
+    "cámara de congelación, armario eléctrico=cuadro eléctrico=caja de fusibles, contador de la luz=contador, arqueta, "
+    "armario de contadores, caja de registro, reloj de pared, reloj de pie, mueble, cómoda, cristalera, librería=estantería con puertas, "
+    "zapatero de entrada, recibidor, pasillo, terraza, balcón, patio, jardín, huerto, parque, cementerio, finca, cortijo, masía, pazo, caserío, hórreo, "
+    "portón, puerta giratoria, verja, cancela, puerta de garaje, vagón de metro, vagón de tren, coche cama, "
+    "camión de la basura, grúa, excavadora, carretilla elevadora, golf, atracción de feria, "
+    "casa del terror=pasaje del terror, noria, cabina de la noria, góndola, cabina de peaje=peaje, garita, torreta, faro, molino, molino de viento, "
+    "torre, campanario, aduana, estación, andén con puertas, aeropuerto, puerta de embarque, finger=pasarela de embarque, terminal",
+ 4: "armario de la ropa blanca, armario ropero=ropero, chifonier, bargueño, escritorio de persiana, secreter, buró, alhacena, fresquera, "
+    "cofre, joyero, caja de música, reloj de bolsillo=saboneta, guardapelo, camafeo, relicario, custodia, "
+    "casillero, fichero, archivador, nicho, columbario, horno crematorio, incubadora, cámara hiperbárica, quirófano, UCI, ambulancia de rescate, "
+    "furgón policial, furgón blindado, coche blindado, papamóvil, berlina, sedán, coupé, tres puertas, cinco puertas, coche de tres puertas, "
+    "coche de cinco puertas, góndola del teleférico, cabina de grúa, locomotora, máquina del tren, cabina de conducción, "
+    "carromato, carreta, diligencia, calesa, tartana, palanquín, litera, carroza fúnebre, coche fúnebre, autobús escolar, autobús de dos pisos, "
+    "tranvía de Lisboa, cable car, calabaza de Cenicienta, cabaña del árbol=casa del árbol, cabaña de madera, cabina de vigilante, "
+    "puesto de socorrista, caseta de playa, caseta de feria, casa prefabricada, contenedor marítimo=contenedor, búnker antiaéreo, "
+    "refugio antiatómico, sala de pánico, habitación del pánico, pasadizo secreto, puerta secreta, laberinto, escape room, casa encantada",
+ 5: "",
+},
+"cancion_oreja": {
+ 1: "Rosas, La playa, Puedes contar conmigo, Cuídate, El 28, París, Soledad, Muñeca de trapo, 20 de enero=Veinte de enero, Dulce locura",
+ 2: "Pop, Jueves, Inmortal, Geografía, Deseos de cosas imposibles, Historia de un sueño, Perdida, Vestido azul, Mariposa, La paz de tus ojos, "
+    "Cometas por el cielo, El último vals, Europa VII=Europa 7, Cuéntame al oído, Pesadilla, Lloraré las penas, Qué puedo pedir, Dile al sol, "
+    "El libro, Soñaré, Viejo amigo, Tú y yo, La chica del gorro azul, En mi lado del sofá, Manhattan, Irreversible, Escapar, Bonustrack, Tic tac, "
+    "La niña que llora en tus fiestas, Nuestra casa a la izquierda del tiempo, Más, La curva del olvido, Las noches que no mueren, Día cero, Verano, "
+    "Diciembre, Estoy contigo, El planeta imaginario, Abrázame, Te pareces tanto a mí, Desde el puerto, La estrella y la luna, Mañana, Adiós, "
+    "Noche, Vuelve, Apareces tú, Un mundo mejor, Tantas cosas que contar, Sola, Pequeña, Durante una mirada",
+ 3: "",
+ 4: "",
+ 5: "",
+},
+"personaje_pitufos": {
+ 1: "Papá Pitufo=Papa Pitufo, Pitufina, Gargamel, Azrael, Pitufo Gruñón=Gruñón, Pitufo Filósofo=Filósofo, Pitufo Fortachón=Fortachón, "
+    "Pitufo Bromista=Bromista, Pitufo Goloso=Goloso, Pitufo Perezoso=Perezoso, Pitufo Torpe=Torpe, Pitufo Vanidoso=Vanidoso, Pitufo=un pitufo=Los Pitufos",
+ 2: "Pitufo Poeta=Poeta, Pitufo Pintor=Pintor, Pitufo Músico=Músico, Pitufo Granjero=Granjero, Pitufo Manitas=Manitas, Pitufo Tímido=Tímido, "
+    "Pitufo Dormilón=Dormilón, Bebé Pitufo=Pitufo Bebé, Abuelo Pitufo, Sassette, Pitufo Cocinero=Cocinero, Pitufo Sastre=Sastre, "
+    "Pitufo Soñador=Soñador, Pitufo Salvaje=Salvaje, Pitufo Miedoso=Miedoso, Pitufo Sabio, Pitufo Listo, Pitufo Gafotas=Pitufo Gafitas, "
+    "Pitufo Valiente, Pitufo Payaso, Pitufo Leñador, Pitufo Minero, Pitufo Médico, Pitufo Despistado, Pitufo Reportero, Pitufo Albañil, "
+    "Pitufo Mago, Pitufo Cartero, Pitufo Jardinero, Pitufo Panadero, Pitufo Pescador, Pitufo Explorador, Pitufo Inventor, Pitufo Llorón, "
+    "Pitufo Enamorado, Pitufo Gafas, Pitufos Traviesos, Vexy, Hackus, Johan, Pirluit, Johan y Pirluit, Pitufo Sin Nombre, Razamel, Abuela Pitufa",
+ 3: "Pitufilia, Nat=Pitufo Nat, Slouchy, Snappy, Pitufitos, Pitufo Robot=Pitufo Mecánico, Nanny Pitufa=Nanny, Pitufo Gigante, "
+    "Puppy=el perro Puppy, Escrúpulo, Bocazas, Hogatha=Hogata, Homnibus=mago Homnibus, Balthazar=Lord Balthazar, Patrick Winslow, Grace Winslow, "
+    "Odile, Pitufina Tormenta=Tormenta, Pitufina Lirio=Lirio, Sauce=Pitufina Sauce, Pitufina Flor, Pitufo Negro=Pitufos Negros, "
+    "Rey Pitufo=Pitufo Rey, Pitufo Fantasma, Pitufo Ecologista=Pitufo Naturalista",
+ 4: "Smurfette, Papa Smurf, Brainy, Hefty, Handy, Jokey, Greedy, Lazy, Clumsy, Vanity, Grouchy, Harmony, Grandpa Smurf, Baby Smurf, "
+    "Clockwork Smurf, Smurfstorm, Smurfwillow, Smurflily, Smurfblossom, Peyo, Rey Gerard, Pitufo Reportero, Pitufo Cartero",
+ 5: "",
+},
+"ciudad_asturias": {
+ 1: "Oviedo=Uviéu, Gijón=Xixón, Avilés, Mieres, Langreo=Llangréu, Llanes, Cangas de Onís=Cangues d'Onís, Ribadesella=Ribeseya, Siero, "
+    "Villaviciosa, Cudillero=Cuideiru, Luarca, Covadonga, Pola de Siero=La Pola Siero=La Pola",
+ 2: "Navia, Tapia de Casariego=Tapia, Castropol, Vegadeo, Grado=Grau, Pravia, Salas, Tineo=Tinéu, Cangas del Narcea=Cangues del Narcea, "
+    "Valdés, Luanco=Lluanco, Candás, Gozón, Carreño, Castrillón, Piedras Blancas, Salinas, Corvera, Llanera, Lugones=Llugones, Posada de Llanera=Posada, "
+    "Noreña, Nava, Infiesto, Piloña, Arriondas=Les Arriondes, Parres, Colunga, Lastres, Tazones, Cabrales, Arenas de Cabrales=Arenas, Bulnes, "
+    "Sotres, Poncebos, Lena, Pola de Lena=La Pola de Lena, Aller, Cabañaquinta, Moreda, Laviana, Pola de Laviana, La Felguera, Sama, Sama de Langreo, "
+    "El Entrego=L'Entregu, San Martín del Rey Aurelio, Sotrondio, Turón, Ujo, Figaredo, Riosa, Morcín, Teverga, Proaza, Quirós, Somiedo, "
+    "Pola de Somiedo, Belmonte de Miranda=Belmonte, Taramundi, Boal, Coaña, El Franco, La Caridad, Puerto de Vega, Figueras, Muros de Nalón, "
+    "Soto del Barco, San Juan de la Arena, Trubia, Colloto, La Corredoria, Caso, Campo de Caso, Sobrescobio, Ribadedeva, Colombres, Panes, "
+    "Peñamellera Baja, Peñamellera Alta, Posada de Llanes, Nueva, Celorio, Barro, Niembro, Poo, Bustio, Cadavedo, Ortiguera, Viavélez",
+ 3: "Allande, Pola de Allande, Amieva, Bimenes, Cabranes, Candamo, Caravia, Degaña, Grandas de Salime=Grandas, Ibias, "
+    "San Antolín de Ibias, Illano, Illas, Las Regueras, Onís, Benia de Onís, Ponga, San Juan de Beleño=Beleño, Pesoz, Ribera de Arriba, "
+    "Soto de Ribera, San Martín de Oscos, Santa Eulalia de Oscos, Villanueva de Oscos, Los Oscos, San Tirso de Abres, Santo Adriano, Villanueva "
+    "de Santo Adriano, Sariego, Vega de Sariego, Villayón, Yernes y Tameza, Alles, Carreña de Cabrales=Carreña, Tielve, Puertas de Vidiago=Vidiago, "
+    "Pendueles, Andrín, Cue, Porrúa, Pría, Llames de Pría, Cuevas del Agua, Villahormes, Naves, Hontoria, Cardoso, Ballota, Caravia Alta, "
+    "Prado de Caravia, La Isla, Gobiendes, Lue, Luces, Fuentes, Selorio, Quintes, Quintueles, Amandi, El Puntal, Rodiles, "
+    "Valdediós, Cabranes, Santa Eulalia de Cabranes, Torazo, Sevares, Villamayor, Ceceda, Coya, Llames, Bimenes, Martimporra, Blimea, Barredos, "
+    "Tuilla, Ciaño, Riaño, Lada, Barros, Bendición, Cerezales, Felechosa, Pajares, Puerto de Pajares, Campomanes, Rioseco, "
+    "Tanes, Bueres, Collanzo, Moreda de Aller, Santa Eulalia de Morcín, La Foz de Morcín=La Foz, Lugo de Llanera, Bobes, "
+    "Vega del Rey, Llanos de Somerón, Bustiello, Santullano, Mieres del Camino, Seana, Loredo, Olloniego, Tudela Veguín, "
+    "Las Caldas, Udrión, San Claudio, Latores, Naranco, Monte Naranco, La Manjoya, Trubia, Cornellana, La Espina, "
+    "Navelgas, Soto de Luiña, Novellana, Cadavedo, Querúas, Barcia, Trevías, Paredes, Otur, Almuña, Villademoros, Busto, Puerto de Vega, "
+    "Andés, Anleo, Ortiguera, Mohías, Valdepares, Viavélez, Porcía, Brul, Serantes, Salave, Campos y Salave, "
+    "Barres, Tol, Abres, Piantón, Molejón",
+ 4: "Bárcena del Monasterio, Tuña, Corias, Cibuyo, Leitariegos, Brañas de Leitariegos, Gedrez, Larón, Cerredo, Rengos, Moal, Muniellos, "
+    "San Antolín, Valle de Lago, Pigüeña, Saliencia, La Riera, Villar de Vildas, Gúa, Aguasmestas, "
+    "Bermiego, Entrago, San Martín de Teverga=La Plaza, Villanueva, Caranga, Tuñón, Villamejil, Bárzana, Ricabo, "
+    "Muñón Cimero, Cortes, Villamarín, Malvedo, Villar de Casomera, Herías, Tiraña, Barredos, El Condado, "
+    "Rioseco de Sobrescobio, Soto de Agues, Tarna, Bezanes, Orlé, Pendones, Beleño, Sobrefoz, Taranes, Viboli, "
+    "Sames, Precendi, Mian, Soto de Cangas, Abamia, Corao, Margolles, Mestas de Con, Benia, Avín, Gamonedo, Demués, "
+    "Poo de Cabrales, Inguanzo, Berodia, Asiego, Puertas, Arangas, Camarmeña, Lagos de Covadonga, Vega de Enol, Abándames, "
+    "Llonin, Mier, Siejo, Narganes, Buelna, La Franca, Pimiango, Noriega, Vilde",
+ 5: "",
+},
+"animal_mascota": {
+ 1: "perro=perros=perrito, gato=gatos=gatito, pez=peces=pececito=pez de colores=pez rojo, hámster=hamster, conejo, tortuga, pájaro=pájaros, "
+    "loro, periquito, canario, cobaya=conejillo de indias=cuy=cobayo, caballo",
+ 2: "hurón, chinchilla, jerbo, rata, ratón, erizo=erizo de tierra=erizo pigmeo=erizo africano, iguana, serpiente, culebra, gecko=geco=gecko leopardo, "
+    "camaleón, pogona=dragón barbudo, lagarto, lagartija, cacatúa, agapornis=agaporni=inseparable=inseparables, ninfa=carolina=cacatúa ninfa, "
+    "pez betta=betta=luchador de Siam=pez luchador, pez payaso, goldfish, carpa, carpa koi=koi, guppy, gallina, gallo, pollito, pato, cabra, oveja, "
+    "cerdo=cerdito, cerdo vietnamita, minipig=mini pig=cerdito enano, poni=pony, burro=asno, axolote=ajolote, rana, sapo, araña, tarántula, "
+    "cangrejo ermitaño, insecto palo, gusanos de seda=gusano de seda, caracol, tortuga de tierra, tortuga de agua, galápago, conejo enano, "
+    "ardilla, ardilla coreana, paloma, codorniz, pavo, ganso=oca, vaca, ternero, yegua, potro, mula, loro gris=yaco, guacamayo, cotorra, jilguero, "
+    "pinzón, diamante mandarín, perdiz, hormigas=hormiguero=granja de hormigas, mantis religiosa=mantis, escorpión=alacrán, pitón=pitón real, boa, "
+    "serpiente del maíz=culebra del maíz, degú, rata dumbo, conejo belier, hámster ruso, hámster sirio, cabra enana, lombriz, gamba, cangrejo, caballito de mar",
+ 3: "petauro del azúcar=petauro, mofeta, octodon, ratón espinoso, jerbo de Mongolia, gerbillo, hámster roborovski, hámster chino, "
+    "chinchilla lanígera, cobaya peruana, cobaya abisinia, conejo cabeza de león, conejo rex, conejo holandés, conejo de angora, liebre, "
+    "pato mandarín, pavo real, faisán, gallina de Guinea=pintada, gallina sedosa, gallina enana, oca, cisne, perdiz roja, tórtola, palomo, "
+    "estornino, mirlo, ruiseñor, verderón, lúgano, pardillo, camachuelo, canario timbrado, periquito australiano, cotorra de Kramer, amazona, "
+    "eclectus, lori, conuro, cacatúa galah, cacatúa de moño amarillo, mainá, cuervo, urraca, búho, lechuza, halcón, cernícalo, azor, "
+    "tetra neón=neón, molly, platy, escalar=pez ángel, disco=pez disco, gourami, corydora, pleco, cíclido, barbo, xipho=pez espada, danio, "
+    "pez globo, pez cirujano, pez león, anémona, estrella de mar, erizo de mar, medusa, pulpo, sepia, gambas de acuario, caracoles de acuario, "
+    "tritón, salamandra, rana dardo=dendrobates, rana arborícola, rana toro, sapo de vientre de fuego, cecilia, escinco=escinco de lengua azul, "
+    "varano, tegu, uromastyx, basilisco, dragón de agua, anolis, iguana verde, camaleón velado, gecko crestado, gecko diurno, tortuga mediterránea, "
+    "tortuga rusa, tortuga sulcata, tortuga mordedora, culebra real, serpiente rey, boa constrictor, pitón bola, "
+    "escolopendra=ciempiés, milpiés, cucaracha, grillo, saltamontes, escarabajo, escarabajo rinoceronte, mariquita, mariposa, oruga, gusano de la harina, "
+    "phasmido=fásmido, hoja andante, mantis orquídea, cangrejo violinista, cangrejo de río, "
+    "alpaca, llama, camello, dromedario, kinkajú, suricato, fennec=zorro del desierto, "
+    "zarigüeya, wallaby, canguro, mono, tití, capuchino, lémur, puercoespín, capibara, "
+    "gato de Bengala, serval, caracal, perro lobo, avestruz, emú, ñandú",
+ 4: "jerbo egipcio, jerbo de cola gorda, rata canguro, ratón de abazones, degú de Chile, viscacha, mara, paca, agutí, conejo enano holandés, "
+    "conejo mini lop, mini lop, belier enano, hámster de Campbell, hámster enano, ratón japonés, ratón danzarín, rata cola de pincel, "
+    "erizo de orejas largas, musaraña, topo, lirón, lirón careto, ardilla voladora, ardilla de Richardson, ardilla listada, perrito de las praderas, "
+    "marmota, chinchilla gris, hurón albino, visón, comadreja, armiño, nutria, gato almizclero, binturong, gineta, meloncillo, tejón, "
+    "pez cebra, pez arcoíris, pez gato, pez de colores cometa, carpín, telescopio, oranda, burbuja, ojo celeste, pez payaso ocellaris, "
+    "pez damisela, tang azul, pez mandarín, gobio, blenio, morena, raya, tiburón bambú, tiburón de arrecife, pez hacha, pez lápiz, pez cuchillo, "
+    "arowana, piraña, pez pulmonado, bichir, pez hoja, killi, pez arquero, gambas cherry, gamba ámano, caracol manzana, caracol neritina, "
+    "cangrejo de agua dulce, langostino, bogavante, caballito de mar enano, pez pipa, aguja de mar",
+ 5: "",
+},
+"en_circo": {
+ 1: "payaso=payasos, carpa=carpa de circo, trapecista=trapecistas, trapecio, malabarista=malabaristas=malabares, domador, león=leones, elefante=elefantes, "
+    "acróbata=acróbatas, mago=magia=magos, palomitas, pista, equilibrista, funambulista, jefe de pista=maestro de ceremonias, caballo=caballos, "
+    "tigre=tigres, animales",
+ 2: "contorsionista, lanzador de cuchillos, hombre bala=mujer bala, faquir=fakir, tragafuegos=tragasables, hombre forzudo=forzudo, mujer barbuda, zancudo=zancos, "
+    "monociclo, bicicleta, trampolín, cama elástica, red, red de seguridad, cuerda floja, cable, aros, aros de fuego, aro, pelotas, bolos, mazas, "
+    "diábolo, platos chinos, cuchillos, antorchas, fuego, látigo, jaula, foso, gradas, butacas, entradas=taquilla, público, aplausos, "
+    "foco=focos, luces, música, banda, orquesta, tambor=redoble de tambor, trompeta, telón, cortina, serrín, arena, mono=monos, oso=osos, "
+    "foca=focas, perro=perros, perros amaestrados, cebra, camello=camellos, jirafa, poni, caballos amaestrados, ilusionista, mimo, motoristas, "
+    "esfera de la muerte=globo de la muerte, motos, caravana=caravanas, camiones, mástil, mástiles, carteles, algodón de azúcar, manzana de caramelo, "
+    "chuches, refrescos, nariz roja, nariz de payaso, peluca, maquillaje, zapatones, pantalones anchos, sombrero de copa, chistera, frac, "
+    "disfraces=vestuario=trajes, lentejuelas, payaso listo=carablanca, augusto, tony, número=números, espectáculo=función, risas, niños, "
+    "bailarinas, gimnastas, telas aéreas=tela, ruedas, rueda de la muerte, cañón, motocicleta, globos, confeti, pompas de jabón, flores que echan agua",
+ 3: "contraugusto, payaso clown=clown, pierrot, arlequín, saltimbanqui=saltimbanquis, titiritero, volatinero, ventrílocuo, "
+    "mentalista, escapista, hombre de goma, lanzador de hachas, tirador, domadora, amazona, écuyère, jinete, voltige, "
+    "barristas, báscula=báscula coreana, mástil chino, palo chino, cuadrante aéreo, aro aéreo, cuerda lisa, trapecio volante, trapecio fijo, "
+    "portor, volante, pirámide humana, rueda alemana=rueda cyr, cyr, bola de equilibrio, rola bola, slackline, monociclo de jirafa, "
+    "cariocas, poi, bastón de fuego, cajas de cigarros, sombreros de malabares, hula hoop, hula hula, "
+    "látigos, cuerda, cuerda vertical, columpio, columpio ruso, banquina, icariano=juegos icarianos, antipodismo, balancín, "
+    "catapulta, cañón humano, diana, espadas, clavos, cama de clavos, cristales rotos, "
+    "pirotecnia, efectos especiales, humo, niebla, láser, cañón de luz, seguidor, tramoya, tramoyista, técnicos, "
+    "lonas, vientos, cúpula, pista central, tres pistas, palcos, platea, gradas de madera, banda de música, "
+    "fanfarria, director de pista, presentador, speaker, acomodador, vendedor de palomitas, taquillera, caravanas de los artistas, carromatos, "
+    "jaulas de los animales, cuadras, establos, paja, heno, zoológico, fieras, domador de leones, leones marinos, osos bailarines, elefantes que bailan, "
+    "pulgas amaestradas=circo de pulgas, enanos, gigante, hombre más alto del mundo, freak show, feria, Circo del Sol=Cirque du Soleil, Circo Price, "
+    "Circo Mundial, Gran Circo Mundial, Circo de los Muchachos, Payasos de la Tele, Gaby Fofó y Miliki=Gaby, Fofó, Miliki, Fofito, Milikito, "
+    "Emilio Aragón, Charlie Rivel, Tortell Poltrona, Dumbo, Barnum, P.T. Barnum, El gran showman=The Greatest Showman",
+ 4: "Rastelli, Paco Miller, Tonetti, Los Tonetti, Hermanos Tonetti, Pompoff, Thedy, "
+    "Ramper, Cirque du Soleil, Circo Raluy, Circo de Hielo, "
+    "Ringling Brothers, Circo de Moscú, cirque, chapiteau, carpa de dos mástiles, carpa de cuatro mástiles, maestro de pista, "
+    "monsieur loyal, contraaugusto, excéntrico musical, músico excéntrico, payaso musical, entrada de payasos, reprise, "
+    "parada, desfile, cabalgata, pasacalles, gran final, intermedio, entreacto, marioneta, títeres, teatro de sombras, "
+    "sombras chinescas, hombre orquesta, organillo, organillero, calíope, órgano de vapor, tiovivo, noria, autos de choque, tómbola, barracas",
+ 5: "",
+},
+})

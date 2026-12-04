@@ -1,0 +1,318 @@
+respuesta;alias;nivel;orden_a_mano
+casa;vivienda;1;1000000000
+coche;automóvil;1;999999999
+armario;;1;999999998
+nevera;frigorífico|frigo;1;999999997
+horno;;1;999999996
+microondas;;1;999999995
+lavadora;;1;999999994
+avión;;1;999999993
+autobús;bus;1;999999992
+tren;;1;999999991
+metro;;1;999999990
+ascensor;;1;999999989
+habitación;cuarto;1;999999988
+edificio;;1;999999987
+garaje;;1;999999986
+tienda;;1;999999985
+lavavajillas;lavaplatos;2;1000000000
+secadora;;2;999999999
+congelador;;2;999999998
+taxi;;2;999999997
+furgoneta;;2;999999996
+camión;;2;999999995
+ambulancia;;2;999999994
+coche de bomberos;;2;999999993
+coche patrulla;coche de policía;2;999999992
+tranvía;;2;999999991
+vagón;;2;999999990
+autocaravana;caravana;2;999999989
+helicóptero;;2;999999988
+barco;;2;999999987
+crucero;;2;999999986
+ferry;;2;999999985
+yate;;2;999999984
+submarino;;2;999999983
+nave espacial;;2;999999982
+cohete;;2;999999981
+tanque;;2;999999980
+tractor;;2;999999979
+limusina;;2;999999978
+carruaje;carroza;2;999999977
+castillo;;2;999999976
+palacio;;2;999999975
+catedral;;2;999999974
+iglesia;;2;999999973
+ermita;;2;999999972
+capilla;;2;999999971
+templo;;2;999999970
+mezquita;;2;999999969
+sinagoga;;2;999999968
+museo;;2;999999967
+colegio;escuela;2;999999966
+instituto;;2;999999965
+universidad;;2;999999964
+hospital;;2;999999963
+oficina;;2;999999962
+hotel;;2;999999961
+banco;;2;999999960
+cárcel;prisión;2;999999959
+celda;;2;999999958
+calabozo;;2;999999957
+mazmorra;;2;999999956
+estadio;;2;999999955
+cine;;2;999999954
+teatro;;2;999999953
+discoteca;;2;999999952
+bar;;2;999999951
+restaurante;;2;999999950
+centro comercial;;2;999999949
+supermercado;;2;999999948
+farmacia;;2;999999947
+ayuntamiento;;2;999999946
+piso;;2;999999945
+chalet;;2;999999944
+ático;;2;999999943
+sótano;;2;999999942
+buhardilla;desván;2;999999941
+trastero;;2;999999940
+despensa;;2;999999939
+baño;cuarto de baño;2;999999938
+cocina;;2;999999937
+salón;;2;999999936
+dormitorio;;2;999999935
+portal;;2;999999934
+granja;;2;999999933
+establo;;2;999999932
+cuadra;;2;999999931
+granero;;2;999999930
+gallinero;;2;999999929
+cabaña;;2;999999928
+caseta;;2;999999927
+chiringuito;;2;999999926
+quiosco;;2;999999925
+cabina telefónica;cabina;2;999999924
+ducha;cabina de ducha|mampara;2;999999923
+probador;;2;999999922
+fotomatón;;2;999999921
+caja fuerte;;2;999999920
+cámara acorazada;;2;999999919
+jaula;;2;999999918
+transportín;;2;999999917
+casa de muñecas;casa de Barbie;2;999999916
+calendario de Adviento;;2;999999915
+reloj de cuco;cuco;2;999999914
+taquilla;;2;999999913
+consigna;;2;999999912
+buzón;;2;999999911
+vitrina;;2;999999910
+aparador;;2;999999909
+alacena;;2;999999908
+mueble bar;;2;999999907
+armario empotrado;;2;999999906
+vestidor;;2;999999905
+mesilla;mesita de noche;2;999999904
+mueble de baño;;2;999999903
+botiquín;;2;999999902
+zapatero;;2;999999901
+estufa de leña;estufa;2;999999900
+chimenea;;2;999999899
+caldera;;2;999999898
+valla;;2;999999897
+muralla;;2;999999896
+ciudad amurallada;;2;999999895
+tienda de campaña;;2;999999894
+montacargas;;3;1000000000
+telecabina;cabina del teleférico;3;999999999
+teleférico;;3;999999998
+funicular;;3;999999997
+monorraíl;;3;999999996
+autobús urbano;;3;999999995
+autocar;;3;999999994
+minibús;;3;999999993
+monovolumen;;3;999999992
+todoterreno;;3;999999991
+deportivo;;3;999999990
+descapotable;;3;999999989
+cabina de camión;;3;999999988
+cabina del avión;cabina del piloto;3;999999987
+carlinga;;3;999999986
+cápsula espacial;;3;999999985
+estación espacial;;3;999999984
+nave;;3;999999983
+Tardis;;3;999999982
+armario de Narnia;;3;999999981
+caballo de Troya;;3;999999980
+arca de Noé;;3;999999979
+Bolsón Cerrado;;3;999999978
+casa de jengibre;;3;999999977
+carroza de Cenicienta;;3;999999976
+pajarera;casa de pájaros;3;999999975
+palomar;;3;999999974
+conejera;;3;999999973
+perrera;;3;999999972
+caseta del perro;;3;999999971
+cochera;;3;999999970
+cobertizo;;3;999999969
+almacén;;3;999999968
+nave industrial;;3;999999967
+hangar;;3;999999966
+búnker;;3;999999965
+refugio;;3;999999964
+albergue;;3;999999963
+casa rural;;3;999999962
+mansión;;3;999999961
+rascacielos;;3;999999960
+mausoleo;;3;999999959
+panteón;;3;999999958
+cripta;;3;999999957
+sagrario;tabernáculo;3;999999956
+confesionario;;3;999999955
+tríptico;;3;999999954
+horno de leña;;3;999999953
+horno de pan;;3;999999952
+horno de pizza;;3;999999951
+barbacoa;;3;999999950
+vinoteca;vinera;3;999999949
+cava;;3;999999948
+bodega;;3;999999947
+camerino;;3;999999946
+sauna;;3;999999945
+baño turco;;3;999999944
+cámara frigorífica;;3;999999943
+cámara de congelación;;3;999999942
+armario eléctrico;cuadro eléctrico|caja de fusibles;3;999999941
+contador de la luz;contador;3;999999940
+arqueta;;3;999999939
+armario de contadores;;3;999999938
+caja de registro;;3;999999937
+reloj de pared;;3;999999936
+reloj de pie;;3;999999935
+mueble;;3;999999934
+cómoda;;3;999999933
+cristalera;;3;999999932
+librería;estantería con puertas;3;999999931
+zapatero de entrada;;3;999999930
+recibidor;;3;999999929
+pasillo;;3;999999928
+terraza;;3;999999927
+balcón;;3;999999926
+patio;;3;999999925
+jardín;;3;999999924
+huerto;;3;999999923
+parque;;3;999999922
+cementerio;;3;999999921
+finca;;3;999999920
+cortijo;;3;999999919
+masía;;3;999999918
+pazo;;3;999999917
+caserío;;3;999999916
+hórreo;;3;999999915
+portón;;3;999999914
+puerta giratoria;;3;999999913
+verja;;3;999999912
+cancela;;3;999999911
+puerta de garaje;;3;999999910
+vagón de metro;;3;999999909
+vagón de tren;;3;999999908
+coche cama;;3;999999907
+camión de la basura;;3;999999906
+grúa;;3;999999905
+excavadora;;3;999999904
+carretilla elevadora;;3;999999903
+golf;;3;999999902
+atracción de feria;;3;999999901
+casa del terror;pasaje del terror;3;999999900
+noria;;3;999999899
+cabina de la noria;;3;999999898
+góndola;;3;999999897
+cabina de peaje;peaje;3;999999896
+garita;;3;999999895
+torreta;;3;999999894
+faro;;3;999999893
+molino;;3;999999892
+molino de viento;;3;999999891
+torre;;3;999999890
+campanario;;3;999999889
+aduana;;3;999999888
+estación;;3;999999887
+andén con puertas;;3;999999886
+aeropuerto;;3;999999885
+puerta de embarque;;3;999999884
+finger;pasarela de embarque;3;999999883
+terminal;;3;999999882
+armario de la ropa blanca;;4;1000000000
+armario ropero;ropero;4;999999999
+chifonier;;4;999999998
+bargueño;;4;999999997
+escritorio de persiana;;4;999999996
+secreter;;4;999999995
+buró;;4;999999994
+alhacena;;4;999999993
+fresquera;;4;999999992
+cofre;;4;999999991
+joyero;;4;999999990
+caja de música;;4;999999989
+reloj de bolsillo;saboneta;4;999999988
+guardapelo;;4;999999987
+camafeo;;4;999999986
+relicario;;4;999999985
+custodia;;4;999999984
+casillero;;4;999999983
+fichero;;4;999999982
+archivador;;4;999999981
+nicho;;4;999999980
+columbario;;4;999999979
+horno crematorio;;4;999999978
+incubadora;;4;999999977
+cámara hiperbárica;;4;999999976
+quirófano;;4;999999975
+UCI;;4;999999974
+ambulancia de rescate;;4;999999973
+furgón policial;;4;999999972
+furgón blindado;;4;999999971
+coche blindado;;4;999999970
+papamóvil;;4;999999969
+berlina;;4;999999968
+sedán;;4;999999967
+coupé;;4;999999966
+tres puertas;;4;999999965
+cinco puertas;;4;999999964
+coche de tres puertas;;4;999999963
+coche de cinco puertas;;4;999999962
+góndola del teleférico;;4;999999961
+cabina de grúa;;4;999999960
+locomotora;;4;999999959
+máquina del tren;;4;999999958
+cabina de conducción;;4;999999957
+carromato;;4;999999956
+carreta;;4;999999955
+diligencia;;4;999999954
+calesa;;4;999999953
+tartana;;4;999999952
+palanquín;;4;999999951
+litera;;4;999999950
+carroza fúnebre;;4;999999949
+coche fúnebre;;4;999999948
+autobús escolar;;4;999999947
+autobús de dos pisos;;4;999999946
+tranvía de Lisboa;;4;999999945
+cable car;;4;999999944
+calabaza de Cenicienta;;4;999999943
+cabaña del árbol;casa del árbol;4;999999942
+cabaña de madera;;4;999999941
+cabina de vigilante;;4;999999940
+puesto de socorrista;;4;999999939
+caseta de playa;;4;999999938
+caseta de feria;;4;999999937
+casa prefabricada;;4;999999936
+contenedor marítimo;contenedor;4;999999935
+búnker antiaéreo;;4;999999934
+refugio antiatómico;;4;999999933
+sala de pánico;;4;999999932
+habitación del pánico;;4;999999931
+pasadizo secreto;;4;999999930
+puerta secreta;;4;999999929
+laberinto;;4;999999928
+escape room;;4;999999927
+casa encantada;;4;999999926
