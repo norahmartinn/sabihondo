@@ -1,0 +1,238 @@
+respuesta;alias;nivel;orden_a_mano
+ancla;;1;1000000000
+timón;;1;999999999
+vela;velas;1;999999998
+mástil;;1;999999997
+capitán;;1;999999996
+marinero;marineros;1;999999995
+salvavidas;;1;999999994
+camarote;camarotes;1;999999993
+cubierta;;1;999999992
+proa;;1;999999991
+popa;;1;999999990
+bote salvavidas;botes salvavidas;1;999999989
+motor;;1;999999988
+bandera;;1;999999987
+puente de mando;puente;1;999999986
+chaleco salvavidas;chaleco;1;999999985
+babor;;2;1000000000
+estribor;;2;999999999
+baño;aseo|wc|váter;2;999999998
+ducha;;2;999999997
+cama;;2;999999996
+ventana;;2;999999995
+puerta;;2;999999994
+lavabo;;2;999999993
+quilla;;2;999999992
+casco;;2;999999991
+bodega;;2;999999990
+cabina;;2;999999989
+camarero;;2;999999988
+cocina;galera;2;999999987
+comedor;;2;999999986
+piscina;;2;999999985
+tripulación;;2;999999984
+pasajeros;pasajero;2;999999983
+timonel;;2;999999982
+contramaestre;;2;999999981
+grumete;;2;999999980
+cocinero;;2;999999979
+oficial;;2;999999978
+sala de máquinas;;2;999999977
+máquinas;;2;999999976
+hélice;;2;999999975
+chimenea;;2;999999974
+cuerda;cuerdas;2;999999973
+cabo;cabos;2;999999972
+nudo;nudos;2;999999971
+red;redes;2;999999970
+caña de pescar;cañas de pescar;2;999999969
+brújula;;2;999999968
+mapa;mapas;2;999999967
+carta náutica;;2;999999966
+radar;;2;999999965
+sonar;;2;999999964
+GPS;;2;999999963
+radio;;2;999999962
+catalejo;;2;999999961
+prismáticos;;2;999999960
+mascarón de proa;mascarón;2;999999959
+bauprés;;2;999999958
+botavara;;2;999999957
+foque;;2;999999956
+vela mayor;mayor;2;999999955
+génova;;2;999999954
+spinnaker;;2;999999953
+escotilla;;2;999999952
+ojo de buey;portilla;2;999999951
+barandilla;borda;2;999999950
+pasarela;;2;999999949
+escalerilla;;2;999999948
+rampa;;2;999999947
+garaje;;2;999999946
+coches;;2;999999945
+contenedores;;2;999999944
+grúa;;2;999999943
+carga;;2;999999942
+pescado;;2;999999941
+litera;literas;2;999999940
+hamaca;hamacas;2;999999939
+bar;;2;999999938
+restaurante;;2;999999937
+casino;;2;999999936
+discoteca;;2;999999935
+teatro;;2;999999934
+spa;;2;999999933
+gimnasio;;2;999999932
+tobogán;;2;999999931
+tumbonas;;2;999999930
+enfermería;;2;999999929
+médico;;2;999999928
+tienda;;2;999999927
+piloto;;2;999999926
+práctico;;2;999999925
+sirena;;2;999999924
+bocina;;2;999999923
+campana;;2;999999922
+cadena;;2;999999921
+molinete;;2;999999920
+cabrestante;;2;999999919
+defensas;;2;999999918
+bichero;;2;999999917
+remo;remos;2;999999916
+bomba de achique;;2;999999915
+achicador;;3;1000000000
+sentina;;3;999999999
+cuaderno de bitácora;bitácora;3;999999998
+sextante;;3;999999997
+rosa de los vientos;;3;999999996
+compás;;3;999999995
+sonda;;3;999999994
+ecosonda;;3;999999993
+cofa;;3;999999992
+vigía;;3;999999991
+palo mayor;;3;999999990
+trinquete;;3;999999989
+mesana;;3;999999988
+verga;vergas;3;999999987
+jarcia;jarcias;3;999999986
+obenques;;3;999999985
+estay;;3;999999984
+drizas;;3;999999983
+escotas;;3;999999982
+aparejo;;3;999999981
+polea;poleas;3;999999980
+winch;;3;999999979
+cornamusa;;3;999999978
+bandera pirata;Jolly Roger;3;999999977
+cañón;cañones;3;999999976
+pirata;piratas;3;999999975
+tesoro;;3;999999974
+cofre;;3;999999973
+ron;;3;999999972
+polizón;;3;999999971
+maquinista;;3;999999970
+primer oficial;;3;999999969
+sobrecargo;;3;999999968
+aro salvavidas;;3;999999967
+balsa salvavidas;;3;999999966
+bengala;bengalas;3;999999965
+extintor;;3;999999964
+lancha;;3;999999963
+neumática;zódiac;3;999999962
+kayak;;3;999999961
+moto de agua;;3;999999960
+nasas;;3;999999959
+cebo;;3;999999958
+tablón;plancha;3;999999957
+ratas;;3;999999956
+remeros;;3;999999955
+mareo;;3;999999954
+gaviotas;;3;999999953
+timonera;;3;999999952
+sala de radio;;3;999999951
+camarote del capitán;;3;999999950
+castillo de proa;;3;999999949
+toldilla;;3;999999948
+alcázar;;3;999999947
+combés;;4;1000000000
+entrepuente;;4;999999999
+sollado;;4;999999998
+pañol;;4;999999997
+santabárbara;;4;999999996
+carbonera;;4;999999995
+caldera;calderas;4;999999994
+línea de flotación;;4;999999993
+obra viva;;4;999999992
+obra muerta;;4;999999991
+roda;;4;999999990
+codaste;;4;999999989
+sobrequilla;;4;999999988
+cuaderna;cuadernas;4;999999987
+bao;baos;4;999999986
+tablazón;;4;999999985
+regala;;4;999999984
+amura;;4;999999983
+aleta;;4;999999982
+espejo de popa;;4;999999981
+imbornal;;4;999999980
+escobén;;4;999999979
+bita;bitas;4;999999978
+pescante;;4;999999977
+chalupa;;4;999999976
+tender;;4;999999975
+palangre;;4;999999974
+aparejos;;4;999999973
+jefe de máquinas;;4;999999972
+segundo oficial;;4;999999971
+radiotelegrafista;;4;999999970
+pinche;;4;999999969
+mozo;;4;999999968
+motón;;4;999999967
+roldana;;4;999999966
+mosquetón;;4;999999965
+corredera;;4;999999964
+anemómetro;;4;999999963
+barómetro;;4;999999962
+ancla de respeto;;4;999999961
+francobordo;;5;1000000000
+guindola;;5;999999999
+cabina de mando;;5;999999998
+sala de mandos;;5;999999997
+bodega de carga;;5;999999996
+tanque;tanques;5;999999995
+depósito de combustible;;5;999999994
+gasóleo;;5;999999993
+hielo;;5;999999992
+red de arrastre;;5;999999991
+arpón;;5;999999990
+mesa de cartas;;5;999999989
+VHF;;5;999999988
+AIS;;5;999999987
+piloto automático;;5;999999986
+plotter;;5;999999985
+sonda de pesca;;5;999999984
+balizas;;5;999999983
+luces de navegación;;5;999999982
+luz de tope;;5;999999981
+fondeo;;5;999999980
+amarras;;5;999999979
+estacha;;5;999999978
+guindaste;;5;999999977
+cabullería;;5;999999976
+lona;;5;999999975
+toldo;;5;999999974
+bimini;;5;999999973
+solárium;;5;999999972
+flybridge;;5;999999971
+bañera;;5;999999970
+trampilla;;5;999999969
+achique;;5;999999968
+escora;;5;999999967
+timón de caña;caña del timón;5;999999966
+rueda del timón;;5;999999965
+orza;;5;999999964
+sable;;5;999999963
+gratil;;5;999999962
+baluma;;5;999999961
+puño;;5;999999960

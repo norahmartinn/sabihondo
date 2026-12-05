@@ -3976,3 +3976,170 @@ MANO.update({
  5: "",
 },
 })
+
+MANO.update({
+"forma_miedo": {
+ 1: "miedo, pánico, terror, susto, canguelo, acojone=acojono=acojonamiento, cague=cagazo, pavor, yuyu, mal rollo, temor, espanto, "
+    "horror, mieditis, canguis",
+ 2: "cagarse de miedo=cagarse=cagado=cagado de miedo=estar cagado, acojonado=estar acojonado=acojonarse, muerto de miedo=morirse de "
+    "miedo, piel de gallina=se me pone la piel de gallina, pelos de punta=se me ponen los pelos de punta=con los pelos de punta, "
+    "cangueli, julepe, jindama, jiña=jiñarse=jiñado, cagalera, cagueta, gallina, miedica, cobarde=cobardía, cagón, asustado=susto de "
+    "muerte=un susto de muerte, aterrado=aterrorizado, espantado, atemorizado, acobardado=acobardarse, acongojado=acongojarse=congoja, "
+    "angustia=angustiado, ansiedad, nervios=nerviosismo, inquietud, intranquilidad, desasosiego, zozobra, aprensión, recelo, respeto=me "
+    "da respeto, repelús, escalofrío=escalofríos, sobresalto, tembleque=temblor=temblequera, fobia, paranoia, histeria, alarma, agobio, "
+    "pavura, espeluzno, estremecimiento, mal cuerpo, mal trago, temblar como un flan=como un flan, temblar como una hoja, corazón en un "
+    "puño=con el corazón en un puño, no llegarle la camisa al cuerpo=no me llega la camisa al cuerpo, culo prieto=con el culo prieto, "
+    "mearse encima=mearse de miedo, cagarse encima=cagarse en los pantalones=cagarse vivo, quedarse helado, quedarse de piedra, "
+    "quedarse blanco=ponerse blanco, achantarse=achantado, arrugarse=arrugado, rajarse=rajado, acoquinado=acoquinarse, "
+    "amedrentado=amedrentarse, amilanado=amilanarse, intimidado=intimidación, pánico escénico, miedo cerval, miedo atroz, terror "
+    "pánico, miedo en el cuerpo, cosica, cosilla, yuyo",
+ 3: "cerote, pavidez, medrosidad, medroso, timorato, pusilánime, cobardica, gallinita, apocado, espantadizo, asustadizo, canguelo "
+    "tremendo, acollonat, por, fear, scared",
+ 4: "afraid, medo, beldurra, susto en el cuerpo, se me encoge el estómago=nudo en el estómago, se me hiela la sangre=helarse la sangre, "
+    "sudor frío=sudores fríos, temblarle las piernas=me tiemblan las piernas, horripilación, espeluznante, estar en vilo",
+ 5: "en ascuas, angustia vital, desazón, pánico total, crisis de pánico=ataque de pánico, ataque de ansiedad, terror nocturno, pasarlo "
+    "mal, pasarlas canutas, acojonarse vivo, acongojo, mieditis aguda",
+},
+"tiene_cuchillas": {
+ 1: "maquinilla=maquinilla de afeitar=cuchilla de afeitar=cuchilla=cuchillas, batidora, licuadora, picadora, cortacésped=cortadora de "
+    "césped, sacapuntas, cúter=cutter, patines=patines de hielo=patín de hielo, afeitadora=máquina de afeitar=afeitadora eléctrica, "
+    "Thermomix, trituradora, robot de cocina, minipimer, cortapelos=maquinilla de cortar el pelo=máquina de cortar el pelo, guillotina",
+ 2: "molinillo=molinillo de café, recortadora=recortadora de barba=barbero, desbrozadora, cortasetos, cortapapeles=guillotina de papel, "
+    "destructora=destructora de papel=trituradora de papel, picadora de carne, cortafiambres=cortadora de fiambre=cortadora, mandolina, "
+    "pelapatatas=pelador, cortaúñas, navaja, bisturí, cizalla, procesador de alimentos, Moulinex, Turmix, Taurus, batidora de vaso, "
+    "vaso batidor, Gillette, Wilkinson, Bic, Braun, Philips, Schick, Venus, Mach3, quitapelusas, abrelatas, cortapizzas=cortador de "
+    "pizza, espiralizador, cortaverduras, picadora de hielo=trituradora de hielo, granizadora, recortabordes=perfiladora, cosechadora, "
+    "segadora, arado, rebanadora=cortadora de pan, cortador de cajas, patinaje sobre hielo, Freddy Krueger, trituradora de "
+    "ramas=biotrituradora, maquinilla desechable",
+ 3: "cepillo de carpintero=cepillo eléctrico=garlopa, regruesadora, overlock=remalladora, plotter de corte, Cricut, quitanieves, "
+    "buldócer=bulldozer, trineo, alicates de corte, tijeras de podar=podadora, cortacables, trituradora de basura, sacapuntas "
+    "eléctrico, cortadora de vinilo, picadora Moulinex, extractor de zumo",
+ 4: "rasuradora, rastrillo, cortapelos de nariz, Baraka, Kung Lao, Kitana, cuchilla de carnicero, cortador de papel pintado, trincheta, "
+    "raspador=rascador de vitrocerámica=rascador, rascavidrios, picadora de forraje, empacadora",
+ 5: "cortadora de azulejos, desbrozadora de cuchillas, Dorco, Wilkinson Sword, Harry's, Gillette Fusion, ProGlide, Kenwood, Bosch, "
+    "Cecotec, Monsieur Cuisine, Vorwerk",
+},
+"cancion_sabina": {
+ 1: "19 días y 500 noches=19 días=diecinueve días y quinientas noches=19 dias y 500 noches, Y nos dieron las diez, Contigo, Princesa, Calle "
+    "Melancolía, Pongamos que hablo de Madrid, Así estoy yo sin ti, Peor para el sol, Más de cien mentiras, Noches de boda, Por el "
+    "bulevar de los sueños rotos, Medias negras, Quién me ha robado el mes de abril, Una canción para la Magdalena",
+ 2: "Pacto entre caballeros, Ruido, Whisky sin soda, Lo niego todo, Tan joven y tan viejo, Mentiras piadosas, Aves de paso, Barbi "
+    "superstar, A la orilla de la chimenea, Amor se llama el juego, Pastillas para no soñar, Jugar por jugar, Eclipse de mar, Juana la "
+    "Loca, Conductores suicidas, Cuando era más joven, Siete crisantemos, El blues de lo que pasa en mi escalera, Rebajas de enero, "
+    "Caballo de cartón, Esta boca es mía, Dieguitos y Mafaldas, La del pirata cojo, Nos sobran los motivos, Y sin embargo, Yo me bajo "
+    "en Atocha, Llueve sobre mojado, Ahora que, A mis cuarenta y diez, Física y química, Vinagre y rosas, Tiramisú de limón, Viudita de "
+    "Clicquot, Lágrimas de plástico azul, Quien más quien menos, La orquesta del Titanic, Que se llama soledad, Con la frente marchita, "
+    "Donde habita el olvido, 69 punto G, Corre dijo la tortuga, El hombre del traje gris, Resumen de noticias, Cerrado por reformas, "
+    "Hotel dulce hotel, Telespectador",
+ 3: "Pisa el acelerador, Ciudadano cero, Una de romanos, Nube negra, Crisis, Menos dos alas, Mujeres fatal, Qué demasiao, Pero qué "
+    "hermosas eran, Mi vecino de arriba, El joven aprendiz de pintor",
+ 4: "Y si amanece por fin, La canción más hermosa del mundo, El caso de la rubia platino, Círculos viciosos, Ataque de tos, Ocupen su "
+    "localidad, Inventario, Malas compañías",
+ 5: "Juez y parte, Dímelo en la calle, Alivio de luto, Yo mí me contigo, Enemigos íntimos, Dos pájaros de un tiro, Joaquín Sabina y "
+    "Viceversa, Ya eyaculé",
+},
+"personaje_casapapel": {
+ 1: "Tokio=Silene Oliveira=Silene, el Profesor=Profesor=Sergio Marquina=Sergio=Salvador Martín=Salva, Berlín=Andrés de "
+    "Fonollosa=Andrés, Nairobi=Ágata Jiménez=Ágata, Río=Aníbal Cortés=Aníbal, Denver=Daniel Ramos, Moscú=Agustín Ramos, Lisboa=Raquel "
+    "Murillo=Raquel=inspectora Murillo, Helsinki=Mirko Dragic=Mirko, Oslo=Radko Dragic=Radko, Arturo=Arturito=Arturo Román, "
+    "Estocolmo=Mónica Gaztambide=Mónica, Palermo=Martín Berrote=Martín, Bogotá=Santiago López, Marsella=Jakov, Manila=Julia "
+    "Martínez=Julia, Alicia Sierra=Alicia=inspectora Sierra",
+ 2: "Gandía=César Gandía, Tamayo=coronel Tamayo=Luis Tamayo, Ángel=Ángel Rubio, coronel Prieto=Prieto, Suárez=comandante Suárez, "
+    "Cincinnati, Pamplona, Sagasta, Antoñanzas, Alison Parker=Alison, Benjamín=Benjamín Martínez, Matías=Matías Cano, Rafael=Rafa, "
+    "Tatiana, Paula=Paula Vicuña, Mariví=Marivi Fuentes",
+ 3: "Alberto Vicuña=Alberto, Ariadna=Ariadna Cascales, Victoria, Damián",
+ 4: "Keila, Cameron, Bruce",
+ 5: "Roi, Camille, gobernador=gobernador del Banco de España",
+},
+"ciudad_aragon": {
+ 1: "Zaragoza=Saragossa, Huesca=Uesca=Osca, Teruel=Terol, Calatayud, Jaca=Chaca, Barbastro=Balbastro, Monzón, Alcañiz, Ejea de los "
+    "Caballeros=Ejea, Tarazona, Utebo, Fraga, Albarracín, Sabiñánigo, Caspe, Benasque",
+ 2: "Binéfar, Graus, Borja, Alagón, Cuarte de Huerva, La Muela, Zuera, Tauste, La Almunia de Doña Godina=La Almunia, Andorra, "
+    "Calamocha, Utrillas, Alcorisa, Valderrobres=Vall-de-roures, Mora de Rubielos, Rubielos de Mora, Aínsa=Ainsa, Biescas, Panticosa, "
+    "Sallent de Gállego=Sallent, Formigal, Canfranc, Ansó, Hecho=Echo, Torla=Torla-Ordesa, Broto, Alquézar, Benabarre, Tamarite de "
+    "Litera=Tamarite=Tamarit de Llitera, Sariñena, Grañén, Almudévar, Ayerbe, Daroca, Belchite, Cariñena, Épila, Gallur, Pedrola, "
+    "Villanueva de Gállego, María de Huerva, Pina de Ebro=Pina, Quinto, Mequinenza=Mequinensa, Fuentes de Ebro, Ricla, Illueca, Brea de "
+    "Aragón, Ateca, Ariza, Cantavieja, Mirambel, Montalbán, Monreal del Campo, Cella, Calaceite=Calaceit, Calanda, Híjar, Alcorisa, Sos "
+    "del Rey Católico=Sos, Uncastillo, Sádaba, Alhama de Aragón, Nuévalos, Castejón de Sos, Villanúa, Bielsa, Boltaña, Cerler, Loarre, "
+    "Beceite=Beseit, Sarrión, Figueruelas, Casetas, Mallén, Alfajarín, La Puebla de Alfindén, Cadrete, Fuendetodos, Maella, Escatrón, "
+    "Albalate del Arzobispo, Valdelinares, Alcalá de la Selva, Galve, Riglos, Gallocanta",
+ 3: "Leciñena, Perdiguera, Villamayor de Gállego, San Mateo de Gállego, Nuez de Ebro, Villafranca de Ebro, Osera de Ebro, Pastriz, "
+    "Botorrita, Mozota, Muel, Jaulín, Azuara, Herrera de los Navarros, Aguarón, Cosuenda, Paniza, Aladrén, Longares, Almonacid de la "
+    "Sierra, Alfamén, Calatorao, Lumpiaque, Rueda de Jalón, Urrea de Jalón, Plasencia de Jalón, Bardallur, Grisén, Pinseque, Novillas, "
+    "Magallón, Ainzón, Fuendejalón, Ambel, Bulbuente, Vera de Moncayo, Trasmoz, Añón de Moncayo, Litago, Lituénigo, Los Fayos, "
+    "Torrellas, Malón, Tabuenca, Maluenda, Paracuellos de Jiloca, Morata de Jiloca, Fuentes de Jiloca, Villafeliche, Munébrega, Terrer, "
+    "Aniñón, Villarroya de la Sierra, Torralba de Ribota, Cervera de la Cañada, Embid de Ariza, Bubierca, Ibdes, Jaraba, Calmarza, "
+    "Campillo de Aragón, Used, Tornos, Bello, Odón, Morata de Jalón, Cetina, Remolinos, Alcalá de Ebro, Cabañas de Ebro, Torres de "
+    "Berrellén, Sobradiel, Boquiñeni, Pradilla de Ebro, Luceni, Gotor, Jarque, Sestrica, Aranda de Moncayo, Calcena, Purujosa, Mesones "
+    "de Isuela, Tierga, Trasobares, Biota, Luna, Castejón de Valdejasa, Erla, Luesia, Biel, Layana, Castiliscar, Valpalmas, Ardisa, "
+    "Santa Eulalia de Gállego",
+ 4: "Murillo de Gállego, Agüero, Nonaspe, Fabara, Fayón, Chiprana, Sástago, Alborge, Gelsa, Velilla de Ebro, Bujaraloz, La Almolda, Gea "
+    "de Albarracín, Bronchales, Orihuela del Tremedal, Frías de Albarracín, Tramacastilla, Noguera de Albarracín, Griegos, Guadalaviar, "
+    "Villar del Cobo, Calomarde, Royuela, Moscardón, Santa Eulalia del Campo, Villarquemado, Caminreal, Burbáguena, Báguena, Luco de "
+    "Jiloca, Bañón, Ojos Negros, Villafranca del Campo, Alfambra, Perales del Alfambra, Aliaga, Escucha, Martín del Río, Ejulve, "
+    "Molinos, Castellote, Aguaviva, Mas de las Matas, La Ginebrosa, Foz-Calanda, Castelserás, Torrecilla de Alcañiz, Valdealgorfa, "
+    "Valjunquera, La Codoñera, Belmonte de San José, La Fresneda, Cretas, Mazaleón, Urrea de Gaén, Alloza, Ariño, Oliete, Alacón, "
+    "Muniesa, Lécera, Azaila, Vinaceite, Jatiel, Samper de Calanda, Manzanera, Albentosa, Valbona, Formiche Alto, Cabra de Mora, "
+    "Linares de Mora, Mosqueruela, Puertomingalvo, La Iglesuela del Cid, Tronchón, Villarluengo, Fortanete, Villarroya de los Pinares, "
+    "Allepuz, Gúdar, Camarena de la Sierra, Villel, Libros, Riodeva, Cedrillas, Corbalán, El Pobo",
+ 5: "Yebra de Basa, Fiscal, Campo, Seira, Sahún, Villanova, Chía, Anciles, Eriste, Bonansa, Montanuy, Capella, La Puebla de Castro, El "
+    "Grado, Naval, Abizanda, Colungo, Adahuesca, Bierge, Rodellar, Castejón del Puente, Berbegal, Peralta de Alcofea, Tardienta, Gurrea "
+    "de Gállego, Nueno, Arguis, Siétamo, Angüés, Casbas de Huesca, Castiello de Jaca, Aísa, Borau, Jasa, Aragüés del Puerto, Siresa, "
+    "Fago, Santa Cilia, Puente la Reina de Jaca, Berdún, Santa Cruz de la Serós, Bailo, Tramacastilla de Tena, Sandiniés, Escarrilla, "
+    "Lanuza, El Pueyo de Jaca, Hoz de Jaca, Alcampell, San Esteban de Litera, Albelda, Altorricón, Castillonroy, Baells, Camporrells, "
+    "Estopiñán, Torrente de Cinca, Candasnos, Ballobar, Zaidín, Velilla de Cinca, Osso de Cinca, Belver de Cinca, Alcolea de Cinca, "
+    "Albalate de Cinca, Binaced, Pueyo de Santa Cruz, Pomar de Cinca, Santalecina, Conchel, Selgua, Estadilla, Fonz, Peralta de la Sal, "
+    "Azanuy, Esplús, Ontiñena, Lanaja, Castejón de Monegros, Peñalba, Bolea, Garrapinillos, Monzalbarba, Montañana, Peñaflor, Juslibol, "
+    "Movera, Alfocea",
+},
+"animal_selva": {
+ 1: "mono=monos, tigre, jaguar, leopardo, gorila, chimpancé, loro, tucán, serpiente, anaconda, cocodrilo, elefante, orangután, "
+    "guacamayo, perezoso, pantera=pantera negra",
+ 2: "boa=boa constrictor, pitón, caimán, tapir, capibara=carpincho, oso hormiguero, puma, ocelote, rana, rana venenosa=rana dardo=rana "
+    "flecha, iguana, camaleón, mono araña, mono aullador, tití, bonobo, mandril, lémur, okapi, gibón, tarsero, colibrí, cacatúa, ave "
+    "del paraíso, pavo real, quetzal, piraña, anguila eléctrica, armadillo, coatí, kinkajú, murciélago, hormiga=hormigas, "
+    "termita=termitas, araña, tarántula, mariposa, mariposa morfo, escarabajo, mosquito, ciempiés, escorpión, tigre de Bengala, tigre "
+    "de Sumatra, leopardo nublado, oso malayo, rinoceronte, pecarí, nutria gigante, delfín rosado, manatí, tortuga, lagarto, gecko, "
+    "basilisco, cobra=cobra real, mamba=mamba verde, víbora, salamandra, sapo, hoatzín, harpía=águila harpía, loro gris, casuario, "
+    "pitón reticulada, gavial, hormiga bala, hormiga cortadora de hojas, avispa, abeja, sanguijuela, caracol, cucaracha, insecto palo, "
+    "mantis, cigarra, luciérnaga, macaco, mono capuchino, mono ardilla",
+ 3: "tamarino, mono narigudo=nasique, hipopótamo pigmeo, pangolín, civeta, binturong, puercoespín, agutí, paca, oso de anteojos, "
+    "margay, jaguarundi, tigrillo, gorila de montaña, elefante asiático, elefante de bosque, cálao, rana arborícola, rana de ojos "
+    "rojos, ranita de cristal, serpiente coral=coral, arapaima=paiche, bagre=pez gato, escolopendra, araña bananera=araña del plátano, "
+    "ara, bongo, duiker, nutria, langur, loris, gálago, aye-aye, fosa, olingo, sakí, uakarí, mono nocturno, mono león dorado=tití león "
+    "dorado=tamarino león, marmoset, perezoso de tres dedos",
+ 4: "perezoso de dos dedos, ciervo ratón, turaco, guacamayo jacinto, aracari, tángara, manaquín, gallito de las rocas, trogón, martín "
+    "pescador, guácharo, águila monera, faisán, gallo bankiva, terciopelo=fer-de-lance, cascabel muda=bushmaster, víbora de foseta, "
+    "iguana verde, lagarto Jesucristo, tortuga de río, matamata, cecilia, raya de agua dulce, pez disco, neón, candirú, escarabajo "
+    "Hércules, escarabajo rinoceronte, escarabajo Goliat",
+ 5: "insecto hoja, tarántula Goliat, araña errante, rinoceronte de Sumatra, rinoceronte de Java, tapir malayo, mono colobo=colobo, mono "
+    "de Diana, cercopiteco, mangabey, drill, siamang, chimpancé pigmeo, ocelote, gato de Borneo, tigre malayo, pitón birmana, boa "
+    "esmeralda, serpiente liana, dragón volador, rana de Darwin, sapo de caña, pecarí de collar, Baloo, Bagheera, Shere Khan, Kaa, Rey "
+    "Louie, Chita, King Kong",
+},
+"en_barco": {
+ 1: "ancla, timón, vela=velas, mástil, capitán, marinero=marineros, salvavidas, camarote=camarotes, cubierta, proa, popa, bote "
+    "salvavidas=botes salvavidas, motor, bandera, puente de mando=puente, chaleco salvavidas=chaleco",
+ 2: "babor, estribor, baño=aseo=wc=váter, ducha, cama, ventana, puerta, lavabo, quilla, casco, bodega, cabina, camarero, cocina=galera, comedor, piscina, tripulación, pasajeros=pasajero, "
+    "timonel, contramaestre, grumete, cocinero, oficial, sala de máquinas, máquinas, hélice, chimenea, cuerda=cuerdas, cabo=cabos, "
+    "nudo=nudos, red=redes, caña de pescar=cañas de pescar, brújula, mapa=mapas, carta náutica, radar, sonar, GPS, radio, catalejo, "
+    "prismáticos, mascarón de proa=mascarón, bauprés, botavara, foque, vela mayor=mayor, génova, spinnaker, escotilla, ojo de "
+    "buey=portilla, barandilla=borda, pasarela, escalerilla, rampa, garaje, coches, contenedores, grúa, carga, pescado, litera=literas, "
+    "hamaca=hamacas, bar, restaurante, casino, discoteca, teatro, spa, gimnasio, tobogán, tumbonas, enfermería, médico, tienda, piloto, "
+    "práctico, sirena, bocina, campana, cadena, molinete, cabrestante, defensas, bichero, remo=remos, bomba de achique",
+ 3: "achicador, sentina, cuaderno de bitácora=bitácora, sextante, rosa de los vientos, compás, sonda, ecosonda, cofa, vigía, palo "
+    "mayor, trinquete, mesana, verga=vergas, jarcia=jarcias, obenques, estay, drizas, escotas, aparejo, polea=poleas, winch, cornamusa, "
+    "bandera pirata=Jolly Roger, cañón=cañones, pirata=piratas, tesoro, cofre, ron, polizón, maquinista, primer oficial, sobrecargo, "
+    "aro salvavidas, balsa salvavidas, bengala=bengalas, extintor, lancha, neumática=zódiac, kayak, moto de agua, nasas, cebo, "
+    "tablón=plancha, ratas, remeros, mareo, gaviotas, timonera, sala de radio, camarote del capitán, castillo de proa, toldilla, "
+    "alcázar",
+ 4: "combés, entrepuente, sollado, pañol, santabárbara, carbonera, caldera=calderas, línea de flotación, obra viva, obra muerta, roda, "
+    "codaste, sobrequilla, cuaderna=cuadernas, bao=baos, tablazón, regala, amura, aleta, espejo de popa, imbornal, escobén, bita=bitas, "
+    "pescante, chalupa, tender, palangre, aparejos, jefe de máquinas, segundo oficial, radiotelegrafista, pinche, mozo, motón, roldana, "
+    "mosquetón, corredera, anemómetro, barómetro, ancla de respeto",
+ 5: "francobordo, guindola, cabina de mando, sala de mandos, bodega de carga, tanque=tanques, depósito de combustible, gasóleo, hielo, "
+    "red de arrastre, arpón, mesa de cartas, VHF, AIS, piloto automático, plotter, sonda de pesca, balizas, luces de navegación, luz de "
+    "tope, fondeo, amarras, estacha, guindaste, cabullería, lona, toldo, bimini, solárium, flybridge, bañera, trampilla, achique, "
+    "escora, timón de caña=caña del timón, rueda del timón, orza, sable, gratil, baluma, puño",
+},
+})
