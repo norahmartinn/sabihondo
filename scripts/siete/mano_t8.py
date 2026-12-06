@@ -4143,3 +4143,199 @@ MANO.update({
     "escora, timón de caña=caña del timón, rueda del timón, orza, sable, gratil, baluma, puño",
 },
 })
+MANO.update({
+"forma_cansado": {
+ 1: "cansado=cansada=cansao, agotado=agotada, reventado=reventada=reventao, muerto=muerta, hecho polvo=hecha polvo, molido=molida, "
+    "rendido=rendida, exhausto=exhausta, destrozado=destrozada, fatigado=fatigada, roto=rota, baldado=baldada, sin energía=sin "
+    "energías, KO=k.o.=ko=noqueado",
+ 2: "hecho mierda=hecho una mierda=hecha mierda=hecha una mierda=hecho caca, hecho trizas=hecha trizas, hecho cisco=hecha cisco, hecho "
+    "papilla, hecho un trapo=hecha un trapo, hecho unos zorros=hecha unos zorros, hecho fosfatina, hecho migas, hecho añicos, hecho "
+    "puré, hecho un guiñapo=guiñapo, derrengado=derrengada, deslomado=deslomada, extenuado=extenuada, sin fuerzas, sin pilas=sin "
+    "batería=con las pilas gastadas=sin gasolina, muerto de cansancio=muerta de cansancio, muerto en vida, zombi=zombie, "
+    "fundido=fundida, quemado=quemada, petado=petada=petao, derrotado=derrotada, cansadísimo=cansadísima, más muerto que vivo, no puedo"
+    " más=no puedo con mi alma=no puedo ni con mi alma=no puedo ni con mi cuerpo, para el arrastre, en las últimas, "
+    "arrastrándome=arrastrado, con la lengua fuera, echando el bofe=echar el bofe, sin aliento, asfixiado, cascado=cascada, "
+    "frito=frita, machacado=machacada, triturado, apaleado, molido a palos, deshecho=deshecha, flojo=floja, débil, "
+    "desfallecido=desfallecida, hecho un asco, agotadísimo=agotadísima",
+ 3: "pocho=pocha, chof, aplatanado=aplatanada, amodorrado, adormilado, somnoliento, con sueño=muerto de sueño=caerse de sueño=me caigo "
+    "de sueño, desriñonado, escacharrado, mustio=mustia, lacio, consumido, muerto matao=muerta matá=muertito, reventaíto=reventadito, "
+    "hecho un cromo, sin fuelle, sin chispa, bajo de pilas=bajo de batería, cansancio, agotamiento, fatiga, extenuación, quemado del "
+    "trabajo=burnout=burn out, tirado=tirada, hecho un zombi, ojeroso=con ojeras, a rastras, rendidito, al límite",
+ 4: "escoñado=escoñada, descoyuntado, desmadejado, laso, abatido, lánguido, decaído, alicaído, mohíno, quebrantado, renqueante, "
+    "derrumbado, tired, exhausted, cansat=rebentat, canso=cansa, nekatuta, fatigué, stanco",
+ 5: "molido como una alfombra, con el depósito vacío, hecho una braga=hecha una braga, hecho una pena, en reserva, para el desguace, "
+    "más cansado que un perro, matado, reventado como un perro, groggy=grogui",
+},
+"tiene_cristal": {
+ 1: "ventana=ventanas, gafas=gafa, vaso=vasos, espejo, botella, copa, reloj, móvil=teléfono=smartphone=iPhone, pantalla, "
+    "televisión=tele=televisor, coche, bombilla, puerta, escaparate, lámpara, microondas, horno, mesa",
+ 2: "lupa, gafas de sol, parabrisas, acuario=pecera, jarra, florero=jarrón, frasco, tarro=bote, bote de cristal, vitrina, ventanilla, "
+    "lentes=lente, prismáticos, telescopio, microscopio, cámara=cámara de fotos, objetivo, mampara=mampara de ducha, ducha, "
+    "invernadero, marco=marco de fotos=portarretratos, cuadro, bola de nieve, bola de cristal, reloj de arena, termómetro, lámpara de "
+    "araña=araña, vitrocerámica, placa de inducción, nevera=frigorífico, lavadora, cafetera, jarra medidora, probeta, tubo de ensayo, "
+    "matraz, pipeta, gafas de bucear=gafas de buceo=máscara de buceo, faros=faro, retrovisor=espejo retrovisor, foco, linterna, "
+    "fluorescente, farola, semáforo, vidriera=vidrieras, rosetón, iglesia, catedral, edificio, rascacielos, balcón, claraboya, "
+    "tragaluz, ojo de buey, mirilla, cristalera, puerta corredera, mostrador, tablet=tableta, ordenador=portátil, monitor, "
+    "smartwatch=reloj inteligente, brújula, zapatito de cristal=zapato de Cenicienta=zapato de cristal, decantador, licorera, copa de "
+    "vino, plato=platos, fuente de horno=Pyrex, jarra de cerveza, frasco de perfume=perfume, salero, aceitera, vinagrera, azucarero, "
+    "cenicero, pisapapeles, figuras de cristal=figurita, bola de Navidad=bolas de Navidad, canica=canicas, terrario, autobús=bus, tren,"
+    " avión, barco, ascensor, cabina telefónica, marquesina=parada de autobús, urna, botellín, tetera, tazón, taza, cuenco, bol, "
+    "ensaladera, portavelas, quinqué, farol, estantería, puerta del horno",
+ 3: "monóculo, quevedos, anteojos, catalejo, periscopio, caleidoscopio, prisma, proyector, cámara oscura, reloj de bolsillo, termo, "
+    "panel solar=placa solar, fibra óptica, botella de leche, sifón, porrón, garrafa=damajuana, frasco de mermelada, bote de conservas,"
+    " ampolla, vial, cuentagotas, biberón, copa de champán, vaso de chupito=chupito, caña, catavino, lámpara de aceite, cúpula de "
+    "cristal=campana de cristal, quesera, mantequera, bote de galletas=galletero, caramelera, cristalería, vajilla, mosaico, papamóvil,"
+    " cristal blindado, ataúd de Blancanieves=ataúd de cristal, rosa de La Bella y la Bestia, lámpara de lava, pantalla del móvil, "
+    "gafas graduadas=gafas de ver, máscara de soldar, mirador, galería, techo solar, luna del coche=luna trasera, ventanilla del coche,"
+    " puerta de la ducha, fuente, lámpara de mesa, aplique, plafón, flexo",
+ 4: "barómetro, higrómetro, tubo de rayos catódicos, válvula de vacío, linterna mágica, retroproyector, diapositiva, bombilla de "
+    "filamento, botella de Leyden, alambique, retorta, embudo de decantación, bureta, placa de Petri, portaobjetos, cubreobjetos, "
+    "desecador, vidrio de reloj, campana de vacío, pantalla de plasma, vidrio templado, cristal de Murano, cristal de Bohemia, lágrima "
+    "de Batavia, pecera de bola, botella de vino, mesa de cristal=mesa de vidrio, puerta de cristal, escalera de cristal, suelo de "
+    "cristal, pasarela de cristal, mirador de cristal, Palacio de Cristal, pirámide del Louvre, Crystal Palace",
+ 5: "Skywalk, The Shard, copa de Baccarat, frasco de Chanel, Gorilla Glass, Google Glass, pantalla LCD, lámpara Tiffany, bola de "
+    "discoteca, espejo de mano, espejo del baño, botella de Coca-Cola, botellín de Mahou, bote de Nocilla, tarro de Nutella",
+},
+"cancion_raphael": {
+ 1: "Mi gran noche=Gran noche=La gran noche, Escándalo, Yo soy aquel, Como yo te amo, Qué sabe nadie=Que sabe nadie, Digan lo que "
+    "digan, Hablemos del amor, El tamborilero=Tamborilero, Cuando tú no estás, Estuve enamorado, En carne viva, Yo sigo siendo "
+    "aquel=Sigo siendo aquel",
+ 2: "Al ponerse el sol, Cierro mis ojos, Desde aquel día, Balada triste de trompeta, Maravilloso corazón=Maravilloso corazón "
+    "maravilloso, Los amantes, Despertar al amor, Que nadie sepa mi sufrir, Gracias a la vida, Infinitos bailes, Loco por cantar, "
+    "Adoro, Toco madera",
+ 3: "Aleluya, Resistiré",
+ 4: "Ave María, Noche de paz",
+ 5: "",
+},
+"personaje_shinchan": {
+ 1: "Shin Chan=Shin-chan=Shinchan=Shinnosuke=Shinnosuke Nohara=Shin, Misae=Misae Nohara=madre de Shin Chan=la madre=mamá, "
+    "Hiroshi=Hiroshi Nohara=padre de Shin Chan=el padre=papá, Himawari=Himawari Nohara=Hima=la hermana=hermana de Shin Chan, "
+    "Nevado=Shiro=el perro=perro de Shin Chan, Kazama=Toru Kazama=Kazama Toru=Toru=Tōru, Masao=Masao Sato, Nené=Nene=Nene Sakurada, "
+    "Bo=Bo-chan=Bochan=Bo Suzuki, Ultrahéroe=Action Kamen, señorita Yoshinaga=Yoshinaga=Midori Yoshinaga=Midori=señorita Midori, "
+    "señorita Matsuzaka=Matsuzaka=Ume Matsuzaka=Ume, el director=director=director de la guardería=Bunta Takakura=Bunta=Takakura=Enchou",
+ 2: "Ai=Ai Suotome=Ai-chan, Kantam Robo=Kantam, Buriburizaemon=Buriburi=cerdito=cerdo, Nanako=Nanako Ohara=señorita Nanako, abuelo "
+    "Ginnosuke=Ginnosuke=Ginnosuke Nohara=el abuelo, señorita Ageo=Ageo=Masumi Ageo, Micchi, Yoshirin, Musae=Musae Koyama",
+ 3: "Kuroiso, conejo de Nené=Usagi",
+ 4: "",
+ 5: "",
+},
+"ciudad_extremadura": {
+ 1: "Badajoz, Cáceres, Mérida, Plasencia, Don Benito, Almendralejo, Villanueva de la Serena, Navalmoral de la Mata=Navalmoral, Zafra, "
+    "Trujillo, Coria, Montijo, Olivenza, Jerez de los Caballeros, Guadalupe",
+ 2: "Villafranca de los Barros, Miajadas, Moraleja, Talayuela, Hervás, Jaraíz de la Vera, Jarandilla de la Vera, Llerena, Azuaga, "
+    "Fregenal de la Sierra, Castuera, Alburquerque, Valencia de Alcántara, Alcántara, Brozas, Arroyo de la Luz, Malpartida de Cáceres, "
+    "Casar de Cáceres, Garrovillas de Alconétar=Garrovillas, Fuente de Cantos, Los Santos de Maimona, Burguillos del Cerro, Barcarrota,"
+    " Talavera la Real, Puebla de la Calzada, Guareña, Calamonte, Lobón, San Vicente de Alcántara, Herrera del Duque, Talarrubias, "
+    "Puebla de Alcocer, Cabeza del Buey, Siruela, Campanario, Quintana de la Serena, Zalamea de la Serena, Monesterio, Logrosán, "
+    "Montánchez, Medellín, Orellana la Vieja, Navalvillar de Pela, Santa Amalia, Hornachos, Aceuchal, Villanueva del Fresno, Alconchel,"
+    " Cuacos de Yuste, Losar de la Vera, Villanueva de la Vera, Valverde de la Vera, Garganta la Olla, Baños de Montemayor, Cabezuela "
+    "del Valle, Jerte, Tornavacas, Navaconcejo, Piornal, Caminomorisco, Nuñomoral, Pinofranqueado, Casar de Palomero, Ladrillar, "
+    "Casares de las Hurdes, Hoyos, San Martín de Trevejo, Valverde del Fresno, Gata, Granadilla, Galisteo, Montehermoso, Almaraz, "
+    "Malpartida de Plasencia, Serradilla, Torrejón el Rubio, Pueblonuevo del Guadiana, Valdelacalzada, Guadiana, Vegaviana, Alange, La "
+    "Zarza, Ribera del Fresno, Oliva de la Frontera, Higuera la Real, Segura de León",
+ 3: "Aldeanueva de la Vera, Madrigal de la Vera, Pasarón de la Vera, Collado, Talaveruela de la Vera, Viandar de la Vera, Robledillo de"
+    " la Vera, Tejeda de Tiétar, Valdastillas, Rebollar, El Torno, Casas del Castañar, Barrado, Cabrero, Aldeanueva del Camino, Abadía,"
+    " Segura de Toro, Gargantilla, Casas del Monte, La Garganta, Eljas, Robledillo de Gata, Descargamaría, Torre de Don Miguel, "
+    "Villasbuenas de Gata, Perales del Puerto, Acebo, Cilleros, Santibáñez el Alto, Torrecilla de los Ángeles, Villanueva de la Sierra,"
+    " Hernán-Pérez, Zarza la Mayor, Ceclavín, Acehúche, Portezuelo, Torrejoncillo, Holguera, Riolobos, Carcaboso, Aceituna, Guijo de "
+    "Galisteo, Ahigal, Guijo de Granadilla, Zarza de Granadilla, Mohedas de Granadilla, Oliva de Plasencia, Casatejada, Saucedilla, "
+    "Serrejón, Toril, Belvís de Monroy, Romangordo, Casas de Miravete, Higuera de Albalat, Jaraicejo, Mirabel, Pedroso de Acim, "
+    "Cañaveral, Hinojal, Talaván, Monroy, Santiago del Campo, Navas del Madroño, Mata de Alcántara, Piedras Albas, Estorninos, Santiago"
+    " de Alcántara, Herrera de Alcántara, Carbajo, Cedillo, Membrío, Salorino, Herreruela, Aliseda, Villar del Rey, La Codosera, La "
+    "Roca de la Sierra, Puebla de Obando, Cordobilla de Lácara, La Nava de Santiago, Mirandilla, Trujillanos, San Pedro de Mérida, "
+    "Valverde de Mérida, Don Álvaro, Villagonzalo, Oliva de Mérida, Puebla de la Reina, Palomas, Valdetorres, Esparragalejo, Aljucén, "
+    "La Garrovilla, Arroyo de San Serván, Torremayor, Solana de los Barros, Villalba de los Barros, Hinojosa del Valle, Valencia de "
+    "Mombuey, Cheles, Higuera de Vargas, Táliga, La Albuera, Valverde de Leganés, Almendral, Nogales, Salvaleón, Salvatierra de los "
+    "Barros, Feria, La Parra, Santa Marta",
+ 4: "Fuentes de León, Cabeza la Vaca, Calera de León, Montemolín, Pallares, Usagre, Bienvenida, Calzadilla de los Barros, Medina de las"
+    " Torres, Puebla de Sancho Pérez, Ahillones, Berlanga, Valverde de Llerena, Granja de Torrehermosa, Peraleda del Zaucejo, Campillo "
+    "de Llerena, Higuera de Llerena, Maguilla, Retamal de Llerena, Casas de Reina, Reina, Trasierra, Fuente del Arco, Malcocinado, "
+    "Valencia de las Torres, Valencia del Ventoso, Valdecaballeros, Castilblanco, Villarta de los Montes, Helechosa de los Montes, "
+    "Fuenlabrada de los Montes, Garbayuela, Tamurejo, Baterno, Esparragosa de Lares, Sancti-Spíritus, Peñalsordo, Zarza Capilla, "
+    "Capilla, Garlitos, Risco, Casas de Don Pedro, Acedera, Rena, Villar de Rena, Mengabril, Madrigalejo, Zorita, Valdefuentes, "
+    "Alcuéscar, Aldea del Cano, Torremocha, Cañamero, Berzocana, Deleitosa, Ibahernando, Santa Cruz de la Sierra, Robledillo de "
+    "Trujillo, Plasenzuela, Ruanes, Santa Ana, Conquista de la Sierra, Herguijuela, Madroñera, Garciaz, Aldeacentenera, La Cumbre, "
+    "Puerto de Santa Cruz, Escurial, Villamesías, Abertura, Campo Lugar, Alcollarín",
+ 5: "Valdelacasa de Tajo, Peraleda de San Román, Garvín, Bohonal de Ibor, Mesas de Ibor, Fresnedoso de Ibor, Navalvillar de Ibor, "
+    "Castañar de Ibor, Robledollano, Alía, Majadas, Rosalejo, Tiétar, Pueblonuevo de Miramontes, Peraleda de la Mata, Valdehúncar, "
+    "Berrocalejo, El Gordo, Valdivia, Sagrajas, Gévora, Novelda del Guadiana, Villafranco del Guadiana, Entrerríos, Torrefresneda, "
+    "Valdehornillos, Hernán Cortés, Vivares, Gargáligas, Zurbarán, Alvarado, Balboa, Pizarro, Barbaño, Puebla de Argeme, Rincón de "
+    "Ballesteros, Obando, Yelbes, Ruecas",
+},
+"animal_mar": {
+ 1: "tiburón=tiburones, ballena=ballenas, delfín=delfines, pulpo, medusa=medusas, estrella de mar, pez payaso=Nemo, orca=ballena "
+    "asesina, foca, tortuga marina=tortuga=tortuga de mar, calamar, cangrejo, caballito de mar, gamba, langosta, sardina, atún, "
+    "pez=peces",
+ 2: "pez espada, manta raya=mantarraya=manta, raya, morena, mejillón, almeja, ostra, erizo de mar=erizo, sepia=jibia, nécora, "
+    "centollo=centolla, bogavante, langostino, cigala, percebe, lobo marino, león marino, morsa, narval, beluga, cachalote, ballena "
+    "azul, ballena jorobada=yubarta, tiburón blanco, tiburón martillo=pez martillo, tiburón ballena, pez globo, pez luna, "
+    "anémona=anémona de mar, coral=corales, esponja=esponja de mar, pingüino, manatí, dugongo, nutria marina=nutria de mar=nutria, "
+    "merluza, bacalao, salmón, boquerón, anchoa, lubina, dorada, rape, lenguado, rodaballo, mero, besugo, caballa, jurel, bonito, pez "
+    "volador, barracuda, pez león, pez cirujano=Dory, pez ángel, pez loro, pez piedra, foca monje, elefante marino, krill, berberecho, "
+    "navaja, vieira, zamburiña, caracola, lapa, bígaro, cangrejo ermitaño, quisquilla, carabinero, pepino de mar=holoturia, rémora, "
+    "calamar gigante, congrio, arenque, marsopa, chipirón, pez abisal, tintorera, pez rata, salmonete, pargo, sargo, gallo, palometa, "
+    "pez limón, pez vela, marlín, plancton=zooplancton",
+ 3: "tiburón tigre, tiburón toro, tiburón peregrino, tiburón nodriza, marrajo, cazón, pintarroja, mielga, angelote, raya eléctrica=pez "
+    "torpedo=torpedo, pez sapo, pulpo de anillos azules, tortuga laúd, tortuga boba, tortuga verde, carey, serpiente marina, iguana "
+    "marina, dragón de mar, lamprea, esturión, pez linterna, rape abisal, pez víbora, calderón, delfín mular, rorcual, ballena franca, "
+    "ballena gris, zifio, foca leopardo, oso polar, pingüino emperador, carabela portuguesa, aguamala=aguaviva, pulpo dumbo, pulpo "
+    "gigante, nautilo, argonauta, pota, cangrejo araña, buey de mar, santiaguiño, cigarra de mar, galera, ostra perlera, ostión, "
+    "coquina, chirla, oreja de mar, gusano de fuego, gusano marino, nudibranquio, babosa de mar, liebre de mar, ofiura, lirio de "
+    "mar=crinoideo, ascidia, gorgonia, cocodrilo marino=cocodrilo de agua salada, mújol=lisa, corvina, pez cofre, pez erizo, pez "
+    "escorpión=cabracho, escorpena, rascacio, pez aguja=aguja, pez trompeta, pez murciélago, pez mandarín, pez de San Pedro=San Pedro, "
+    "japuta, abadejo, eglefino, fletán=halibut, platija, solla, maruca, bacaladilla, faneca, chicharro, espadín, alacha, boga, chopa, "
+    "salpa, oblada, dentón, breca, herrera, lecha, serviola, llampuga, atún rojo, bonito del norte, albacora, melva, estornino",
+ 4: "foca de Weddell, foca de Groenlandia, foca gris, foca común, foca peletera=lobo fino, leopardo marino, vaca marina de Steller, "
+    "tiburón duende, tiburón anguila, tiburón de Groenlandia, tiburón megaboca, tiburón zorro, tiburón azul, tiburón mako, tiburón "
+    "limón, tiburón de puntas negras, tiburón de arrecife, pez guitarra, pez sierra, quimera, celacanto, pez remo, rey de los arenques,"
+    " pez dragón, pez hacha, pez ogro, pez pelícano, pez gota, isópodo gigante, cangrejo yeti, cangrejo de los cocoteros, cangrejo "
+    "violinista, cangrejo azul, cangrejo real, langosta espinosa, langostino tigre, gamba roja, gamba blanca, camarón, copépodo, "
+    "anfípodo, balano=bellota de mar, cirrípedo, sepiola, calamar vampiro, calamar colosal, pulpo mimo, calamar de Humboldt, avispa de "
+    "mar, medusa inmortal, medusa luna, medusa huevo frito, ctenóforo, sifonóforo, pirosoma, gusano tubícola, gusano bobbit, esponja de"
+    " cristal, coral cerebro, coral rojo, albatros, petrel, pardela, alcatraz, frailecillo, gaviota, cormorán, pelícano, charrán",
+ 5: "dátil de mar, nacra, caracol marino, cañadilla=murex, busano, caracol cono, cauri, quitón, bivalvo, gasterópodo, cefalópodo, "
+    "crustáceo, equinodermo, cnidario, cetáceo, pinnípedo, sirénido, anguila, angula, pez napoleón, pez Picasso, pez emperador, pez "
+    "mariposa, pez damisela, pez ballesta, gobio, blenio, budión, serrano, cabrilla, mero de roca, cherna, doncella, rubio",
+},
+"en_hotel": {
+ 1: "cama=camas, recepción, habitación=habitaciones, piscina, ascensor, recepcionista, toallas=toalla, baño=cuarto de baño, ducha, "
+    "llave=llaves, tarjeta=tarjeta de la habitación, desayuno=desayuno buffet=buffet=bufé, restaurante, bar, minibar, televisión=tele, "
+    "botones, almohada=almohadas",
+ 2: "armario, perchas=percha, caja fuerte, secador=secador de pelo, champú, gel, jabón=jaboncitos, albornoz, zapatillas, gorro de "
+    "ducha, kit de costura, cepillo de dientes, pasta de dientes, crema, amenities, botella de agua=agua, cafetera, hervidor, tetera, "
+    "nevera, aire acondicionado=aire, calefacción, cortinas, lámpara, mesita de noche=mesilla, escritorio, silla, sillón, sofá, espejo,"
+    " teléfono, wifi, mando=mando a distancia, carta de almohadas, servicio de habitaciones=room service, menú=carta, cartel de no "
+    "molestar=no molestar, pasillo=pasillos, escaleras, salida de emergencia, extintor, vestíbulo=hall=lobby, "
+    "conserje=conserjería=concierge, portero, aparcacoches, aparcamiento=parking=garaje, gimnasio, spa, sauna, jacuzzi, baño turco, "
+    "masajes=masaje, peluquería, tienda, tumbonas=hamacas, socorrista, animadores=animación, miniclub=club infantil, discoteca, salón, "
+    "sala de reuniones, sala de conferencias=salón de eventos, terraza, azotea, jardín, camarera de pisos=camarera, limpieza, camarero,"
+    " cocinero, chef, director, gerente, maletero, carro de equipaje=carrito, maletas=maleta, huéspedes=huésped=clientes, turistas, "
+    "check-in, check-out, factura, folletos, mapa=mapa de la ciudad=plano, periódico, plancha, tabla de planchar, colchón, sábanas, "
+    "edredón, manta=mantas, cojines, balcón, vistas, ventana, persianas, moqueta, alfombra, cuadros, flores, timbre, "
+    "campanilla=campana, mostrador, cama de matrimonio, camas individuales, cuna, cama supletoria, suite, habitación doble, habitación "
+    "individual, ropa de cama, papel higiénico, bañera, váter=wc, lavabo, bidé, papelera, enchufes, cargador, despertador, reloj, "
+    "estrellas, piscina climatizada, piscina infantil, tobogán, pista de tenis, pádel, campo de golf=golf, pulsera=pulsera de todo "
+    "incluido, todo incluido, media pensión, pensión completa, contraseña del wifi, máquina expendedora, máquina de hielo, cubitera, "
+    "lavandería, tintorería, consigna, guardarropa, lámpara de araña, piano, pianista, barman, cócteles, cafetería, comedor, cocina, "
+    "personal, seguridad, vigilante, cámaras de seguridad, mantenimiento, puerta giratoria, hoja de reclamaciones=hojas de "
+    "reclamaciones, bombones=chocolatina, cisne de toallas, detector de humo, número de habitación, plantas, sombrillas, chiringuito",
+ 3: "libro de registro, datáfono, cajero, snacks, adaptador, aspersores, ascensorista, gobernanta, jefe de recepción, recepción 24 "
+    "horas, auditor de noche, relaciones públicas, sumiller, maître, mozo de equipajes, mozo, valet, mayordomo, kids club, "
+    "espectáculo=show nocturno, karaoke, bingo, aquagym, zumba, minidisco, toallas de piscina, tarjeta de toallas, buffet libre, "
+    "desayuno continental, desayuno incluido, late check-out, early check-in, upgrade, tasa turística, propina, reserva, overbooking, "
+    "plano de evacuación, alarma de incendios, botiquín, dosificadores, kit de afeitado, cuchilla de afeitar, peine, gorro, "
+    "bastoncillos, lima de uñas, limpiazapatos=betún, calzador, toallitas, pañuelos, cápsulas de café, sobres de azúcar, galletas, "
+    "fruta de bienvenida, cava de bienvenida, carta de bienvenida, colgador de puerta, mirilla, cadena de la puerta, cerrojo, "
+    "tarjetero, interruptor de tarjeta, termostato, ventilador, radiador, carta de minibar, excursiones, alquiler de coches, alquiler "
+    "de bicis, traslado al aeropuerto=transfer, shuttle, autobús del hotel, taxi, libro de quejas, encuesta de satisfacción, Biblia, "
+    "salón de belleza, manicura, peluquero, masajista, entrenador personal, monitor, sala de juegos, billar, futbolín, ping-pong, "
+    "biblioteca, sala de lectura, capilla, salón de baile, terraza chill out, rooftop, bar de la piscina, piscina cubierta, solárium, "
+    "hidromasaje, circuito termal, vestuarios, taquillas, ducha de la piscina",
+ 4: "office, almacén, lencería, sala de calderas, cuarto de máquinas, montacargas, ascensor de servicio, entrada de servicio, escalera "
+    "de servicio, cámara frigorífica, economato, comedor de personal, centralita, telefonista, jefe de cocina, jefe de sala, night "
+    "auditor, guest relations, front desk, habitación adaptada, habitaciones comunicadas, cama king size, cama queen size, sofá cama, "
+    "galán de noche, portamaletas, banqueta de maletas, kit de bienvenida, servicio de cobertura=turndown, menú de almohadas, almohada "
+    "viscoelástica, chocolate en la almohada, felpudo, cartel de prohibido fumar, cenicero, rociadores, luz de emergencia",
+ 5: "congreso, convención, boda, banquete, luna de miel, despedida de soltero, viaje de fin de curso, Imserso",
+},
+})

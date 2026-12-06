@@ -1,0 +1,325 @@
+respuesta;alias;nivel;orden_a_mano
+cama;camas;1;1000000000
+recepción;;1;999999999
+habitación;habitaciones;1;999999998
+piscina;;1;999999997
+ascensor;;1;999999996
+recepcionista;;1;999999995
+toallas;toalla;1;999999994
+baño;cuarto de baño;1;999999993
+ducha;;1;999999992
+llave;llaves;1;999999991
+tarjeta;tarjeta de la habitación;1;999999990
+desayuno;desayuno buffet|buffet|bufé;1;999999989
+restaurante;;1;999999988
+bar;;1;999999987
+minibar;;1;999999986
+televisión;tele;1;999999985
+botones;;1;999999984
+almohada;almohadas;1;999999983
+armario;;2;1000000000
+perchas;percha;2;999999999
+caja fuerte;;2;999999998
+secador;secador de pelo;2;999999997
+champú;;2;999999996
+gel;;2;999999995
+jabón;jaboncitos;2;999999994
+albornoz;;2;999999993
+zapatillas;;2;999999992
+gorro de ducha;;2;999999991
+kit de costura;;2;999999990
+cepillo de dientes;;2;999999989
+pasta de dientes;;2;999999988
+crema;;2;999999987
+amenities;;2;999999986
+botella de agua;agua;2;999999985
+cafetera;;2;999999984
+hervidor;;2;999999983
+tetera;;2;999999982
+nevera;;2;999999981
+aire acondicionado;aire;2;999999980
+calefacción;;2;999999979
+cortinas;;2;999999978
+lámpara;;2;999999977
+mesita de noche;mesilla;2;999999976
+escritorio;;2;999999975
+silla;;2;999999974
+sillón;;2;999999973
+sofá;;2;999999972
+espejo;;2;999999971
+teléfono;;2;999999970
+wifi;;2;999999969
+mando;mando a distancia;2;999999968
+carta de almohadas;;2;999999967
+servicio de habitaciones;room service;2;999999966
+menú;carta;2;999999965
+cartel de no molestar;no molestar;2;999999964
+pasillo;pasillos;2;999999963
+escaleras;;2;999999962
+salida de emergencia;;2;999999961
+extintor;;2;999999960
+vestíbulo;hall|lobby;2;999999959
+conserje;conserjería|concierge;2;999999958
+portero;;2;999999957
+aparcacoches;;2;999999956
+aparcamiento;parking|garaje;2;999999955
+gimnasio;;2;999999954
+spa;;2;999999953
+sauna;;2;999999952
+jacuzzi;;2;999999951
+baño turco;;2;999999950
+masajes;masaje;2;999999949
+peluquería;;2;999999948
+tienda;;2;999999947
+tumbonas;hamacas;2;999999946
+socorrista;;2;999999945
+animadores;animación;2;999999944
+miniclub;club infantil;2;999999943
+discoteca;;2;999999942
+salón;;2;999999941
+sala de reuniones;;2;999999940
+sala de conferencias;salón de eventos;2;999999939
+terraza;;2;999999938
+azotea;;2;999999937
+jardín;;2;999999936
+camarera de pisos;camarera;2;999999935
+limpieza;;2;999999934
+camarero;;2;999999933
+cocinero;;2;999999932
+chef;;2;999999931
+director;;2;999999930
+gerente;;2;999999929
+maletero;;2;999999928
+carro de equipaje;carrito;2;999999927
+maletas;maleta;2;999999926
+huéspedes;huésped|clientes;2;999999925
+turistas;;2;999999924
+check-in;;2;999999923
+check-out;;2;999999922
+factura;;2;999999921
+folletos;;2;999999920
+mapa;mapa de la ciudad|plano;2;999999919
+periódico;;2;999999918
+plancha;;2;999999917
+tabla de planchar;;2;999999916
+colchón;;2;999999915
+sábanas;;2;999999914
+edredón;;2;999999913
+manta;mantas;2;999999912
+cojines;;2;999999911
+balcón;;2;999999910
+vistas;;2;999999909
+ventana;;2;999999908
+persianas;;2;999999907
+moqueta;;2;999999906
+alfombra;;2;999999905
+cuadros;;2;999999904
+flores;;2;999999903
+timbre;;2;999999902
+campanilla;campana;2;999999901
+mostrador;;2;999999900
+cama de matrimonio;;2;999999899
+camas individuales;;2;999999898
+cuna;;2;999999897
+cama supletoria;;2;999999896
+suite;;2;999999895
+habitación doble;;2;999999894
+habitación individual;;2;999999893
+ropa de cama;;2;999999892
+papel higiénico;;2;999999891
+bañera;;2;999999890
+váter;wc;2;999999889
+lavabo;;2;999999888
+bidé;;2;999999887
+papelera;;2;999999886
+enchufes;;2;999999885
+cargador;;2;999999884
+despertador;;2;999999883
+reloj;;2;999999882
+estrellas;;2;999999881
+piscina climatizada;;2;999999880
+piscina infantil;;2;999999879
+tobogán;;2;999999878
+pista de tenis;;2;999999877
+pádel;;2;999999876
+campo de golf;golf;2;999999875
+pulsera;pulsera de todo incluido;2;999999874
+todo incluido;;2;999999873
+media pensión;;2;999999872
+pensión completa;;2;999999871
+contraseña del wifi;;2;999999870
+máquina expendedora;;2;999999869
+máquina de hielo;;2;999999868
+cubitera;;2;999999867
+lavandería;;2;999999866
+tintorería;;2;999999865
+consigna;;2;999999864
+guardarropa;;2;999999863
+lámpara de araña;;2;999999862
+piano;;2;999999861
+pianista;;2;999999860
+barman;;2;999999859
+cócteles;;2;999999858
+cafetería;;2;999999857
+comedor;;2;999999856
+cocina;;2;999999855
+personal;;2;999999854
+seguridad;;2;999999853
+vigilante;;2;999999852
+cámaras de seguridad;;2;999999851
+mantenimiento;;2;999999850
+puerta giratoria;;2;999999849
+hoja de reclamaciones;hojas de reclamaciones;2;999999848
+bombones;chocolatina;2;999999847
+cisne de toallas;;2;999999846
+detector de humo;;2;999999845
+número de habitación;;2;999999844
+plantas;;2;999999843
+sombrillas;;2;999999842
+chiringuito;;2;999999841
+libro de registro;;3;1000000000
+datáfono;;3;999999999
+cajero;;3;999999998
+snacks;;3;999999997
+adaptador;;3;999999996
+aspersores;;3;999999995
+ascensorista;;3;999999994
+gobernanta;;3;999999993
+jefe de recepción;;3;999999992
+recepción 24 horas;;3;999999991
+auditor de noche;;3;999999990
+relaciones públicas;;3;999999989
+sumiller;;3;999999988
+maître;;3;999999987
+mozo de equipajes;;3;999999986
+mozo;;3;999999985
+valet;;3;999999984
+mayordomo;;3;999999983
+kids club;;3;999999982
+espectáculo;show nocturno;3;999999981
+karaoke;;3;999999980
+bingo;;3;999999979
+aquagym;;3;999999978
+zumba;;3;999999977
+minidisco;;3;999999976
+toallas de piscina;;3;999999975
+tarjeta de toallas;;3;999999974
+buffet libre;;3;999999973
+desayuno continental;;3;999999972
+desayuno incluido;;3;999999971
+late check-out;;3;999999970
+early check-in;;3;999999969
+upgrade;;3;999999968
+tasa turística;;3;999999967
+propina;;3;999999966
+reserva;;3;999999965
+overbooking;;3;999999964
+plano de evacuación;;3;999999963
+alarma de incendios;;3;999999962
+botiquín;;3;999999961
+dosificadores;;3;999999960
+kit de afeitado;;3;999999959
+cuchilla de afeitar;;3;999999958
+peine;;3;999999957
+gorro;;3;999999956
+bastoncillos;;3;999999955
+lima de uñas;;3;999999954
+limpiazapatos;betún;3;999999953
+calzador;;3;999999952
+toallitas;;3;999999951
+pañuelos;;3;999999950
+cápsulas de café;;3;999999949
+sobres de azúcar;;3;999999948
+galletas;;3;999999947
+fruta de bienvenida;;3;999999946
+cava de bienvenida;;3;999999945
+carta de bienvenida;;3;999999944
+colgador de puerta;;3;999999943
+mirilla;;3;999999942
+cadena de la puerta;;3;999999941
+cerrojo;;3;999999940
+tarjetero;;3;999999939
+interruptor de tarjeta;;3;999999938
+termostato;;3;999999937
+ventilador;;3;999999936
+radiador;;3;999999935
+carta de minibar;;3;999999934
+excursiones;;3;999999933
+alquiler de coches;;3;999999932
+alquiler de bicis;;3;999999931
+traslado al aeropuerto;transfer;3;999999930
+shuttle;;3;999999929
+autobús del hotel;;3;999999928
+taxi;;3;999999927
+libro de quejas;;3;999999926
+encuesta de satisfacción;;3;999999925
+Biblia;;3;999999924
+salón de belleza;;3;999999923
+manicura;;3;999999922
+peluquero;;3;999999921
+masajista;;3;999999920
+entrenador personal;;3;999999919
+monitor;;3;999999918
+sala de juegos;;3;999999917
+billar;;3;999999916
+futbolín;;3;999999915
+ping-pong;;3;999999914
+biblioteca;;3;999999913
+sala de lectura;;3;999999912
+capilla;;3;999999911
+salón de baile;;3;999999910
+terraza chill out;;3;999999909
+rooftop;;3;999999908
+bar de la piscina;;3;999999907
+piscina cubierta;;3;999999906
+solárium;;3;999999905
+hidromasaje;;3;999999904
+circuito termal;;3;999999903
+vestuarios;;3;999999902
+taquillas;;3;999999901
+ducha de la piscina;;3;999999900
+office;;4;1000000000
+almacén;;4;999999999
+lencería;;4;999999998
+sala de calderas;;4;999999997
+cuarto de máquinas;;4;999999996
+montacargas;;4;999999995
+ascensor de servicio;;4;999999994
+entrada de servicio;;4;999999993
+escalera de servicio;;4;999999992
+cámara frigorífica;;4;999999991
+economato;;4;999999990
+comedor de personal;;4;999999989
+centralita;;4;999999988
+telefonista;;4;999999987
+jefe de cocina;;4;999999986
+jefe de sala;;4;999999985
+night auditor;;4;999999984
+guest relations;;4;999999983
+front desk;;4;999999982
+habitación adaptada;;4;999999981
+habitaciones comunicadas;;4;999999980
+cama king size;;4;999999979
+cama queen size;;4;999999978
+sofá cama;;4;999999977
+galán de noche;;4;999999976
+portamaletas;;4;999999975
+banqueta de maletas;;4;999999974
+kit de bienvenida;;4;999999973
+servicio de cobertura;turndown;4;999999972
+menú de almohadas;;4;999999971
+almohada viscoelástica;;4;999999970
+chocolate en la almohada;;4;999999969
+felpudo;;4;999999968
+cartel de prohibido fumar;;4;999999967
+cenicero;;4;999999966
+rociadores;;4;999999965
+luz de emergencia;;4;999999964
+congreso;;5;1000000000
+convención;;5;999999999
+boda;;5;999999998
+banquete;;5;999999997
+luna de miel;;5;999999996
+despedida de soltero;;5;999999995
+viaje de fin de curso;;5;999999994
+Imserso;;5;999999993
