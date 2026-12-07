@@ -4339,3 +4339,214 @@ MANO.update({
  5: "congreso, convención, boda, banquete, luna de miel, despedida de soltero, viaje de fin de curso, Imserso",
 },
 })
+
+MANO.update({
+"forma_robar": {
+ 1: "robar=robo=robos=steal, mangar=mangue=mangoneo de cosas, birlar, chorizar=chorizo=chorizos=chorizada, afanar, hurtar=hurto, sisar=sisa, "
+    "quitar, levantar=levantar la cartera, trincar, atracar=atraco=atracos, desvalijar, saquear=saqueo, pillar=pillaje",
+ 2: "soplar, rapiñar=rapiña, pispar, choricear=choriceo, ratear=rateo, limpiar=dejar limpio, desplumar=dejar desplumado, asaltar=asalto, "
+    "sustraer=sustracción, apropiarse=apropiarse de algo=apropiación, estafar=estafa, timar=timo, quedarse con algo=quedarse con, llevarse=llevarse algo, "
+    "volar=me lo han volado, dar el palo=dar un palo=pegar un palo, coger sin permiso=coger sin pedir=coger prestado, tomar prestado=tomar prestado sin "
+    "permiso, desfalcar=desfalco, malversar=malversación, expoliar=expolio, despojar=despojo, usurpar=usurpación, piratear=pirateo, plagiar=plagio, "
+    "carterista=hacer de carterista, ladrón=ladrona=ser un ladrón, mangui=manguis, choriza, ratero=ser un ratero, desplumar a alguien, pelar=dejar pelado, "
+    "atracar a mano armada=robar a mano armada=atraco a mano armada, mano larga=tener la mano larga=tener las manos largas, meter la mano=meter mano, "
+    "meter la mano en la caja=meter la mano en la caja registradora, hacer un simpa=simpa=irse sin pagar, escamotear=escamoteo",
+ 3: "arramblar=arramblar con todo, guindar, apandar, defraudar=fraude, esquilmar, despojar de, desposeer, tirón=dar el tirón=tironero, "
+    "dar un golpe=golpe=dar el golpe, hacer un butrón=butrón=butroneros, alunizar=alunizaje=hacer un alunizaje, tener las uñas largas=ser largo de uñas="
+    "largo de uñas=uñas largas, tener los dedos largos, ser un chorizo, ser un caco=caco=cacos, ladronzuelo, chorizar la cartera, robar la cartera, "
+    "hurtar en tiendas=hurto en tiendas, mechera=mecheros=hacer de mechera, descuidero=hacer el descuido, timo de la estampita, "
+    "dar el cambiazo=cambiazo, hacer el cambiazo, bandolero=bandolerismo, pirata=piratería, saqueador, robar el bolso, carterear, "
+    "llevárselo calentito, llevárselo muerto, levantarle a alguien algo, mangar en el súper, cleptomanía=cleptómano, robar guante blanco=guante blanco="
+    "ladrón de guante blanco",
+ 4: "pulir, distraer=distraer fondos, garbear, afanar la cartera, ratonear, sisear, desvalijar una casa, atracar un banco, piratería informática, "
+    "hackear=hackeo, phishing, timo del tocomocho=tocomocho, trile=trilero=trileros, sirla=sirlero=dar un sirlazo, dar el palo a alguien, birlar la cartera, "
+    "abigeato, cuatrerismo=cuatrero, peculado, cohecho, desfalcar fondos, latrocinio, depredar=depredación, expoliación, "
+    "cortar bolsas=cortabolsas, apropiación indebida, hurto famélico",
+ 5: "trincar la pasta, mangueo, choricero, afanador, rata=ser una rata, hacer un mangue, garduña=garduño, caco de barrio, "
+    "ratería, rapar, rapacería, chorar=chorear, randa, gato=gatear",
+},
+"tiene_pedales": {
+ 1: "bicicleta=bici=bicis=bicicletas=bike, coche=coches=automóvil=carro, piano=pianos, triciclo, hidropedal=patín de pedales=patín acuático="
+    "patín=patines de pedales=velomar=barca de pedales=barquita de pedales, cubo de basura=cubo de la basura=papelera=cubo de pedal=papelera de pedal="
+    "basura, bicicleta estática=bici estática=estática, máquina de coser, elíptica=bicicleta elíptica, batería=batería de música, moto=motocicleta="
+    "motos, órgano, camión, autobús=bus, tractor",
+ 2: "furgoneta, kart=karts=go-kart, coche de pedales, coche de autoescuela=autoescuela=coche de doble mando, arpa, órgano de iglesia, armonio=harmonio, "
+    "piano de cola, piano vertical, piano digital=piano eléctrico, teclado=teclado electrónico, pedalera=pedal de efectos=pedal de guitarra=pedales de "
+    "guitarra=guitarra eléctrica, timbales, vibráfono, bombo, charles=hi-hat, tándem, monociclo, bici de montaña=mountain bike=bicicleta de montaña="
+    "BTT, bicicleta de carretera=bici de carretera, BMX, bici eléctrica=bicicleta eléctrica, bicicleta de spinning=spinning=bici de spinning, "
+    "bicitaxi=rickshaw, cuadriciclo de pedales=cuadriciclo, kayak de pedales, avión, avioneta, helicóptero, excavadora, carretilla elevadora=toro=fenwick, "
+    "quad, volante de videojuegos=volante con pedales=simulador de conducción=simulador, contenedor=contenedor de basura=contenedores, "
+    "stepper, pedaleador=pedalier=mini bicicleta estática, rueca, torno de alfarero=torno, telar, sillón de dentista=dentista, silla de peluquería="
+    "sillón de peluquero=silla de barbero, cama de hospital, carrito de bebé=carrito=cochecito, coche de juguete de pedales, triciclo de bebé",
+ 3: "máquina de coser antigua=Singer, afilador=bicicleta del afilador, pianola, celesta, campanas tubulares, pedal steel=pedal steel guitar, órgano "
+    "Hammond=Hammond, batería electrónica, sintetizador, piano de juguete, timbal, máquina de tatuar, grifo de pedal=lavabo de pedal, dispensador de "
+    "gel de pedal=dispensador de gel=dispensador de pedal, inflador de pie=bomba de pie=hinchador de pie, fuelle de pie=fuelle, camilla=camilla "
+    "hidráulica, torno de dentista, autobús urbano, tranvía, metro, tren, camioneta, todoterreno, ambulancia, taxi, limusina, kart de pedales, "
+    "bicicleta de paseo, bicicleta plegable, bicicleta urbana, bicicleta de BiciMAD=BiciMAD=Bicing=bici pública, velomóvil, triciclo de carga, "
+    "bicicleta de reparto, bici de equilibrio, máquina de remo, bicicleta reclinada=bici reclinada, handbike, barca, patinete de pedales, "
+    "coche de choque=coches de choque, coches de choque de feria, autos de choque, coche teledirigido, tractor de pedales=tractor de juguete, "
+    "fresadora, torno industrial, prensa, guillotina de papel, máquina de soldar, troqueladora",
+ 4: "pedal de bombo=doble pedal, pedal de sustain, pedal de expresión, pedal wah-wah=wah-wah, pedal de volumen, looper, pedal de amplificador, "
+    "pedal de transcripción, dictáfono de pedal, máquina de coser industrial, overlock=remalladora, máquina de bordar, máquina de escribir de pie, "
+    "telar de pedales, telar manual, rueca de pedal, torno de pie, piedra de afilar de pedal, muela de afilar, fragua, lagar mecánico, "
+    "noria de pedales, bomba de agua de pedal, desgranadora, trilladora, cosechadora, segadora, carro de golf, cortacésped tractor=tractor cortacésped, "
+    "carretilla, transpaleta, grúa, retroexcavadora, apisonadora, motoniveladora, dumper, barredora, quitanieves, camión de bomberos, autocar, "
+    "furgón, cabeza tractora, tráiler, simulador de vuelo, cabina de avión, avión de combate, planeador=velero, ultraligero, autogiro, "
+    "submarino de pedales, dirigible de pedales, avión de pedales, triciclo para adultos, silla de ruedas de pedales, sillón de podólogo, "
+    "mesa de quirófano, camilla de masaje, sillón de tatuaje, sillón reclinable de dentista, cubo de fregar con escurridor de pedal, fuente de "
+    "agua de pedal, cubo higiénico, cubo de pañales, contenedor de reciclaje, papelera de baño, pedal de máquina de coser",
+ 5: "clavecín de pedales, piano de pedales=pedalier de piano, arpa de pedales, timbal de pedal, órgano positivo, armónica de pedal, bajo de pedales, "
+    "Moog Taurus, theremín de pedal, wurlitzer, piano Rhodes=Rhodes, vocoder, fonógrafo de pedal, linotipia, minerva, imprenta de pedal, "
+    "torno de joyero, pulidora, esmeril de pedal, bicicleta de afilador, molino de pedal, desnatadora, mantequera de pedal",
+},
+"cancion_bisbal": {
+ 1: "Ave María=Ave Maria, Bulería=Buleria=Bulerías, Corazón latino, Oye el boom=El boom, Lloraré las penas, Dígale, Mi princesa, Torre de Babel, "
+    "Esclavo de sus besos, Silencio, Diez mil maneras=10.000 maneras=10000 maneras, Escondidos, Si tú la quieres, Me derrumbo",
+ 2: "Quién me iba a decir, Cómo olvidar, Soldado de papel, Premonición, Sin mirar atrás, Camina y ven, Desde el día que te fuiste, Al andar, "
+    "Doy la vida, A partir de hoy, Tú y yo",
+ 3: "No amanece, Esta ausencia",
+},
+"personaje_padrefamilia": {
+ 1: "Peter=Peter Griffin=Peter Grifin=el padre=Griffin, Lois=Lois Griffin=la madre, Meg=Meg Griffin, Chris=Chris Griffin, Stewie=Stewie Griffin="
+    "el bebé=bebé, Brian=Brian Griffin=el perro, Quagmire=Glenn Quagmire=Glen Quagmire, Cleveland=Cleveland Brown, Joe=Joe Swanson=el policía="
+    "el paralítico, Herbert=el viejo Herbert=el viejo verde",
+ 2: "Bonnie=Bonnie Swanson, Mort=Mort Goldman, Neil=Neil Goldman, Carter=Carter Pewterschmidt, Barbara=Barbara Pewterschmidt=Babs, Adam West=Mayor West="
+    "alcalde West=el alcalde, Tom Tucker, Diane Simmons, Joyce Kinney, Ollie Williams=Ollie, Tricia Takanawa, Dr. Hartman=doctor Hartman=Elmer "
+    "Hartman=el médico, Consuela, Ernie=el pollo=el pollo gigante=pollo gigante=Ernie el pollo gigante, Rupert=el osito=el oso de peluche=osito de Stewie, "
+    "la Muerte=Muerte=Death, Seamus, Jerome, Bruce, Opie, Angela, Vinny, Jillian, Kevin=Kevin Swanson, Susie=Susie Swanson, Cleveland Jr.=Cleveland "
+    "Junior, Rallo=Rallo Tubbs, Donna=Donna Tubbs, Roberta, Loretta=Loretta Brown, Thelma=Thelma Griffin, Francis=Francis Griffin, el mono malvado="
+    "mono malvado=mono malo=el mono del armario, Jesús, Dios, James Woods, Connie=Connie D'Amico, Horace, Carol=Carol Pewterschmidt, Jake Tucker",
+ 3: "Mickey McFinnigan, Patrick=Patrick Pewterschmidt, Ida=Ida Quagmire, Brenda=Brenda Quagmire, Jasper, Bertram, Fouad, Mr. Washee Washee="
+    "señor Washee Washee, director Shepherd=Shepherd, Dylan=Dylan Flannigan, Nate Griffin, "
+    "Greased-up Deaf Guy=el sordo engrasado, Buzz Killington, Mortimer, Muriel Goldman=Muriel",
+},
+"ciudad_canarias": {
+ 1: "Las Palmas de Gran Canaria=Las Palmas=Palmas, Santa Cruz de Tenerife=Santa Cruz, San Cristóbal de La Laguna=La Laguna=Laguna, Arrecife, "
+    "Puerto del Rosario, Maspalomas, Puerto de la Cruz, Los Cristianos, Corralejo, Adeje=Costa Adeje, Arona, Telde, Playa del Inglés, "
+    "Santa Cruz de La Palma, Los Llanos de Aridane=Los Llanos, Valverde, San Sebastián de La Gomera=San Sebastián",
+ 2: "Santa Lucía de Tirajana=Santa Lucía, San Bartolomé de Tirajana=San Bartolomé, Arucas, Ingenio, Agüimes, Gáldar, Mogán, Puerto de Mogán, "
+    "Santa María de Guía=Guía, Teror, Valsequillo de Gran Canaria=Valsequillo, Vega de San Mateo=San Mateo, Moya, Firgas, Santa Brígida, "
+    "La Aldea de San Nicolás=La Aldea=San Nicolás de Tolentino, Valleseco, Artenara, Tejeda, Agaete, La Orotava=Orotava, Granadilla de Abona="
+    "Granadilla, Los Realejos, Candelaria, Tacoronte, Icod de los Vinos=Icod, Güímar, Santiago del Teide, El Rosario, Tegueste, Guía de Isora, "
+    "San Miguel de Abona=San Miguel, La Matanza de Acentejo=La Matanza, La Victoria de Acentejo=La Victoria, Santa Úrsula, El Sauzal, Los Silos, "
+    "Buenavista del Norte=Buenavista, Garachico, El Tanque, La Guancha, San Juan de la Rambla, Fasnia, Arico, Arafo, Vilaflor=Vilaflor de Chasna, "
+    "Teguise, Costa Teguise, Tías, Yaiza, Tinajo, Haría, Playa Blanca, Puerto del Carmen, La Oliva, Pájara, Tuineje, Antigua, Betancuria, "
+    "Morro Jable, Caleta de Fuste, El Paso, Tazacorte, Breña Alta, Breña Baja, Villa de Mazo=Mazo, Fuencaliente=Fuencaliente de La Palma, Tijarafe, "
+    "Puntagorda, Garafía, Barlovento, San Andrés y Sauces=Los Sauces, Puntallana, Valle Gran Rey, Vallehermoso, Hermigua, Agulo, Alajeró, "
+    "Frontera, El Pinar=El Pinar de El Hierro, Playa de las Américas=Las Américas, Los Gigantes, El Médano, Puerto Rico, Vecindario, "
+    "Caleta de Sebo, Costa Calma, Gran Tarajal, El Cotillo, Arguineguín, San Agustín, Meloneras",
+ 3: "Puerto de Santiago, Las Galletas, Callao Salvaje, Playa Paraíso, Alcalá, Playa San Juan, Tamaimo, Chío, Bajamar, Punta del Hidalgo, "
+    "Tejina, Taco, La Cuesta, Tabaiba, Radazul, Igueste de San Andrés=Igueste, San Andrés, Taganana, Valle de Guerra, "
+    "Guamasa, Mesa del Mar, La Caleta, El Puertito, Golf del Sur, Costa del Silencio, Los Abrigos, "
+    "Poris de Abona, El Porís, San Isidro, Chimiche, Las Chafiras, Guaza, Cabo Blanco, Valle San Lorenzo, Armeñime, La Caleta de Adeje, "
+    "Arinaga, Cruce de Arinaga, Jinámar, Tamaraceite, Tafira, Tafira Alta, La Isleta, Melenara, Pozo Izquierdo, Fataga, Puerto de las Nieves, "
+    "Sardina, Sardina del Norte, Taurito, Patalavaca, Playa del Cura, Tauro, Bahía Feliz, Juan Grande, Castillo del Romeral, Carrizal, "
+    "Cruce de Sardina, El Doctoral, Fontanales, San Felipe, Bañaderos, Cardones, El Risco, "
+    "Famara=Caleta de Famara, La Santa, Órzola, Arrieta, Punta Mujeres, Mala, Guatiza, Nazaret, Tahíche, Mácher, Uga, Femés, El Golfo, "
+    "Playa Honda, Playa Quemada, Mozaga, Tao, Lajares, Villaverde, Tindaya, Tefía, Tiscamanita, Las Playas, Ajuy, La Pared, "
+    "Majanicho, Parque Holandés, Tarajalejo, Giniginámar, Puerto Naos, La Bombilla, Todoque, Tajuya, Los Cancajos, "
+    "Puerto de Tazacorte, Las Indias, Los Canarios, La Restinga, Tamaduste, Las Puntas, Sabinosa, Isora, San Andrés del Hierro, "
+    "Playa Santiago=Playa de Santiago, La Calera, Vueltas, Chipude, Las Hayas, Arure, Erese, Mocanal",
+ 4: "Las Caletillas, Tabaiba Baja, Barranco Hondo, Igueste de Candelaria, Araya, El Escobonal, Lomo de Arico, El Río, Las Eras, Abades, "
+    "Tajao, Santa Bárbara, Erjos, Las Manchas, Masca, El Palmar, Las Portelas, Tierra del Trigo, Ruigómez, "
+    "San José de los Llanos, Tamaide, Tijoco, Fañabé, Taucho, Ifonche, La Escalona, Charco del Pino, Aldea Blanca, "
+    "Chayofa, La Camella, Valle de Arriba, Aguamansa, La Florida, Benijos, La Perdoma, Icod el Alto, Palo Blanco, San Juan del Reparo, "
+    "La Montañeta, Genovés, Buen Paso, El Amparo, Agua García, El Ortigal, La Esperanza, Las Mercedes, Llano del Moro, Santa María del Mar, "
+    "Ojos de Garza, Lomo Magullo, Tenoya, El Pagador, San Andrés de Arucas, Cuesta de Silva, El Palmital, Guayadeque, "
+    "Temisas, Sorrueda, El Tablero, Ayagaures, Soria, Veneguera, Tasarte, Tasartico, Cueva Grande, "
+    "Las Lagunetas, La Atalaya, Pino Santo, Monte Lentiscal, Tinamar, Valle de Agaete, El Hornillo, "
+    "Juncalillo, Morro Besudo, Caleta de Caballo, Mancha Blanca, Tiagua, Soo, Muñique, La Vegueta, Conil, "
+    "Los Valles, Tabayesco, Máguez, Ye, Los Pocillos, Puerto Calero, Las Breñas, Charco del Palo, El Cuchillo, Guinate, "
+    "Valles de Ortega, Agua de Bueyes, Vega de Río Palmas, Toto, Cardón, Pozo Negro, Triquivijate, Casillas del Ángel, Tetir, La Asomada, "
+    "Esquinzo, Butihondo, Cofete, El Time, Las Tricias, Santo Domingo de Garafía, Franceses, Mirca, "
+    "Tigalate, Las Manchas de La Palma, Jedey, Tiguerorte, Guarazoca, Echedo, Tigaday, El Golfo de El Hierro, Taibique, "
+    "Las Rosas, El Cercado, Alojera, Tazo, Taguluche, Imada, Benchijigua, Chejelipes",
+},
+"animal_bosque": {
+ 1: "ciervo=ciervos=venado=venados=cierva, jabalí=jabalíes=jabalí salvaje, zorro=zorros=zorra=raposo, lobo=lobos=loba, oso=osos=osa, ardilla=ardillas, "
+    "búho=búhos, conejo=conejos, liebre=liebres, lechuza=lechuzas, pájaro carpintero=pájaros carpinteros=pito, corzo=corzos, erizo=erizos, "
+    "tejón=tejones, mapache=mapaches, alce=alces",
+ 2: "lince=linces=lince ibérico, gineta, garduña, marta, comadreja, armiño, gamo=gamos, rebeco=sarrio=gamuza, cabra montés=cabra montesa=muflón, "
+    "urogallo, mochuelo, cárabo, autillo, búho real, azor, gavilán, águila=águilas, halcón, cuervo=cuervos, arrendajo, petirrojo, mirlo, herrerillo, "
+    "carbonero, pinzón, ruiseñor, cuco, paloma torcaz=torcaz, tórtola, perdiz, faisán, becada=chocha, víbora, culebra, serpiente=serpientes, "
+    "lagartija, lagarto, salamandra, tritón, sapo, rana, ciervo volante, escarabajo, hormiga=hormigas, mariposa, abeja, avispa, araña, caracol, "
+    "babosa, lombriz=gusano=lombriz de tierra, mosquito, garrapata, murciélago, topo, musaraña, lirón, ratón=ratón de campo, rata, reno, caribú, bisonte, oso pardo, "
+    "oso negro, puma, gato montés, glotón, castor, nutria, visón, hurón, mofeta, zarigüeya, coyote, pájaro=pájaros, ave=aves, insecto=insectos, "
+    "panda=oso panda, koala, ciervo rojo, ardilla roja, ardilla gris, lobo ibérico, buitre, milano, ratonero, gato salvaje, cabra",
+ 3: "ciervo de cola blanca, uapití, wapití, alce europeo, uro, bisonte europeo, oso grizzly=grizzly, lobo gris, zorro rojo, "
+    "zorro ártico, tejón americano, puercoespín, armadillo, ardilla voladora, ardilla listada=chipmunk, marmota, lirón careto, lirón gris, "
+    "turón, marta cibelina, meloncillo, gato montés europeo, lince boreal, lince rojo, pico picapinos=picapinos, pito real, pico menor, "
+    "pito negro, trepador azul, agateador, reyezuelo, chochín, mosquitero, curruca, oropéndola, abubilla, verderón, jilguero, piquituerto, "
+    "camachuelo, zorzal, estornino, picogordo, carbonero garrapinos, herrerillo capuchino, mito, cárabo común, búho chico, lechuza común, "
+    "chotacabras, águila calzada, águila culebrera, busardo ratonero, halcón abejero, alcotán, cernícalo, milano negro, milano real, cigüeña negra, "
+    "grulla, víbora hocicuda, víbora áspid, culebra de escalera, culebra lisa, eslizón, lución, lagarto ocelado, lagarto verde, salamandra común, "
+    "tritón jaspeado, sapo partero, rana bermeja, ranita de San Antonio, escarabajo pelotero, escarabajo rinoceronte, luciérnaga, mantis, "
+    "saltamontes, grillo, cigarra, ciempiés, milpiés, cochinilla, procesionaria, mariposa monarca, polilla, carcoma, termita, tábano, mosca, "
+    "avispón, abejorro, tarántula, escorpión=alacrán, sanguijuela, ácaro, ciervo almizclero, corzo siberiano, jabato, rayón, lobezno, osezno, "
+    "cervatillo=cervatillo Bambi, gazapo, ardilla común",
+ 4: "desmán ibérico=desmán, almizclera, musgaño, musarañita, rata de agua, topillo, ratón de bosque=ratón leonado, ratón espiguero, ratilla nival, "
+    "murciélago de bosque, nóctulo, orejudo, barbastela, ardilla de Kaibab, ardilla de Abert, tamia, okapi, tapir, pecarí, ocelote, jaguar, "
+    "margay, cuscús, petauro, wombat, kiwi, kakapo, lirebird=ave lira, urogallo cantábrico, grévol, lagópodo, perdiz pardilla, "
+    "arcea, torcecuello, pico mediano, pico dorsiblanco, pito cano, cárabo lapón, búho de Tengmalm=mochuelo boreal, cárabo uralense, "
+    "azor común, gavilán común, águila imperial, buitre negro, alimoche, quebrantahuesos, cuervo grande, corneja, grajilla, rabilargo, "
+    "urraca, papamoscas, colirrojo, petirrojo europeo, ruiseñor común, mirlo capiblanco, zorzal charlo, zorzal común, pinzón vulgar, "
+    "pinzón real, lúgano, verdecillo, escribano, acentor, reyezuelo listado, cuco común, críalo, rana patilarga, sapo corredor, tritón "
+    "alpino, tritón palmeado, salamandra rabilarga, eslizón tridáctilo, víbora de Seoane, culebra de collar, culebra viperina, coronela, "
+    "ciervo volante europeo, escarabajo longicornio=capricornio, rosalia alpina, escarabajo enterrador, mariposa isabelina, hormiga roja, "
+    "hormiga carpintera, avispa velutina=avispa asiática, garrapata de bosque",
+ 5: "gato montés escocés, lince ibérico de Doñana, oso cantábrico, oso pardo cantábrico, lobo de Yellowstone, ciervo de Sika, ciervo del "
+    "padre David, sambar, muntíaco, corzo europeo, alce americano, caribú de bosque, bisonte de bosque, castor europeo, nutria europea, visón "
+    "europeo, visón americano, turón europeo, marta de los pinos, marta pescadora, glotón europeo, mapache cangrejero, coatí, kinkajú, "
+    "gato de Geoffroy, kodkod, huemul, pudú, monito del monte, chingue, huiña",
+},
+"en_feria": {
+ 1: "noria, coches de choque=coche de choque=autos de choque=coches chocones=los coches de choque=autos locos=choque, tómbola=tómbolas, algodón de azúcar="
+    "algodón dulce=algodón, churros=churro=churrería=churrerías, montaña rusa, casetas=caseta, tiovivo=carrusel=caballitos=tiovivos, "
+    "manzana de caramelo=manzanas de caramelo=manzana caramelizada, atracciones=atracción=cacharritos=cacharros=los cacharritos, puestos=puesto, "
+    "tiro al blanco=caseta de tiro=tiro=tiro con escopeta=escopetas=escopetilla=barraca de tiro, peluches=peluche, globos=globo, luces=alumbrado="
+    "farolillos=farolillo, feriantes=feriante, gofres=gofre, música",
+ 2: "barca vikinga=barco pirata=barco vikingo=barca=barco, saltamontes, látigo, olla=la olla, pulpo, tren de la bruja=el tren de la bruja=bruja, "
+    "tren fantasma=pasaje del terror=casa del terror=casa encantada=casa de los fantasmas=pasaje del miedo, casa de los espejos=laberinto de espejos=espejos, "
+    "gusano loco=gusano, canguro, toro mecánico, camas elásticas=cama elástica=camas saltarinas, castillo hinchable=hinchables=castillo, "
+    "pesca de patitos=patitos=pesca el pato=pesca de patos=los patitos, máquina de gancho=gancho=grúa de peluches=máquina de peluches=gruas, "
+    "rifa=rifas, papeletas=boletos, premio=premios, bingo, chocolate con churros, porras, buñuelos, crepes=crepe, palomitas, frutos secos, "
+    "garrapiñadas=almendras garrapiñadas=almendras, turrón, nubes, chucherías=gominolas=chuches=golosinas, perritos calientes=perrito caliente, "
+    "hamburguesas, pinchos morunos, bocadillos, pulpo a la feira, cerveza, rebujito, manzanilla, fino, sidra, refrescos, portada, sevillanas, "
+    "traje de flamenca=traje de gitana=vestido de flamenca=trajes de flamenca, mantón, flores, caballos, coches de caballos=enganches, "
+    "calle del infierno, tacitas=tazas giratorias=tazas, sillas voladoras=voladoras=columpios voladores=las sillas, tren infantil=trenecito, "
+    "ponis, dardos, globos con dardos, latas=derribar latas=tirar latas, canasta=tiro a canasta, martillo=máquina de fuerza=fuerza, "
+    "máquina de boxeo=boxeo, fuegos artificiales, verbena, orquesta, charanga, gente, niños, colas, tickets=fichas=entradas, "
+    "megáfono=micrófono=animador=locutor, kebab, cocos=coco, helados=helado, pistachos, pipas, regaliz, piruletas, caramelos, "
+    "piñata, barracas=barraca, caravanas, generadores, feria de abril, toros=corrida de toros, ganado, vacas, cabezudos=gigantes y cabezudos",
+ 3: "ratón vacilón, Ranger, Top Spin, Booster, Kamikaze, Twister, Extasis, Tagada, Super Looping, caída libre=torre de caída=torre, "
+    "sillas giratorias, avioncitos, tractores, motos, coches de bomberos, barco de piratas, cochecitos, coches chocones infantiles, "
+    "laberinto, casa loca, tobogán=tobogán gigante, pista americana, karts, scalextric gigante, simulador, realidad virtual, "
+    "tiro con arco, tiro de anillas=anillas=aros, tiro con pelotas=pelotas, ruleta, tragaperras, máquinas recreativas=recreativos, "
+    "bolas de agua=bolas acuáticas, piscina de bolas, toro bravo, globo aerostático, paseo en burro, puesto de algodón, "
+    "puesto de juguetes, puesto de bisutería, puesto de baratijas, pulseras luminosas, palos luminosos=varitas de luz, espadas de luz, "
+    "pistolas de agua, coronas, diademas, sombreros, caretas=máscaras, peces=pez de colores=pez en bolsa, tortugas, pajaritos, "
+    "cartón de bingo, bombo, papeletas de la tómbola, chiringuito, barra, food trucks, raciones, calamares, sardinas, gambas, mejillones, "
+    "patatas fritas, patatas asadas, maíz=mazorca, castañas, pan de feria, rosquillas, rosquillas del santo, mantecados, polvorones, "
+    "turrón de Jijona, turrón blando, coquitos, nueces, avellanas, cacahuetes, mojama, alcahuete, palodú=palo dulce, "
+    "farolillos de papel, guirnaldas, bombillas, banderines, albero, real, el real de la feria, carpas=carpa, tablao, tablado, escenario, "
+    "concierto, actuación, castañuelas, guitarra, rumbas, peñas, charangas, cohetes, petardos, traca, mascletà, pregón, reina de las fiestas, "
+    "damas, procesión, misa, romería, cabalgata, desfile, carrozas, caballistas, amazonas, jinetes, mulas, burros, ferias de ganado, "
+    "concurso de ganado, tractores antiguos, maquinaria agrícola, artesanía, mercadillo, libros",
+ 4: "tirolina, rocódromo, puenting, zorbing, globo cautivo, noria gigante, montaña rusa infantil, olla loca, pulpo loco, dragón, platillo volante, "
+    "cadenas, Matterhorn, la sartén, el tagadá=tagadá, el Surf, Saltamontes gigante, Vaivén, La Barca, el Martillo, Mixer, Polyp=pulpo, "
+    "Waltzer, Break Dance=Breakdance, Ola, Ratón loco, minimontaña, Dragón infantil, cochecitos de pedales, ponis mecánicos, caballitos de madera, "
+    "órgano de feria, organillo, organillero, chotis, chulapos, chulapas, pasodoble, pañuelo, gallinejas, entresijos, zarajos, morcilla, "
+    "barquillos=barquillero, cucuruchos, piña colada, mojito, tinto de verano, vino, chupitos, rebujito en jarra, jarra, manzanilla de Sanlúcar, "
+    "pescaíto frito, adobo, tortilla, montaditos, papas aliñás, gazpacho, salmorejo, jamón, queso, caracoles, cabrillas, berberechos, "
+    "pulpo, empanada, churrasco, panceta, chorizo criollo, choripán, morcilla de Burgos, botillo, bocata de calamares, oreja, torreznos, "
+    "tómbola de Cáritas, sorteo, jamón de premio, cestas de Navidad, muñecas chochonas=chochona, llaveros, imanes, pulseras, collares, "
+    "abanicos, peinetas, flor de flamenca, pendientes de flamenca, zapatos de flamenca, botines, sombrero cordobés, traje corto, "
+    "botas camperas, calesas, coches de caballos de paseo, caballos enjaezados, landó, coche de punto, alumbraíto, prueba del alumbrado, "
+    "día del pescaíto, lunes del pescaíto",
+ 5: "barraca de feria, feria de muestras, IFEMA, recinto ferial, carpa de la peña, caseta municipal, caseta de distrito, caseta privada, "
+    "caseta familiar, pase de caseta, salida de caseta, portada de feria, calle Juan Belmonte, calle del Infierno de Sevilla, muñeca de feria, "
+    "títeres, marionetas, guiñol, cuentacuentos, mago=magia, payaso=payasos, malabaristas, zancudos, faquir, mujer barbuda, hombre bala, "
+    "hombre más fuerte, adivina=pitonisa=tarot, fotomatón, caricaturista, retratista, tatuajes de henna=henna, trenzas=trencitas, "
+    "pintacaras, globoflexia",
+},
+})
