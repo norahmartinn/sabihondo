@@ -1,0 +1,359 @@
+respuesta;alias;nivel;orden_a_mano
+columpio;columpios;1;1000000000
+tobogán;toboganes;1;999999999
+banco;bancos;1;999999998
+fuente;fuentes;1;999999997
+árbol;árboles;1;999999996
+césped;hierba|pasto;1;999999995
+palomas;paloma;1;999999994
+flores;flor;1;999999993
+arenero;arena;1;999999992
+niños;niño;1;999999991
+perros;perro;1;999999990
+papelera;papeleras;1;999999989
+balancín;balancines;1;999999988
+farola;farolas;1;999999987
+estanque;;1;999999986
+patos;pato;1;999999985
+caminos;camino|senderos;1;999999984
+tirolina;;2;1000000000
+rocódromo;;2;999999999
+castillo;;2;999999998
+red de cuerdas;redes;2;999999997
+laberinto;;2;999999996
+tiovivo;;2;999999995
+pista de patinaje;;2;999999994
+skatepark;pista de skate;2;999999993
+pista de baloncesto;canasta|canastas;2;999999992
+pista de fútbol;porterías|portería;2;999999991
+mesa de ping pong;ping pong|mesa de pimpón;2;999999990
+merendero;;2;999999989
+mesas;mesa;2;999999988
+barbacoa;;2;999999987
+quiosco;kiosco;2;999999986
+kiosko de helados;heladería|helados;2;999999985
+carrito de helados;;2;999999984
+globos;;2;999999983
+globero;;2;999999982
+chuches;;2;999999981
+gusanitos;;2;999999980
+pipas;;2;999999979
+bicicletas;bici|bicis;2;999999978
+patinetes;patinete;2;999999977
+patines;;2;999999976
+triciclos;;2;999999975
+carrito de bebé;carritos|cochecitos|carro de bebé;2;999999974
+abuelos;abuelo;2;999999973
+madres;;2;999999972
+padres;;2;999999971
+niñera;;2;999999970
+pájaros;pájaro;2;999999969
+gorriones;gorrión;2;999999968
+ardillas;ardilla;2;999999967
+cotorras;cotorra|cotorras argentinas;2;999999966
+cisnes;cisne;2;999999965
+peces;pez|carpas;2;999999964
+tortugas;tortuga;2;999999963
+gatos;gato;2;999999962
+hormigas;;2;999999961
+mosquitos;;2;999999960
+gaviotas;;2;999999959
+mirlo;;2;999999958
+urracas;urraca;2;999999957
+setos;seto;2;999999956
+arbustos;arbusto;2;999999955
+rosales;rosal|rosas;2;999999954
+parterre;parterres;2;999999953
+lago;laguna;2;999999952
+barcas;barca|botes|bote;2;999999951
+puente;puentes;2;999999950
+cascada;;2;999999949
+estatua;estatuas;2;999999948
+monumento;;2;999999947
+glorieta;;2;999999946
+pérgola;;2;999999945
+templete;;2;999999944
+cenador;;2;999999943
+jardines;jardín;2;999999942
+jardinero;jardineros;2;999999941
+aspersores;aspersor;2;999999940
+manguera;;2;999999939
+hojas;;2;999999938
+piñas;;2;999999937
+bellotas;;2;999999936
+castañas;;2;999999935
+cagadas de perro;caca de perro|cacas|cacas de perro;2;999999934
+pipican;;2;999999933
+zona canina;;2;999999932
+aparatos de gimnasia;máquinas de ejercicio|gimnasio al aire libre|circuito biosaludable|aparatos para mayores;2;999999931
+corredores;runners|gente corriendo;2;999999930
+deportistas;;2;999999929
+parejas;;2;999999928
+novios;;2;999999927
+picnic;;2;999999926
+mantas;manta;2;999999925
+botellón;;2;999999924
+chavales;;2;999999923
+carril bici;;2;999999922
+vallas;valla;2;999999921
+puertas;verja|verjas;2;999999920
+cartel;carteles;2;999999919
+señales;;2;999999918
+aseos;baños|wc|servicios;2;999999917
+fuente de agua potable;fuente para beber;2;999999916
+bebedero;bebederos;2;999999915
+sombra;sombras;2;999999914
+gente;;2;999999913
+cámaras;;2;999999912
+guardas;guarda|guarda del parque;2;999999911
+policía;;2;999999910
+vigilante;;2;999999909
+cometa;cometas;2;999999908
+pelota;balón;2;999999907
+frisbee;frisbi;2;999999906
+tobogán gigante;;2;999999905
+colchoneta;;2;999999904
+suelo de caucho;suelo blando;2;999999903
+muelles;caballito de muelle|animales de muelle;2;999999902
+casita;casitas;2;999999901
+sube y baja;subibaja;2;999999900
+rueda giratoria;;3;1000000000
+carrusel de mano;;3;999999999
+telaraña;;3;999999998
+pirámide de cuerdas;;3;999999997
+puente colgante;;3;999999996
+tubo;túneles|túnel;3;999999995
+barras;barras de mono|pasamanos;3;999999994
+anillas;;3;999999993
+escalera de cuerda;;3;999999992
+tronco;troncos;3;999999991
+rocas;piedras;3;999999990
+caseta de juegos;;3;999999989
+juegos infantiles;zona infantil|parque infantil;3;999999988
+bancos de madera;;3;999999987
+estanque de patos;;3;999999986
+embarcadero;;3;999999985
+alquiler de barcas;;3;999999984
+invernadero;;3;999999983
+rosaleda;;3;999999982
+jardín botánico;;3;999999981
+jardín japonés;;3;999999980
+huerto urbano;huertos;3;999999979
+umbráculo;;3;999999978
+fuente ornamental;;3;999999977
+chorros de agua;;3;999999976
+fuentes cibernéticas;;3;999999975
+fuente de los deseos;moneditas;3;999999974
+reloj de flores;;3;999999973
+reloj de sol;;3;999999972
+kiosco de música;templete de música;3;999999971
+auditorio;;3;999999970
+escenario;;3;999999969
+teatro de títeres;títeres|guiñol;3;999999968
+cuentacuentos;;3;999999967
+mercadillo;;3;999999966
+feria del libro;;3;999999965
+puestos;;3;999999964
+food truck;;3;999999963
+terraza;;3;999999962
+cafetería;;3;999999961
+bar;;3;999999960
+chiringuito;;3;999999959
+restaurante;;3;999999958
+quiosco de prensa;;3;999999957
+baloncesto;;3;999999956
+petanca;pista de petanca;3;999999955
+ajedrez gigante;;3;999999954
+mesa de ajedrez;;3;999999953
+tablero de ajedrez;;3;999999952
+gente haciendo yoga;yoga;3;999999951
+taichí;;3;999999950
+patinadores;;3;999999949
+ciclistas;;3;999999948
+paseantes;;3;999999947
+gente leyendo;;3;999999946
+vendedor de globos;;3;999999945
+mimos;mimo;3;999999944
+estatuas humanas;;3;999999943
+músicos callejeros;músico;3;999999942
+acordeonista;;3;999999941
+pompas de jabón;pompero;3;999999940
+retratista;;3;999999939
+caricaturista;;3;999999938
+mendigo;;3;999999937
+palomero;;3;999999936
+gente dando de comer a las palomas;;3;999999935
+pan para los patos;;3;999999934
+camino de tierra;;3;999999933
+grava;;3;999999932
+gravilla;;3;999999931
+tierra;;3;999999930
+barro;;3;999999929
+charcos;;3;999999928
+hojas secas;;3;999999927
+setas;;3;999999926
+musgo;;3;999999925
+malas hierbas;;3;999999924
+tréboles;;3;999999923
+margaritas;;3;999999922
+dientes de león;;3;999999921
+pinos;pino;3;999999920
+plátanos de sombra;plátano;3;999999919
+chopos;chopo;3;999999918
+olmos;;3;999999917
+castaños de Indias;castaño;3;999999916
+sauce llorón;sauce;3;999999915
+cedro;;3;999999914
+ciprés;;3;999999913
+palmera;palmeras;3;999999912
+magnolio;;3;999999911
+acacia;;3;999999910
+robles;;3;999999909
+encinas;;3;999999908
+jacarandas;;3;999999907
+naranjos;;3;999999906
+olivo;;3;999999905
+bambú;;3;999999904
+hiedra;;3;999999903
+nidos;;3;999999902
+nido de cotorras;;3;999999901
+carboneros;;3;999999900
+petirrojos;;3;999999899
+abubillas;;3;999999898
+patos mandarines;;3;999999897
+ocas;;3;999999896
+gansos;;3;999999895
+garzas;;3;999999894
+pavos reales;pavo real;3;999999893
+conejos;;3;999999892
+erizos;;3;999999891
+ratas;;3;999999890
+lagartijas;;3;999999889
+mariposas;;3;999999888
+abejas;;3;999999887
+libélulas;;3;999999886
+caracoles;;3;999999885
+babosas;;3;999999884
+lombrices;;3;999999883
+grillos;;3;999999882
+cigarras;;3;999999881
+colillas;;3;999999880
+basura;;3;999999879
+latas;;3;999999878
+contenedores;;3;999999877
+ceniceros;;3;999999876
+aparcabicis;;3;999999875
+estación de BiciMAD;bicis de alquiler;3;999999874
+mapa del parque;;3;999999873
+panel informativo;;3;999999872
+normas del parque;;3;999999871
+horario;;3;999999870
+valla del parque infantil;;3;999999869
+Alameda;;4;1000000000
+Palacio de Cristal;;4;999999999
+Rosaleda del Retiro;;4;999999998
+Ángel Caído;estatua del Ángel Caído;4;999999997
+monumento a Alfonso XII;;4;999999996
+Casita del Pescador;;4;999999995
+Jardín del Capricho;;4;999999994
+zoo;;4;999999993
+Gruta;;4;999999992
+cueva artificial;;4;999999991
+ruinas;;4;999999990
+templo de Debod;Debod;4;999999989
+observatorio;;4;999999988
+faro;;4;999999987
+mirador;;4;999999986
+colina;cerro;4;999999985
+ladera;;4;999999984
+pradera;;4;999999983
+explanada;;4;999999982
+anfiteatro;;4;999999981
+pabellón;;4;999999980
+palacete;;4;999999979
+casa del guarda;;4;999999978
+vivero;;4;999999977
+centro de interpretación;;4;999999976
+aula de naturaleza;;4;999999975
+área de picnic;;4;999999974
+área recreativa;;4;999999973
+circuito de footing;;4;999999972
+pista de atletismo;;4;999999971
+frontón;;4;999999970
+pista de pádel;;4;999999969
+campo de minigolf;;4;999999968
+muelle;;4;999999967
+pista de hielo;;4;999999966
+belén municipal;;4;999999965
+luces de Navidad;;4;999999964
+cabalgata;;4;999999963
+verbena;;4;999999962
+fiestas del barrio;;4;999999961
+conciertos;;4;999999960
+cine de verano;;4;999999959
+botellódromo;;4;999999958
+candados del amor;;4;999999957
+nombres grabados en los árboles;corazones grabados;4;999999956
+pintadas;grafitis;4;999999955
+bancos rotos;;4;999999954
+columpio roto;;4;999999953
+escondite;;4;999999952
+pilla pilla;;4;999999951
+rayuela;tejo;4;999999950
+comba;;4;999999949
+peonza;;4;999999948
+chapas;;4;999999947
+canicas;;4;999999946
+cromos;;4;999999945
+tazos;;4;999999944
+bocadillo;;4;999999943
+merienda;;4;999999942
+alcorque;alcorques;5;1000000000
+tutor;tutores de árboles;5;999999999
+banco de forja;;5;999999998
+adoquines;;5;999999997
+bordillo;;5;999999996
+mojón;;5;999999995
+pilona;;5;999999994
+bolardos;;5;999999993
+alcantarilla;;5;999999992
+imbornal;;5;999999991
+arqueta;;5;999999990
+boca de riego;;5;999999989
+hidrante;;5;999999988
+riego por goteo;;5;999999987
+xeriscape;xerojardín;5;999999986
+topiaria;;5;999999985
+bonsáis;;5;999999984
+parterres de boj;boj;5;999999983
+carrizo;;5;999999982
+nenúfares;;5;999999981
+espadañas;;5;999999980
+juncos;;5;999999979
+lentejas de agua;;5;999999978
+ranas;;5;999999977
+galápagos de Florida;;5;999999976
+galápago leproso;;5;999999975
+carpas koi;;5;999999974
+gambusias;;5;999999973
+cangrejo americano;;5;999999972
+colirrojo tizón;;5;999999971
+verdecillo;;5;999999970
+jilguero;;5;999999969
+verderón;;5;999999968
+estornino;;5;999999967
+mirlo común;;5;999999966
+cotorra de Kramer;;5;999999965
+zorzal;;5;999999964
+herrerillo;;5;999999963
+agateador;;5;999999962
+picapinos;;5;999999961
+pito real;;5;999999960
+lirón;;5;999999959
+murciélagos;;5;999999958
+cajas nido;;5;999999957
+hotel de insectos;;5;999999956
+comedero de pájaros;;5;999999955
+bebedero de pájaros;;5;999999954
+compostera;;5;999999953
+punto limpio;;5;999999952

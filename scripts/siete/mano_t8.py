@@ -4550,3 +4550,253 @@ MANO.update({
     "pintacaras, globoflexia",
 },
 })
+
+MANO.update({
+"forma_pelea": {
+ 1: "pelea=peleas=pelearse=pelear, bronca=broncas, riña=riñas=reñir, discusión=discusiones=discutir, lío=lios=líos, follón=follones, jaleo, "
+    "pique=piques=picarse, enfrentamiento=enfrentarse, conflicto, guerra, lucha=luchar, mamporros=mamporro, "
+    "tortas=tortazos=tortazo=torta=hostias=ostias=leches=castañas=castaña",
+ 2: "trifulca, gresca, reyerta, pelotera, tángana=tangana, camorra=armar camorra, refriega, escaramuza, rifirrafe, zapatiesta, marimorena=la marimorena, "
+    "batalla, combate, contienda, altercado, disputa, roce=roces, enganchada=engancharse, agarrada=agarrarse, encontronazo, choque, "
+    "trompadas=trompada, puñetazos=puñetazo, golpes, paliza, somanta=somanta de palos, zurra, tunda, galletas=galleta, "
+    "bofetadas=bofetón=guantazo=guantazos=sopapo=sopapos, collejas, cristo=el cristo=montar un cristo, pollo=montar un pollo, "
+    "tomate=hay tomate, movida, mal rollo, rencilla=rencillas, cisco=montar un cisco, cirio=montar un cirio, "
+    "belén=montar un belén, pifostio, cacao, bulla, alboroto, tumulto, polémica",
+ 3: "zipizape, tollina, guirigay, pendencia, trapatiesta, tiberio, bochinche, zafarrancho, sarracina, cachetina, cachetada, leñazo, piña=piñas, "
+    "ensalada de hostias=ensalada de tortas, estopa=dar estopa, cera=dar cera, jarabe de palo, palos=a palos, toma y daca, dimes y diretes, "
+    "encontrón, duelo, controversia, desencuentro, cruce de palabras, intercambio de golpes, batalla campal, pelea de gallos, pelea callejera, "
+    "querella, desavenencia, enemistad, motín, revuelta, gallos=pelea de gallitos, se armó la gorda=armarse la gorda=la gorda, "
+    "se lio parda=liarse parda=la de Dios=la de Dios es Cristo, la de San Quintín=se armó la de San Quintín, trompazo, hostiazo=ostiazo, "
+    "repaso, mano de hostias, a hostia limpia, a tortas, a puñetazos, agarrarse de los pelos, pique de gallos, cacao maravillao",
+ 4: "rebumbio, pugna, porfía, liza, lid, brega, litigio, pleito, hostilidad, beligerancia, agarrón, empujones=empellones, trompis, mojicones=mojicón, "
+    "coscorrones=coscorrón, capones=capón, guantada, morrada, trastazo, pescozón=pescozones, puñadas, merienda de negros, rebatiña, "
+    "arrebatiña, pajarraca, gazapera, chamusquina, cisma, cruce de insultos, careo, contencioso, pugilato, cuerpo a cuerpo, lance",
+ 5: "batahola=bataola, quimera, tracamundana, escandalera, trapisonda, zurribanda, zaragata, tremolina, jarana, sampablera, conflagración, "
+    "desafío, reto, lance de honor, combate singular, batalla dialéctica, guerra fría, rifirrafe dialéctico, "
+    "cuestión de honor, gresca padre, zurriagazo, varapalo",
+},
+"tiene_cadena": {
+ 1: "bicicleta=bici=bicis=bicicletas, collar=collares, reloj de bolsillo, colgante=colgantes, ancla=anclas, motosierra, moto=motocicleta=motos, "
+    "puerta=cadena de la puerta, columpio=columpios, perro=perros, pulsera=pulseras, candado=candados, váter=cisterna=wc=inodoro, "
+    "preso=presos=prisionero=prisioneros, esposas, grilletes",
+ 2: "cadena de seguridad, tobillera, cepo, barco=barcos, grúa=grúas, polea, coche con cadenas=cadenas de nieve=cadenas para la nieve, "
+    "tanque=tanques, excavadora, bulldozer, oruga, ascensor, montacargas, puente levadizo, rastrillo, llavero=llaveros, cordón de gafas=gafas, "
+    "medalla, crucifijo, cruz, rosario, escapulario, reloj de pared, reloj de cuco, lámpara de techo=lámpara, lámpara de araña=araña, candelabro, "
+    "tapón del lavabo=tapón de la bañera=tapón, persiana, estor, ventilador de techo, fantasma=fantasmas, rapero=raperos, bolso=bolsos, "
+    "cartera, cinturón, monedero, bote, velero, yate, tándem, triciclo, montaña rusa, telesilla, telesquí, remonte, cinta transportadora, "
+    "bisutería, reloj, cadena de oro, gargantilla, esclava, tobillera de cadena, valla, verja, portón, cancela, barrera, parking=aparcamiento, "
+    "pozo, campana, molino, noria, cosechadora, motocultor, tractor de cadenas, quitanieves, máquina pisanieves=pisanieves, "
+    "cadena de radio=cadena SER=Cadena SER=COPE=Cadena COPE, cadena de televisión, cadena de hoteles, cadena de restaurantes, cadena de tiendas, "
+    "cadena de supermercados, cadena de montaje, cadena de frío, cadena alimentaria=cadena trófica, ADN, cadena montañosa=cordillera, "
+    "cadena de música=equipo de música, cadena perpetua, carta en cadena=cadena de WhatsApp=cadena de mensajes, reacción en cadena, cadena humana",
+ 3: "Marley=fantasma de Marley=Jacob Marley, Cuento de Navidad, Prometeo, Andrómeda, Ghost Rider=el Motorista Fantasma, Mr. T, Kratos, Scorpion, "
+    "Cerbero, Fenrir, galeote=galeotes, galera=galeras, esclavo=esclavos, cadena de mando, cadena de distribución, cadena de suministro, "
+    "cadena de bloques=blockchain, Bitcoin, criptomoneda, cadena de caracteres=string, cadena de favores, molécula, polímero, proteína, "
+    "hidrocarburo, cadena carbonada, ancla de barco, molinete, cabrestante, polipasto, aparejo, puente colgante, pasarela, poste=postes, bolardo, "
+    "desbrozadora, cadena de transmisión, motor de coche=motor, cadena de distribución del motor, piñón, plato, cambio de bici, desviador, "
+    "engranaje, reloj de torre, reloj de pesas, reloj de péndulo, incensario=botafumeiro, cubo del pozo, mazmorra=calabozo, cota de malla, "
+    "armadura, mangual, maza de cadena, nunchaku, bola de demolición, bola y cadena=bola de hierro, cadena de cintura, cartera de motero, "
+    "punk=punkis, heavy, motero=moteros, Hells Angels, perro guardián, perro atado, mastín, collar de pinchos, Cadena 100, Cadena Dial, King Kong, "
+    "Gulliver, El Conde de Montecristo, El fantasma de Canterville, ganchillo=cadeneta=punto de cadeneta",
+ 4: "cadena de agrimensor, cadena de rodillos, cassette, catalina, transmisión, carillón, campanario, lámpara de aceite, noria de agua, "
+    "rastrillo de castillo, potro de tortura, kusarigama, chakram, piercing de cadena, Odín, Loki, Gleipnir, Hércules, Sansón, "
+    "Prometeo encadenado, cadena de custodia, cadena de valor, cadena respiratoria, cadena polipeptídica, anticuerpo, inmunoglobulina, ARN, "
+    "Cadena de favores (película), The Chain, eslinga, cáncamo, mosquetón, cadena de fondeo, "
+    "escobén, boya, palanquín, retenida, cadena de oxidación, cadena de Markov",
+ 5: "aparejo diferencial, trócola, winche=torno, grillete de amarre, cadena de amarre, muerto de fondeo, cadena de Gunter, cadena ligera, "
+    "cadena pesada, Duff McKagan, cadena de agrimensura, cuerda de presos, cuerda de galeotes, cadenote",
+},
+"cancion_madonna": {
+ 1: "Like a Virgin=Like a Virgen, Like a Prayer, Vogue, Material Girl, La Isla Bonita=Isla Bonita, Frozen, Hung Up, Papa Don't Preach, Holiday, Into the Groove, "
+    "Music, 4 Minutes=Four Minutes=4 minutos, Don't Cry for Me Argentina=No llores por mí Argentina, Ray of Light",
+ 2: "Give It 2 Me, Express Yourself, Justify My Love, Erotica, Take a Bow, Secret, Sorry, Jump, Get Together, Celebration, Who's That Girl, "
+    "True Blue, Open Your Heart, Live to Tell, Cherish, Crazy for You, Borderline, Lucky Star, Dress You Up, Angel, Burning Up, Everybody, "
+    "Die Another Day, American Life, Hollywood, Me Against the Music, Beautiful Stranger, American Pie, Don't Tell Me, "
+    "What It Feels Like for a Girl, The Power of Good-Bye=The Power of Goodbye, Nothing Really Matters, Rain, Bedtime Story, Human Nature, "
+    "You'll See, Medellín, Living for Love, Ghosttown, Bitch I'm Madonna, Girl Gone Wild, Give Me All Your Luvin', Masterpiece, Revolver, "
+    "Causing a Commotion, Hanky Panky, This Used to Be My Playground, Deeper and Deeper, Fever, I'll Remember, Oh Father, Dear Jessie, "
+    "Keep It Together, Rescue Me, Spotlight, Gambler, Physical Attraction",
+ 3: "Bad Girl, Bye Bye Baby, One More Chance, Love Don't Live Here Anymore, You Must Love Me, Another Suitcase in Another Hall, "
+    "Drowned World/Substitute for Love=Drowned World, Love Profusion, Nothing Fails, Miles Away, Turn Up the Radio, Crave, I Rise, Future, "
+    "Skin, Candy Shop, Like It or Not, Forbidden Love, Push, Isaac, Let It Will Be, How High, Beat Goes On, "
+    "She's Not Me, Devil Wouldn't Recognize You, Dance 2night, Spanish Lesson, Heartbeat, Superstar, Gang Bang, I Don't Give A, Unapologetic Bitch, "
+    "Holy Water, Iconic, Joan of Arc, Rebel Heart, Dark Ballet, God Control, Batuka, Killers Who Are Partying, Crazy, Faz Gostoso, Bitch I'm Loca",
+ 4: "Where's the Party, Shoo-Bee-Doo, Over and Over, Stay, Think of Me, I Know It, Ain't No Big Deal, Jimmy Jimmy, "
+    "White Heat, Till Death Do Us Part, Love Song, Act of Contrition, Promise to Try, Spanish Eyes, "
+    "Sooner or Later, Thief of Hearts, Waiting, Survival, Sanctuary, Inside of Me, Words, "
+    "Why's It So Hard, In This Life, Impressive Instant, Runaway Lover, Amazing, Paradise (Not for Me), Mer Girl, Swim, "
+    "Little Star, Sky Fits Heaven, To Have and Not to Hold, Candy Perfume Girl, Shanti/Ashtangi=Shanti, "
+    "Nobody Knows Me, Mother and Father, X-Static Process, Easy Ride, Intervention",
+ 5: "Supernatural, Up Down Suite, Get Stupid, Incredible, "
+    "Voices, Body Shop, Hold Tight, Wash All Over Me, Best Friend, Inside Out, Messiah, Graffiti Heart, Borrowed Time, Beautiful Scars, "
+    "Veni Vidi Vici, HeartBreakCity, Addicted, Love Spent, I'm Addicted, B-Day Song, "
+    "Extreme Occident, Looking for Mercy, Come Alive",
+},
+"personaje_onepiece": {
+ 1: "Luffy=Monkey D. Luffy=Monkey D Luffy=Luffi=Monkey D Luffy, Zoro=Roronoa Zoro=Zorro, Nami, Usopp=Usop, Sanji=Vinsmoke Sanji, Chopper=Tony Tony Chopper, "
+    "Robin=Nico Robin, Franky=Franki, Brook=Brooke, Ace=Portgas D. Ace=Portgas D Ace, Shanks=Shanks el Pelirrojo, Jinbe=Jimbei=Jinbei",
+ 2: "Sabo, Garp=Monkey D. Garp=Monkey D Garp, Dragon=Monkey D. Dragon=Monkey D Dragon, Barbablanca=Edward Newgate=Whitebeard, "
+    "Barbanegra=Marshall D. Teach=Marshall D Teach=Teach=Blackbeard, Kaido, Big Mom=Charlotte Linlin, Doflamingo=Donquixote Doflamingo, "
+    "Crocodile=Sir Crocodile, Mihawk=Dracule Mihawk=Ojos de Halcón, Boa Hancock=Hancock, Buggy=Buggy el Payaso, Arlong, Kuro, Don Krieg=Krieg, "
+    "Enel=Eneru, Lucci=Rob Lucci, Gecko Moria=Moria, Kizaru=Borsalino, Akainu=Sakazuki, Aokiji=Kuzan, Sengoku, Smoker, Tashigi, Coby=Koby, Helmeppo, "
+    "Vivi=Nefertari Vivi, Kaya, Zeff, Nojiko, Bellemere, Law=Trafalgar Law=Trafalgar D. Water Law, Kid=Eustass Kid, Bon Clay=Mr. 2=Mr 2=Bon Kurei, "
+    "Ivankov=Emporio Ivankov, Magellan, Rayleigh=Silvers Rayleigh, Marco=Marco el Fénix, Yamato, Oden=Kozuki Oden, Katakuri=Charlotte Katakuri, "
+    "Vegapunk, Imu=Im-sama, Kuma=Bartholomew Kuma, Perona, Laboon, Carrot, Momonosuke=Momo=Kozuki Momonosuke, Hiyori, Kin'emon=Kinemon, Kiku, "
+    "Koala, Bartolomeo, Cavendish, Rebecca, Fujitora=Issho, Ryokugyu=Aramaki, Kobra=Nefertari Cobra, Pell, Chaka, Hiluluk=Dr. , "
+    "Kureha, Wapol, Shirahoshi, Neptune, Hody Jones=Hody, Caesar Clown=Caesar, Monet, Vergo, Sugar, Trebol, Diamante, Pica, "
+    "Gol D. Roger=Gol D Roger=Gold Roger=Roger, Makino, Dadan, Uta, Pudding=Charlotte Pudding, Capone Bege=Bege, Jewelry Bonney=Bonney, Killer, "
+    "Hawkins=Basil Hawkins, Drake=X Drake, Apoo=Scratchmen Apoo, Urouge, Bepo, Pedro, Wanda, Nekomamushi, Inuarashi, Zunesha, King, Queen, Jack, "
+    "Orochi=Kurozumi Orochi, Kanjuro=Kurozumi Kanjuro, Raizo, Denjiro, Ashura Doji, Kawamatsu, Izo=Izou, Tama=O-Tama, Toki, Corazón=Rosinante=Donquixote Rosinante",
+ 3: "Kuina, Johnny, Yosaku, Morgan=Capitán Morgan, Alvida, Mohji, Cabaji, Richie, Gin, Pearl, Patty, Carne, Hatchan=Hachi, Kuroobi, Chuu, "
+    "Nezumi, Genzo, Mr. 1=Daz Bones, Mr. 3=Galdino, Miss Goldenweek, Miss Valentine, Mr. 5, Miss Doublefinger=Paula, Miss All Sunday, "
+    "Dalton, Lapins, Crocus, Ohm, Satori, Shura, Gedatsu, Gan Fall, Pierre, Conis, Pagaya, Wyper, Aisa, "
+    "Noland=Montblanc Noland, Cricket=Montblanc Cricket, Bellamy, Foxy, Porche, Hamburg, Kalifa, Kaku, Jabra, Blueno, Fukurou, Kumadori, "
+    "Spandam, Iceburg, Paulie, Tom, Kokoro, Chimney, Gonbe, Absalom, Hogback, Cindry=Victoria Cindry, Ryuma, Oars, Duval, Shakky, Camie, Pappag, "
+    "Sentomaru, Marguerite, Nyon=Gloriosa, Sandersonia, Marigold, Hannyabal, Shiryu, Inazuma, Squard, Jozu, Vista, Thatch, Atmos, Haruta, "
+    "Tsuru, Momonga, Onigumo, Dalmatian, Doberman, Strawberry, Fisher Tiger, Otohime, Vander Decken=Decken, Fukaboshi, Ryuboshi, Manboshi, "
+    "Den, Wadatsumi, Megalo, Smiley, Brownbeard, Mocha, Señor Pink=Senor Pink, Machvise, Dellinger, Baby 5, Buffalo, Gladius, Lao G, "
+    "Riku=Riku Dold, Viola, Kyros=Soldado de juguete, Leo, Mansherry, Ideo, Abdullah, Jeet, Orlumbus, Hajrudin, Sai, Elizabello, Chinjao, "
+    "Gatz, Bastille, Kong, Hack, Belo Betty, Morley, Karasu, Lindbergh, Smoothie=Charlotte Smoothie, Cracker=Charlotte Cracker, Oven=Charlotte Oven, Daifuku=Charlotte Daifuku, Perospero=Charlotte Perospero, Brulee, Mont-d'Or, "
+    "Prometheus, Zeus, Napoleon, Tamago, Pekoms, Vito, Gotti, Chiffon, Lola, Judge=Vinsmoke Judge, Reiju=Vinsmoke Reiju, Ichiji, Niji, Yonji, "
+    "Sora, Shirley, Sukiyaki=Kozuki Sukiyaki",
+ 4: "Shiki=Shiki el León Dorado, Rocks=Rocks D. Xebec=Xebec, Saturn=Jaygarcia Saturn, Mars, Warcury, Nusjuro, Ju Peter, Garling Figarland=Garling, "
+    "Shamrock, Lilith, Edison, Pythagoras, Atlas, York, Stussy, S-Hawk, S-Shark, S-Bear, S-Snake, Dorry, Brogy, Vasco Shot, "
+    "Lafitte=Laffitte, Doc Q, Stronger, Van Augur, Avalo Pizarro, Catarina Devon, San Juan Wolf, Burgess=Jesus Burgess, "
+    "Hina, Fullbody, Jango=Django, Sham, Buchi, Gaimon, Heat, Wire, Penguin, Shachi, Jean Bart, Yokozuna, Sodom, Gomorrah, "
+    "Higuma, Woop Slap, Pandaman, Hyogoro, Shinobu, Yasuie, Kyoshiro, Fukurokuju, Holdem, Speed, "
+    "Who's-Who, Black Maria, Sasaki, Ulti, Page One, Kurozumi Higurashi, Kurozumi Semimaru, Gyukimaru, Bao Huang, Ginny, Emet, Spandine, "
+    "Gorosei=Cinco Ancianos=Five Elders, Kerville, Seraphim",
+ 5: "Kumashi, Tararan, Minotaurus, Sadi=Sadi-chan, Saldeath, Domino, Basilisk, Blugori, Bluejam, Porchemy, Zeo, Daruma, Ikaros Much, Hyouzou, "
+    "Dosun, Hammond, Morgans, Funkfreed, Hattori, Tonjit, Shelly, Gion, "
+    "Charlotte Flampe=Flampe, Charlotte Galette=Galette, Streusen, Bobbin, "
+    "Mr. 4, Miss Merry Christmas, Mr. 7, Miss Father's Day, Lassoo, Mr. 9, Miss Monday, Mr. 13, Miss Friday, Igaram=Mr. 8, Miss Wednesday, "
+    "Kalgara, Mousse, Kashii, Shimotsuki Ushimaru=Ushimaru, Shimotsuki Koushirou=Koshiro, "
+    "Tenguyama Hitetsu=Hitetsu, Komurasaki, Ashura, Lucky Roux=Lucky Roo, Yasopp, Benn Beckman=Ben Beckman, "
+    "Rockstar, Bonk Punch, Monster, Hongo, Limejuice, Building Snake, Howling Gab",
+},
+"ciudad_murcia": {
+ 1: "Murcia, Cartagena, Lorca, Águilas, Mazarrón, La Manga=La Manga del Mar Menor, Caravaca de la Cruz=Caravaca, Yecla, Jumilla, Molina de Segura=Molina, Los Alcázares, "
+    "San Javier, San Pedro del Pinatar, Cieza, Totana, Alcantarilla",
+ 2: "Torre-Pacheco=Torre Pacheco, Alhama de Murcia=Alhama, Mula, Bullas, Calasparra, Moratalla, Cehegín, Archena, Abarán, Blanca, Ricote, Ojós, "
+    "Ulea, Villanueva del Río Segura=Villanueva del Segura, Fortuna, Abanilla, Santomera, Beniel, Las Torres de Cotillas, Alguazas, Lorquí, Ceutí, Librilla, Fuente Álamo, "
+    "La Unión, Puerto Lumbreras, Aledo, Pliego, Albudeite, Campos del Río, Cabo de Palos, Puerto de Mazarrón, Bolnuevo, Lo Pagán, "
+    "Santiago de la Ribera, Portmán, El Palmar, Espinardo, Algezares, La Alberca, Beniaján, Los Urrutias, Los Nietos, Mar de Cristal, "
+    "Calnegre, Isla Plana, La Azohía, El Algar, Islas Menores, Playa Honda, Bahía de Mazarrón, Calabardina, Cope, Isla del Fraile",
+ 3: "Torreagüera, Sangonera la Verde=Sangonera, Sangonera la Seca, Santo Ángel, El Raal, Zarandona, Patiño, Sucina, Gea y Truyols, Avileses, Corvera, "
+    "Baños de Mula, El Niño de Mula, Barinas, El Esparragal, Cañada Hermosa, Javalí Viejo, La Ñora, Guadalupe, Puente Tocinos, "
+    "Monteagudo, Cobatillas, Churra, Cabezo de Torres, Llano de Brujas, Alquerías, Los Ramos, Valladolises, Lobosillo, Baños y Mendigo, "
+    "Los Dolores, Los Martínez del Puerto, Jerónimo y Avileses, Era Alta, Nonduermas, La Raya, Rincón de Seca, Puebla de Soto, Aljucer, El Puntal, "
+    "Santa Lucía, Los Garres, San José de la Vega, Zeneta, Rincón de Beniscornia, Balsicas, Roldán, Dolores de Pacheco, El Jimenado, Lo Ferro, "
+    "La Puebla, El Mirador, Pozo Aledo, Los Narejos, Santa Rosalía, El Mojón, El Carmolí, Los Belones, Llano del Beal, "
+    "Alumbres, Escombreras, La Aljorra, Pozo Estrecho, La Palma, El Albujón, Miranda, Canteras, Tallante, "
+    "Perín, Galifa, Molinos Marfagones, Los Puertos, El Portús, Cala Cortina, Atamaría, Calblanque, "
+    "Tercia, Purias, La Hoya, Marchena, Zarcilla de Ramos, La Paca, Avilés, Doña Inés, Coy, La Parroquia, Almendricos, Ramonete, Puntas de Calnegre, "
+    "Garrobillo, Cuesta de Gos, Pastrana, Leiva, Ifre, Cañada de Gallego, Majada, Las Palas, Cuevas de Reyllo, "
+    "Balsapintada",
+ 4: "La Copa de Bullas=La Copa, Cañada de la Cruz, Archivel, Barranda, Benablón, Singla, El Moralejo, Inazares, Benizar, "
+    "Otos, Mazuza, Campo de San Juan, El Sabinar, Valentín, Canara, Almudema, La Encarnación, "
+    "Zarzadilla de Totana, Paretón, El Raiguero, Lébor, Gebas, Fuente Librilla, Yéchar, "
+    "El Llano de Molina, La Ribera de Molina, Fenazar, Torrealta, Los Valientes, Raspay, "
+    "Fuente del Pino, Las Encebras, Cañada del Trigo, Ascoy, Navares, "
+    "Fuente Caputa, Casas Nuevas, Macisvenda, El Cantón, Gilico, Valle de Ricote, El Berro, Morata, "
+    "El Siscar, La Matanza",
+ 5: "La Arboleja, San Ginés, Zaraiche, "
+    "Góñar, Cazalla, Tébar, Lo Poyo, Torrecilla, "
+    "Hinojar, La Escucha, Aguaderas, Campillo, Fuensanta",
+},
+"animal_desierto": {
+ 1: "camello=camellos, dromedario=dromedarios, escorpión=escorpiones=alacrán=alacranes, serpiente=serpientes, lagarto=lagartos, "
+    "zorro del desierto=fénec=fennec=feneco, suricato=suricatos=suricata, buitre=buitres, coyote=coyotes, serpiente de cascabel=cascabel, "
+    "iguana, cobra, tarántula, correcaminos",
+ 2: "víbora=víboras, víbora cornuda=víbora del desierto, lagartija, monstruo de Gila, tortuga del desierto=tortuga, jerbo=jerbos=gerbo, jerboa, "
+    "rata canguro=ratón canguro, escarabajo pelotero=escarabajo, hormiga=hormigas, araña, saltamontes, langosta=langosta del desierto, "
+    "órix=orix=órice, addax, gacela=gacelas, dingo, canguro, emú, avestruz, hiena, chacal, caracal=lince del desierto, gato de las arenas=gato del desierto, "
+    "demonio espinoso=moloch=diablo espinoso, varano, búho=búho enano, mochuelo de madriguera=lechuza de madriguera, halcón, águila, liebre, "
+    "liebre del desierto, ardilla terrestre, pecarí, puma, lince rojo, armadillo, mofeta, zorro, perro de la pradera, cabra montés, íbice, "
+    "cabra, oveja, burro=asno, caballo, mustang, cuervo, paloma, ganga, chotacabras, cucaracha, termita=termitas, mosca, avispa, ciempiés, "
+    "eslizón, salamanquesa=gecko=geco, camaleón, cobra egipcia, áspid, cerasta, víbora de arena, crótalo cornudo, mamba, pitón",
+ 3: "gacela dorcas=dorcas, gacela dama, órix de cimitarra, órix de Arabia, órix del Cabo=gemsbok, springbok, impala, kudú, antílope, "
+    "berrendo, borrego cimarrón, muflón, arruí=muflón del Atlas, cabra del Sinaí, íbice de Nubia, onagro, asno salvaje, kiang, caballo de Przewalski, "
+    "camello bactriano, llama, guanaco, vicuña, alpaca, zorro kit, zorro veloz, zorro de Rüppell, zorro pálido, zorro del Tíbet, "
+    "chacal dorado, lobo árabe, licaón, guepardo, guepardo del Sahara, leopardo árabe, león, leopardo de las nieves, manul=gato de Pallas, "
+    "jaguarundi, ocelote, gato montés, mangosta, tejón de la miel=ratel, cerdo hormiguero, oso hormiguero, armadillo de nueve bandas, "
+    "jabalí, puercoespín, erizo del desierto=erizo orejudo, erizo, musaraña, topo dorado, rata topo desnuda=rata topo, gundi, ardilla de tierra, "
+    "jerbillo=gerbillo, ratón de abazones, ratón espinoso, marmota, liebre de cola negra, conejo de rabo blanco, tuco-tuco, mara, vizcacha, "
+    "murciélago, murciélago orejudo, bilby, canguro rojo, wallaby, wombat, ualabí, uromastyx=lagarto de cola espinosa, "
+    "chuckwalla, lagarto cornudo, lagarto de collar, iguana del desierto, varano del desierto, varano de Gould=goanna, "
+    "lagarto de arena, pez de arena=escinco=scincus, lagartija colirroja, lagartija del desierto, gecko leopardo, gecko de cola gruesa, "
+    "gecko de la arena, crótalo=sidewinder, serpiente de cascabel diamante, serpiente rey, culebra, culebra de herradura, culebra bastarda, boa de arena, "
+    "taipán del interior=taipán, víbora de las pirámides, víbora bufadora, cobra escupidora, cobra real, "
+    "tortuga de espolones, tortuga leopardo, galápago, escorpión amarillo, escorpión de cola gorda, escorpión emperador, escorpión amarillo de Palestina, "
+    "solífugo=araña camello, araña lobo, viuda negra, tarántula del desierto, escarabajo de Namib, escarabajo tenebriónido, escarabajo sagrado, "
+    "hormiga plateada, hormiga cosechadora, hormiga melífera, grillo, mantis, abeja, mosca tsetsé, "
+    "correcaminos grande, avutarda, hubara, ganga ortega, ganga ibérica, alcaraván, corredor sahariano, alondra, camachuelo trompetero, "
+    "collalba, chotacabras pardo, búho real del desierto, mochuelo, cárabo, halcón borní, halcón peregrino, cernícalo, águila real, quebrantahuesos, "
+    "alimoche, buitre leonado, buitre negro, cóndor, zopilote, codorniz, faisán, colibrí, "
+    "cucarachero, carpintero de Gila, ñandú",
+ 4: "zorrillo, zorrillo manchado, pecarí de collar, jabalina, berrendo de Sonora, borrego de Dall, ciervo mulo, venado bura, "
+    "hiena rayada, hiena parda, chacal de lomo negro, lobo etíope, perro jíbaro, "
+    "rata del desierto, rata canguro gigante, ratón de cactus, ratón saltarín, ratón de bolsillo, ardilla antílope, ardilla de cola redonda, "
+    "jerbo egipcio, jerbo de orejas largas, jerbo pigmeo, gerbillo de Mongolia, jird, rata de arena gorda, damán=damán de El Cabo, "
+    "cerdo hormiguero africano, pangolín, mulgara, kowari, ratón marsupial, topo marsupial, numbat, equidna, canguro gris, "
+    "camello salvaje, chinchilla, degú, vizcacha de la sierra, "
+    "zorro culpeo, zorro gris, zorro chilla, gato andino, lagarto monitor, lagartija de franjas, iguana espinosa, "
+    "lagarto de cola de látigo, cachorón, "
+    "abejaruco, abubilla, curruca, collalba negra, alcaudón, cuervo de cola corta, cuervo desertícola, gorrión del desierto, "
+    "carraca, lechuza, búho chico, codorniz de Gambel, colín de California, "
+    "chachalaca, caracara, gavilán de Harris=aguililla de Harris=halcón de Harris, aguilucho, ratonero=busardo, águila esteparia, águila culebrera",
+ 5: "rata de abazones, ratón saltarín de Ord, ratón de bolsillo del desierto, jerbo de cinco dedos, jerbo de tres dedos, "
+    "dipodómido, heterómido, gundi del Atlas, ardilla de tierra de Berbería=ardilla moruna, "
+    "lagarto de Bosc, lagartija de Duméril, acantodáctilo, camaleón de Namaqua, gecko de Namib, víbora de Peringuey, "
+    "víbora cornuda del Sahara, víbora de Avicena, cobra de Arabia, culebra de Montpellier, serpiente de cascabel de Mojave=mojave, "
+    "serpiente coralillo, coralillo, tortuga mora, tortuga sulcata, "
+    "escorpión negro, escorpión de corteza de Arizona, Androctonus, Leiurus, Buthus, Hadrurus, tarántula Aphonopelma, tarántula rubia de Arizona, "
+    "escarabajo Stenocara, escarabajo de niebla, hormiga Cataglyphis, "
+    "avispa caza tarántulas=avispa halcón de tarántula",
+},
+"en_parque": {
+ 1: "columpio=columpios, tobogán=toboganes, banco=bancos, fuente=fuentes, árbol=árboles, césped=hierba=pasto, palomas=paloma, flores=flor, "
+    "arenero=arena, niños=niño, perros=perro, papelera=papeleras, balancín=balancines, farola=farolas, estanque, patos=pato, caminos=camino=senderos",
+ 2: "tirolina, rocódromo, castillo, red de cuerdas=redes, laberinto, tiovivo, pista de patinaje, skatepark=skate park=pista de skate, "
+    "pista de baloncesto=canasta=canastas, pista de fútbol=porterías=portería, mesa de ping pong=ping pong=mesa de pimpón, merendero, mesas=mesa, "
+    "barbacoa, quiosco=kiosco, kiosko de helados=heladería=helados, carrito de helados, globos, globero, chuches, gusanitos, pipas, bicicletas=bici=bicis, "
+    "patinetes=patinete, patines, triciclos, carrito de bebé=carritos=cochecitos=carro de bebé, abuelos=abuelo, madres, padres, niñera, "
+    "pájaros=pájaro, gorriones=gorrión, ardillas=ardilla, cotorras=cotorra=cotorras argentinas, cisnes=cisne, peces=pez=carpas, tortugas=tortuga, "
+    "gatos=gato, hormigas, mosquitos, gaviotas, mirlo, urracas=urraca, setos=seto, arbustos=arbusto, rosales=rosal=rosas, parterre=parterres, "
+    "lago=laguna, barcas=barca=botes=bote, puente=puentes, cascada, estatua=estatuas, monumento, glorieta, pérgola, templete, cenador, "
+    "jardines=jardín, jardinero=jardineros, aspersores=aspersor, manguera, hojas, piñas, bellotas, castañas, cagadas de perro=caca de perro=cacas=cacas de perro, "
+    "pipican=pipi can=pipi-can, zona canina, aparatos de gimnasia=máquinas de ejercicio=gimnasio al aire libre=circuito biosaludable=aparatos para mayores, "
+    "corredores=runners=gente corriendo, deportistas, parejas, novios, picnic=pícnic, mantas=manta, botellón, chavales, carril bici, "
+    "vallas=valla, puertas=verja=verjas, cartel=carteles, señales, aseos=baños=wc=servicios, fuente de agua potable=fuente para beber, "
+    "bebedero=bebederos, sombra=sombras, gente, cámaras, guardas=guarda=guarda del parque, policía, vigilante, cometa=cometas, pelota=balón, frisbee=frisbi, "
+    "tobogán gigante, colchoneta, suelo de caucho=suelo blando, muelles=caballito de muelle=animales de muelle, casita=casitas, sube y baja=subibaja",
+ 3: "rueda giratoria, carrusel de mano, telaraña, pirámide de cuerdas, puente colgante, tubo=túneles=túnel, barras=barras de mono=pasamanos, "
+    "anillas, escalera de cuerda, tronco=troncos, rocas=piedras, caseta de juegos, juegos infantiles=zona infantil=parque infantil, "
+    "bancos de madera, estanque de patos, embarcadero, alquiler de barcas, invernadero, rosaleda, jardín botánico, jardín japonés, "
+    "huerto urbano=huertos, umbráculo, fuente ornamental, chorros de agua, fuentes cibernéticas, fuente de los deseos=moneditas, "
+    "reloj de flores, reloj de sol, kiosco de música=templete de música, auditorio, escenario, teatro de títeres=títeres=guiñol, "
+    "cuentacuentos, mercadillo, feria del libro, puestos, food truck, terraza, cafetería, bar, chiringuito, restaurante, quiosco de prensa, "
+    "baloncesto, petanca=pista de petanca, ajedrez gigante, mesa de ajedrez, tablero de ajedrez, gente haciendo yoga=yoga, taichí=tai chi, "
+    "patinadores, ciclistas, paseantes, gente leyendo, vendedor de globos, mimos=mimo, estatuas humanas, músicos callejeros=músico, "
+    "acordeonista, pompas de jabón=pompero, retratista, caricaturista, mendigo, palomero, gente dando de comer a las palomas, pan para los patos, "
+    "camino de tierra, grava, gravilla, tierra, barro, charcos, hojas secas, setas, musgo, malas hierbas, tréboles, margaritas, dientes de león, "
+    "pinos=pino, plátanos de sombra=plátano, chopos=chopo, olmos, castaños de Indias=castaño, sauce llorón=sauce, cedro, ciprés, palmera=palmeras, "
+    "magnolio, acacia, robles, encinas, jacarandas, naranjos, olivo, bambú, hiedra, nidos, nido de cotorras, carboneros, petirrojos, "
+    "abubillas, patos mandarines, ocas, gansos, garzas, pavos reales=pavo real, conejos, erizos, ratas, lagartijas, mariposas, abejas, "
+    "libélulas, caracoles, babosas, lombrices, grillos, cigarras, colillas, basura, latas, contenedores, ceniceros, aparcabicis, "
+    "estación de BiciMAD=bicis de alquiler, mapa del parque, panel informativo, normas del parque, horario, valla del parque infantil",
+ 4: "Alameda, Palacio de Cristal, Rosaleda del Retiro, Ángel Caído=estatua del Ángel Caído, monumento a Alfonso XII, "
+    "Casita del Pescador, Jardín del Capricho, zoo, "
+    "Gruta, cueva artificial, ruinas, templo de Debod=Debod, observatorio, faro, mirador, colina=cerro, ladera, pradera, explanada, "
+    "anfiteatro, pabellón, palacete, casa del guarda, vivero, centro de interpretación, aula de naturaleza, área de picnic, área recreativa, "
+    "circuito de footing, pista de atletismo, frontón, pista de pádel, campo de minigolf, muelle, pista de hielo, belén municipal, "
+    "luces de Navidad, cabalgata, verbena, fiestas del barrio, conciertos, cine de verano, botellódromo, "
+    "candados del amor, nombres grabados en los árboles=corazones grabados, pintadas=grafitis, bancos rotos, columpio roto, escondite, "
+    "pilla pilla, rayuela=tejo, comba, peonza, chapas, canicas, cromos, tazos, bocadillo, merienda",
+ 5: "alcorque=alcorques, tutor=tutores de árboles, banco de forja, adoquines, bordillo, mojón, pilona, bolardos, alcantarilla, imbornal, "
+    "arqueta, boca de riego, hidrante, riego por goteo, xeriscape=xerojardín, topiaria, bonsáis, parterres de boj=boj, carrizo, nenúfares, "
+    "espadañas, juncos, lentejas de agua, ranas, galápagos de Florida, galápago leproso, carpas koi, gambusias, cangrejo americano, "
+    "colirrojo tizón, verdecillo, jilguero, verderón, estornino, mirlo común, cotorra de Kramer, zorzal, herrerillo, agateador, picapinos, "
+    "pito real, lirón, murciélagos, cajas nido, hotel de insectos, comedero de pájaros, bebedero de pájaros, compostera, punto limpio",
+},
+})

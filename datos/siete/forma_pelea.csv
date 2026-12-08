@@ -1,0 +1,163 @@
+respuesta;alias;nivel;orden_a_mano
+pelea;peleas|pelearse|pelear;1;1000000000
+bronca;broncas;1;999999999
+riña;riñas|reñir;1;999999998
+discusión;discusiones|discutir;1;999999997
+lío;lios;1;999999996
+follón;follones;1;999999995
+jaleo;;1;999999994
+pique;piques|picarse;1;999999993
+enfrentamiento;enfrentarse;1;999999992
+conflicto;;1;999999991
+guerra;;1;999999990
+lucha;luchar;1;999999989
+mamporros;mamporro;1;999999988
+tortas;tortazos|tortazo|torta|hostias|ostias|leches|castañas|castaña;1;999999987
+trifulca;;2;1000000000
+gresca;;2;999999999
+reyerta;;2;999999998
+pelotera;;2;999999997
+tángana;;2;999999996
+camorra;armar camorra;2;999999995
+refriega;;2;999999994
+escaramuza;;2;999999993
+rifirrafe;;2;999999992
+zapatiesta;;2;999999991
+marimorena;;2;999999990
+batalla;;2;999999989
+combate;;2;999999988
+contienda;;2;999999987
+altercado;;2;999999986
+disputa;;2;999999985
+roce;roces;2;999999984
+enganchada;engancharse;2;999999983
+agarrada;agarrarse;2;999999982
+encontronazo;;2;999999981
+choque;;2;999999980
+trompadas;trompada;2;999999979
+puñetazos;puñetazo;2;999999978
+golpes;;2;999999977
+paliza;;2;999999976
+somanta;somanta de palos;2;999999975
+zurra;;2;999999974
+tunda;;2;999999973
+galletas;galleta;2;999999972
+bofetadas;bofetón|guantazo|guantazos|sopapo|sopapos;2;999999971
+collejas;;2;999999970
+cristo;montar un cristo;2;999999969
+pollo;montar un pollo;2;999999968
+tomate;hay tomate;2;999999967
+movida;;2;999999966
+mal rollo;;2;999999965
+rencilla;rencillas;2;999999964
+cisco;montar un cisco;2;999999963
+cirio;montar un cirio;2;999999962
+belén;montar un belén;2;999999961
+pifostio;;2;999999960
+cacao;;2;999999959
+bulla;;2;999999958
+alboroto;;2;999999957
+tumulto;;2;999999956
+polémica;;2;999999955
+zipizape;;3;1000000000
+tollina;;3;999999999
+guirigay;;3;999999998
+pendencia;;3;999999997
+trapatiesta;;3;999999996
+tiberio;;3;999999995
+bochinche;;3;999999994
+zafarrancho;;3;999999993
+sarracina;;3;999999992
+cachetina;;3;999999991
+cachetada;;3;999999990
+leñazo;;3;999999989
+piña;piñas;3;999999988
+ensalada de hostias;ensalada de tortas;3;999999987
+estopa;dar estopa;3;999999986
+cera;dar cera;3;999999985
+jarabe de palo;;3;999999984
+palos;;3;999999983
+toma y daca;;3;999999982
+dimes y diretes;;3;999999981
+encontrón;;3;999999980
+duelo;;3;999999979
+controversia;;3;999999978
+desencuentro;;3;999999977
+cruce de palabras;;3;999999976
+intercambio de golpes;;3;999999975
+batalla campal;;3;999999974
+pelea de gallos;;3;999999973
+pelea callejera;;3;999999972
+querella;;3;999999971
+desavenencia;;3;999999970
+enemistad;;3;999999969
+motín;;3;999999968
+revuelta;;3;999999967
+gallos;pelea de gallitos;3;999999966
+se armó la gorda;armarse la gorda|la gorda;3;999999965
+se lio parda;liarse parda|la de Dios|la de Dios es Cristo;3;999999964
+la de San Quintín;se armó la de San Quintín;3;999999963
+trompazo;;3;999999962
+hostiazo;ostiazo;3;999999961
+repaso;;3;999999960
+mano de hostias;;3;999999959
+a hostia limpia;;3;999999958
+agarrarse de los pelos;;3;999999955
+pique de gallos;;3;999999954
+cacao maravillao;;3;999999953
+rebumbio;;4;1000000000
+pugna;;4;999999999
+porfía;;4;999999998
+liza;;4;999999997
+lid;;4;999999996
+brega;;4;999999995
+litigio;;4;999999994
+pleito;;4;999999993
+hostilidad;;4;999999992
+beligerancia;;4;999999991
+agarrón;;4;999999990
+empujones;empellones;4;999999989
+trompis;;4;999999988
+mojicones;mojicón;4;999999987
+coscorrones;coscorrón;4;999999986
+capones;capón;4;999999985
+guantada;;4;999999984
+morrada;;4;999999983
+trastazo;;4;999999982
+pescozón;pescozones;4;999999981
+puñadas;;4;999999980
+merienda de negros;;4;999999979
+rebatiña;;4;999999978
+arrebatiña;;4;999999977
+pajarraca;;4;999999976
+gazapera;;4;999999975
+chamusquina;;4;999999974
+cisma;;4;999999973
+cruce de insultos;;4;999999972
+careo;;4;999999971
+contencioso;;4;999999970
+pugilato;;4;999999969
+cuerpo a cuerpo;;4;999999968
+lance;;4;999999967
+batahola;bataola;5;1000000000
+quimera;;5;999999999
+tracamundana;;5;999999998
+escandalera;;5;999999997
+trapisonda;;5;999999996
+zurribanda;;5;999999995
+zaragata;;5;999999994
+tremolina;;5;999999993
+jarana;;5;999999992
+sampablera;;5;999999991
+conflagración;;5;999999990
+desafío;;5;999999989
+reto;;5;999999988
+lance de honor;;5;999999987
+combate singular;;5;999999986
+batalla dialéctica;;5;999999985
+guerra fría;;5;999999984
+rifirrafe dialéctico;;5;999999983
+cuestión de honor;;5;999999982
+gresca padre;;5;999999981
+zurriagazo;;5;999999980
+varapalo;;5;999999979
