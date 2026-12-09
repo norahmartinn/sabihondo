@@ -1,0 +1,192 @@
+respuesta;alias;nivel;orden_a_mano
+palomitas;palomitas de maíz|palomitas dulces|palomitas saladas;1;1000000000
+pantalla;pantalla grande;1;999999999
+butacas;butaca|asientos|asiento;1;999999998
+taquilla;;1;999999997
+entradas;entrada|tickets|billetes;1;999999996
+proyector;;1;999999995
+refrescos;refresco|bebidas|Coca-Cola;1;999999994
+nachos;;1;999999993
+gafas 3D;;1;999999992
+salas;sala;1;999999991
+películas;película|peli|pelis;1;999999990
+oscuridad;a oscuras;1;999999989
+gente;público|espectadores;1;999999988
+cartelera;carteles|pósters|póster;1;999999987
+acomodador;acomodadores;2;1000000000
+linterna;;2;999999999
+pasillo;pasillos;2;999999998
+tráiler;trailers|avances;2;999999997
+anuncios;publicidad;2;999999996
+salida de emergencia;;2;999999995
+luces de emergencia;;2;999999994
+altavoces;sonido|sonido envolvente|Dolby;2;999999993
+moqueta;;2;999999992
+chuches;chucherías|golosinas;2;999999991
+gominolas;;2;999999990
+chocolatinas;;2;999999989
+M&M's;Lacasitos;2;999999988
+perritos calientes;perrito caliente;2;999999987
+agua;;2;999999986
+vasos;;2;999999985
+cubos de palomitas;cubo;2;999999984
+pajitas;;2;999999983
+servilletas;;2;999999982
+posavasos;;2;999999981
+reposabrazos;;2;999999980
+portavasos;;2;999999979
+parejas;novios;2;999999978
+niños;;2;999999977
+cola;colas;2;999999976
+cartel de silencio;;2;999999975
+prohibido fumar;;2;999999974
+cabina de proyección;proyeccionista;2;999999973
+focos;;2;999999972
+telón;;2;999999971
+escenario;;2;999999970
+escaleras;;2;999999969
+rampa;;2;999999968
+baños;servicios|aseos;2;999999967
+máquina de palomitas;;2;999999966
+mostrador;bar|ambigú;2;999999965
+cafetería;;2;999999964
+palomitero;;2;999999963
+taquillero;taquillera;2;999999962
+pantalla de cine;;2;999999961
+cine 3D;;2;999999960
+IMAX;;2;999999959
+VOSE;versión original|subtítulos;2;999999958
+doblaje;;2;999999957
+créditos;;2;999999956
+fila;filas;2;999999955
+número de asiento;;2;999999954
+butaca reclinable;butacas reclinables;2;999999953
+butacas VIP;;2;999999952
+sala VIP;;2;999999951
+máquina de entradas;taquilla automática;2;999999950
+carteles luminosos;;2;999999949
+póster de película;;2;999999948
+figura de cartón;photocall;2;999999947
+aire acondicionado;;2;999999946
+frío;;2;999999945
+ruido;;2;999999944
+móviles;móvil;2;999999943
+gente hablando;;2;999999942
+risas;;2;999999941
+sustos;;2;999999940
+pareja besándose;;2;999999939
+gente comiendo;;2;999999938
+alguien que tose;;2;999999937
+cabezas que tapan;;2;999999936
+lámpara de proyector;;3;1000000000
+bobina;bobinas|rollo de película;3;999999999
+celuloide;;3;999999998
+proyector digital;;3;999999997
+35 mm;;3;999999996
+sala de proyección;;3;999999995
+pantalla panorámica;;3;999999994
+pantalla curva;;3;999999993
+telón rojo;;3;999999992
+cortina;;3;999999991
+butacas de terciopelo;;3;999999990
+alfombra roja;;3;999999989
+estreno;premier;3;999999988
+preestreno;;3;999999987
+pase de prensa;;3;999999986
+críticos;;3;999999985
+sesión matinal;;3;999999984
+sesión de noche;;3;999999983
+sesión golfa;;3;999999982
+maratón;;3;999999981
+día del espectador;;3;999999980
+carnet de cine;tarjeta de fidelización;3;999999979
+código QR;;3;999999978
+entrada en el móvil;;3;999999977
+app del cine;;3;999999976
+promociones;;3;999999975
+combo;menú|menú de palomitas;3;999999974
+refill;;3;999999973
+vaso grande;;3;999999972
+chucherías a granel;;3;999999971
+kikos;;3;999999970
+pipas;;3;999999969
+patatas fritas;;3;999999968
+helados;;3;999999967
+bocadillo;;3;999999966
+comida de casa escondida;comida a escondidas;3;999999965
+mochila llena de comida;;3;999999964
+bolso con chuches;;3;999999963
+gafas polarizadas;;3;999999962
+gafas de sol;;3;999999961
+chaqueta;rebeca;3;999999960
+manta;;3;999999959
+subwoofer;;3;999999958
+4DX;;3;999999957
+ScreenX;;3;999999956
+butacas que se mueven;butacas D-Box;3;999999955
+agua pulverizada;;3;999999954
+viento;;3;999999953
+olores;;3;999999952
+señal de salida;;3;999999951
+extintor;;3;999999950
+barandilla;;3;999999949
+luces del suelo;luces del pasillo;3;999999948
+rótulo de neón;;3;999999947
+letrero;;3;999999946
+marquesina;;3;999999945
+sala 1;;3;999999944
+sala 2;;3;999999943
+cine de verano;;3;999999942
+autocine;;3;999999941
+filmoteca;;3;999999940
+multicines;multisalas;3;999999939
+Cinesa;;3;999999938
+Yelmo;;3;999999937
+Kinépolis;;3;999999936
+Ocine;;3;999999935
+Cinépolis;;3;999999934
+seguridad;vigilante|portero;3;999999933
+personal de limpieza;limpiadores;3;999999932
+encargado;;3;999999931
+empleados;;3;999999930
+camarero;;3;999999929
+anamórfico;;4;1000000000
+lente anamórfica;;4;999999999
+proyector de 70 mm;;4;999999998
+cinemascope;;4;999999997
+Dolby Atmos;;4;999999996
+THX;;4;999999995
+sonido 7.1;;4;999999994
+sonido 5.1;;4;999999993
+pantalla plateada;;4;999999992
+pantalla perforada;;4;999999991
+foso de orquesta;;4;999999990
+platea;;4;999999989
+palco;;4;999999988
+anfiteatro;;4;999999987
+gallinero;;4;999999986
+entresuelo;;4;999999985
+vestíbulo;hall;4;999999984
+guardarropa;;4;999999983
+mirilla de proyección;;4;999999982
+ventanilla;;4;999999981
+contador de aforo;;4;999999980
+cartel de NO-DO;NODO;4;999999979
+programa de mano;;4;999999978
+programa doble;;4;999999977
+sesión continua;;4;999999976
+intermedio;descanso;4;999999975
+butacas de madera;;4;999999974
+sala de arte y ensayo;;4;999999973
+cineclub;;4;999999972
+festival de cine;;4;999999971
+carbones del proyector;;5;1000000000
+lámpara de xenón;;5;999999999
+obturador;;5;999999998
+cruz de malta;;5;999999997
+claqueta;;5;999999996
+fotogramas;fotograma;5;999999995
+empalmadora;;5;999999994
+rebobinadora;;5;999999993
+platos de proyección;;5;999999992
+haz de luz;luz del proyector;5;999999991

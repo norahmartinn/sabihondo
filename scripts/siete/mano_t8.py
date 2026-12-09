@@ -4800,3 +4800,206 @@ MANO.update({
     "pito real, lirón, murciélagos, cajas nido, hotel de insectos, comedero de pájaros, bebedero de pájaros, compostera, punto limpio",
 },
 })
+
+MANO.update({
+"forma_loco": {
+ 1: "loco=locos=loca=locura, chalado=chalao=chalada, pirado=pirao=pirada, chiflado=chiflao=chiflada, majara=majareta, zumbado=zumbao=zumbada, "
+    "tarado=tarao=tarada, colgado=colgao=colgada, ido=ida=se le ha ido, como una cabra=está como una cabra=más loco que una cabra, "
+    "como una regadera=está como una regadera, demente, perturbado=perturbada, desequilibrado=desequilibrada",
+ 2: "como una chota=está como una chota, como un cencerro=está como un cencerro, le falta un tornillo=falta un tornillo=le faltan tornillos, "
+    "se le va la olla=se le fue la olla=ido de la olla=se le ha ido la olla=irse la olla, se le va la pinza=se le ha ido la pinza=ido de la pinza=pinza, "
+    "mal de la cabeza=está mal de la cabeza, mal de la azotea=está mal de la azotea, tocado del ala=tocado=tocada, "
+    "loco de atar, loco de remate, lunático=lunática, trastornado=trastornada, desquiciado=desquiciada, enajenado=enajenada, "
+    "psicópata=psicopata=sicópata, maníaco=maniaco, paranoico=paranoica, psicótico=psicótica, sonado=sonada, grillado=grillao=grillada, flipado=flipao, "
+    "perder la cabeza=ha perdido la cabeza=perdió la cabeza, perder la chaveta=ha perdido la chaveta=chaveta, perder el juicio=ha perdido el juicio, "
+    "perder la razón, perder los papeles, fatal de lo suyo=está fatal de lo suyo=mal de lo suyo, "
+    "loco perdido, loquito=loquita, cabra loca, cucú=está cucú, tararí=está tararí, tarumba, chalupa=está chalupa, "
+    "mochales, ido de la cabeza, se le cruzan los cables=se le ha cruzado el cable=cruzársele los cables, "
+    "pájaros en la cabeza=tiene pájaros en la cabeza, cabeza loca, descerebrado, neura, histérico=histérica, "
+    "esquizofrénico=esquizo, enfermo mental, insano=insana, loco del coño",
+ 3: "orate, alienado, chota, tronado=tronao, trastocado, desnortado, se le va la bola=ido de la bola, "
+    "para que lo encierren=está para que lo encierren=para encerrarlo, carne de manicomio=manicomio=frenopático=psiquiátrico, "
+    "le patina el embrague=patina el embrague, le falta un hervor, le falta una tuerca, tiene los cables cruzados=cables cruzados, "
+    "más loco que un cencerro, más loco que una chota, más loco que las cabras, maniático=maniática, obseso, excéntrico=excéntrica, "
+    "estrafalario, extravagante, rarito=raro, friki, kamikaze, temerario, cabra, mal de la chola=chola, mal del tarro=tocado del tarro=se le ha ido el tarro, "
+    "tocado de la cabeza, perder la olla, perder el norte, enloquecido=enloquecer=enloquecido perdido, enajenación mental, demencia, "
+    "locuelo=locuela, alelado, chiflado perdido, majareta perdido, pirado perdido, zumbado perdido, chalado perdido, "
+    "tornillo flojo=tener un tornillo flojo=tiene un tornillo flojo, guillado=guillao, venado=le ha dado el venao=venao, rayado=rayao, "
+    "perder la cordura, perder el sentido, perder la brújula, sin juicio, desvariar=desvaría, delirante, alucinado, cabeza de chorlito, "
+    "fundido=se le ha fundido un plomo=se le han fundido los plomos, mente perturbada, insensato",
+ 4: "vesánico, mal de la sesera=sesera=tocado de la sesera, perder el oremus=oremus, guilladura, atolondrado, aturullado, "
+    "le falta un verano, chiflado de atar, energúmeno, monomaníaco, esquizoide, lunático perdido, mente calenturienta, "
+    "tocado por la luna, loco de los cojones, loca del coño, colgado de la vida, ido de olla, malito de la cabeza, sonado del todo, "
+    "chalado de remate, pirado de remate, se le ha quemado un fusible, se le ha ido la chaveta, se le ha ido la cabeza, "
+    "cruzado de cables, chungo de la cabeza, desatado, desbocado, frenético",
+ 5: "vesania, orate de remate, insano de mente, trastornado mental, perturbado mental, desequilibrado mental, loco de la cabeza, "
+    "loco de la vida, lunatico de remate, chalaura, chaladura, chifladura, majadería, locura transitoria, enajenación transitoria, "
+    "tocado de la chaveta, ido del tarro, ido de la chaveta, pirado de la olla, pirada de olla, zumbado de la cabeza, mal de la olla",
+},
+"tiene_bolsillos": {
+ 1: "pantalón=pantalones=pantalón vaquero=vaqueros=tejanos=jeans, chaqueta=chaquetas, abrigo=abrigos, mochila=mochilas, bolso=bolsos, "
+    "cazadora=chupa, chaleco=chalecos, camisa=camisas, sudadera=sudaderas, canguro=canguros, bata=batas, delantal=mandil, "
+    "americana=chaqueta de traje=traje, chándal=chandal, falda, vestido",
+ 2: "pijama, albornoz, gabardina, parka, anorak, plumífero=plumas, cárdigan=cardigan=rebeca, peto, bermudas, pantalón corto=pantalones cortos=shorts, "
+    "pantalón cargo=cargo=pantalón de bolsillos, chaqueta vaquera, cortavientos, impermeable, chubasquero, mono=mono de trabajo, uniforme, "
+    "bata de médico, bata de laboratorio, pantalón de chándal=pantalón de deporte, polo, camiseta, chaquetón, trenca, cazadora de cuero, "
+    "blazer, esmoquin, chaqué, poncho, forro polar=polar, sudadera con capucha, chaleco de pesca, chaleco reflectante, "
+    "chaleco salvavidas, chaleco antibalas, pantalón de esquí, mono de esquí, "
+    "cartera=billetera, monedero, maleta=maletas, bolsa de deporte, riñonera, bandolera, maletín, mochila del cole, mochila de viaje, "
+    "neceser, estuche, carpeta, agenda, funda del móvil=funda, funda de portátil, bolsa de playa, bolsa de la compra, "
+    "koala, zarigüeya, marsupial=marsupiales, wallaby=ualabí, "
+    "coche=puerta del coche=asiento del coche, avión=asiento del avión, carrito de bebé=carrito=cochecito=silla de paseo, "
+    "zapatero, organizador, cinturón de herramientas=cinturón portaherramientas, carro de la compra, sofá, silla de playa, tienda de campaña, "
+    "mesa de billar=billar, Doraemon, Mary Poppins=bolso de Mary Poppins",
+ 3: "pantalón de pinzas, chinos=pantalón chino, leggings, mallas, culotte, pantalón de ciclismo, pantalón de montaña, pantalón desmontable, "
+    "sahariana, guerrera, chaquetilla, chaqueta de cocinero, casaca, kimono=quimono, batín, mono de mecánico, overol, buzo, "
+    "traje de bombero, pantalón de trabajo, chaleco de cazador, chaleco táctico, chaleco multibolsillos, chaqueta de moto=chaqueta de motorista, "
+    "abrigo de piel, capa, sotana, hábito, toga, babi=baby=bata del colegio, mandilón, delantal de cocina, delantal de camarero, "
+    "camisa de cuadros, camisa vaquera, camisa militar, camisa hawaiana, camisa de franela, sobrecamisa=overshirt, chaleco de punto, "
+    "chaleco de traje, chaqueta de punto, sudadera canguro=bolsillo canguro, falda pantalón, minifalda, vestido camisero, mono corto, "
+    "pantalón de pijama, bañador=bermuda de baño, pantalón de yoga, "
+    "mochila escolar, mochila de montaña, mochila de hidratación, macuto, petate, zurrón, morral, alforjas, cartuchera, canana, "
+    "portadocumentos, portafolios, cartapacio, archivador, clasificador, carpeta de fundas, carpeta clasificadora, "
+    "tote bag=bolsa de tela, shopper, bolso de mano, mochila de portátil, trolley, maleta de cabina, "
+    "bolsa de aseo, bolsa de pañales=bolso de bebé=pañalera, cambiador, organizador de bolso, organizador de coche, organizador de armario, "
+    "zapatero colgante, bolsa de herramientas, faltriquera, bolsillo del asiento, respaldo del asiento, puerta del frigorífico, "
+    "mochila de bici, alforja de bici, pelícano, hámster=carrillos, ardilla, ornitorrinco, wombat, demonio de Tasmania, "
+    "Kanga, Rito, Gato con Botas, cartero, carterista=ratero=ladrón, mago",
+ 4: "chaleco de pescador, chaleco de fotógrafo, chaqueta de caza, chaquetón marinero, pelliza, zamarra, tabardo, loden, duffle coat, "
+    "barbour=chaqueta encerada, guardapolvo, bata de taller, sobretodo, gabán, levita, frac, peto vaquero, mono de pintor, "
+    "bomber=chaqueta bomber, cazadora de aviador=chaqueta de aviador, chaleco acolchado, softshell, chaqueta técnica, "
+    "pantalón de snow, chaqueta de snow, sujetador con bolsillo, cinturón de viaje, cinturón de dinero, "
+    "marsupio, mochila portabebés=portabebés, funda nórdica, cojín, reposabrazos, butaca, silla de director, tumbona, "
+    "carrito de golf, bolsa de golf, libreta, archivador de acordeón, cartera del colegio, cabás, maletín de médico, "
+    "bolsa isotérmica, nevera portátil, bolsa de picnic, mochila de cámara, bolsa de fotógrafo, bolsa de manillar, "
+    "bandicut, petauro del azúcar=petauro, quol, numbat, canguro arborícola, cuscús",
+ 5: "chilaba, guayabera, chaqueta de montar, pantalón de montar, zurrón de pastor, relojera=bolsillo del reloj, quinto bolsillo, "
+    "bolsillo de parche, chaleco de árbitro, chaleco de prensa, chaleco portaplacas, mochila táctica, "
+    "bolsillo mágico=bolsillo mágico de Doraemon, Pokémon=Pocket Monsters, Bolsillo de Polly=Polly Pocket",
+},
+"cancion_edsheeran": {
+ 1: "Shape of You, Perfect, Thinking Out Loud, Photograph, Bad Habits, Shivers, Castle on the Hill, Galway Girl, The A Team=A Team, "
+    "Happier, I See Fire, Lego House, Sing, Eyes Closed",
+ 2: "Perfect Duet=Perfect con Beyoncé, Perfect Symphony=Perfect con Andrea Bocelli, Don't, Give Me Love, Afterglow, Celestial, Overpass Graffiti, "
+    "Visiting Hours, 2step=2 step=Two Step, Kiss Me, Drunk, Small Bump, You Need Me I Don't Need You, Bloodstream, Tenerife Sea, Afire Love, "
+    "Runaway, Nina, One, Barcelona, Dive, New Man, Supermarket Flowers, Save Myself, I Don't Care, Beautiful People, South of the Border, "
+    "Blow, Antisocial, Cross Me, Take Me Back to London, Remember the Name, Put It All on Me, Best Part of Me, I Don't Want Your Money, "
+    "The Joker and the Queen=Joker and the Queen, First Times, Boat, Salt Water, Life Goes On, Azizam, Sapphire, Old Phone, "
+    "End Game, Everything Has Changed, River, Love Yourself, Little Things, Merry Christmas, Bam Bam, Peru, Lay It All on Me, Under the Tree",
+ 3: "Wake Me Up, Make It Rain, Hearts Don't Break Around Here, Nancy Mulligan, Bibia Be Ye Ye, How Would You Feel=Paean, What Do I Know, "
+    "Way to Break My Heart, Nothing on You, Feels, 1000 Nights=Thousand Nights, Tides, Collide, Leave Your Life, Love in Slow Motion, "
+    "Sandman, Stop the Rain, End of Youth, Colourblind=Colorblind, Spark, Curtains, Vega, Borderline, Dusty, Magical, Plastic Bag, "
+    "Sycamore, The Hills of Aberfeldy=Hills of Aberfeldy, A Little More, Drive, Punchline, Head > Heels=Head Heels, "
+    "Moments",
+ 4: "The City, Grade 8, U.N.I.=UNI, This, Gold Rush, Autumn Leaves, Sunburn, Even My Dad Does Sometimes, I'm a Mess, Shirtsleeves, "
+    "Take It Back, All of the Stars, The Man, Friends, Fire Alarms, Little Bird, "
+    "Fall",
+ 5: "The Orange Room, Wayfaring Stranger, The Parting Glass=Parting Glass, You Need to Cut Your Hair, Cold Coffee, Little Lady, "
+    "Firefly, Homeless, Let It Out, Sofa",
+},
+"personaje_futurama": {
+ 1: "Fry=Philip J. Fry=Philip Fry=Philip, Leela=Turanga Leela, Bender=Bender Bending Rodríguez=Bender Rodríguez, Zoidberg=Doctor Zoidberg=John Zoidberg, "
+    "Profesor Farnsworth=Farnsworth=el Profesor=Hubert Farnsworth=Hubert J. Farnsworth=Hubert, Amy=Amy Wong, Hermes=Hermes Conrad, "
+    "Mordisquitos=Nibbler=Lord Nibbler, Zapp Brannigan=Zapp=Brannigan, Kif=Kif Kroker, Mamá=Mom",
+ 2: "Calculón=Calculon, Elzar, Scruffy=Scruffy Scruffington, Hypnosapo=Hipnosapo=Hypnotoad, la cabeza de Nixon=Nixon=Richard Nixon, "
+    "Robot Diablo=el Robot Diablo, Morbo, Linda, Lrrr, Ndnd, Cubert=Cubert Farnsworth, Dwight=Dwight Conrad, LaBarbara=LaBarbara Conrad, "
+    "Seymour=Seymour Asses, Flexo, URL, Smitty, Hedonismbot, Roberto, Walt, Larry, Igner, Leo Wong, Inez Wong, Yancy=Yancy Fry, Michelle, "
+    "Morris=Turanga Morris, Munda=Turanga Munda, Clamps, Joey Mousepad, Donbot, Slurms McKenzie=Slurms, Petunia, Sal, Hattie McDoogal=Hattie, Wernstrom=Ogden Wernstrom, "
+    "Glurmo, Robot Santa=Robot Papá Noel=Santa Claus robot, Kwanzaabot, Tinny Tim, Fishy Joe, Barbados Slim, "
+    "Engendros Cerebrales=Brain Spawn=Engendro Cerebral, Mutantes=los mutantes, la cabeza de Al Gore=Al Gore, Jrrr, Coilette, Lucy Liu robot=Lucy Liu",
+ 3: "Abner Doubledeal, Bubblegum Tate, alcalde Poopenmeyer=Poopenmeyer, Spiro Agnew=cuerpo de Agnew, Jack Johnson, Sweet Clyde, Hombre Número 9=Number 9 Man, "
+    "Hiperpollo=Hyperchicken=Hyper-Chicken, Yivo, Vyolet, Raoul, Malfunctioning Eddie, Billionairebot, Melllvar, Free Waterfall, "
+    "Old Man Waterfall",
+ 4: "Beck, Conan O'Brien, Stephen Hawking, Gary Gygax, Nichelle Nichols, Leonard Nimoy, William Shatner",
+ 5: "George Takei, Walter Koenig, Jonathan Frakes, Pamela Anderson",
+},
+"ciudad_baleares": {
+ 1: "Palma=Palma de Mallorca, Ibiza=Eivissa, Mahón=Maó=Maó-Mahón, Ciudadela=Ciutadella=Ciutadella de Menorca, Manacor, Inca, Sóller, "
+    "Alcudia=Alcúdia, Pollensa=Pollença, Magaluf, Sant Antoni=San Antonio=San Antonio Abad=Sant Antoni de Portmany, Santa Eulalia=Santa Eulària des Riu=Santa Eulalia del Río, "
+    "Formentera, Valldemossa=Valldemosa, Deià=Deyá, Andratx=Andrach",
+ 2: "Calviá=Calvià, Llucmajor=Lluchmayor, Felanitx, Santanyí, Campos, Marratxí, Capdepera, Artà=Artá, Son Servera, Cala Millor, Cala Ratjada=Cala Rajada, "
+    "Porto Cristo, Cala d'Or, Portocolom, Colònia de Sant Jordi=Colonia de Sant Jordi, Can Picafort, Santa Ponsa=Santa Ponça, Peguera=Paguera, "
+    "Palmanova, Port d'Andratx=Puerto de Andratx, Port de Sóller=Puerto de Sóller, Port de Pollença=Puerto de Pollensa, Port d'Alcúdia=Puerto de Alcudia, "
+    "El Arenal=S'Arenal=Arenal, Playa de Palma, Muro, Sa Pobla=La Puebla, Binissalem, Bunyola=Buñola, Esporles, Fornalutx, Alaró, Santa Maria del Camí, "
+    "Lloseta, Sineu, Petra, Algaida, Porreres, Montuïri, Ses Salines, Cala Figuera, "
+    "Es Castell=Villacarlos, Alaior=Alayor, Es Mercadal=Mercadal, Ferreries=Ferrerías, Es Migjorn Gran=Migjorn Gran, Sant Lluís=San Luis, "
+    "Fornells, Cala Galdana=Cala Santa Galdana, Son Bou, Cala en Porter, Binibèquer=Binibeca=Binibeca Vell, Punta Prima, "
+    "Sant Josep de sa Talaia=San José=Sant Josep, Sant Joan de Labritja=San Juan Bautista=Sant Joan, Santa Gertrudis, Sant Carles=San Carlos=Sant Carles de Peralta, "
+    "Es Canar, Portinatx, Sant Rafel=San Rafael, Playa d'en Bossa=Platja d'en Bossa=Bossa, Talamanca, Cala Llonga, Cala Vadella, Cala Tarida, Jesús, "
+    "Sant Francesc Xavier=San Francisco Javier=Sant Francesc, Sant Ferran de ses Roques=San Fernando=Sant Ferran, La Savina, Es Pujols, El Pilar de la Mola=La Mola, Es Caló",
+ 3: "Ariany, Banyalbufar=Bañalbufar, Búger, Campanet, Consell, Costitx, Escorca, Estellencs, Lloret de Vistalegre, Llubí, "
+    "Mancor de la Vall, Maria de la Salut, Puigpunyent, Sant Joan de Mallorca, Sant Llorenç des Cardassar=San Lorenzo, Santa Eugènia, "
+    "Santa Margalida=Santa Margarita, Selva, Sencelles, Vilafranca de Bonany=Villafranca de Bonany, Lluc, Sa Calobra, Cala Tuent, "
+    "Cala Sant Vicenç=Cala San Vicente, Platja de Muro, S'Illot, Sa Coma, Cala Bona, Colònia de Sant Pere, Betlem, Cala Mesquida, Font de sa Cala, "
+    "Portopetro, Cala Llombards, Es Llombards, S'Alqueria Blanca, Calonge, Cas Concos, Cala Murada, S'Horta, Son Macià, Son Carrió, "
+    "Cala en Bosc, Son Xoriguer, Cala Morell, Arenal d'en Castell, Son Parc, Es Grau, Sant Climent, Llucmaçanes, Sant Tomàs=Santo Tomás, "
+    "Cala Blanca, Santandria, Cap d'Artrutx, Alcaufar, S'Algar, Binisafúller, "
+    "Sant Miquel de Balansat=San Miguel, Sant Llorenç de Balàfia, Sant Mateu d'Albarca, Sant Agustí des Vedrà, Santa Agnès de Corona=Santa Inés, "
+    "Puig d'en Valls, Sant Vicent de sa Cala, Cala Sant Vicent, Dalt Vila, Port des Torrent, Sant Jordi de ses Salines=San Jorge, "
+    "Es Cubells, Cala de Bou, Es Figueral, Cala d'Hort, Cala Comte=Cala Conta, Benirràs, Cala Salada",
+ 4: "Ca'n Pastilla=Can Pastilla, Es Pil·larí=Es Pillari, S'Aranjassa, Sant Jordi, Son Ferriol, Establiments, Pòrtol, Sa Cabaneta, "
+    "Es Pont d'Inca, Son Sardina, Gènova=Génova, Cala Major, Illetes=Ses Illetes, Portals Nous, Bendinat, Costa d'en Blanes, El Toro, "
+    "Camp de Mar, Sant Elm=San Telmo, S'Estanyol, Sa Ràpita, Cala Pi, Cala Blava, Badia Gran, Cala Agulla, Costa de los Pinos, Port de Valldemossa",
+ 5: "Biniaraix, Llucalcari, Orient, Galilea, Randa, Biniali, Biniamar, Caimari, Moscari",
+},
+"animal_polar": {
+ 1: "oso polar=osos polares=oso blanco, pingüino=pingüinos=pinguino, foca=focas, morsa=morsas, ballena=ballenas, zorro ártico=zorro polar=zorro blanco, "
+    "reno=renos, orca=orcas, lobo ártico=lobo blanco, liebre ártica=liebre polar=liebre, búho nival=búho blanco=lechuza blanca, pingüino emperador, "
+    "narval=narvales, beluga=ballena blanca, león marino=leones marinos",
+ 2: "caribú, buey almizclero, lemming=lemmings=leming, armiño, glotón, elefante marino, foca leopardo, foca de Weddell, foca cangrejera, "
+    "foca de Groenlandia, foca arpa, foca barbuda, foca anillada, foca de Ross, foca común, lobo marino, "
+    "pingüino rey=pingüino real, pingüino adelaida=pingüino de Adelia, pingüino barbijo, pingüino papúa=pingüino juanito, pingüino macaroni, pingüino saltarrocas, "
+    "albatros, petrel, petrel de las nieves, págalo=skúa, charrán ártico, frailecillo, eider, arao, mérgulo, gaviota marfil, gaviota, "
+    "ballena azul, ballena boreal=ballena de Groenlandia, ballena jorobada=yubarta, rorcual, cachalote, ballena minke, "
+    "krill, bacalao ártico, bacalao, merluza negra, pez de hielo, tiburón de Groenlandia, salmón, "
+    "lobo, oso pardo=oso grizzly=grizzly, perdiz nival=lagópodo, ánsar=ganso, cisne, husky=perro de trineo=perros de trineo, "
+    "zorro rojo, ardilla de tierra ártica=ardilla ártica, mosquito, medusa, estrella de mar, erizo de mar, cangrejo real",
+ 3: "caribú de Peary, alce, bisonte, carnero de Dall, cabra de las Rocosas=cabra blanca, marta, nutria marina, visón, lince del Canadá=lince, "
+    "musaraña, topillo, halcón gerifalte=gerifalte, halcón, halcón peregrino, cuervo, escribano nival, colimbo, "
+    "ostrero, correlimos, chorlito, cormorán, pato havelda=havelda, eider real, barnacla=barnacla carinegra, ganso de las nieves=ánsar nival, "
+    "fulmar, petrel gigante, paíño, priones, cormorán antártico, gaviotín antártico, paloma antártica, "
+    "foca de bandas, foca encapuchada, foca moteada, lobo marino antártico, oso marino, "
+    "ballena franca, ballena franca austral, rorcual común, rorcual norteño=rorcual boreal, zifio, delfín, marsopa, calderón, "
+    "tiburón dormilón, raya, platija, fletán, capelán, arenque, pez dragón, draco=pez draco, nototenia, "
+    "copépodos, anfípodos, pulga de mar, pulpo antártico, calamar colosal, calamar gigante, araña de mar, gusano de hielo, "
+    "tardígrado=oso de agua, colémbolos, ácaros, belgica antarctica=mosquito antártico, pingüino de penacho amarillo",
+ 4: "zorro ártico azul, liebre de las nieves, lemming de collar, oso polar de Svalbard, reno de Svalbard, morsa del Pacífico, morsa del Atlántico, "
+    "eider de anteojos, mérgulo atlántico, alca, alca común, araos, frailecillo coletudo, "
+    "págalo pomarino, págalo parásito, págalo rabero, "
+    "petrel antártico, petrel damero, petrel de Wilson, albatros viajero, albatros errante, albatros de ceja negra, "
+    "cormorán imperial, merluza austral, austromerluza, "
+    "ostrácodos, esponja antártica, estrella antártica, anémona",
+ 5: "foca de Ross, gaviota de Ross, gaviota de Sabine, gavión hiperbóreo, colimbo de Adams, eider de Steller, isópodo gigante",
+},
+"en_cine": {
+ 1: "palomitas=palomitas de maíz=palomitas dulces=palomitas saladas, pantalla=pantalla grande, butacas=butaca=asientos=asiento, "
+    "taquilla, entradas=entrada=tickets=billetes, proyector, refrescos=refresco=bebidas=Coca-Cola, nachos, gafas 3D=gafas de 3D, salas=sala, "
+    "películas=película=peli=pelis, oscuridad=a oscuras, gente=público=espectadores, cartelera=carteles=pósters=póster",
+ 2: "acomodador=acomodadores, linterna, pasillo=pasillos, tráiler=trailers=avances, anuncios=publicidad, salida de emergencia, luces de emergencia, "
+    "altavoces=sonido=sonido envolvente=Dolby, moqueta, chuches=chucherías=golosinas, gominolas, chocolatinas, M&M's=Lacasitos, "
+    "perritos calientes=perrito caliente, agua, vasos, cubos de palomitas=cubo, pajitas, servilletas, posavasos, reposabrazos, portavasos, "
+    "parejas=novios, niños, cola=colas, cartel de silencio, prohibido fumar, cabina de proyección=proyeccionista, focos, telón, escenario, "
+    "escaleras, rampa, baños=servicios=aseos, máquina de palomitas, mostrador=bar=ambigú, cafetería, palomitero, "
+    "taquillero=taquillera, pantalla de cine, cine 3D, IMAX, VOSE=versión original=subtítulos, doblaje, créditos, "
+    "fila=filas, número de asiento, butaca reclinable=butacas reclinables, butacas VIP, sala VIP, máquina de entradas=taquilla automática, "
+    "carteles luminosos, póster de película, figura de cartón=photocall, aire acondicionado, frío, ruido, móviles=móvil, "
+    "gente hablando, risas, sustos, pareja besándose, gente comiendo, alguien que tose, cabezas que tapan",
+ 3: "lámpara de proyector, bobina=bobinas=rollo de película, celuloide, proyector digital, 35 mm, sala de proyección, "
+    "pantalla panorámica, pantalla curva, telón rojo, cortina, butacas de terciopelo, alfombra roja, estreno=premier, preestreno, "
+    "pase de prensa, críticos, sesión matinal, sesión de noche, sesión golfa, maratón, día del espectador, carnet de cine=tarjeta de fidelización, "
+    "código QR, entrada en el móvil, app del cine, promociones, combo=menú=menú de palomitas, refill, vaso grande, "
+    "chucherías a granel, kikos, pipas, patatas fritas, helados, bocadillo, comida de casa escondida=comida a escondidas, "
+    "mochila llena de comida, bolso con chuches, gafas polarizadas, gafas de sol, chaqueta=rebeca, manta, "
+    "subwoofer, 4DX, ScreenX, butacas que se mueven=butacas D-Box, agua pulverizada, viento, olores, "
+    "señal de salida, extintor, barandilla, luces del suelo=luces del pasillo, rótulo de neón, letrero, marquesina, "
+    "sala 1, sala 2, cine de verano, autocine, filmoteca, multicines=multisalas, Cinesa, Yelmo, Kinépolis, Ocine, Cinépolis, "
+    "seguridad=vigilante=portero, personal de limpieza=limpiadores, encargado, empleados, camarero",
+ 4: "anamórfico, lente anamórfica, proyector de 70 mm, cinemascope, Dolby Atmos, THX, sonido 7.1, sonido 5.1, pantalla plateada, "
+    "pantalla perforada, foso de orquesta, platea, palco, anfiteatro, gallinero, entresuelo, vestíbulo=hall, guardarropa, "
+    "mirilla de proyección, ventanilla, contador de aforo, cartel de NO-DO=NODO, "
+    "programa de mano, programa doble, sesión continua, intermedio=descanso, butacas de madera, "
+    "sala de arte y ensayo, cineclub, festival de cine",
+ 5: "carbones del proyector, lámpara de xenón, obturador, cruz de malta, claqueta, fotogramas=fotograma, "
+    "empalmadora, rebobinadora, platos de proyección, haz de luz=luz del proyector",
+},
+})
