@@ -1,0 +1,272 @@
+respuesta;alias;nivel;orden_a_mano
+coche;coches|automóvil;1;1000000000
+radio;radios;1;999999999
+televisión;tele|televisor|teles|televisores;1;999999998
+móvil;móviles|teléfono móvil|teléfono;1;999999997
+hormiga;hormigas;1;999999996
+insecto;insectos|bicho|bichos;1;999999995
+caracol;caracoles;1;999999994
+router;rúter|router wifi;1;999999993
+mariposa;mariposas;1;999999992
+cucaracha;cucarachas;1;999999991
+satélite;satélites;1;999999990
+walkie-talkie;walkie|walkies;1;999999989
+casa;tejado|edificio|edificios;1;999999988
+extraterrestre;marciano|alien|extraterrestres|marcianos;1;999999987
+abeja;abejas;1;999999986
+grillo;grillos;2;1000000000
+saltamontes;;2;999999999
+langosta;langostas;2;999999998
+gamba;gambas;2;999999997
+langostino;langostinos;2;999999996
+cangrejo;cangrejos;2;999999995
+bogavante;;2;999999994
+cigala;cigalas;2;999999993
+escarabajo;escarabajos;2;999999992
+mosca;moscas;2;999999991
+mosquito;mosquitos;2;999999990
+polilla;polillas;2;999999989
+avispa;avispas;2;999999988
+termita;termitas;2;999999987
+chinche;chinches;2;999999986
+mantis;mantis religiosa;2;999999985
+libélula;libélulas;2;999999984
+ciempiés;;2;999999983
+milpiés;;2;999999982
+cochinilla;cochinillas;2;999999981
+babosa;babosas;2;999999980
+mariquita;mariquitas;2;999999979
+luciérnaga;luciérnagas;2;999999978
+cigarra;cigarras|chicharra;2;999999977
+abejorro;abejorros;2;999999976
+avispón;;2;999999975
+pulga;pulgas;2;999999974
+piojo;piojos;2;999999973
+tijereta;tijeretas;2;999999972
+antena parabólica;parabólica;2;999999971
+repetidor;repetidores|torre de telecomunicaciones|torre de comunicaciones|torre de telefonía;2;999999970
+emisora;emisora de radio;2;999999969
+radar;radares;2;999999968
+barco;barcos;2;999999967
+avión;aviones;2;999999966
+coche teledirigido;coche radiocontrol;2;999999965
+dron;drones;2;999999964
+módem;;2;999999963
+teléfono inalámbrico;inalámbrico;2;999999962
+transistor;radio de pilas;2;999999961
+radiocasete;;2;999999960
+radio del coche;autorradio;2;999999959
+decodificador;TDT|receptor de TDT;2;999999958
+GPS;;2;999999957
+robot;robots;2;999999956
+nave espacial;nave|cohete espacial;2;999999955
+estación espacial;ISS;2;999999954
+sonda espacial;sonda;2;999999953
+rover;Curiosity|Perseverance;2;999999952
+Sputnik;;2;999999951
+tanque;carro de combate;2;999999950
+camión;camiones;2;999999949
+taxi;;2;999999948
+coche de policía;coche patrulla;2;999999947
+ambulancia;;2;999999946
+autocaravana;caravana;2;999999945
+helicóptero;;2;999999944
+submarino;;2;999999943
+radiotelescopio;;2;999999942
+rascacielos;;2;999999941
+Torre Eiffel;;2;999999940
+Teletubbies;teletubbie|Tinky Winky|Dipsy|Laa-Laa|Po;2;999999939
+intercomunicador;vigilabebés|escuchabebés;2;999999938
+ordenador portátil;portátil;2;999999937
+tablet;tableta;2;999999936
+Torrespaña;el Pirulí;2;999999935
+Torre de Collserola;;2;999999934
+mi casa;;2;999999933
+el tejado de mi casa;;2;999999932
+televisión antigua;tele antigua;2;999999931
+radio antigua;;2;999999930
+móvil antiguo;Nokia|móvil viejo;2;999999929
+gusano de seda;;2;999999928
+oruga;orugas;2;999999927
+crustáceo;crustáceos;3;1000000000
+quisquilla;quisquillas;3;999999999
+camarón;camarones;3;999999998
+cangrejo de río;;3;999999997
+krill;;3;999999996
+pulgón;pulgones;3;999999995
+gorgojo;gorgojos;3;999999994
+efímera;;3;999999993
+pececillo de plata;;3;999999992
+escarabajo pelotero;;3;999999991
+escarabajo rinoceronte;;3;999999990
+ciervo volante;;3;999999989
+longicornio;escarabajo longicornio|capricornio;3;999999988
+carcoma;;3;999999987
+mariposa nocturna;;3;999999986
+insecto palo;;3;999999985
+zapatero;;3;999999984
+tábano;tábanos;3;999999983
+mosca de la fruta;;3;999999982
+avispa asiática;avispa velutina;3;999999981
+hormiga reina;;3;999999980
+hormiga roja;;3;999999979
+termita reina;;3;999999978
+cucaracha americana;;3;999999977
+grillo topo;;3;999999976
+langosta del desierto;;3;999999975
+cochinilla de la humedad;;3;999999974
+centolla;;3;999999973
+nécora;;3;999999972
+buey de mar;;3;999999971
+galera;;3;999999970
+carabinero;;3;999999969
+santiaguiño;;3;999999968
+artemia;;3;999999967
+pulga de agua;;3;999999966
+cangrejo ermitaño;;3;999999965
+mariposa monarca;;3;999999964
+polilla esfinge;;3;999999963
+colémbolo;;3;999999962
+radio de radioaficionado;radioaficionado|emisora CB|CB|banda ciudadana;3;999999961
+baliza;radiobaliza;3;999999960
+radiofaro;;3;999999959
+radar meteorológico;;3;999999958
+faro;;3;999999957
+estación meteorológica;;3;999999956
+torre de control;;3;999999955
+aeropuerto;;3;999999954
+avioneta;;3;999999953
+yate;;3;999999952
+velero;;3;999999951
+pesquero;barco pesquero;3;999999950
+buque;buques;3;999999949
+portaaviones;;3;999999948
+fragata;;3;999999947
+camión de bomberos;;3;999999946
+autobús;;3;999999945
+furgoneta;;3;999999944
+unidad móvil;furgoneta de exteriores;3;999999943
+teléfono satélite;teléfono por satélite;3;999999942
+antena wifi;;3;999999941
+tarjeta wifi;;3;999999940
+punto de acceso;;3;999999939
+repetidor wifi;;3;999999938
+router 4G;router 5G;3;999999937
+radio despertador;;3;999999936
+minicadena;;3;999999935
+equipo de música;;3;999999934
+receptor de radio;;3;999999933
+sintonizador;;3;999999932
+mando del garaje;;3;999999931
+tarjeta contactless;tarjeta sin contacto;3;999999930
+etiqueta antirrobo;alarma antirrobo;3;999999929
+smartwatch;reloj inteligente;3;999999928
+consola;;3;999999927
+altavoz bluetooth;;3;999999926
+auriculares inalámbricos;;3;999999925
+ratón inalámbrico;;3;999999924
+teclado inalámbrico;;3;999999923
+Hubble;telescopio Hubble;3;999999922
+James Webb;;3;999999921
+Voyager;;3;999999920
+estación base;;3;999999919
+torre de radio;;3;999999918
+Empire State;;3;999999917
+CN Tower;;3;999999916
+Plankton;Plancton;3;999999915
+Abeja Maya;Maya;3;999999914
+Willy;;3;999999913
+Flik;;3;999999912
+Hormiga Z;Z;3;999999911
+Ant-Man;;3;999999910
+Marciano de Toy Story;marcianitos|aliens de Toy Story;3;999999909
+babosa marina;;3;999999908
+nudibranquio;;3;999999907
+caracol de mar;;3;999999906
+antena Yagi;;4;1000000000
+dipolo;;4;999999999
+antena de cuernos;;4;999999998
+antena de látigo;;4;999999997
+antena helicoidal;;4;999999996
+radiogoniómetro;;4;999999995
+transpondedor;;4;999999994
+transceptor;;4;999999993
+radiotelescopio de Arecibo;;4;999999992
+Arecibo;;4;999999991
+Alma;;4;999999990
+Robledo de Chavela;estación de Robledo;4;999999989
+Cebreros;;4;999999988
+Galileo;;4;999999987
+satélite Hispasat;Hispasat;4;999999986
+Astra;;4;999999985
+Meteosat;;4;999999984
+Starlink;;4;999999983
+antena de Starlink;;4;999999982
+satélite de comunicaciones;;4;999999981
+satélite espía;;4;999999980
+AWACS;;4;999999979
+avión espía;;4;999999978
+frigánea;;4;999999977
+chinche de campo;;4;999999976
+escarabajo de la patata;;4;999999975
+pulga de mar;;4;999999974
+anfípodo;;4;999999973
+copépodo;;4;999999972
+isópodo;;4;999999971
+mariposa de la col;;4;999999970
+bombyx;;4;999999969
+polilla de la ropa;;4;999999968
+cucaracha alemana;;4;999999967
+cucaracha oriental;;4;999999966
+saltamontes verde;;4;999999965
+escarabajo tigre;;4;999999964
+escarabajo de la madera;;4;999999963
+cetonia;;4;999999962
+escarabajo sanjuanero;sanjuanero;4;999999961
+abeja carpintera;;4;999999960
+hormiga león;;4;999999959
+hormiga cortadora de hojas;;4;999999958
+hormiga bala;;4;999999957
+avispa papelera;;4;999999956
+insecto hoja;;4;999999955
+langosta de mar;;4;999999954
+langosta espinosa;;4;999999953
+cangrejo violinista;;4;999999952
+cangrejo azul;;4;999999951
+cangrejo real;;4;999999950
+galatea;;4;999999949
+antena de cuadro;;5;1000000000
+antena Lecher;;5;999999999
+antena fractal;;5;999999998
+antena logoperiódica;;5;999999997
+antena de parche;;5;999999996
+antena rómbica;;5;999999995
+antena Marconi;;5;999999994
+rectena;;5;999999993
+radar de apertura sintética;;5;999999992
+ionosonda;;5;999999991
+sonda Juno;;5;999999990
+sonda Cassini;;5;999999989
+Rosetta;;5;999999988
+New Horizons;;5;999999987
+Pioneer;;5;999999986
+Tiangong;;5;999999985
+Mir;;5;999999984
+Skylab;;5;999999983
+Telstar;;5;999999982
+Explorer 1;;5;999999981
+Vanguard;;5;999999980
+remipedio;;5;999999979
+tisanuro;;5;999999978
+dipluro;;5;999999977
+sínfilo;;5;999999976
+paurópodo;;5;999999975
+efemeróptero;;5;999999974
+plecóptero;;5;999999973
+tricóptero;;5;999999972
+neuróptero;;5;999999971
+mecóptero;;5;999999970
+estrepsíptero;;5;999999969
+embióptero;;5;999999968
+zoráptero;;5;999999967
+grilloblátido;;5;999999966

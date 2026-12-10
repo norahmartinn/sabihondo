@@ -1,0 +1,155 @@
+respuesta;alias;nivel;orden_a_mano
+policía;policías|poli|polis;1;1000000000
+madero;maderos|madera;1;999999999
+pasma;;1;999999998
+picoleto;picoletos|pikoleto;1;999999997
+guardia civil;guardias civiles|civiles;1;999999996
+guardia;guardias;1;999999995
+agente;agentes;1;999999994
+municipal;municipales|policía municipal|policía local|local|locales;1;999999993
+nacional;nacionales|policía nacional;1;999999992
+secreta;policía secreta|secretas;1;999999991
+bofia;;1;999999990
+mossos;mosso|mossos d'esquadra|mossos de escuadra;1;999999989
+ertzaina;ertzainas|ertzaintza;1;999999988
+urbano;urbanos|guardia urbana|la urbana;2;1000000000
+agente de la ley;agentes de la ley|agentes del orden|agente del orden;2;999999999
+fuerzas del orden;fuerzas de seguridad|fuerzas y cuerpos de seguridad|fuerzas y cuerpos de seguridad del estado;2;999999998
+autoridad;agente de la autoridad;2;999999997
+la ley;;2;999999996
+txakurra;txakurras|txakurrak|txakur;2;999999995
+guindilla;guindillas;2;999999994
+grises;gris;2;999999993
+polizonte;polizontes;2;999999992
+gendarme;gendarmes;2;999999991
+cops;cop|police;2;999999990
+pitufo;pitufos;2;999999989
+tricornio;tricornios;2;999999988
+benemérita;;2;999999987
+verdes;los de verde;2;999999986
+azules;los de azul;2;999999985
+patrulla;patrullas|patrullero|patrulleros;2;999999984
+uniformado;uniformados;2;999999983
+inspector;inspectora;2;999999982
+comisario;comisaria;2;999999981
+sargento;;2;999999980
+cabo;;2;999999979
+teniente;;2;999999978
+detective;detectives;2;999999977
+sheriff;;2;999999976
+alguacil;alguaciles;2;999999975
+antidisturbios;UIP;2;999999974
+GEO;GEOs;2;999999973
+agente de tráfico;guardia de tráfico|tráfico;2;999999972
+motorista;motoristas;2;999999971
+policía foral;forales;2;999999970
+policía autonómica;autonómicos|autonómica;2;999999969
+policía judicial;la judicial;2;999999968
+estupa;estupas;2;999999967
+maderfaker;maderfakers;2;999999966
+poli bueno;;2;999999965
+poli malo;;2;999999964
+agente secreto;;2;999999963
+agente encubierto;infiltrado|policía infiltrado;2;999999962
+sabueso;sabuesos;2;999999961
+la pestañí;;2;999999960
+zipaio;zipaios|cipayo|cipayos|zipaioak;2;999999959
+perros;;3;1000000000
+cerdos;pigs;3;999999999
+guripa;guripas;3;999999998
+corchete;corchetes;3;999999997
+esbirro;esbirros;3;999999996
+munipa;munipas;3;999999995
+beltza;beltzak;3;999999994
+sereno;serenos;3;999999993
+carabinero;carabineros;3;999999992
+gendarmería;;3;999999991
+bobby;bobbies;3;999999990
+carabiniere;carabinieri;3;999999989
+mountie;mounties;3;999999988
+FBI;;3;999999987
+CIA;;3;999999986
+SWAT;;3;999999985
+Interpol;;3;999999984
+Europol;;3;999999983
+UCO;;3;999999982
+UDEF;;3;999999981
+Seprona;;3;999999980
+GAR;;3;999999979
+GRS;;3;999999978
+Brimo;;3;999999977
+TEDAX;;3;999999976
+CNP;;3;999999975
+NYPD;;3;999999974
+policía armada;;3;999999973
+guardia de asalto;guardias de asalto;3;999999972
+policía militar;;3;999999971
+de paisano;policía de paisano|poli de paisano;3;999999970
+efectivo;efectivos;3;999999969
+dotación;dotaciones;3;999999968
+oficial;oficiales;3;999999967
+subinspector;subinspectora;3;999999966
+funcionario policial;;3;999999965
+brigada;;3;999999964
+brigadilla;;3;999999963
+pareja de la Guardia Civil;pareja de la benemérita;3;999999962
+policía portuaria;;3;999999961
+policía canaria;;3;999999960
+guardia rural;;3;999999959
+agente rural;agents rurals;3;999999958
+agente forestal;agentes forestales;3;999999957
+agente medioambiental;;3;999999956
+policía de barrio;policía de proximidad;3;999999955
+vigilancia aduanera;;3;999999954
+aduanero;aduaneros;3;999999953
+guardia fronteriza;;3;999999952
+agente de movilidad;agentes de movilidad;3;999999951
+policía de fronteras;;3;999999950
+cuerpo nacional de policía;;3;999999949
+comisario jefe;;3;999999948
+agente federal;federales;3;999999947
+marshal;marshals;3;999999946
+inspector jefe;;3;999999945
+policía de la moral;;3;999999944
+policía científica;la científica;3;999999943
+miñón;miñones;4;1000000000
+miquelet;miquelets|migueletes;4;999999999
+mozo de escuadra;mozos de escuadra;4;999999998
+cuadrillero;cuadrilleros;4;999999997
+Santa Hermandad;;4;999999996
+brigada político-social;la social|BPS;4;999999995
+policía gubernativa;;4;999999994
+cuerpo de seguridad y asalto;;4;999999993
+cuerpo general de policía;;4;999999992
+flic;flics;4;999999991
+keuf;keufs;4;999999990
+poulet;poulets;4;999999989
+sbirro;sbirri;4;999999988
+Scotland Yard;;4;999999987
+Gestapo;;4;999999986
+Stasi;;4;999999985
+Carabineros de Chile;;4;999999984
+Policía Federal;;4;999999983
+Policía Nacional Civil;;4;999999982
+guàrdia urbà;;4;999999981
+inspector de policía;;4;999999980
+superintendente;;4;999999979
+agente de la policía portuaria;;4;999999978
+policía de tráfico;;4;999999977
+agente judicial;;4;999999976
+cana;;5;1000000000
+tombo;tombos;5;999999999
+paco;pacos;5;999999998
+yuta;;5;999999997
+rati;ratis;5;999999996
+tira;tiras;5;999999995
+jura;;5;999999994
+cuico;cuicos;5;999999993
+chota;chotas;5;999999992
+tamarindo;tamarindos;5;999999991
+policía caminera;caminera;5;999999990
+ministril;ministriles;5;999999989
+sayón;sayones;5;999999988
+porquerón;porquerones;5;999999987
+botón;botones;5;999999986
+cachaco;cachacos;5;999999985

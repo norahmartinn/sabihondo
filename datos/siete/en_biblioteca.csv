@@ -1,0 +1,249 @@
+respuesta;alias;nivel;orden_a_mano
+libros;libro;1;1000000000
+estanterías;estantería|baldas|estantes;1;999999999
+mesas;mesa;1;999999998
+sillas;silla;1;999999997
+ordenadores;ordenador|ordenadores públicos;1;999999996
+bibliotecario;bibliotecaria|bibliotecarios;1;999999995
+silencio;;1;999999994
+carnet de biblioteca;carné de biblioteca|carnet|tarjeta de la biblioteca;1;999999993
+estudiantes;estudiante;1;999999992
+revistas;revista;1;999999991
+periódicos;periódico|prensa;1;999999990
+diccionarios;diccionario;1;999999989
+enciclopedias;enciclopedia;1;999999988
+mostrador;mostrador de préstamo;1;999999987
+préstamo;préstamos;1;999999986
+lámparas;lámpara|flexo|flexos;1;999999985
+wifi;;1;999999984
+cómics;cómic|tebeos;2;1000000000
+mangas;manga;2;999999999
+novelas;novela;2;999999998
+cuentos;cuento;2;999999997
+sección infantil;zona infantil;2;999999996
+sala de estudio;sala de lectura;2;999999995
+fotocopiadora;fotocopias;2;999999994
+impresora;impresión;2;999999993
+escáner;;2;999999992
+catálogo;catálogo informático|buscador;2;999999991
+fichas;fichero|ficheros;2;999999990
+atlas;;2;999999989
+mapas;mapa;2;999999988
+globo terráqueo;bola del mundo;2;999999987
+películas;DVD|DVDs;2;999999986
+CDs;CD|música;2;999999985
+audiolibros;;2;999999984
+libros electrónicos;ebook|ebooks;2;999999983
+tablets;;2;999999982
+enchufes;enchufe;2;999999981
+taquillas;;2;999999980
+sofás;sofá|sillones|butacas;2;999999979
+alfombra;;2;999999978
+puf;pufs;2;999999977
+cojines;;2;999999976
+carteles;cartel de silencio;2;999999975
+tablón de anuncios;corcho;2;999999974
+horario;;2;999999973
+reloj;;2;999999972
+cámaras;;2;999999971
+arco de seguridad;detector antirrobo|alarma;2;999999970
+códigos de barras;código de barras;2;999999969
+pegatinas;tejuelos|tejuelo;2;999999968
+sellos;sello;2;999999967
+devolución;buzón de devoluciones;2;999999966
+multas;multa|sanción;2;999999965
+plazos;;2;999999964
+libros de texto;;2;999999963
+apuntes;;2;999999962
+opositores;gente estudiando|gente opositando;2;999999961
+niños;;2;999999960
+abuelos;jubilados;2;999999959
+cuentacuentos;;2;999999958
+club de lectura;;2;999999957
+talleres;;2;999999956
+exposición;exposiciones;2;999999955
+presentaciones de libros;;2;999999954
+autores;;2;999999953
+escaleras;escalera;2;999999952
+ascensor;;2;999999951
+baños;servicios|aseos;2;999999950
+máquina de café;máquina expendedora;2;999999949
+fuente de agua;;2;999999948
+papelera;;2;999999947
+perchero;;2;999999946
+carro de libros;carrito;2;999999945
+escalera de mano;;2;999999944
+biblias;biblia;2;999999943
+poesía;;2;999999942
+teatro;;2;999999941
+ensayo;;2;999999940
+historia;;2;999999939
+ciencia;;2;999999938
+arte;;2;999999937
+biografías;;2;999999936
+libros de cocina;;2;999999935
+guías de viaje;;2;999999934
+libros antiguos;;2;999999933
+manuscritos;;2;999999932
+novedades;;2;999999931
+más vendidos;;2;999999930
+best sellers;;2;999999929
+polvo;;2;999999928
+olor a libro;;2;999999927
+subrayadores;fluorescentes;2;999999926
+bolígrafos;;2;999999925
+papel;;2;999999924
+folios;;2;999999923
+estuche;;2;999999922
+mochilas;;2;999999921
+portátiles;;2;999999920
+cascos;auriculares;2;999999919
+gafas;;2;999999918
+ventanas;;2;999999917
+calefacción;;2;999999916
+aire acondicionado;;2;999999915
+gente durmiendo;;2;999999914
+alguien que tose;;2;999999913
+ruido de páginas;;2;999999912
+fondo;fondo bibliográfico;3;1000000000
+depósito;;3;999999999
+archivo;;3;999999998
+hemeroteca;;3;999999997
+mediateca;;3;999999996
+videoteca;;3;999999995
+fonoteca;;3;999999994
+cartoteca;;3;999999993
+sección de referencia;;3;999999992
+obras de consulta;;3;999999991
+sala de consulta;;3;999999990
+sala de investigadores;;3;999999989
+cabinas de estudio;cubículos;3;999999988
+signatura;signaturas;3;999999987
+CDU;Clasificación Decimal Universal;3;999999986
+Dewey;sistema Dewey;3;999999985
+ISBN;;3;999999984
+ISSN;;3;999999983
+registro;;3;999999982
+inventario;;3;999999981
+lector de códigos;lector de código de barras;3;999999980
+pistola de códigos;;3;999999979
+etiquetas RFID;RFID;3;999999978
+máquina de autopréstamo;autopréstamo;3;999999977
+reserva;reservas;3;999999976
+renovación;renovar;3;999999975
+préstamo interbibliotecario;;3;999999974
+desiderata;;3;999999973
+OPAC;;3;999999972
+base de datos;bases de datos;3;999999971
+repositorio;;3;999999970
+tesis;tesis doctorales;3;999999969
+trabajos de fin de grado;TFG;3;999999968
+TFM;;3;999999967
+memorias;;3;999999966
+actas;;3;999999965
+publicaciones periódicas;;3;999999964
+boletines oficiales;BOE;3;999999963
+anuarios;;3;999999962
+colecciones;;3;999999961
+colección local;;3;999999960
+sección local;;3;999999959
+sección de idiomas;;3;999999958
+lectura fácil;;3;999999957
+letra grande;;3;999999956
+braille;libros en braille;3;999999955
+audiolibros en CD;;3;999999954
+lupas;lupa;3;999999953
+atriles;atril;3;999999952
+portalibros;;3;999999951
+sujetalibros;apoyalibros;3;999999950
+marcapáginas;puntos de libro;3;999999949
+forro;forros|forro plástico;3;999999948
+cinta adhesiva;;3;999999947
+pegamento;;3;999999946
+grapadora;;3;999999945
+tijeras;;3;999999944
+cúter;;3;999999943
+sellos de la biblioteca;;3;999999942
+tampón;;3;999999941
+almohadilla;;3;999999940
+ex libris;;3;999999939
+carros;;3;999999938
+escalerillas;;3;999999937
+estanterías móviles;compactus|armarios compactos;3;999999936
+vitrinas;;3;999999935
+expositores;;3;999999934
+novedades del mes;;3;999999933
+guía de lectura;;3;999999932
+bibliografías;;3;999999931
+lotes de libros;;3;999999930
+maleta viajera;;3;999999929
+bebeteca;;3;999999928
+ludoteca;;3;999999927
+zona joven;;3;999999926
+zona de silencio;;3;999999925
+zona de trabajo en grupo;;3;999999924
+salas de grupo;;3;999999923
+aula de formación;;3;999999922
+salón de actos;;3;999999921
+auditorio;;3;999999920
+conserje;conserjería;3;999999919
+vigilante;;3;999999918
+ratones de biblioteca;ratón de biblioteca;3;999999917
+polillas;;3;999999916
+pececillo de plata;;3;999999915
+ácaros;;3;999999914
+incunables;incunable;4;1000000000
+códices;códice;4;999999999
+pergaminos;pergamino;4;999999998
+papiros;;4;999999997
+palimpsesto;;4;999999996
+facsímiles;facsímil;4;999999995
+microfilm;microfichas|lector de microfichas;4;999999994
+fondo antiguo;;4;999999993
+sala de reserva;;4;999999992
+cámara acorazada;;4;999999991
+depósito climatizado;;4;999999990
+restauración;taller de restauración;4;999999989
+encuadernación;encuadernador;4;999999988
+cadenas;libros encadenados;4;999999987
+mapamundi;;4;999999986
+biblioteca circulante;;4;999999985
+bibliobús;;4;999999984
+biblioplaya;;4;999999983
+biblioteca de aula;;4;999999982
+bibliopiscina;;4;999999981
+punto de lectura;;4;999999980
+ficha catalográfica;;4;999999979
+catálogo de autores;;4;999999978
+catálogo de materias;;4;999999977
+catálogo topográfico;;4;999999976
+kárdex;;4;999999975
+bibliófilo;;4;999999974
+bibliómano;;4;999999973
+documentalista;;4;999999972
+archivero;;4;999999971
+auxiliar de biblioteca;;4;999999970
+técnico de biblioteca;;4;999999969
+becario;;4;999999968
+atril de coro;;5;1000000000
+cantoral;;5;999999999
+salterio;;5;999999998
+libro de horas;;5;999999997
+beato;;5;999999996
+beato de Liébana;;5;999999995
+códice Calixtino;;5;999999994
+glosas emilianenses;;5;999999993
+lectoras de microfilm;;5;999999992
+termohigrómetro;;5;999999991
+deshumidificador;;5;999999990
+cámara de fumigación;;5;999999989
+archivadores de planos;;5;999999988
+planera;;5;999999987
+caja de conservación;;5;999999986
+papel japonés;;5;999999985
+cola de almidón;;5;999999984
+prensa de encuadernar;;5;999999983
+telar de costura;;5;999999982
+plegadera;;5;999999981
+ex libris grabado;;5;999999980
+sello en seco;;5;999999979

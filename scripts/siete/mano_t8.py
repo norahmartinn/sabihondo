@@ -5003,3 +5003,275 @@ MANO.update({
     "empalmadora, rebobinadora, platos de proyección, haz de luz=luz del proyector",
 },
 })
+
+MANO.update({
+"forma_policia": {
+ 1: "policía=policías=la policía=poli=polis=la poli, madero=maderos=los maderos=madera=la madera, pasma=la pasma, "
+    "picoleto=picoletos=pikoleto=los picoletos, guardia civil=guardias civiles=la Guardia Civil=civiles=los civiles, guardia=guardias, "
+    "agente=agentes, municipal=municipales=los municipales=policía municipal=policía local=local=locales, "
+    "nacional=nacionales=policía nacional=los nacionales, secreta=la secreta=policía secreta=secretas, bofia=la bofia, "
+    "mossos=mosso=mossos d'esquadra=mossos de escuadra, ertzaina=ertzainas=ertzaintza",
+ 2: "urbano=urbanos=guardia urbana=la urbana, agente de la ley=agentes de la ley=agentes del orden=agente del orden, "
+    "fuerzas del orden=fuerzas de seguridad=fuerzas y cuerpos de seguridad=fuerzas y cuerpos de seguridad del estado, "
+    "autoridad=la autoridad=agente de la autoridad, la ley=ley, txakurra=txakurras=txakurrak=txakur, guindilla=guindillas, "
+    "grises=los grises=gris, polizonte=polizontes, gendarme=gendarmes, cops=cop=police, pitufo=pitufos=los pitufos, "
+    "tricornio=tricornios, benemérita=la benemérita, verdes=los verdes=los de verde, azules=los azules=los de azul, "
+    "patrulla=patrullas=patrullero=patrulleros, uniformado=uniformados, inspector=inspectora, comisario=comisaria, "
+    "sargento, cabo, teniente, detective=detectives, sheriff, alguacil=alguaciles, antidisturbios=los antidisturbios=UIP, "
+    "GEO=GEOs=los GEO, agente de tráfico=guardia de tráfico=tráfico=los de tráfico, motorista=motoristas, "
+    "policía foral=forales, policía autonómica=autonómicos=autonómica, policía judicial=la judicial, estupa=estupas, "
+    "maderfaker=maderfakers, poli bueno, poli malo, agente secreto, agente encubierto=infiltrado=policía infiltrado, "
+    "sabueso=sabuesos, la pestañí=pestañí=pestañi, zipaio=zipaios=cipayo=cipayos=zipaioak",
+ 3: "perros=los perros, cerdos=los cerdos=pigs, guripa=guripas, corchete=corchetes, esbirro=esbirros, munipa=munipas=los munipas, "
+    "beltza=beltzak, sereno=serenos, carabinero=carabineros, gendarmería, bobby=bobbies, carabiniere=carabinieri, "
+    "mountie=mounties, FBI, CIA, SWAT, Interpol, Europol, UCO, UDEF, Seprona, GAR, GRS, Brimo, TEDAX, CNP, NYPD, "
+    "policía armada, guardia de asalto=guardias de asalto, policía militar, de paisano=policía de paisano=poli de paisano, "
+    "efectivo=efectivos, dotación=dotaciones, oficial=oficiales, subinspector=subinspectora, funcionario policial, "
+    "brigada, brigadilla, pareja de la Guardia Civil=pareja de la benemérita, policía portuaria, policía canaria, "
+    "guardia rural, agente rural=agents rurals, agente forestal=agentes forestales, agente medioambiental, "
+    "policía de barrio=policía de proximidad, vigilancia aduanera, aduanero=aduaneros, guardia fronteriza, "
+    "agente de movilidad=agentes de movilidad, policía de fronteras, cuerpo nacional de policía, comisario jefe, "
+    "agente federal=federales=los federales, marshal=marshals, inspector jefe, policía de la moral, policía científica=la científica",
+ 4: "miñón=miñones, miquelet=miquelets=migueletes, mozo de escuadra=mozos de escuadra, cuadrillero=cuadrilleros, "
+    "Santa Hermandad=la Santa Hermandad, brigada político-social=la social=BPS, policía gubernativa, "
+    "cuerpo de seguridad y asalto, cuerpo general de policía, flic=flics, keuf=keufs, poulet=poulets, sbirro=sbirri, "
+    "Scotland Yard, Gestapo, Stasi, Carabineros de Chile, Policía Federal, Policía Nacional Civil, "
+    "guàrdia urbà, inspector de policía, superintendente, "
+    "agente de la policía portuaria, policía de tráfico, agente judicial",
+ 5: "cana=la cana, tombo=tombos, paco=pacos, yuta=la yuta, rati=ratis, tira=la tira=tiras, jura=la jura, cuico=cuicos, "
+    "chota=chotas, tamarindo=tamarindos, policía caminera=caminera, ministril=ministriles, sayón=sayones, porquerón=porquerones, "
+    "botón=botones, cachaco=cachacos",
+},
+"tiene_antena": {
+ 1: "coche=coches=automóvil, radio=radios, televisión=tele=televisor=teles=televisores, móvil=móviles=teléfono móvil=teléfono, "
+    "hormiga=hormigas, insecto=insectos=bicho=bichos, caracol=caracoles, router=rúter=router wifi, mariposa=mariposas, "
+    "cucaracha=cucarachas, satélite=satélites, walkie-talkie=walkie=walkie talkie=walkies, casa=tejado=edificio=edificios, "
+    "extraterrestre=marciano=alien=extraterrestres=marcianos, abeja=abejas",
+ 2: "grillo=grillos, saltamontes, langosta=langostas, gamba=gambas, langostino=langostinos, cangrejo=cangrejos, bogavante, cigala=cigalas, "
+    "escarabajo=escarabajos, mosca=moscas, mosquito=mosquitos, polilla=polillas, avispa=avispas, termita=termitas, chinche=chinches, "
+    "mantis=mantis religiosa, libélula=libélulas, ciempiés, milpiés, cochinilla=cochinillas, babosa=babosas, mariquita=mariquitas, "
+    "luciérnaga=luciérnagas, cigarra=cigarras=chicharra, abejorro=abejorros, avispón, pulga=pulgas, piojo=piojos, tijereta=tijeretas, "
+    "antena parabólica=parabólica, repetidor=repetidores=torre de telecomunicaciones=torre de comunicaciones=torre de telefonía, "
+    "emisora=emisora de radio, radar=radares, barco=barcos, avión=aviones, coche teledirigido=coche radiocontrol=coche de radiocontrol, "
+    "dron=drones, módem, teléfono inalámbrico=inalámbrico, transistor=radio de pilas, radiocasete, radio del coche=autorradio, "
+    "decodificador=TDT=receptor de TDT, GPS, robot=robots, nave espacial=nave=cohete espacial, estación espacial=ISS, "
+    "sonda espacial=sonda, rover=Curiosity=Perseverance, Sputnik, tanque=carro de combate, camión=camiones, taxi, "
+    "coche de policía=coche patrulla, ambulancia, autocaravana=caravana, helicóptero, submarino, radiotelescopio, rascacielos, "
+    "Torre Eiffel, Teletubbies=teletubbie=Tinky Winky=Dipsy=Laa-Laa=Po, intercomunicador=vigilabebés=escuchabebés, "
+    "ordenador portátil=portátil, tablet=tableta, Torrespaña=el Pirulí=Pirulí, Torre de Collserola, mi casa, el tejado de mi casa, "
+    "televisión antigua=tele antigua, radio antigua, móvil antiguo=Nokia=móvil viejo, gusano de seda, oruga=orugas",
+ 3: "crustáceo=crustáceos, quisquilla=quisquillas, camarón=camarones, cangrejo de río, krill, pulgón=pulgones, "
+    "gorgojo=gorgojos, efímera, pececillo de plata, escarabajo pelotero, escarabajo rinoceronte, ciervo volante, "
+    "longicornio=escarabajo longicornio=capricornio, carcoma, mariposa nocturna, insecto palo, zapatero, tábano=tábanos, "
+    "mosca de la fruta, avispa asiática=avispa velutina, hormiga reina, hormiga roja, termita reina, cucaracha americana, "
+    "grillo topo=grillotopo, langosta del desierto, cochinilla de la humedad, centolla, nécora, buey de mar, galera, "
+    "carabinero, santiaguiño, artemia, pulga de agua, cangrejo ermitaño, mariposa monarca, polilla esfinge, colémbolo, "
+    "radio de radioaficionado=radioaficionado=emisora CB=CB=banda ciudadana, baliza=radiobaliza, radiofaro, "
+    "radar meteorológico, faro, estación meteorológica, torre de control, aeropuerto, avioneta, yate, velero, pesquero=barco pesquero, "
+    "buque=buques, portaaviones, fragata, camión de bomberos, autobús, furgoneta, unidad móvil=furgoneta de exteriores, "
+    "teléfono satélite=teléfono por satélite, antena wifi, tarjeta wifi, punto de acceso, repetidor wifi, router 4G=router 5G, "
+    "radio despertador, minicadena, equipo de música, receptor de radio, sintonizador, mando del garaje, "
+    "tarjeta contactless=tarjeta sin contacto, etiqueta antirrobo=alarma antirrobo, smartwatch=reloj inteligente, "
+    "consola, altavoz bluetooth, auriculares inalámbricos, ratón inalámbrico, teclado inalámbrico, "
+    "Hubble=telescopio Hubble, James Webb, Voyager, estación base, torre de radio, Empire State, CN Tower, "
+    "Plankton=Plancton, Abeja Maya=Maya, Willy, Flik, Hormiga Z=Z, Ant-Man, Marciano de Toy Story=marcianitos=aliens de Toy Story, "
+    "babosa marina, nudibranquio, caracol de mar",
+ 4: "antena Yagi, dipolo, antena de cuernos, antena de látigo, antena helicoidal, radiogoniómetro, transpondedor, transceptor, "
+    "radiotelescopio de Arecibo, Arecibo, Alma, Robledo de Chavela=estación de Robledo, Cebreros, Galileo, satélite Hispasat=Hispasat, "
+    "Astra, Meteosat, Starlink, antena de Starlink, satélite de comunicaciones, satélite espía, AWACS, avión espía, "
+    "frigánea, chinche de campo, escarabajo de la patata, pulga de mar, anfípodo, copépodo, isópodo, mariposa de la col, "
+    "bombyx, polilla de la ropa, cucaracha alemana, cucaracha oriental, saltamontes verde, "
+    "escarabajo tigre, escarabajo de la madera, cetonia, escarabajo sanjuanero=sanjuanero, abeja carpintera, hormiga león, "
+    "hormiga cortadora de hojas, hormiga bala, avispa papelera, insecto hoja, langosta de mar, langosta espinosa, "
+    "cangrejo violinista, cangrejo azul, cangrejo real, galatea",
+ 5: "antena de cuadro, antena Lecher, antena fractal, antena logoperiódica, antena de parche, antena rómbica, antena Marconi, "
+    "rectena, radar de apertura sintética, ionosonda, sonda Juno, sonda Cassini, Rosetta, New Horizons, Pioneer, "
+    "Tiangong, Mir, Skylab, Telstar, Explorer 1, Vanguard, remipedio, tisanuro, dipluro, sínfilo, paurópodo, "
+    "efemeróptero, plecóptero, tricóptero, neuróptero, mecóptero, estrepsíptero, embióptero, zoráptero, grilloblátido",
+},
+"cancion_rihanna": {
+ 1: "Umbrella=ella ella=ella ella eh=Umbrella ella ella, Diamonds=shine bright like a diamond=Diamonds in the Sky, Work=work work work, Only Girl=Only Girl in the World, "
+    "We Found Love=We Found Love in a Hopeless Place, Rude Boy, Love the Way You Lie, Don't Stop the Music=Dont Stop the Music, S&M=S and M, Disturbia, Stay, "
+    "What's My Name=Whats My Name, Pon de Replay, SOS",
+ 2: "Take a Bow, Shut Up and Drive, Hate That I Love You, Unfaithful, Where Have You Been, Cheers=Cheers Drink to That, "
+    "California King Bed, Man Down, Russian Roulette, Te Amo, Rehab, Needed Me, Kiss It Better, Love on the Brain, "
+    "FourFiveSeconds=Four Five Seconds=4 5 Seconds, Bitch Better Have My Money=BBHMM, This Is What You Came For, Wild Thoughts, "
+    "Lift Me Up, Run This Town, Live Your Life, The Monster, Pour It Up, Talk That Talk, Birthday Cake, Hard, Wait Your Turn, "
+    "Breakin' Dishes=Breaking Dishes=Breakin Dishes, Good Girl Gone Bad, Loyalty, Desperado, Consideration, Rockstar 101, "
+    "You Da One, Right Now, Raining Men, Princess of China, All of the Lights, Numb, Take Care, Push Up on Me, "
+    "If It's Lovin' That You Want=If Its Lovin That You Want, Can't Remember to Forget You=Cant Remember to Forget You, "
+    "Famous, Lemon, Too Good, Same Ol' Mistakes=Same Ol Mistakes, Higher, Close to You, Never Ending, Sex with Me, "
+    "Love the Way You Lie Part II=Love the Way You Lie 2, What Now, Nobody's Business=Nobodys Business, Jump, "
+    "Fly, American Oxygen, Bad Girl, Born Again, Selfish Girl, Kisses Don't Lie=Kisses Dont Lie, Photographs, "
+    "Stupid in Love, Cold Case Love, Fading, Skin, Complicated, Drunk on Love, Cockiness=Cockiness Love It, Farewell, Red Lipstick",
+ 3: "Say It, Sell Me Candy, Lemme Get That, Question Existing, If I Never See Your Face Again, Mad House, Fire Bomb, G4L, The Last Song, "
+    "We All Want Love, Roc Me Out, Watch n' Learn=Watch n Learn, Do Ya Thang, Fool in Love, Phresh Out the Runway, "
+    "Loveeeeeee Song=Love Song, Get It Over With, No Love Allowed, Lost in Paradise, Mother Mary=Love Without Tragedy, "
+    "James Joint, Woo, Yeah I Said It, Bad, We Ride, Break It Off, A Girl Like Me, Crazy Little Thing Called Love",
+ 4: "Here I Go Again, Let Me, Rush, That La La La, Willing to Wait, Music of the Sun, Now I Know, "
+    "There's a Thug in My Life=Theres a Thug in My Life, You Don't Love Me=You Dont Love Me=No No No, Dem Haters, Final Goodbye, "
+    "P.S. I'm Still Not Over You=PS Im Still Not Over You, Goodnight Gotham, Pose, Sledgehammer, Towards the Sun",
+ 5: "Dancing in the Dark, As Real As You and Me, Believe It, Hatin' on the Club=Hatin on the Club, Roll It",
+},
+"personaje_naruto": {
+ 1: "Naruto=Naruto Uzumaki, Sasuke=Sasuke Uchiha, Sakura=Sakura Haruno, Kakashi=Kakashi Hatake, Itachi=Itachi Uchiha, "
+    "Gaara, Hinata=Hinata Hyuga=Hinata Hyuuga, Shikamaru=Shikamaru Nara, Rock Lee=Lee, Neji=Neji Hyuga=Neji Hyuuga, "
+    "Jiraiya=Jiraiya sensei=Ero-sennin=Pervy Sage=ermitaño pervertido, Tsunade, Orochimaru, Madara=Madara Uchiha",
+ 2: "Minato=Minato Namikaze=Cuarto Hokage=Yondaime, Kushina=Kushina Uzumaki, Obito=Obito Uchiha, Tobi, "
+    "Pain=Nagato=Pein, Konan, Kisame=Kisame Hoshigaki, Deidara, Sasori, Hidan, Kakuzu, Zetsu, Iruka=Iruka sensei, "
+    "Choji=Chouji=Choji Akimichi, Ino=Ino Yamanaka, Kiba=Kiba Inuzuka, Akamaru, Shino=Shino Aburame, Tenten, "
+    "Guy=Gai=Might Guy=Maito Gai=Gai sensei, Kurama=Kyubi=Kyuubi=zorro de nueve colas=Nueve Colas, "
+    "Hiruzen=Hiruzen Sarutobi=Tercer Hokage=Sandaime, Hashirama=Hashirama Senju=Primer Hokage, Tobirama=Tobirama Senju=Segundo Hokage, "
+    "Danzo=Danzou=Danzo Shimura, Sai, Yamato=Tenzo, Kabuto=Kabuto Yakushi, Zabuza=Zabuza Momochi, Haku, Temari, Kankuro=Kankurou, "
+    "Killer Bee=Killer B=Bee, Raikage, Boruto=Boruto Uzumaki, Himawari=Himawari Uzumaki, Konohamaru=Konohamaru Sarutobi, "
+    "Kaguya=Kaguya Otsutsuki, Shisui=Shisui Uchiha, Asuma=Asuma Sarutobi, Kurenai=Kurenai Yuhi, Anko=Anko Mitarashi, "
+    "Suigetsu=Suigetsu Hozuki, Karin, Jugo=Juugo, Shizune, Sarada=Sarada Uchiha, Mitsuki, Kimimaro, Gamabunta, "
+    "Hanabi=Hanabi Hyuga, Hiashi=Hiashi Hyuga, Fugaku=Fugaku Uchiha, Mikoto=Mikoto Uchiha, Mei Terumi=Mizukage, Onoki=Tsuchikage, "
+    "Kawaki, Shikadai, Inojin, Chocho=Chouchou, Metal Lee, Ebisu, Teuchi, Ayame, Mizuki, Tazuna, Inari, "
+    "Yahiko, Rin=Rin Nohara, Indra, Ashura, Hagoromo=Sabio de los Seis Caminos, Momoshiki, Isshiki, Toneri,",
+ 3: "Pakkun, Katsuyu, Manda, Gamakichi, Ibiki=Ibiki Morino, Shikaku=Shikaku Nara, Inoichi, Choza, Chiyo, Baki, Tayuya, Kidomaru, "
+    "Jirobo, Sakon, Ukon, Dosu, Zaku, Kin, Hayate, Genma, Kotetsu, Izumo, Darui, Samui, Omoi, Karui, Kurotsuchi, Akatsuchi, "
+    "Kinkaku, Ginkaku, Yagura, Han, Roshi, Fu, Utakata, Yugito, A=Cuarto Raikage, Rasa=Kazekage, Yashamaru, Matsuri, "
+    "Chojuro, Ao, Mabui, Kushimaru=Kushimaru Kuriarare, Shukaku=Ichibi, Matatabi, Isobu, Son Goku=Songoku, Kokuo, Saiken, "
+    "Chomei, Gyuki=Hachibi, Juubi=Diez Colas, Gamatatsu, Fukasaku, Shima, Tonton, Hamura, Tsume=Tsume Inuzuka, Hana=Hana Inuzuka, Mirai=Mirai Sarutobi, Mito=Mito Uzumaki, Sakumo=Sakumo Hatake=Colmillo Blanco, "
+    "Idate, Shion, Koyuki, Sora, Yukimaru, Guren, Kinshiki, Urashiki, Code, Eida, Daemon, Amado, Boro, Kashin Koji, Jigen, "
+    "Delta, Deepa, Shinki, Araya, Yodo, Sumire=Sumire Kakei, Wasabi, Namida, Iwabee, Denki, Kagura=Kagura Karatachi, "
+    "Hoki, Ryogi, Tsubaki, Mugino, Ikada, Sexto Hokage, Séptimo Hokage, Quinto Hokage, Zetsu Negro, Zetsu Blanco, "
+    "Deva, Asura, Preta, Naraka, Hiruko",
+ 4: "Mukade, Tajima=Tajima Uchiha, Butsuma=Butsuma Senju, Kagami=Kagami Uchiha, Izuna=Izuna Uchiha, Homura=Homura Mitokado, "
+    "Koharu=Koharu Utatane, Torune, Fu Yamanaka, Shibi=Shibi Aburame, Gozu, Meizu, Urushi, Nonō=Nono=Nonō Yakushi, Ranmaru, Raiga=Raiga Kurosuki",
+ 5: "Jinin=Jinin Akebino, Jinpachi=Jinpachi Munashi, Fuguki=Fuguki Suikazan, Ameyuri=Ameyuri Ringo, Mangetsu=Mangetsu Hozuki, "
+    "Kagerō=Kagero, Fūka=Fuka",
+},
+"ciudad_cantabria": {
+ 1: "Santander, Torrelavega, Castro Urdiales=Castro, Laredo, Santoña, Comillas, Santillana del Mar=Santillana, "
+    "San Vicente de la Barquera=San Vicente, Potes, Reinosa, Suances, Noja, Cabárceno=Parque de Cabárceno",
+ 2: "Camargo, Piélagos, El Astillero=Astillero, Colindres, Cabezón de la Sal, Ramales de la Victoria=Ramales, Liérganes, Solares, "
+    "Medio Cudeyo, Somo, Ribamontán al Mar, Santa Cruz de Bezana=Bezana, Mogro, Renedo=Renedo de Piélagos, Puente Viesgo, "
+    "Los Corrales de Buelna=Corrales de Buelna=Los Corrales, Ampuero, Limpias, Isla, Arnuero, Bárcena Mayor, Fuente Dé, Liencres, "
+    "Muriedas, Maliaño, Pedreña, Unquera, Cóbreces, Ajo, Bareyo, Güemes, Polanco, Reocín, Puente San Miguel, Sarón, Selaya, "
+    "Villacarriedo, Vega de Pas, Ontaneda, Argoños, Escalante, Meruelo, Bárcena de Cicero, Guriezo, Liendo, Entrambasaguas, "
+    "Santa María de Cayón, La Cavada, Alto Campoo, Matamorosa, Mataporquera, Ruente, Carmona, Valdáliga, Pesués, Hoznayo, "
+    "Boo de Piélagos=Boo, Loredo, Langre, Galizano, Isla Playa, Oyambre, Mortera, Soto de la Marina, Cueto, Monte, Peñacastillo, "
+    "Sardinero=El Sardinero, Cabezón de Liébana, Camaleño, Espinama, Mogrovejo, Lebeña, Liébana, Ojedo, Tresviso, Bustio",
+ 3: "Marina de Cudeyo, Ribamontán al Monte, Villaescusa, Castañeda, Penagos, Riotuerto, Hazas de Cesto, Voto, Soba, Ruesga, "
+    "Arredondo, San Roque de Riomiera, Miera, Luena, San Pedro del Romeral, Corvera de Toranzo, Alceda, Villegar, "
+    "Cartes, San Felices de Buelna, Molledo, Arenas de Iguña, Anievas, Cieza, Mazcuerras, Cabuérniga, Los Tojos, Polaciones, "
+    "Tudanca, Rionansa, Puente Nansa, Lamasón, Peñarrubia, Herrerías, Bielva, Val de San Vicente, Treceño, Roiz, "
+    "Ruiloba, Alfoz de Lloredo, Novales, Oreña, Ubiarco, Santa Justa, Queveda, Viveda, Barreda, Requejo, Miengo, Cuchía, "
+    "Campoo de Enmedio, Hermandad de Campoo de Suso, Espinilla, Brañavieja, Valdeolea, Valdeprado del Río, Valderredible, "
+    "Polientes, Las Rozas de Valdearroyo, Arija, San Miguel de Aguayo, Pesquera, Santiurde de Reinosa, Santiurde de Toranzo, "
+    "Bárcena de Pie de Concha, Vega de Liébana, Cillorigo de Liébana, Pesaguero, Tama, Udías, Revilla de Camargo, "
+    "Escobedo, Igollo, Sancibrián, Mompía, Sierrapando, Tanos, Ganzo, Viérnoles, Duález, Sobremazas, Heras, "
+    "Elechas, Rubayo, Gajano, Orejo, Setién, Cicero, Gama, Treto, Adal, Udalla, Gibaja, "
+    "Islares, Oriñón, Sámano, Cerdigo, Otañes, Mioño, Ontón, Allendelagua, Guarnizo, Boo de Guarnizo, Parbayón, "
+    "Puente Arce, Zurita, Vioño, Quijano, Liaño, Arce, La Penilla, Argomilla, Totero, Esles, Pámanes, Hermosa, "
+    "Solórzano, Beranga, Secadura, Bádames, Marrón, Bueras, Ojebar, Rocillo, Barcenilla",
+ 4: "Castillo Siete Villas, Quejo, Helgueras, Ancillo, Soano, "
+    "Carriazo, Suesa, Pontejos, Agüero, "
+    "Villaverde de Pontones, Navajeda, Hornedo, Valdecilla, San Vitores, Sobarzo, Obregón, Villanueva de Villaescusa, "
+    "Vargas, Hijas, "
+    "Iruz, Villasevil, Acereda, San Vicente de Toranzo, Esponzués, "
+    "Somahoz, Las Fraguas, Lantueno, Santa Olalla, Fontibre, "
+    "Nestares, Bolmir, Retortillo, Julióbriga, Fresno del Río, Aldueso, Celada de los Calderones, "
+    "Villacantid, Mazandrero, Paracuelles, Proaño, Salces, Abiada, La Lomba, Soto de Campoo, "
+    "Ruerrero, Cubillo de Ebro, Villanueva de la Nía, Orzales, Bustasur, Bárcena de Ebro, "
+    "Cudón, Cortiguera, Hinojedo, Tagle, Ongayo, Puente Avíos, Ibio, Barcenaciones, "
+    "Cos, Riocorvo, Cohicillos, Villanueva de la Peña, Riaño de Ibio, Rudagüera, Cabrojo, "
+    "Ucieda, Terán, Renedo de Cabuérniga, Correpoco, Saja, "
+    "Tresabuela, Uznayo, Celis, Rozadío, Cades, Cosío, Rábago, Burió, Sobrelapeña, Lafuente, "
+    "Celucos, Linares, Cicera, Bores, Pendes, Lon, Turieno, Cosgaya, Brez, Tanarrio",
+ 5: "Prellezo, Pechón, Serdio, Molleda, Abanillas, Muñorrodero, Labarces, Luey, Cabanzón, Rioturbio, "
+    "Caviedes, Lamadrid, Bustamante, Cerrazo, Golbardo",
+},
+"animal_rio": {
+ 1: "pez=peces, trucha=truchas, salmón=salmones, rana=ranas, pato=patos, nutria=nutrias, castor=castores, cocodrilo=cocodrilos, "
+    "hipopótamo=hipopótamos, cangrejo de río=cangrejos de río=cangrejo, sapo=sapos, carpa=carpas, piraña=pirañas, caimán=caimanes",
+ 2: "anguila=anguilas, barbo=barbos, lucio=lucios, siluro=siluros, garza=garzas, martín pescador, cisne=cisnes, ánade real=azulón, "
+    "cormorán=cormoranes, tortuga=tortugas=galápago=galápagos, culebra de agua=culebra viperina, renacuajo=renacuajos, tritón=tritones, "
+    "salamandra=salamandras, mosquito=mosquitos, libélula=libélulas, zapatero=zapateros, sanguijuela=sanguijuelas, "
+    "ornitorrinco=ornitorrincos, capibara=carpincho, anaconda=anacondas, gavial, delfín rosado=delfín de río=boto, manatí=manatíes, "
+    "nutria gigante=lobo de río=ariraí, rata de agua, visón=visón europeo=visón americano, desmán ibérico=desmán, tenca=tencas, black bass=perca americana, "
+    "perca=percas, esturión=esturiones=sollo, lamprea=lampreas, boga, gobio, bagre=bagres, pez gato, tilapia, oso=oso pardo=grizzly, "
+    "garceta=garcetas, cigüeña negra, focha, polla de agua, gallineta, somormujo, zampullín, mirlo acuático, lavandera, "
+    "ganso=gansos, oca=ocas, búfalo de agua, mejillón cebra, almeja de río, caracol de agua, "
+    "rana toro, tortuga de Florida, galápago leproso, galápago europeo, cachuelo, madrilla, piscardo, bermejuela, "
+    "alevín=alevines, efímera, águila pescadora, pigargo, milano negro",
+ 3: "salmón atlántico, trucha común, trucha arcoíris, reo=trucha marina, sábalo, alosa, saboga, anguila europea, angula=angulas, "
+    "lucioperca, carpín=carpín dorado, pez rojo, gambusia, fartet, samaruc, colmilleja, lamprehuela, blenio de río, espinoso, "
+    "cacho, calandino, jarabugo, pardilla, loína, barbo comizo, barbo gitano, barbo de Graells, barbo colirrojo, "
+    "rutilo, alburno, pez sol, perca sol, siluro europeo, esturión del Guadalquivir, "
+    "cangrejo señal, cangrejo rojo=cangrejo americano=cangrejo de Luisiana, cangrejo autóctono, náyade=náyades, margaritifera, caracol manzana, "
+    "camarón de río, pulga de agua, hidra, planaria, tricóptero, garapito, notonecta, escorpión de agua, "
+    "escribano de agua, girino, ditisco, nepa, gerris, plecóptero, efemeróptero, odonato, caballito del diablo, "
+    "mosquito tigre, simúlido=mosca negra, quironómido, tábano, mosca de las piedras, "
+    "avetoro, avetorillo, martinete, garza imperial, garza real, garcilla, rascón, calamón, chorlitejo, andarríos, "
+    "carricero, ruiseñor bastardo, buscarla, pájaro moscón, bigotudo, porrón, cerceta, cuchara, "
+    "pato mandarín, pato colorado, ánsar, ánade friso, ánade rabudo, malvasía, garza azul, jabirú, ibis, espátula, "
+    "rana común, rana patilarga, rana de San Antonio=ranita de San Antonio, sapo partero, sapo corredor, sapillo pintojo, "
+    "gallipato, tritón jaspeado, tritón palmeado, tritón alpino, salamandra rabilarga, culebra de collar, "
+    "musaraña de agua=musgaño, rata almizclera, coipú=rata nutria, ratón de agua, "
+    "nutria europea, nutria de río, castor europeo, castor americano",
+ 4: "piraña roja, pez tigre, pirarucú=arapaima, pez arawana=arowana, payara, dorado, tambaquí, pacú, raya de río=raya de agua dulce, "
+    "anguila eléctrica, pez pulmonado, pez cebra, guppy=guppi, tetra neón, escalar, disco, oscar, cíclido, platy, molly, "
+    "cocodrilo del Nilo, cocodrilo de agua salada, caimán de anteojos, yacaré, caimán negro, aligátor=caimán americano, "
+    "gavial falso, tortuga mordedora, tortuga caimán, tortuga matamata, tortuga de caparazón blando, "
+    "anaconda verde, serpiente de agua, cobra de agua, iguana verde, basilisco, varano del Nilo, "
+    "hipopótamo pigmeo, tapir, delfín del Ganges, delfín del Indo, baiji=delfín del Yangtsé, "
+    "ajolote=axolotl, salamandra gigante, hellbender, olm=proteo, sirena, anfiuma, necturo, "
+    "martín pescador gigante, garza goliat, picozapato, cigüeña de pico abierto, anhinga=pato aguja, pelícano, "
+    "mirlo acuático americano, jacana, gallareta, "
+    "mapache, "
+    "langostino de río, gamba de agua dulce, camarón gigante de río, almeja asiática, mejillón de río, sanguijuela medicinal",
+ 5: "pez arquero, pez hacha, pez cuchillo, esturión beluga, esturión blanco, "
+    "salmón del Danubio=huchen, tímalo, coregono, salvelino, perca del Nilo, pez gato del Mekong, "
+    "pez gato gigante, piraíba, candirú, pez vampiro, raya motoro, pez sierra de agua dulce, tiburón toro, "
+    "desmán ruso, solenodonte, potamogale, "
+    "gavial del Ganges, falso gavial malayo, cocodrilo del Orinoco, cocodrilo siamés, caimán del Paraguay, "
+    "salamandra gigante china, salamandra gigante japonesa, tritón del Montseny, tritón pirenaico, rana de Darwin, rana de cristal",
+},
+"en_biblioteca": {
+ 1: "libros=libro, estanterías=estantería=baldas=estantes, mesas=mesa, sillas=silla, ordenadores=ordenador=ordenadores públicos, "
+    "bibliotecario=bibliotecaria=bibliotecarios, silencio, carnet de biblioteca=carné de biblioteca=carnet=tarjeta de la biblioteca, "
+    "estudiantes=estudiante, revistas=revista, periódicos=periódico=prensa, diccionarios=diccionario, enciclopedias=enciclopedia, "
+    "mostrador=mostrador de préstamo, préstamo=préstamos, lámparas=lámpara=flexo=flexos, wifi",
+ 2: "cómics=cómic=tebeos, mangas=manga, novelas=novela, cuentos=cuento, sección infantil=zona infantil, sala de estudio=sala de lectura, "
+    "fotocopiadora=fotocopias, impresora=impresión, escáner, catálogo=catálogo informático=buscador, fichas=fichero=ficheros, "
+    "atlas, mapas=mapa, globo terráqueo=bola del mundo, películas=DVD=DVDs, CDs=CD=música, audiolibros, libros electrónicos=ebook=ebooks, "
+    "tablets, enchufes=enchufe, taquillas, sofás=sofá=sillones=butacas, alfombra, puf=pufs, cojines, carteles=cartel de silencio, "
+    "tablón de anuncios=corcho, horario, reloj, cámaras, arco de seguridad=detector antirrobo=alarma, códigos de barras=código de barras, "
+    "pegatinas=tejuelos=tejuelo, sellos=sello, devolución=buzón de devoluciones, multas=multa=sanción, plazos, "
+    "libros de texto, apuntes, opositores=gente estudiando=gente opositando, niños, abuelos=jubilados, cuentacuentos, club de lectura, "
+    "talleres, exposición=exposiciones, presentaciones de libros, autores, escaleras=escalera, ascensor, baños=servicios=aseos, "
+    "máquina de café=máquina expendedora, fuente de agua, papelera, perchero, carro de libros=carrito, escalera de mano, "
+    "biblias=biblia, poesía, teatro, ensayo, historia, ciencia, arte, biografías, libros de cocina, guías de viaje, "
+    "libros antiguos, manuscritos, novedades, más vendidos, best sellers=bestsellers, polvo, olor a libro, "
+    "subrayadores=fluorescentes, bolígrafos, papel, folios, estuche, mochilas, portátiles, cascos=auriculares, "
+    "gafas, ventanas, calefacción, aire acondicionado, gente durmiendo, alguien que tose, ruido de páginas",
+ 3: "fondo=fondo bibliográfico, depósito, archivo, hemeroteca, mediateca, videoteca, fonoteca, cartoteca, sección de referencia, "
+    "obras de consulta, sala de consulta, sala de investigadores, cabinas de estudio=cubículos, "
+    "signatura=signaturas, CDU=Clasificación Decimal Universal, Dewey=sistema Dewey, ISBN, ISSN, registro, inventario, "
+    "lector de códigos=lector de código de barras, pistola de códigos, etiquetas RFID=RFID, máquina de autopréstamo=autopréstamo, "
+    "reserva=reservas, renovación=renovar, préstamo interbibliotecario, desiderata, "
+    "OPAC, base de datos=bases de datos, repositorio, tesis=tesis doctorales, trabajos de fin de grado=TFG, TFM, "
+    "memorias, actas, publicaciones periódicas, boletines oficiales=BOE, anuarios, colecciones, colección local, "
+    "sección local, sección de idiomas, lectura fácil, letra grande, braille=libros en braille, audiolibros en CD, "
+    "lupas=lupa, atriles=atril, portalibros, sujetalibros=apoyalibros, marcapáginas=puntos de libro, forro=forros=forro plástico, "
+    "cinta adhesiva, pegamento, grapadora, tijeras, cúter, sellos de la biblioteca, tampón, almohadilla, ex libris, "
+    "carros, escalerillas, estanterías móviles=compactus=armarios compactos, vitrinas, expositores, novedades del mes, "
+    "guía de lectura, bibliografías, lotes de libros, maleta viajera, bebeteca, ludoteca, zona joven, zona de silencio, "
+    "zona de trabajo en grupo, salas de grupo, aula de formación, salón de actos, auditorio, conserje=conserjería, vigilante, "
+    "ratones de biblioteca=ratón de biblioteca, polillas, pececillo de plata, ácaros",
+ 4: "incunables=incunable, códices=códice, pergaminos=pergamino, papiros, palimpsesto, facsímiles=facsímil, microfilm=microfichas=lector de microfichas, "
+    "fondo antiguo, sala de reserva, cámara acorazada, depósito climatizado, restauración=taller de restauración, encuadernación=encuadernador, "
+    "cadenas=libros encadenados, mapamundi, "
+    "biblioteca circulante, bibliobús, biblioplaya, biblioteca de aula, bibliopiscina, punto de lectura, "
+    "ficha catalográfica, catálogo de autores, catálogo de materias, catálogo topográfico, kárdex, "
+    ", "
+    "bibliófilo, bibliómano, documentalista, archivero, auxiliar de biblioteca, técnico de biblioteca, becario",
+ 5: "atril de coro, cantoral, salterio, libro de horas, beato, beato de Liébana, códice Calixtino, glosas emilianenses, "
+    "lectoras de microfilm, termohigrómetro, deshumidificador, cámara de fumigación, archivadores de planos, planera, "
+    "caja de conservación, papel japonés, cola de almidón, prensa de encuadernar, telar de costura, plegadera, "
+    "ex libris grabado, sello en seco",
+},
+})
