@@ -1,0 +1,236 @@
+respuesta;alias;nivel;orden_a_mano
+persona;personas|humano|ser humano;1;1000000000
+jirafa;;1;999999999
+botella;;1;999999998
+camisa;;1;999999997
+jersey;;1;999999996
+camiseta;;1;999999995
+cisne;;1;999999994
+guitarra;;1;999999993
+abrigo;;1;999999992
+vestido;;1;999999991
+polo;polo de Lacoste;1;999999990
+chaqueta;;1;999999989
+sudadera;;1;999999988
+garrafa;;1;999999987
+cuerpo;;2;1000000000
+niño;;2;999999999
+bebé;;2;999999998
+caballo;;2;999999997
+avestruz;;2;999999996
+flamenco;;2;999999995
+pato;;2;999999994
+ganso;oca;2;999999993
+gallina;;2;999999992
+gallo;;2;999999991
+pavo;;2;999999990
+llama;;2;999999989
+alpaca;;2;999999988
+camello;;2;999999987
+dromedario;;2;999999986
+perro;;2;999999985
+gato;;2;999999984
+vaca;;2;999999983
+burro;;2;999999982
+oveja;;2;999999981
+cabra;;2;999999980
+ciervo;;2;999999979
+león;;2;999999978
+tigre;;2;999999977
+oso;;2;999999976
+mono;;2;999999975
+gorila;;2;999999974
+elefante;;2;999999973
+cebra;;2;999999972
+dinosaurio;;2;999999971
+diplodocus;;2;999999970
+braquiosaurio;;2;999999969
+tortuga;;2;999999968
+garza;;2;999999967
+cigüeña;;2;999999966
+buitre;;2;999999965
+águila;;2;999999964
+paloma;;2;999999963
+loro;;2;999999962
+violín;;2;999999961
+violonchelo;chelo;2;999999960
+contrabajo;;2;999999959
+bajo;;2;999999958
+ukelele;;2;999999957
+laúd;;2;999999956
+bandurria;;2;999999955
+mandolina;;2;999999954
+banjo;;2;999999953
+guitarra eléctrica;;2;999999952
+guitarra española;;2;999999951
+botella de vino;;2;999999950
+botella de agua;;2;999999949
+botellín;botella de cerveza;2;999999948
+jarrón;;2;999999947
+florero;;2;999999946
+frasco;;2;999999945
+botijo;;2;999999944
+cántaro;;2;999999943
+ánfora;;2;999999942
+vasija;;2;999999941
+matraz;;2;999999940
+damajuana;;2;999999939
+decantador;;2;999999938
+licorera;;2;999999937
+biberón;;2;999999936
+blusa;;2;999999935
+chaleco;;2;999999934
+rebeca;;2;999999933
+cárdigan;;2;999999932
+gabardina;;2;999999931
+plumífero;plumas;2;999999930
+cazadora;;2;999999929
+bata;;2;999999928
+uniforme;;2;999999927
+jersey de cuello alto;cuello alto;2;999999926
+cuello vuelto;cuello de cisne;2;999999925
+cuello redondo;;2;999999924
+cuello de pico;;2;999999923
+cuello mao;;2;999999922
+muñeco;;2;999999921
+muñeca;;2;999999920
+peluche;;2;999999919
+estatua;;2;999999918
+escultura;;2;999999917
+maniquí;;2;999999916
+busto;;2;999999915
+útero;cuello del útero|cuello uterino|cérvix;3;1000000000
+fémur;cuello del fémur;3;999999999
+diente;cuello del diente|muela;3;999999998
+vejiga;cuello de la vejiga;3;999999997
+pie;cuello del pie;3;999999996
+húmero;cuello del húmero;3;999999995
+matriz;;3;999999994
+botella de leche;;3;999999993
+botella de champán;botella de cava;3;999999992
+botella de anís;;3;999999991
+botella de Coca-Cola;;3;999999990
+bombona;;3;999999989
+termo;;3;999999988
+cantimplora;;3;999999987
+alambique;;3;999999986
+retorta;;3;999999985
+redoma;;3;999999984
+ampolla;;3;999999983
+vial;;3;999999982
+jarra;;3;999999981
+aguamanil;;3;999999980
+aceitera;;3;999999979
+vinagrera;;3;999999978
+porrón;;3;999999977
+garrafón;;3;999999976
+botellón;;3;999999975
+botella de plástico;;3;999999974
+globo;;3;999999973
+mono de trabajo;;3;999999972
+bata de médico;;3;999999971
+sotana;;3;999999970
+toga;;3;999999969
+esmoquin;;3;999999968
+frac;;3;999999967
+chaqué;;3;999999966
+kimono;;3;999999965
+grulla;;3;999999964
+ibis;;3;999999963
+espátula;;3;999999962
+cormorán;;3;999999961
+somormujo;;3;999999960
+pelícano;;3;999999959
+marabú;;3;999999958
+emú;;3;999999957
+ñandú;;3;999999956
+casuario;;3;999999955
+guanaco;;3;999999954
+vicuña;;3;999999953
+gacela;;3;999999952
+impala;;3;999999951
+antílope;;3;999999950
+alce;;3;999999949
+reno;;3;999999948
+plesiosaurio;;3;999999947
+saurópodo;;3;999999946
+apatosaurio;;3;999999945
+brontosaurio;;3;999999944
+iguana;;3;999999943
+lagarto;;3;999999942
+cocodrilo;;3;999999941
+sitar;;3;999999940
+viola;;3;999999939
+viola de gamba;;3;999999938
+balalaica;;3;999999937
+charango;;3;999999936
+bouzouki;;3;999999935
+tiorba;;3;999999934
+zanfona;;3;999999933
+rabel;;3;999999932
+laúd árabe;oud;3;999999931
+vihuela;;3;999999930
+requinto;;3;999999929
+bajo eléctrico;;3;999999928
+grifo de cuello de cisne;grifo;3;999999927
+flexo;lámpara flexo|lámpara;3;999999926
+micrófono de cuello de cisne;;3;999999925
+cuello del radio;;4;1000000000
+escápula;cuello de la escápula;4;999999999
+astrágalo;cuello del astrágalo;4;999999998
+mandíbula;cuello de la mandíbula;4;999999997
+páncreas;cuello del páncreas;4;999999996
+vesícula biliar;cuello de la vesícula;4;999999995
+costilla;;4;999999994
+saco herniario;;4;999999993
+sifón;;4;999999992
+cartucho;vaina|casquillo;4;999999991
+cuello de pajarita;;4;999999990
+cuello duro;;4;999999989
+gorguera;;4;999999988
+gola;;4;999999987
+golilla;;4;999999986
+alzacuellos;cura;4;999999985
+cuello Peter Pan;;4;999999984
+cuello bebé;;4;999999983
+cuello barco;;4;999999982
+cuello halter;;4;999999981
+cuello smoking;;4;999999980
+cuello chimenea;;4;999999979
+cuello perkins;;4;999999978
+camisa de cuello italiano;;4;999999977
+camisa button down;;4;999999976
+frasco de perfume;perfume;4;999999975
+bote de champú;;4;999999974
+ánfora griega;;4;999999973
+lécito;;4;999999972
+enócoe;;4;999999971
+hidria;;4;999999970
+cántara;;4;999999969
+alcarraza;;4;999999968
+jarro;;4;999999967
+lira;;4;999999966
+guitarra barroca;;4;999999965
+guitarra clásica;;4;999999964
+guitarra flamenca;;4;999999963
+timple;;4;999999962
+tres cubano;;4;999999961
+cuatro venezolano;;4;999999960
+cavaquinho;;4;999999959
+viola d'amore;;4;999999958
+matraz Erlenmeyer;Erlenmeyer;5;1000000000
+matraz aforado;;5;999999999
+matraz de fondo redondo;;5;999999998
+balón de destilación;;5;999999997
+kitasato;;5;999999996
+matraz de cuello de cisne;matraz de Pasteur;5;999999995
+botijo de Agost;;5;999999994
+botijo de Andújar;;5;999999993
+vihuela de arco;;5;999999992
+laúd renacentista;;5;999999991
+archilaúd;;5;999999990
+bandola;;5;999999989
+bandolón;;5;999999988
+octavilla;;5;999999987
+cistro;;5;999999986
+guitarra portuguesa;;5;999999985

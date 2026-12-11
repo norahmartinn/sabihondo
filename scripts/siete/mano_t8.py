@@ -5275,3 +5275,212 @@ MANO.update({
     "ex libris grabado, sello en seco",
 },
 })
+
+# 12 de diciembre de 2026 (automático)
+MANO.update({
+"forma_hablar": {
+ 1: "charlar=charla, conversar=conversación=conversa, decir, platicar, parlotear, cotorrear, rajar, largar=largar por esa boquita, cascar, chismorrear=cotillear=cotilleo, "
+    "comunicar=comunicarse, dialogar=diálogo, contar, expresar=expresarse, darle a la lengua=darle a la sinhueso, pegar la hebra=darle a la hebra",
+ 2: "chacharear=cháchara, parlar=parla, palique=estar de palique=dar palique, largo y tendido=hablar largo y tendido, "
+    "enrollarse=soltar el rollo, dar la charla=pegar la charla=echar la charla, dar la chapa=chapa, dar la brasa=brasa, dar la tabarra=tabarra, "
+    "hablar como una cotorra=cotorra, hablar por los codos=por los codos=rajar por los codos, "
+    "murmurar, susurrar, cuchichear=cuchicheo, balbucear=balbucir, tartamudear, gritar, chillar, vocear, "
+    "farfullar, mascullar, musitar, decir en voz baja, opinar, comentar, mencionar, explicar, narrar, relatar, "
+    "argumentar, debatir=debate, discutir, departir, tertuliar=tertulia, exponer, declarar, manifestar, pronunciar, "
+    "intervenir, tomar la palabra, dirigirse a alguien, arengar=arenga, sermonear=sermón, disertar, perorar=perorata, "
+    "cantar=cantarlo todo, chivarse, irse de la lengua, soltar la lengua, desembuchar, confesar, "
+    "ponerse al día, intercambiar impresiones, verbalizar, articular, vocalizar, recitar, predicar, "
+    "llamar=llamar por teléfono=telefonear, chatear, wasapear",
+ 3: "garlar, charlotear, chamullar, parlamentar, conferenciar, coloquio, picotear, "
+    "poner verde=poner a parir, criticar, despotricar, "
+    "darle a la húmeda, darle a la mui=mui, darle al pico=pico=tener mucho pico, darle a la mojarra=mojarra, irse de la mui, "
+    "echar una parrafada=parrafada, echar un parrafito=parrafito, "
+    "hacer corrillo=corrillo, estar de cháchara, charleta=estar de charleta, charlita, "
+    "enrollarse como las persianas=enrollarse como una persiana, soltar una retahíla=retahíla, soltar un mitin=dar un mitin=mitin, "
+    "dar la vara=vara, dar la lata=lata, comer la oreja=comer la cabeza, calentar la cabeza, "
+    "cantar las cuarenta, decir cuatro cosas, poner los puntos sobre las íes, "
+    "charlatán=ser un charlatán, loro=ser un loro, parlanchín=ser un parlanchín, "
+    "chapurrear, comerse las palabras, hablar entre dientes, refunfuñar, rezongar, gruñir, "
+    "bisbisear=bisbiseo, secretear=secreteo, rumorear=rumor, divulgar, "
+    "pontificar, sentar cátedra, filosofar, discursear, mensajear, videollamada",
+ 4: "pico de oro=ser un pico de oro, labia=tener labia, verborrea=tener verborrea, "
+    "logorrea, verbosidad, locuacidad=locuaz, facundia, elocuencia, oratoria, "
+    "hablar más que un sacamuelas=sacamuelas, hablar más que siete=más que siete, "
+    "hablar más que un loro, hablar como un papagayo=papagayo, "
+    "hablar por hablar, hablar a tontas y a locas, hablar en plata, hablar claro, hablar en cristiano, "
+    "no tener pelos en la lengua, diálogo de besugos=conversación de besugos, "
+    "glosar, comentar la jugada, poner al corriente, dar parte, informar, anunciar, proclamar, pregonar=pregón, "
+    "interpelar, replicar, objetar, alegar, aseverar, afirmar, "
+    "parafrasear, enunciar, proferir, espetar, soltar una fresca",
+ 5: "chismear, comadrear, chinchorrear, charlatanear, badajear, "
+    "soliloquio=soliloquiar, monólogo=monologar, homilía, plática, alocución, prédica, parlamento, filípica, catilinaria, "
+    "algarabía, guirigay, galimatías, jerigonza, cantinflear",
+},
+"tiene_cuello": {
+ 1: "persona=personas=humano=ser humano, jirafa, botella, camisa, jersey, camiseta, cisne, guitarra, abrigo, vestido, polo=polo de Lacoste, "
+    "chaqueta, sudadera, garrafa",
+ 2: "cuerpo, niño, bebé, caballo, avestruz, flamenco, pato, ganso=oca, gallina, gallo, pavo, llama, alpaca, camello, dromedario, "
+    "perro, gato, vaca, burro, oveja, cabra, ciervo, león, tigre, oso, mono, gorila, elefante, cebra, "
+    "dinosaurio, diplodocus, braquiosaurio, tortuga, garza, cigüeña, buitre, águila, paloma, loro, "
+    "violín, violonchelo=chelo, contrabajo, bajo, ukelele, laúd, bandurria, mandolina, banjo, guitarra eléctrica, guitarra española, "
+    "botella de vino, botella de agua, botellín=botella de cerveza, jarrón, florero, frasco, botijo, cántaro, ánfora, vasija, "
+    "matraz, damajuana, decantador, licorera, biberón, "
+    "blusa, chaleco, rebeca, cárdigan, gabardina, plumífero=plumas, cazadora, bata, uniforme, jersey de cuello alto=cuello alto, "
+    "cuello vuelto=cuello de cisne, cuello redondo, cuello de pico, cuello mao, "
+    "muñeco, muñeca, peluche, estatua, escultura, maniquí, busto",
+ 3: "útero=cuello del útero=cuello uterino=cérvix, fémur=cuello del fémur, diente=cuello del diente=muela, "
+    "vejiga=cuello de la vejiga, pie=cuello del pie, húmero=cuello del húmero, matriz, "
+    "botella de leche, botella de champán=botella de cava, botella de anís, botella de Coca-Cola, "
+    "bombona, termo, cantimplora, alambique, retorta, redoma, ampolla, vial, "
+    "jarra, aguamanil, aceitera, vinagrera, porrón, garrafón, botellón, botella de plástico, "
+    "globo, mono de trabajo, bata de médico, sotana, toga, esmoquin, frac, chaqué, kimono, "
+    "grulla, ibis, espátula, cormorán, somormujo, pelícano, marabú, "
+    "emú, ñandú, casuario, guanaco, vicuña, gacela, impala, antílope, alce, reno, "
+    "plesiosaurio, saurópodo, apatosaurio, brontosaurio, iguana, lagarto, cocodrilo, "
+    "sitar, viola, viola de gamba, balalaica, charango, bouzouki, tiorba, "
+    "zanfona, rabel, laúd árabe=oud, vihuela, requinto, bajo eléctrico, "
+    "grifo de cuello de cisne=grifo, flexo=lámpara flexo=lámpara, micrófono de cuello de cisne",
+ 4: "cuello del radio, escápula=cuello de la escápula, astrágalo=cuello del astrágalo, mandíbula=cuello de la mandíbula, "
+    "páncreas=cuello del páncreas, vesícula biliar=cuello de la vesícula, costilla, saco herniario, "
+    "sifón, cartucho=vaina=casquillo, "
+    "cuello de pajarita, cuello duro, gorguera, gola, golilla, alzacuellos=cura, "
+    "cuello Peter Pan, cuello bebé, cuello barco, cuello halter, cuello smoking, cuello chimenea, cuello perkins, "
+    "camisa de cuello italiano, camisa button down, "
+    "frasco de perfume=perfume, bote de champú, ánfora griega, lécito, enócoe, hidria, "
+    "cántara, alcarraza, jarro, "
+    "lira, guitarra barroca, guitarra clásica, guitarra flamenca, timple, tres cubano, cuatro venezolano, cavaquinho, viola d'amore",
+ 5: "matraz Erlenmeyer=Erlenmeyer, matraz aforado, matraz de fondo redondo, balón de destilación, kitasato, "
+    "matraz de cuello de cisne=matraz de Pasteur, "
+    "botijo de Agost, botijo de Andújar, "
+    "vihuela de arco, laúd renacentista, archilaúd, bandola, bandolón, octavilla, cistro, guitarra portuguesa",
+},
+"cancion_dualipa": {
+ 1: "New Rules, Levitating, Don't Start Now=Dont Start Now, Physical, One Kiss, Houdini, Dance the Night, Cold Heart, "
+    "Training Season, Break My Heart, IDGAF, Illusion",
+ 2: "Be the One, Hotter than Hell, Blow Your Mind=Blow Your Mind (Mwah)=Mwah, Electricity, Kiss and Make Up, Scared to Be Lonely, "
+    "Fever, Love Again, Hallucinate, We're Good=Were Good, Future Nostalgia, Pretty Please, Good in Bed, Boys Will Be Boys, Cool, "
+    "Sweetest Pie, Prisoner, Un Día=Un Dia=Un Día (One Day)=One Day, Last Dance, Genesis, Lost in Your Light, "
+    "Thinking 'Bout You=Thinking Bout You, No Goodbyes, Garden, Begging, Homesick, Dreams, Room for 2=Room for Two, Bad Together, New Love, Running, Want To",
+ 3: "These Walls, End of an Era, Whatcha Doing, French Exit, Falling Forever, Anything for Love, Maria, Happy for You, "
+    "Swan Song, Demeanor, No Lie, If It Ain't Me=If It Aint Me, "
+    "Levitating remix=Levitating feat DaBaby",
+ 4: "Can They Hear Us, High, Not My Problem, Love Is Religion, That Kind of Woman",
+ 5: "",
+},
+"personaje_reyleon": {
+ 1: "Simba, Mufasa, Scar, Nala, Timón=Timon=el suricato, Pumba=Pumbaa=el jabalí, Rafiki=el mandril=el mono, Zazu=el pájaro",
+ 2: "Sarabi=la madre de Simba, Shenzi, Banzai, Ed, las hienas=hienas, Kiara, Kovu, Zira, Nuka, Vitani, Simba de pequeño=Simba cachorro",
+ 3: "Kion, Sarafina, Ono, Bunga, Fuli, Beshte, Taka, Kiros, Kopa, Ma=la madre de Timón, tío Max, Janja, Makini, "
+    "Rani, Ushari, Mzingo, Eshe, Obasi, Afia, Chumvi, Tama, Tojo",
+ 4: "Ahadi, Uru, Kula, Mbali, Tiifu, Zuri, Cheezi, Chungu, Jasiri, Reirei, Goigoi, Kiburi, Kenge, Makucha, "
+    "Anga, Baliyo, Nirmala, Askari, Shujaa, Mtoto, Kinyonga",
+ 5: "Mbeya, Hadithi, Ma Tembo, ",
+},
+"ciudad_navarra": {
+ 1: "Pamplona=Iruña=Iruñea, Tudela, Estella=Lizarra=Estella-Lizarra, Tafalla, Olite=Erriberri, Sangüesa=Zangoza, Elizondo, "
+    "Roncesvalles=Orreaga, Javier, Puente la Reina=Gares, Burlada=Burlata, Barañáin, Corella, Viana",
+ 2: "Villava=Atarrabia, Zizur Mayor=Zizur Nagusia=Zizur, Ansoáin=Antsoain, Berriozar, Huarte=Uharte, Egüés=Valle de Egüés=Sarriguren, "
+    "Noáin=Noain, Cintruénigo, Peralta=Azkoien, San Adrián, Lodosa, Alsasua=Altsasu, Bera=Vera de Bidasoa, Lesaka, Leitza, "
+    "Baztán=valle de Baztán, Zugarramurdi, Urdax=Urdazubi, Ochagavía=Otsagabia, Isaba=Izaba, Roncal=Erronkari=valle del Roncal, "
+    "Burguete=Auritz, Lumbier=Irunberri, Aoiz=Agoitz, Cascante, Fitero, Castejón, Marcilla, Caparroso, Milagro, Valtierra, "
+    "Arguedas, Ribaforada, Buñuel, Cortes, Villafranca, Mendavia, Lerín, Andosilla, Azagra, Los Arcos, Artajona, Ujué=Uxue, "
+    "Mendigorría, Larraga, Falces, Funes, Irurtzun, Etxarri Aranatz=Echarri Aranaz, Lekunberri, Santesteban=Doneztebe, Zubiri, "
+    "Beriáin, Cizur, Ayegui=Aiegi, Villatuerta, Murchante, Ablitas, Fustiñana",
+ 3: "Amaiur=Maya, Arizkun, Erratzu, Etxalar, Igantzi, Arantza, Sunbilla, Goizueta, Elgorriaga, Ituren, Zubieta, Doneztebe, "
+    "Lakuntza, Arbizu, Uharte Arakil, Bakaiku, Iturmendi, Urdiain, Olazagutía=Olazti, Ziordia, "
+    "Burgui=Burgi, Vidángoz=Bidankoze, Garde, Uztárroz=Uztarroze, Urzainqui, Esparza de Salazar, Jaurrieta, Ezcároz=Ezkaroze, "
+    "Abaurrea Alta, Abaurrea Baja, Orbaitzeta, Aribe, Garralda, Espinal=Aurizberri, Erro, Mezkiritz, Larrasoaña, Esteribar, "
+    "Aibar=Oibar, Cáseda, Gallipienzo, Sada, Yesa, Liédena, Leyre, Lizoain, Urroz, Monreal, Unciti, "
+    "Tiebas, Pueyo, Barásoain, Garínoain, Olóriz, Miranda de Arga, Berbinzana, Mélida, Carcastillo, Santacara, Murillo el Fruto, "
+    "Pitillas, Beire, San Martín de Unx, Mañeru, Cirauqui, Obanos, Uterga, Muruzábal, Legarda, Etxauri, "
+    "Sesma, Cárcar, Torres del Río, Allo, Dicastillo, Arróniz, Abárzuza, Lezáun, Améscoa, Zudaire, Arellano, Oteiza, "
+    "Monteagudo, Tulebras, Barillas, Cadreita, Cabanillas, Mendavia, "
+    "Orkoien, Ororbia, Mutilva=Mutilva Baja, Aranguren, Galar, Cordovilla, Badostáin, Olaz, Gorraiz, Olloki, Burlada, ",
+ 4: "Valcarlos=Luzaide, Eugi, Urtasun, Zilbeti, Linzoáin, Saigots, Biskarret=Viscarret, Gerendiain, "
+    "Lantz, Olague, Anué, Ultzama=valle de Ultzama, Larraintzar, Lizaso, Iraizotz, Auza, Arraitz, Gartzain, Almandoz, Berroeta, "
+    "Oieregi, Narbarte, Legasa, Oronoz, Mugaire, Irurita, Lekaroz, Elbete, Azpilkueta, Gorostapolo, Aniz, Ziga, Errazu, "
+    "Areso, Betelu, Araitz, Larraun, Basaburua, Imotz, Atez, Odieta, Juslapeña, Iza, Ollo, Goñi, Guesálaz, Salinas de Oro, "
+    "Yerri=Deierri, Guirguillano, Echarri, Belascoáin, Zabalza, Bidaurreta, Arraiza, "
+    "Murillo el Cuende, Rada, Traibuenas, Mélida, Figarol, Sansoain, Leoz, Orísoain, "
+    "Valle de Yerri, Allín, Metauten, Ancín, Mendilaz, Murieta, Zúñiga, Mendaza, Mirafuentes, Nazar, Aguilar de Codés, "
+    "Torralba del Río, Espronceda, Desojo, Lazagurría, Bargota, Armañanzas, Sansol, El Busto, Genevilla, Cabredo, Lapoblación, Meano, Marañón",
+ 5: "Uztarroze, Gallués, Navascués, Castillonuevo, Romanzado, Urraúl Alto, Urraúl Bajo, "
+    "Arce=Artzi, Oroz-Betelu, Lónguida, Izagaondoa, Ibargoiti, Elorz, Unzué, Ezprogui, Lerga, Eslava, Petilla de Aragón, "
+    "Undiano, Ciriza, Cendea de Olza, Cendea de Cizur, Cizur Menor=Zizur Txikia, Sartaguda, "
+    "Ezcabarte, Oláibar, Lizoáin-Arriasgoiti, Valle de Arce, "
+    "Basaburua Mayor, Ergoiena, Burunda, Arakil, Irañeta, Huarte-Araquil, Etxarren, Ihabar, Errotz, Hiriberri, Villanueva de Arakil",
+},
+"animal_nocturno": {
+ 1: "búho, murciélago, lechuza, gato, mochuelo, zorro, mapache, erizo, polilla, luciérnaga, ratón, rata, hámster",
+ 2: "cárabo, autillo, búho real, tejón, jabalí, lobo, hiena, leopardo, león, jaguar, puma, pantera, lince, "
+    "zarigüeya, puercoespín, armadillo, koala, kiwi, oso hormiguero, lirón, gineta, garduña, comadreja, nutria, "
+    "grillo, cucaracha, escorpión=alacrán, araña, mosquito, gecko=salamanquesa, sapo, rana, serpiente, víbora, cocodrilo, "
+    "chotacabras, tarsero, loris, lémur, aye-aye, galago, kinkajú, ocelote, chinchilla, ",
+ 3: "zorro del desierto=fénec, gato montés, marta, turón, visón, hurón, musaraña, jerbo, "
+    "murciélago vampiro=vampiro, zorro volador, murciélago de herradura, murciélago orejudo, "
+    "lechuza común, búho chico, búho campestre, mochuelo boreal, cárabo lapón, "
+    "martinete, alcaraván, "
+    "civeta, wombat, demonio de Tasmania, ornitorrinco, equidna, pottos=potto, mono nocturno=mirikiná, "
+    "tapir, hipopótamo, cerdo hormiguero, pangolín, serval, caracal, gato de Pallas=manul, "
+    "tarántula, ciempiés, cochinilla, babosa, caracol, lombriz, tijereta, mariposa nocturna=esfinge, "
+    "salamandra, tritón, culebra, boa, pitón, anguila, morena, pez linterna, pulpo, "
+    "zorro rojo, coyote, chacal, oso, oso pardo, mofeta, tejón de la miel, glotón",
+ 4: "lirón careto, lirón gris, ratón de campo, ratón espiguero, rata parda, rata negra, topillo, musgaño, "
+    "nóctulo, murciélago ratonero, murciélago de cueva, murciélago enano, murciélago hortelano, murciélago de Cabrera, "
+    "chotacabras gris, chotacabras pardo, búho nival, lechuza campestre, mochuelo de madriguera, búho pescador, "
+    "guácharo, kakapo, kiwi marrón, potoo=nictibio, podargo, nictibio, "
+    "rata canguro, ratón saltador, jerbo de cola larga, gálago, loris perezoso, tarsero filipino, aye aye, "
+    "binturong, fosa, kinkajú, olingo, cacomixtle, "
+    "erizo pigmeo, erizo africano, erizo moruno, petauro del azúcar=petauro, falangero, cuscús, quoll, bandicut, bilby, "
+    "escolopendra, solífugo, opilión, polilla esfinge, mariposa luna, polilla atlas, ciervo volante, "
+    "luciérnaga europea, gusano de luz, sapo partero, sapo corredor, rana de San Antonio, gallipato, "
+    "salamanquesa rosada, víbora hocicuda, culebra de escalera, culebra lisa",
+ 5: "autillo europeo, cárabo común, búho moteado, lechuza de campanario, mochuelo chico, "
+    "nóctulo grande, nóctulo pequeño, murciélago rabudo, murciélago de bosque, murciélago de oreja de ratón, "
+    "zorro volador de Livingstone, lémur ratón, ayeaye, "
+    "chotacabras cuellirrojo, martinete común, alcaraván común, "
+    "rata almizclera, desmán ibérico=desmán, musaraña gris, musaraña enana, musgaño de Cabrera, "
+    "polilla de la cera, mariposa calavera=esfinge de la calavera, pavón nocturno, ",
+},
+"en_estacion_tren": {
+ 1: "tren=trenes, andén=andenes, vías=vía, taquilla=taquillas, billetes=billete, revisor, maletas=maleta=equipaje, pantallas=paneles=panel de horarios, "
+    "reloj, viajeros=pasajeros=gente, cafetería, bancos=banco, máquina de billetes=máquinas expendedoras de billetes, megafonía=altavoces",
+ 2: "horarios=horario, salidas, llegadas, vestíbulo=hall, consigna, tornos=torno, control de seguridad=escáner=arco de seguridad, "
+    "cinta de equipaje, policía, vigilante=seguridad, maquinista, jefe de estación, personal de Renfe=Renfe, Adif, AVE, Cercanías, "
+    "Rodalies, Alvia, Avant, Media Distancia, Ouigo, Iryo, locomotora, vagones=vagón, "
+    "baños=aseos=servicios, sala de espera, kiosco=quiosco, prensa=periódicos, tienda, Relay, máquina de café=máquina expendedora, "
+    "escaleras mecánicas=escalera mecánica, ascensor, escaleras, carritos=carrito portaequipajes, paso subterráneo, pasarela, "
+    "parking=aparcamiento, taxis=parada de taxis, autobuses=parada de autobús, metro, alquiler de coches, "
+    "punto de información=información, atención al cliente, oficina de objetos perdidos=objetos perdidos, "
+    "línea amarilla, señales, semáforos=semáforo ferroviario=semáforo, catenaria, raíles=rieles, traviesas, agujas=cambio de agujas, "
+    "silbato, palomas, gente con prisa=prisas, besos, mochilas, bicicletas, despedidas, reencuentros, retrasos=retraso, "
+    "restaurante, bar, Burger King, McDonald's, Starbucks, Rodilla, Pans, farmacia, cajero=cajeros, "
+    "enchufes=puntos de carga, wifi, papeleras, fuente, cámaras de vigilancia=cámaras, carteles, mapa=plano",
+ 3: "marquesina, cubierta, bóveda, jardín tropical=jardín de Atocha, tortugas de Atocha=tortugas, sala VIP=sala Club, "
+    "validadora=canceladora, tarjeta de transporte, abono, bonos, pantalla de vías, número de vía, "
+    "tren de cercanías, tren regional, tren nocturno=tren hotel, Talgo, Euromed, Intercity, tren de mercancías=mercancías, "
+    "contenedores, grúa, muelle de carga, playa de vías, cocheras, talleres, depósito de locomotoras, "
+    "placa giratoria, topera=parachoques, señalización, enclavamiento, puesto de mando, CTC, cabina de señalización, "
+    "farolas, banderín, gorra de jefe de estación, paleta del jefe de estación=paleta, campana, "
+    "interventor, auxiliar de estación, mozo de equipajes=mozo, limpiadores, azafatas=azafata, personal de atención a viajeros, "
+    "asistencia PMR=Atendo, rampas, salvaescaleras, plataforma elevadora, pavimento podotáctil, "
+    "taquillas de consigna, lockers, fotomatón, librería, floristería, panadería, Tagliatella, Pomodoro, "
+    "música ambiente, piano=piano público, grafitis, músicos callejeros=músicos, mendigos, carteristas, "
+    "turistas, mochileros, soldados, estudiantes, cola, gente durmiendo, perros guía, "
+    "andén central, andén lateral, vía muerta, apeadero, pasos a nivel=paso a nivel, barreras, "
+    "megáfono, aviso de salida, pitido, humo, vapor, tren de vapor, pantógrafo",
+ 4: "tren botijo, tren de la fresa, tren turístico, Transcantábrico, Al Andalus, Costa Verde Express, Expreso de La Robla, "
+    "FEVE, Euskotren, FGC=Ferrocarrils de la Generalitat, FGV, Serveis Ferroviaris de Mallorca, "
+    "ancho ibérico, ancho internacional, cambiador de ancho, tercer carril, balasto, "
+    "baliza=balizas, ASFA, ERTMS, LZB, contrapeso, poste kilométrico, marcador de vía, "
+    "cantina, fonda, estafeta de correos, telégrafo, lampistería, muelle de mercancías, báscula, "
+    "aguada, depósito de agua, grúa hidráulica, carbonera, puente giratorio, rotonda, "
+    "reloj de estación, reloj de andén, pizarra de horarios, panel de paletas, "
+    "jefe de circulación, guardagujas, guardabarreras, factor, capataz, sobrestante, "
+    "furgón, coche cama, coche restaurante, coche cafetería, litera, compartimento, "
+    "estación término, estación pasante, estación fantasma, ",
+ 5: "garita, casilla, cocherón, apartadero, desvío, corazón de cruzamiento, contracarril, "
+    "ripador, dresina, zorrilla, vagoneta, batea, tolva, plataforma, "
+    "mozo de cuerda, carretilla de equipajes, ",
+},
+})

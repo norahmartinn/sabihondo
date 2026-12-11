@@ -1,0 +1,247 @@
+respuesta;alias;nivel;orden_a_mano
+tren;trenes;1;1000000000
+andén;andenes;1;999999999
+vías;vía;1;999999998
+taquilla;taquillas;1;999999997
+billetes;billete;1;999999996
+revisor;;1;999999995
+maletas;maleta|equipaje;1;999999994
+pantallas;paneles|panel de horarios;1;999999993
+reloj;;1;999999992
+viajeros;pasajeros|gente;1;999999991
+cafetería;;1;999999990
+bancos;banco;1;999999989
+máquina de billetes;máquinas expendedoras de billetes;1;999999988
+megafonía;altavoces;1;999999987
+horarios;horario;2;1000000000
+salidas;;2;999999999
+llegadas;;2;999999998
+vestíbulo;hall;2;999999997
+consigna;;2;999999996
+tornos;torno;2;999999995
+control de seguridad;escáner|arco de seguridad;2;999999994
+cinta de equipaje;;2;999999993
+policía;;2;999999992
+vigilante;seguridad;2;999999991
+maquinista;;2;999999990
+jefe de estación;;2;999999989
+personal de Renfe;Renfe;2;999999988
+Adif;;2;999999987
+AVE;;2;999999986
+Cercanías;;2;999999985
+Rodalies;;2;999999984
+Alvia;;2;999999983
+Avant;;2;999999982
+Media Distancia;;2;999999981
+Ouigo;;2;999999980
+Iryo;;2;999999979
+locomotora;;2;999999978
+vagones;vagón;2;999999977
+baños;aseos|servicios;2;999999976
+sala de espera;;2;999999975
+kiosco;quiosco;2;999999974
+prensa;periódicos;2;999999973
+tienda;;2;999999972
+Relay;;2;999999971
+máquina de café;máquina expendedora;2;999999970
+escaleras mecánicas;escalera mecánica;2;999999969
+ascensor;;2;999999968
+escaleras;;2;999999967
+carritos;carrito portaequipajes;2;999999966
+paso subterráneo;;2;999999965
+pasarela;;2;999999964
+parking;aparcamiento;2;999999963
+taxis;parada de taxis;2;999999962
+autobuses;parada de autobús;2;999999961
+metro;;2;999999960
+alquiler de coches;;2;999999959
+punto de información;información;2;999999958
+atención al cliente;;2;999999957
+oficina de objetos perdidos;objetos perdidos;2;999999956
+línea amarilla;;2;999999955
+señales;;2;999999954
+semáforos;semáforo ferroviario|semáforo;2;999999953
+catenaria;;2;999999952
+raíles;rieles;2;999999951
+traviesas;;2;999999950
+agujas;cambio de agujas;2;999999949
+silbato;;2;999999948
+palomas;;2;999999947
+gente con prisa;prisas;2;999999946
+besos;;2;999999945
+mochilas;;2;999999944
+bicicletas;;2;999999943
+despedidas;;2;999999942
+reencuentros;;2;999999941
+retrasos;retraso;2;999999940
+restaurante;;2;999999939
+bar;;2;999999938
+Burger King;;2;999999937
+McDonald's;;2;999999936
+Starbucks;;2;999999935
+Rodilla;;2;999999934
+Pans;;2;999999933
+farmacia;;2;999999932
+cajero;cajeros;2;999999931
+enchufes;puntos de carga;2;999999930
+wifi;;2;999999929
+papeleras;;2;999999928
+fuente;;2;999999927
+cámaras de vigilancia;cámaras;2;999999926
+carteles;;2;999999925
+mapa;plano;2;999999924
+marquesina;;3;1000000000
+cubierta;;3;999999999
+bóveda;;3;999999998
+jardín tropical;jardín de Atocha;3;999999997
+tortugas de Atocha;tortugas;3;999999996
+sala VIP;sala Club;3;999999995
+validadora;canceladora;3;999999994
+tarjeta de transporte;;3;999999993
+abono;;3;999999992
+bonos;;3;999999991
+pantalla de vías;;3;999999990
+número de vía;;3;999999989
+tren de cercanías;;3;999999988
+tren regional;;3;999999987
+tren nocturno;tren hotel;3;999999986
+Talgo;;3;999999985
+Euromed;;3;999999984
+Intercity;;3;999999983
+tren de mercancías;mercancías;3;999999982
+contenedores;;3;999999981
+grúa;;3;999999980
+muelle de carga;;3;999999979
+playa de vías;;3;999999978
+cocheras;;3;999999977
+talleres;;3;999999976
+depósito de locomotoras;;3;999999975
+placa giratoria;;3;999999974
+topera;parachoques;3;999999973
+señalización;;3;999999972
+enclavamiento;;3;999999971
+puesto de mando;;3;999999970
+CTC;;3;999999969
+cabina de señalización;;3;999999968
+farolas;;3;999999967
+banderín;;3;999999966
+gorra de jefe de estación;;3;999999965
+paleta del jefe de estación;paleta;3;999999964
+campana;;3;999999963
+interventor;;3;999999962
+auxiliar de estación;;3;999999961
+mozo de equipajes;mozo;3;999999960
+limpiadores;;3;999999959
+azafatas;azafata;3;999999958
+personal de atención a viajeros;;3;999999957
+asistencia PMR;Atendo;3;999999956
+rampas;;3;999999955
+salvaescaleras;;3;999999954
+plataforma elevadora;;3;999999953
+pavimento podotáctil;;3;999999952
+taquillas de consigna;;3;999999951
+lockers;;3;999999950
+fotomatón;;3;999999949
+librería;;3;999999948
+floristería;;3;999999947
+panadería;;3;999999946
+Tagliatella;;3;999999945
+Pomodoro;;3;999999944
+música ambiente;;3;999999943
+piano;piano público;3;999999942
+grafitis;;3;999999941
+músicos callejeros;músicos;3;999999940
+mendigos;;3;999999939
+carteristas;;3;999999938
+turistas;;3;999999937
+mochileros;;3;999999936
+soldados;;3;999999935
+estudiantes;;3;999999934
+cola;;3;999999933
+gente durmiendo;;3;999999932
+perros guía;;3;999999931
+andén central;;3;999999930
+andén lateral;;3;999999929
+vía muerta;;3;999999928
+apeadero;;3;999999927
+pasos a nivel;paso a nivel;3;999999926
+barreras;;3;999999925
+megáfono;;3;999999924
+aviso de salida;;3;999999923
+pitido;;3;999999922
+humo;;3;999999921
+vapor;;3;999999920
+tren de vapor;;3;999999919
+pantógrafo;;3;999999918
+tren botijo;;4;1000000000
+tren de la fresa;;4;999999999
+tren turístico;;4;999999998
+Transcantábrico;;4;999999997
+Al Andalus;;4;999999996
+Costa Verde Express;;4;999999995
+Expreso de La Robla;;4;999999994
+FEVE;;4;999999993
+Euskotren;;4;999999992
+FGC;Ferrocarrils de la Generalitat;4;999999991
+FGV;;4;999999990
+Serveis Ferroviaris de Mallorca;;4;999999989
+ancho ibérico;;4;999999988
+ancho internacional;;4;999999987
+cambiador de ancho;;4;999999986
+tercer carril;;4;999999985
+balasto;;4;999999984
+baliza;balizas;4;999999983
+ASFA;;4;999999982
+ERTMS;;4;999999981
+LZB;;4;999999980
+contrapeso;;4;999999979
+poste kilométrico;;4;999999978
+marcador de vía;;4;999999977
+cantina;;4;999999976
+fonda;;4;999999975
+estafeta de correos;;4;999999974
+telégrafo;;4;999999973
+lampistería;;4;999999972
+muelle de mercancías;;4;999999971
+báscula;;4;999999970
+aguada;;4;999999969
+depósito de agua;;4;999999968
+grúa hidráulica;;4;999999967
+carbonera;;4;999999966
+puente giratorio;;4;999999965
+rotonda;;4;999999964
+reloj de estación;;4;999999963
+reloj de andén;;4;999999962
+pizarra de horarios;;4;999999961
+panel de paletas;;4;999999960
+jefe de circulación;;4;999999959
+guardagujas;;4;999999958
+guardabarreras;;4;999999957
+factor;;4;999999956
+capataz;;4;999999955
+sobrestante;;4;999999954
+furgón;;4;999999953
+coche cama;;4;999999952
+coche restaurante;;4;999999951
+coche cafetería;;4;999999950
+litera;;4;999999949
+compartimento;;4;999999948
+estación término;;4;999999947
+estación pasante;;4;999999946
+estación fantasma;;4;999999945
+garita;;5;1000000000
+casilla;;5;999999999
+cocherón;;5;999999998
+apartadero;;5;999999997
+desvío;;5;999999996
+corazón de cruzamiento;;5;999999995
+contracarril;;5;999999994
+ripador;;5;999999993
+dresina;;5;999999992
+zorrilla;;5;999999991
+vagoneta;;5;999999990
+batea;;5;999999989
+tolva;;5;999999988
+plataforma;;5;999999987
+mozo de cuerda;;5;999999986
+carretilla de equipajes;;5;999999985

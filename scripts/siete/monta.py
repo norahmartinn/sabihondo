@@ -487,6 +487,13 @@ PREGUNTAS = [
     ("Nombra una ciudad o un pueblo de Cantabria", "ciudad_cantabria"),
     ("Nombra un animal de río", "animal_rio"),
     ("Nombra algo que hay en una biblioteca", "en_biblioteca"),
+    ("Nombra una forma de decir «hablar»", "forma_hablar"),
+    ("Nombra algo que tenga cuello", "tiene_cuello"),
+    ("Nombra una canción de Dua Lipa", "cancion_dualipa"),
+    ("Nombra un personaje de El Rey León", "personaje_reyleon"),
+    ("Nombra una ciudad o un pueblo de Navarra", "ciudad_navarra"),
+    ("Nombra un animal nocturno", "animal_nocturno"),
+    ("Nombra algo que hay en una estación de tren", "en_estacion_tren"),
 ]
 
 # Desde el 31 de octubre de 2026 los niveles son más generosos: la gente veía casi imposible llegar a Muy raro y Sabihondo.
