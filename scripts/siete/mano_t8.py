@@ -5484,3 +5484,184 @@ MANO.update({
     "mozo de cuerda, carretilla de equipajes, ",
 },
 })
+
+MANO.update({
+"forma_vomitar": {
+ 1: "potar=pota, echar la pota=potada=echar una potada, devolver, echar la papilla=echar hasta la primera papilla=echar la primera papilla, "
+    "arrojar, echar la comida=echar lo que has comido, regurgitar, vomitona=echar una vomitona, echar las tripas=echar hasta las tripas, "
+    "echar la pizza, gomitar=gomitona=gómito, cambiar la peseta, echar la pota en el váter",
+ 2: "echar el desayuno, echar la cena, echar la comida de ayer, echar el bocadillo, echar las entrañas, echar el hígado=echar los hígados=echar hasta los hígados, "
+    "echar hasta el alma=echar el alma, echar la bilis=echar bilis=echar las bilis, echar el estómago, vaciar el estómago, devolver la comida, devolver la cena, "
+    "expulsar, expulsar la comida, lanzar, provocar, volver, volver el estómago, "
+    "hacer una pota, echar hasta la leche que mamaste=echar hasta la leche que mamó, vomitera, vómito=vómitos, "
+    "abrazar el váter=abrazar la taza=abrazar el inodoro, echar por la boca, soltar la pota, devolver hasta la primera papilla",
+ 3: "echar los higadillos=echar hasta los higadillos, echar los hígados por la boca, buitrear, gormar, trasbocar, echar hasta la primera leche, echarlo todo=echar todo",
+ 4: "",
+ 5: "",
+},
+"tiene_punta": {
+ 1: "lápiz=lápices=lapicero, cuchillo=cuchillos, aguja=agujas, flecha=flechas, lanza, espada, alfiler=alfileres, clavo=clavos, "
+    "tijeras, bolígrafo=boli, chincheta=chinchetas, nariz, lengua, dedo=dedos, tenedor, estrella, pirámide, montaña=pico, cuerno=cuernos, "
+    "iceberg, cohete, zapato=zapatos",
+ 2: "punzón, sacapuntas, compás=compás de dibujo, rotulador, pluma=pluma estilográfica, cincel, destornillador, taladro=broca, sierra, hacha, "
+    "navaja, puñal, daga, florete, sable, estoque, bayoneta, arpón, tridente, jabalina, dardo=dardos, bala=balas, proyectil, misil, torpedo, "
+    "tornillo=tornillos, punta=puntas, grapa, aguja de coser, aguja de tejer, ganchillo, jeringuilla=jeringa, "
+    "cuerno de rinoceronte, colmillo=colmillos, diente=dientes, garra=garras, uña=uñas, espina=espinas, aguijón, pico de pájaro, "
+    "rosal=rosa, cactus, erizo, puercoespín, castaña=erizo de castaña, piña, "
+    "lengua de serpiente, oreja de elfo=orejas puntiagudas, gorro de bruja=sombrero de bruja, cucurucho, cono, gorro de cumpleaños, "
+    "capirote, mitra, corona, torre, campanario, aguja de catedral, obelisco, rascacielos, iglesia=torre de iglesia, Torre Eiffel, "
+    "tejado=tejado a dos aguas, volcán, monte, cerro, punta de la lengua, punta del pie=puntas de los pies, "
+    "zapatilla de ballet=puntas de ballet, bota de cowboy=botas camperas, tacón de aguja=tacón, "
+    "barco=proa, avión=morro, cohete espacial, cuello de camisa=cuello, pañuelo, "
+    "triángulo, rombo, estrella de mar, pincel, pelo=puntas del pelo, bigote, perilla, barba, "
+    "zanahoria, cuerno de unicornio=unicornio, chile=guindilla, espárrago, pimiento, plátano, "
+    "croissant=cruasán, cucurucho de helado, nacho=nachos, Doritos, porción de pizza=trozo de pizza=pizza, sándwich en triángulo, "
+    "lima de uñas, pinzas, cortaúñas, palillo=palillos, brocheta, pincho=pinchos, espetón, banderilla, "
+    "estaca, piqueta, pica, piolet, rastrillo, horca=horquilla, pala, arado=reja, alambre de espino=alambre de púas, "
+    "valla, espuela=espuelas, flecha de señal=señal, aguja del reloj=manecillas=reloj, brújula, veleta, "
+    "alfiler de corbata, broche, pendiente=pendientes, imperdible, anzuelo, grapadora, abrecartas, "
+    "lápiz de ojos=delineador, pintalabios=barra de labios, eyeliner, picahielos, cuchilla, bisturí",
+ 3: "buril, lezna, gubia, granete, berbiquí, barrena, sacabocados, estilete, lanceta, trocar, "
+    "aguja de acupuntura, aguja de tatuar=máquina de tatuar, piercing, tachuelas=tachuela, remache, escarpia, alcayata, "
+    "punta de diamante, cortavidrios, cúter=cutter, aguja de sutura, tenedor de trinchar=trinchador, "
+    "estalactita, estalagmita, carámbano, aguja de pino=pinocha, hoja de acebo=acebo, cardo, ortiga, zarza, chumbera, "
+    "pez espada, narval, pez sierra, marlín, pez aguja, colibrí, pájaro carpintero, garza, cigüeña, "
+    "erizo de mar, escorpión, avispa, abeja, mosquito, rinoceronte, ciervo=cuerna=astas, toro, cabra, "
+    "aguja gótica, pináculo, chapitel, flecha de la catedral, minarete=alminar, pagoda, pararrayos, antena, "
+    "Burj Khalifa, Empire State, Sagrada Familia, pirámide del Louvre, Big Ben, Giralda, "
+    "cometa, estrella fugaz, luna creciente=cuernos de la luna, rayo, "
+    "cabo=punta de tierra, península, punta de flecha, sílex, hacha de piedra, "
+    "bisel, gancho, garfio, ancla, rejón, puya, aguijada, chuzo, alabarda, partesana, "
+    "shuriken=estrella ninja, kunai, sai, katana, cimitarra, machete, kukri, tomahawk, ballesta=virote, "
+    "lápiz de carpintero, portaminas, minas, punta de bolígrafo, plumín, punta de rotulador, pluma de ave, "
+    "zapato de bufón, babuchas, zapato de punta, gorro de elfo, gorro de Papá Noel, gorro de pitufo, "
+    "cucurucho de papel, embudo, cono de tráfico, punta del iceberg, punta de lanza, codo, barbilla, "
+    "cursor del ratón=cursor=puntero, puntero láser, nabo, rábano, cuerno de la abundancia, signo de mayor que, "
+    "aguja de crochet, aguja de bordar, aguja de lana, aguja de colchonero, ganzúa, sonda, escalpelo, espadín, "
+    "colmillo de narval, cuerno de alce, Picos de Europa, Aneto, Teide, Mulhacén, Cervino=Matterhorn, Everest, Mont Blanc, "
+    "Pinocho=nariz de Pinocho, Maléfica, orejas de Batman=Batman, orejas de Spock=Spock, Legolas, "
+    "pica=picas de la baraja, diamante, pirámides de Egipto=pirámides de Giza, zigurat, tipi=tienda india, tienda de campaña",
+ 4: "",
+ 5: "",
+},
+"cancion_enrique": {
+ 1: "Bailando=Bailando (English version)=Bailando English, Hero=Héroe, Escape=Escapar, Duele el corazón, Súbeme la radio, El perdedor, Experiencia religiosa=Experiencia, "
+    "Bailamos, Tonight=Tonight (I'm Lovin' You)=Tonight I'm Lovin You=Tonight (I'm Fuckin' You), I Like It, Loco, Si tú te vas",
+ 2: "Rhythm Divine=Ritmo total, Be with You=Sólo me importas tú, Ring My Bells, Do You Know=Do You Know (The Ping Pong Song)=The Ping Pong Song, "
+    "Dirty Dancer, Nunca te olvidaré, Enamorado por primera vez, Por amarte, Trapecista, Lloro por ti, Dímelo, "
+    "Alguien soy yo, Dónde están corazón, Cuando me enamoro, No llores por mí, Esperanza, "
+    "Sólo en ti, Miente, Quizás, Para qué la vida, Mentiroso, Addicted, Not in Love, "
+    "Takin' Back My Love=Taking Back My Love, Somebody's Me, Love to See You Cry, Don't Turn Off the Lights=No apagues la luz, "
+    "Sad Eyes, Could I Have This Kiss Forever, Push, Away, Heartbeat, Tired of Being Sorry, Finally Found You, I'm a Freak, "
+    "Noche y de día, El baño, Nos fuimos lejos, Move to Miami, Me pasé, No me digas que no, "
+    "Después que te perdí, Lluvia cae, Maybe, Ayer, Let Me Be Your Lover, There Goes My Baby, Turn the Night Up, Heart Attack",
+ 3: "Muñeca cruel, Inolvidable, Al despertar, Volveré, Marta, Mamacita, Pienso en ti, Love 4 Sale, Don't You Forget About Me",
+ 4: "",
+ 5: "",
+},
+"personaje_barriosesamo": {
+ 1: "Epi, Blas, Coco, Triki=el monstruo de las galletas=monstruo de las galletas=Cookie Monster, Elmo, Espinete, Don Pimpón, "
+    "Gustavo=la rana Gustavo=rana Gustavo=Kermit, Óscar=Óscar el gruñón=el gruñón, Conde Draco=el Conde=Count von Count",
+ 2: "Epi y Blas, Big Bird=el pájaro amarillo=pájaro amarillo, Abelardo=Abelardo Montoya, Caponata, Perezgil, Chema=Chema el panadero, "
+    "Bluki, Gaspar, Zoe=Zoé, Rosita, Abby Cadabby=Abby, Telly=Telly Monster, Snuffy=Snuffleupagus=Señor Snuffleupagus, "
+    "Super Coco=SuperCoco=Supercoco=Super Grover, Osito=Baby Bear, Bert=Beto, Ernie=Enrique, Grover, Herry=Herry Monster, "
+    "Lola, Pancho Contreras=Pancho, Julia, Señor Hooper=el señor Hooper, Gordon, Susan, María, Luis, Bob, Linda, Alan, Chris, "
+    "Gina, Gabi, Miles, Murray, Dorothy=el pez de Elmo, Señor Noodle=Mr. Noodle, Slimey=la lombriz de Óscar, Grundgetta, "
+    "Monstruo de dos cabezas=Two-Headed Monster, Hoots=Hoots el búho, Sherlock Hemlock, Guy Smiley, Prairie Dawn, Frazzle, "
+    "Roosevelt Franklin, Barkley, Lefty, Bruno=Bruno el basurero, Elmo's World=el mundo de Elmo",
+ 3: "Gonger, Tango, Ji-Young, Wes, Elijah, Raya, Leela, Nina, Rudy, Natasha=Baby Natasha, Sully, Forgetful Jones, Placido Flamingo, "
+    "Benny Rabbit, Biff, Little Bird, Yip Yips=los marcianos=marcianos, Alice Snuffleupagus, Mumford, Don Music, Simon Soundman, "
+    "Captain Vegetable, Olivia, Papá Oso=Papa Bear, Mamá Osa=Mama Bear, Curly Bear, Granny Bird, Herbert Birdsfoot, Sam the Robot, "
+    "Fat Blue=Mr. Johnson",
+ 4: "",
+ 5: "",
+},
+"ciudad_rioja": {
+ 1: "Logroño, Calahorra, Haro, Arnedo, Nájera, Santo Domingo de la Calzada=Santo Domingo, Alfaro, Ezcaray, "
+    "San Millán de la Cogolla=San Millán, Lardero, Villamediana de Iregua=Villamediana, Cervera del Río Alhama=Cervera",
+ 2: "Autol, Pradejón, Rincón de Soto, Navarrete, Fuenmayor, Cenicero, Albelda de Iregua=Albelda, Nalda, "
+    "Aldeanueva de Ebro=Aldeanueva, Quel, San Asensio, Briones, Casalarreina, Anguiano, Ortigosa de Cameros=Ortigosa, "
+    "Torrecilla en Cameros=Torrecilla, Arnedillo, Enciso, Munilla, Viniegra de Abajo, Viniegra de Arriba, Villoslada de Cameros=Villoslada, "
+    "Lumbreras=Lumbreras de Cameros, Pradillo, Viguera, Islallana, Entrena, Alberite, Agoncillo, Arrúbal, Murillo de Río Leza=Murillo, Ribafrecha, "
+    "Ausejo, Alcanadre, Tudelilla, Igea, Cornago, San Vicente de la Sonsierra=San Vicente, Ábalos, Briñas, Ollauri, Sajazarra, "
+    "Cuzcurrita de Río Tirón=Cuzcurrita, Baños de Río Tobía, Badarán, Berceo, Cañas, Uruñuela, Huércanos, Azofra, Grañón, "
+    "Valgañón, Ojacastro, Santurde de Rioja=Santurde, Treviana, Tirgo, Anguciana, Gimileo, Rodezno, Sotés, Medrano, Clavijo, Sorzano, "
+    "Ocón, Galilea, Herce, Préjano, Grávalos, Aguilar del Río Alhama, Bergasa, Corera, El Redal, Tricio, Arenzana de Abajo, "
+    "Bobadilla, Tobía, Matute, Camprovín, Pedroso, Manjarrés, Hormilla, Hervías, Bañares, Cirueña",
+ 3: "Arenzana de Arriba, Alesanco, Alesón, Cárdenas, Estollo, Torrecilla sobre Alesanco, Bezares, Castroviejo, Santa Coloma, "
+    "Cordovín, Castañares de Rioja, Ciriñuela, Zarratón, Corporales, Villarta-Quintana, Zorraquín, Pazuengos, Santurdejo, "
+    "Manzanares de Rioja, Villalobar de Rioja, Leiva, Tormantos, Herramélluri, Ochánduri, Foncea, Fonzaleche, Villaseca=Villaseca de Rioja, "
+    "Galbárruli, Cellorigo, Torremontalbo, Hormilleja, Ventosa, Daroca de Rioja, Sojuela, Hornos de Moncalvillo, Nestares, "
+    "Pinillos, Gallinero de Cameros, Terroba, Soto en Cameros, Trevijano, Leza de Río Leza, Jalón de Cameros, Cabezón de Cameros, "
+    "Laguna de Cameros, Hornillos de Cameros, Almarza de Cameros, Rabanera, Ajamil, Torre en Cameros, Muro en Cameros, "
+    "San Román de Cameros, Santa Engracia del Jubera, Lagunilla del Jubera, Robres del Castillo, Bergasillas Bajera, "
+    "Santa Eulalia Bajera, Valverde, Inestrillas, Navajún, Cabretón, Rincón de Olivedo, Villarroya, Muro de Aguas, "
+    "Mansilla de la Sierra, Canales de la Sierra, Villavelayo, Brieva de Cameros, Ventrosa, "
+    "El Rasillo de Cameros, Villanueva de Cameros, Zaldierna, Villar de Torre, Villarejo, Turruncún, Castilseco, Cidamón, Varea, El Cortijo",
+ 4: "Ledesma de la Cogolla, Villaverde de Rioja, El Horcajo, San Andrés de Cameros, Larriba, Treguajantes, "
+    "Ambasaguas, Valdeosera, Montalvo en Cameros, Luezas, Diustes, Torremuña, Valdeperillo, Zenzano, Santa María en Cameros, "
+    "Rivas de Tereso, Peciña",
+ 5: "",
+},
+"animal_hiberna": {
+ 1: "oso=osos, marmota=marmotas, lirón=lirones, erizo=erizos, murciélago=murciélagos, ardilla=ardillas, tortuga=tortugas, serpiente=culebra=serpientes=culebras, rana=ranas, sapo=sapos, oso pardo, oso negro, lagarto=lagartos",
+ 2: "oso polar, oso grizzly=grizzly, lirón careto, lirón gris, ardilla terrestre, ardilla listada=chipmunk, "
+    "perrito de las praderas, marmota alpina, hámster, tejón, mapache, mofeta=zorrillo, caracol, babosa, "
+    "lagartija, salamandra, tritón, víbora, galápago, tortuga de tierra, tortuga mora, tortuga mediterránea, "
+    "mariquita, abejorro, avispa=avispa reina, mariposa, mosca, mosquito, araña, escarabajo, hormiga=hormigas, "
+    "murciélago de herradura, murciélago orejudo, colibrí, chotacabras, carpa, rana de bosque, rana arbórea, "
+    "caimán=aligátor, cocodrilo, gecko=salamanquesa, eslizón, lución, culebra de escalera, culebra bastarda, "
+    "lagarto ocelado, lagarto verde, víbora hocicuda, áspid, serpiente de cascabel=cascabel, equidna, tenrec, lémur enano=lémur",
+ 3: "lémur enano de cola gruesa, chotacabras de Nuttall, ardilla de tierra ártica, suslik, lirón enano, "
+    "muscardino, ratón saltador, jerbo, hámster europeo, erizo europeo, erizo moruno, "
+    "murciélago enano, murciélago ratonero, nóctulo, murciélago de cueva, pipistrelo, "
+    "tortuga de caja, tortuga pintada, tortuga mordedora, galápago europeo, galápago leproso, tortuga de Florida, "
+    "rana bermeja, rana común, sapo partero, sapo corredor, sapo común, sapillo, gallipato, "
+    "salamandra común, tritón jaspeado, tritón alpino, culebra de collar, culebra viperina, víbora de Seoane, "
+    "mariposa limonera, mariposa pavo real, vanesa, mariquita de siete puntos, abejorro reina, avispón, crisopa, "
+    "garrapata, lombriz, cochinilla, ciempiés, escorpión, tarántula, oso de Kodiak, oso tibetano, marmota canadiense, "
+    "zarigüeya pigmea, monito del monte, equidna de hocico corto, lagarto de Schreiber, lagartija ibérica, lagartija colilarga, "
+    "eslizón ibérico, culebra lisa, culebrilla ciega, rana de San Antonio, ranita meridional, sapo de espuelas, sapillo pintojo, salamandra rabilarga",
+ 4: "",
+ 5: "",
+},
+"en_restaurante": {
+ 1: "mesas=mesa, sillas=silla, camarero=camareros=camarera=camareras, carta=menú=la carta, cocinero=chef=cocineros, cocina, "
+    "platos=plato, cubiertos, tenedor=tenedores, cuchillo=cuchillos, cuchara=cucharas, servilletas=servilleta, mantel=manteles, vasos=vaso, copas=copa, comida, "
+    "cuenta=la cuenta, propina, clientes=cliente=comensales=gente, baño=baños=servicios=aseos, barra, vino, agua, pan",
+ 2: "maître=maitre=metre, jefe de sala, sumiller=sommelier, ayudante de cocina=pinche, friegaplatos=lavaplatos, encargado, dueño, "
+    "recepción=recepcionista, reserva=reservas=libro de reservas, menú del día, carta de vinos, carta de postres, postre=postres, "
+    "entrantes=entrante, primer plato=primero, segundo plato=segundo, café, cerveza, refrescos, botella=botellas, jarra, "
+    "aceite=aceitera, vinagre, sal=salero, pimienta=pimentero, vinagreras, palillos=palillero, servilletero, cesta del pan=panera, "
+    "bandeja=bandejas, mantel individual=mantelito=mantelitos, platos llanos, platos hondos, plato de postre, cucharilla, cuchillo de carne, "
+    "copa de vino, copa de agua, decantador, sacacorchos, cubitera=hielo, terraza, comedor, sala, reservado, "
+    "ventanas, cortinas, cuadros, plantas, flores, velas, lámparas=luces, música=música de fondo, televisión=tele, "
+    "datáfono=TPV, caja=caja registradora, ticket=tique, factura, horno, fogones, freidora, plancha, nevera=cámara frigorífica, "
+    "lavavajillas, campana extractora, delantal, gorro de cocinero, uniforme, perchero, trona, aire acondicionado, calefacción, "
+    "hoja de reclamaciones, extintor, salida de emergencia, cartel de abierto, escaparate, puerta, entrada, "
+    "mostrador, cafetera, grifo de cerveza=tirador, vitrina, tapas, raciones, aperitivo, pincho, ensalada, sopa, carne, pescado, "
+    "pasta, pizza, arroz, paella, marisco, hamburguesa, lista de espera=cola, niños, cumpleaños, cena, almuerzo, "
+    "desayuno, brunch, código QR=QR, comanda=libreta, bolígrafo, estrellas Michelin=estrella Michelin=Michelin=guía Michelin, "
+    "crítico gastronómico, wifi, enchufe, aparcacoches",
+ 3: "office, pase=el pase, jefe de partida, segundo de cocina=sous chef, repostero=pastelero, barman=bartender, "
+    "runner, ayudante de camarero, cocina abierta=cocina vista, bodega, cava, vinoteca, chimenea, acuario=pecera=vivero de marisco, "
+    "langostas vivas, horno de leña, parrilla, brasa, salamandra, abatidor, roner, Thermomix, sifón, "
+    "nitrógeno líquido, menú degustación, maridaje, aperitivo de la casa=cortesía de la casa, chupito=chupitos=chupito de la casa, "
+    "orujo, licor de hierbas, petit fours, sorbete, pan de la casa, mantequilla, aceite de oliva, aceitunas, picos=regañás, "
+    "ticket de cocina, campana de servicio=timbre, cristalería, vajilla, cubertería, mantelería, "
+    "carro de postres, carro de quesos, carrito, lámpara de calor, calientaplatos, cloche=campana de plato, salsera, sopera, "
+    "fuente=fuentes, cazuela de barro, paellera, tabla de quesos, tabla de embutidos, tenazas, pinzas de marisco, "
+    "babero de marisco, lavadedos=cuenco de agua con limón, toallitas, palillos chinos, cucharón, cazo, "
+    "carta de alérgenos=alérgenos, menú infantil, menú sin gluten, menú vegano, cartel de reservado, "
+    "libro de visitas, fotos de famosos, mural, espejos, bombillas, guirnaldas, "
+    "inspector de sanidad=inspección de sanidad, Glovo, Just Eat, Uber Eats, comida para llevar=para llevar, táper=tupper, bolsas, "
+    "El Tenedor=TheFork, reseñas, TripAdvisor, soles Repsol=sol Repsol=guía Repsol, show cooking, karaoke, mariachis, tuna, guitarrista, "
+    "pajarita, chaleco, libreta de pedidos, PDA, tablet de comandas=tablet",
+ 4: "plongeur, garde manger=cuarto frío, partida de carnes, partida de pescados, partida de salsas, saucier, "
+    "rôtisseur, entremetier, commis, chef de rang, mesa del chef=chef's table, tabla de cortar, mandolina, "
+    "Pacojet, Josper, horno de convección, horno mixto, gratinadora, marmita, sartén, wok, robot de cocina, "
+    "cava de puros=humidor, carro de licores, gueridón, flambeado, servicio a la rusa, servicio a la francesa, "
+    "servicio a la inglesa, emplatado, amuse-bouche, prepostre, mignardises",
+ 5: "",
+},
+})

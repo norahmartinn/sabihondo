@@ -1,0 +1,265 @@
+respuesta;alias;nivel;orden_a_mano
+mesas;mesa;1;1000000000
+sillas;silla;1;999999999
+camarero;camareros|camarera|camareras;1;999999998
+carta;menú;1;999999997
+cocinero;chef|cocineros;1;999999996
+cocina;;1;999999995
+platos;plato;1;999999994
+cubiertos;;1;999999993
+tenedor;tenedores;1;999999992
+cuchillo;cuchillos;1;999999991
+cuchara;cucharas;1;999999990
+servilletas;servilleta;1;999999989
+mantel;manteles;1;999999988
+vasos;vaso;1;999999987
+copas;copa;1;999999986
+comida;;1;999999985
+cuenta;;1;999999984
+propina;;1;999999983
+clientes;cliente|comensales|gente;1;999999982
+baño;baños|servicios|aseos;1;999999981
+barra;;1;999999980
+vino;;1;999999979
+agua;;1;999999978
+pan;;1;999999977
+maître;metre;2;1000000000
+jefe de sala;;2;999999999
+sumiller;sommelier;2;999999998
+ayudante de cocina;pinche;2;999999997
+friegaplatos;lavaplatos;2;999999996
+encargado;;2;999999995
+dueño;;2;999999994
+recepción;recepcionista;2;999999993
+reserva;reservas|libro de reservas;2;999999992
+menú del día;;2;999999991
+carta de vinos;;2;999999990
+carta de postres;;2;999999989
+postre;postres;2;999999988
+entrantes;entrante;2;999999987
+primer plato;primero;2;999999986
+segundo plato;segundo;2;999999985
+café;;2;999999984
+cerveza;;2;999999983
+refrescos;;2;999999982
+botella;botellas;2;999999981
+jarra;;2;999999980
+aceite;aceitera;2;999999979
+vinagre;;2;999999978
+sal;salero;2;999999977
+pimienta;pimentero;2;999999976
+vinagreras;;2;999999975
+palillos;palillero;2;999999974
+servilletero;;2;999999973
+cesta del pan;panera;2;999999972
+bandeja;bandejas;2;999999971
+mantel individual;mantelito|mantelitos;2;999999970
+platos llanos;;2;999999969
+platos hondos;;2;999999968
+plato de postre;;2;999999967
+cucharilla;;2;999999966
+cuchillo de carne;;2;999999965
+copa de vino;;2;999999964
+copa de agua;;2;999999963
+decantador;;2;999999962
+sacacorchos;;2;999999961
+cubitera;hielo;2;999999960
+terraza;;2;999999959
+comedor;;2;999999958
+sala;;2;999999957
+reservado;;2;999999956
+ventanas;;2;999999955
+cortinas;;2;999999954
+cuadros;;2;999999953
+plantas;;2;999999952
+flores;;2;999999951
+velas;;2;999999950
+lámparas;luces;2;999999949
+música;música de fondo;2;999999948
+televisión;tele;2;999999947
+datáfono;TPV;2;999999946
+caja;caja registradora;2;999999945
+ticket;tique;2;999999944
+factura;;2;999999943
+horno;;2;999999942
+fogones;;2;999999941
+freidora;;2;999999940
+plancha;;2;999999939
+nevera;cámara frigorífica;2;999999938
+lavavajillas;;2;999999937
+campana extractora;;2;999999936
+delantal;;2;999999935
+gorro de cocinero;;2;999999934
+uniforme;;2;999999933
+perchero;;2;999999932
+trona;;2;999999931
+aire acondicionado;;2;999999930
+calefacción;;2;999999929
+hoja de reclamaciones;;2;999999928
+extintor;;2;999999927
+salida de emergencia;;2;999999926
+cartel de abierto;;2;999999925
+escaparate;;2;999999924
+puerta;;2;999999923
+entrada;;2;999999922
+mostrador;;2;999999921
+cafetera;;2;999999920
+grifo de cerveza;tirador;2;999999919
+vitrina;;2;999999918
+tapas;;2;999999917
+raciones;;2;999999916
+aperitivo;;2;999999915
+pincho;;2;999999914
+ensalada;;2;999999913
+sopa;;2;999999912
+carne;;2;999999911
+pescado;;2;999999910
+pasta;;2;999999909
+pizza;;2;999999908
+arroz;;2;999999907
+paella;;2;999999906
+marisco;;2;999999905
+hamburguesa;;2;999999904
+lista de espera;cola;2;999999903
+niños;;2;999999902
+cumpleaños;;2;999999901
+cena;;2;999999900
+almuerzo;;2;999999899
+desayuno;;2;999999898
+brunch;;2;999999897
+código QR;QR;2;999999896
+comanda;libreta;2;999999895
+bolígrafo;;2;999999894
+estrellas Michelin;estrella Michelin|Michelin|guía Michelin;2;999999893
+crítico gastronómico;;2;999999892
+wifi;;2;999999891
+enchufe;;2;999999890
+aparcacoches;;2;999999889
+office;;3;1000000000
+pase;;3;999999999
+jefe de partida;;3;999999998
+segundo de cocina;sous chef;3;999999997
+repostero;pastelero;3;999999996
+barman;bartender;3;999999995
+runner;;3;999999994
+ayudante de camarero;;3;999999993
+cocina abierta;cocina vista;3;999999992
+bodega;;3;999999991
+cava;;3;999999990
+vinoteca;;3;999999989
+chimenea;;3;999999988
+acuario;pecera|vivero de marisco;3;999999987
+langostas vivas;;3;999999986
+horno de leña;;3;999999985
+parrilla;;3;999999984
+brasa;;3;999999983
+salamandra;;3;999999982
+abatidor;;3;999999981
+roner;;3;999999980
+Thermomix;;3;999999979
+sifón;;3;999999978
+nitrógeno líquido;;3;999999977
+menú degustación;;3;999999976
+maridaje;;3;999999975
+aperitivo de la casa;cortesía de la casa;3;999999974
+chupito;chupitos|chupito de la casa;3;999999973
+orujo;;3;999999972
+licor de hierbas;;3;999999971
+petit fours;;3;999999970
+sorbete;;3;999999969
+pan de la casa;;3;999999968
+mantequilla;;3;999999967
+aceite de oliva;;3;999999966
+aceitunas;;3;999999965
+picos;regañás;3;999999964
+ticket de cocina;;3;999999963
+campana de servicio;timbre;3;999999962
+cristalería;;3;999999961
+vajilla;;3;999999960
+cubertería;;3;999999959
+mantelería;;3;999999958
+carro de postres;;3;999999957
+carro de quesos;;3;999999956
+carrito;;3;999999955
+lámpara de calor;;3;999999954
+calientaplatos;;3;999999953
+cloche;campana de plato;3;999999952
+salsera;;3;999999951
+sopera;;3;999999950
+fuente;fuentes;3;999999949
+cazuela de barro;;3;999999948
+paellera;;3;999999947
+tabla de quesos;;3;999999946
+tabla de embutidos;;3;999999945
+tenazas;;3;999999944
+pinzas de marisco;;3;999999943
+babero de marisco;;3;999999942
+lavadedos;cuenco de agua con limón;3;999999941
+toallitas;;3;999999940
+palillos chinos;;3;999999939
+cucharón;;3;999999938
+cazo;;3;999999937
+carta de alérgenos;alérgenos;3;999999936
+menú infantil;;3;999999935
+menú sin gluten;;3;999999934
+menú vegano;;3;999999933
+cartel de reservado;;3;999999932
+libro de visitas;;3;999999931
+fotos de famosos;;3;999999930
+mural;;3;999999929
+espejos;;3;999999928
+bombillas;;3;999999927
+guirnaldas;;3;999999926
+inspector de sanidad;inspección de sanidad;3;999999925
+Glovo;;3;999999924
+Just Eat;;3;999999923
+Uber Eats;;3;999999922
+comida para llevar;para llevar;3;999999921
+táper;tupper;3;999999920
+bolsas;;3;999999919
+reseñas;;3;999999917
+TripAdvisor;;3;999999916
+soles Repsol;sol Repsol|guía Repsol;3;999999915
+show cooking;;3;999999914
+karaoke;;3;999999913
+mariachis;;3;999999912
+tuna;;3;999999911
+guitarrista;;3;999999910
+pajarita;;3;999999909
+chaleco;;3;999999908
+libreta de pedidos;;3;999999907
+PDA;;3;999999906
+tablet de comandas;tablet;3;999999905
+plongeur;;4;1000000000
+garde manger;cuarto frío;4;999999999
+partida de carnes;;4;999999998
+partida de pescados;;4;999999997
+partida de salsas;;4;999999996
+saucier;;4;999999995
+rôtisseur;;4;999999994
+entremetier;;4;999999993
+commis;;4;999999992
+chef de rang;;4;999999991
+mesa del chef;chef's table;4;999999990
+tabla de cortar;;4;999999989
+mandolina;;4;999999988
+Pacojet;;4;999999987
+Josper;;4;999999986
+horno de convección;;4;999999985
+horno mixto;;4;999999984
+gratinadora;;4;999999983
+marmita;;4;999999982
+sartén;;4;999999981
+wok;;4;999999980
+robot de cocina;;4;999999979
+cava de puros;humidor;4;999999978
+carro de licores;;4;999999977
+gueridón;;4;999999976
+flambeado;;4;999999975
+servicio a la rusa;;4;999999974
+servicio a la francesa;;4;999999973
+servicio a la inglesa;;4;999999972
+emplatado;;4;999999971
+amuse-bouche;;4;999999970
+prepostre;;4;999999969
+mignardises;;4;999999968

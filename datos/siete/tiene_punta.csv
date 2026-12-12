@@ -1,0 +1,299 @@
+respuesta;alias;nivel;orden_a_mano
+lápiz;lápices|lapicero;1;1000000000
+cuchillo;cuchillos;1;999999999
+aguja;agujas;1;999999998
+flecha;flechas;1;999999997
+lanza;;1;999999996
+espada;;1;999999995
+alfiler;alfileres;1;999999994
+clavo;clavos;1;999999993
+tijeras;;1;999999992
+bolígrafo;boli;1;999999991
+chincheta;chinchetas;1;999999990
+nariz;;1;999999989
+lengua;;1;999999988
+dedo;dedos;1;999999987
+tenedor;;1;999999986
+estrella;;1;999999985
+pirámide;;1;999999984
+montaña;pico;1;999999983
+cuerno;cuernos;1;999999982
+iceberg;;1;999999981
+cohete;;1;999999980
+zapato;zapatos;1;999999979
+punzón;;2;1000000000
+sacapuntas;;2;999999999
+compás;compás de dibujo;2;999999998
+rotulador;;2;999999997
+pluma;pluma estilográfica;2;999999996
+cincel;;2;999999995
+destornillador;;2;999999994
+taladro;broca;2;999999993
+sierra;;2;999999992
+hacha;;2;999999991
+navaja;;2;999999990
+puñal;;2;999999989
+daga;;2;999999988
+florete;;2;999999987
+sable;;2;999999986
+estoque;;2;999999985
+bayoneta;;2;999999984
+arpón;;2;999999983
+tridente;;2;999999982
+jabalina;;2;999999981
+dardo;dardos;2;999999980
+bala;balas;2;999999979
+proyectil;;2;999999978
+misil;;2;999999977
+torpedo;;2;999999976
+tornillo;tornillos;2;999999975
+punta;puntas;2;999999974
+grapa;;2;999999973
+aguja de coser;;2;999999972
+aguja de tejer;;2;999999971
+ganchillo;;2;999999970
+jeringuilla;jeringa;2;999999969
+cuerno de rinoceronte;;2;999999968
+colmillo;colmillos;2;999999967
+diente;dientes;2;999999966
+garra;garras;2;999999965
+uña;uñas;2;999999964
+espina;espinas;2;999999963
+aguijón;;2;999999962
+pico de pájaro;;2;999999961
+rosal;rosa;2;999999960
+cactus;;2;999999959
+erizo;;2;999999958
+puercoespín;;2;999999957
+castaña;erizo de castaña;2;999999956
+piña;;2;999999955
+lengua de serpiente;;2;999999954
+oreja de elfo;orejas puntiagudas;2;999999953
+gorro de bruja;sombrero de bruja;2;999999952
+cucurucho;;2;999999951
+cono;;2;999999950
+gorro de cumpleaños;;2;999999949
+capirote;;2;999999948
+mitra;;2;999999947
+corona;;2;999999946
+torre;;2;999999945
+campanario;;2;999999944
+aguja de catedral;;2;999999943
+obelisco;;2;999999942
+rascacielos;;2;999999941
+iglesia;torre de iglesia;2;999999940
+Torre Eiffel;;2;999999939
+tejado;tejado a dos aguas;2;999999938
+volcán;;2;999999937
+monte;;2;999999936
+cerro;;2;999999935
+punta de la lengua;;2;999999934
+punta del pie;puntas de los pies;2;999999933
+zapatilla de ballet;puntas de ballet;2;999999932
+bota de cowboy;botas camperas;2;999999931
+tacón de aguja;tacón;2;999999930
+barco;proa;2;999999929
+avión;morro;2;999999928
+cohete espacial;;2;999999927
+cuello de camisa;cuello;2;999999926
+pañuelo;;2;999999925
+triángulo;;2;999999924
+rombo;;2;999999923
+estrella de mar;;2;999999922
+pincel;;2;999999921
+pelo;puntas del pelo;2;999999920
+bigote;;2;999999919
+perilla;;2;999999918
+barba;;2;999999917
+zanahoria;;2;999999916
+cuerno de unicornio;unicornio;2;999999915
+chile;guindilla;2;999999914
+espárrago;;2;999999913
+pimiento;;2;999999912
+plátano;;2;999999911
+croissant;cruasán;2;999999910
+cucurucho de helado;;2;999999909
+nacho;nachos;2;999999908
+Doritos;;2;999999907
+porción de pizza;trozo de pizza|pizza;2;999999906
+sándwich en triángulo;;2;999999905
+lima de uñas;;2;999999904
+pinzas;;2;999999903
+cortaúñas;;2;999999902
+palillo;palillos;2;999999901
+brocheta;;2;999999900
+pincho;pinchos;2;999999899
+espetón;;2;999999898
+banderilla;;2;999999897
+estaca;;2;999999896
+piqueta;;2;999999895
+pica;;2;999999894
+piolet;;2;999999893
+rastrillo;;2;999999892
+horca;horquilla;2;999999891
+pala;;2;999999890
+arado;reja;2;999999889
+alambre de espino;alambre de púas;2;999999888
+valla;;2;999999887
+espuela;espuelas;2;999999886
+flecha de señal;señal;2;999999885
+aguja del reloj;manecillas|reloj;2;999999884
+brújula;;2;999999883
+veleta;;2;999999882
+alfiler de corbata;;2;999999881
+broche;;2;999999880
+pendiente;pendientes;2;999999879
+imperdible;;2;999999878
+anzuelo;;2;999999877
+grapadora;;2;999999876
+abrecartas;;2;999999875
+lápiz de ojos;delineador;2;999999874
+pintalabios;barra de labios;2;999999873
+eyeliner;;2;999999872
+picahielos;;2;999999871
+cuchilla;;2;999999870
+bisturí;;2;999999869
+buril;;3;1000000000
+lezna;;3;999999999
+gubia;;3;999999998
+granete;;3;999999997
+berbiquí;;3;999999996
+barrena;;3;999999995
+sacabocados;;3;999999994
+estilete;;3;999999993
+lanceta;;3;999999992
+trocar;;3;999999991
+aguja de acupuntura;;3;999999990
+aguja de tatuar;máquina de tatuar;3;999999989
+piercing;;3;999999988
+tachuelas;tachuela;3;999999987
+remache;;3;999999986
+escarpia;;3;999999985
+alcayata;;3;999999984
+punta de diamante;;3;999999983
+cortavidrios;;3;999999982
+cúter;cutter;3;999999981
+aguja de sutura;;3;999999980
+tenedor de trinchar;trinchador;3;999999979
+estalactita;;3;999999978
+estalagmita;;3;999999977
+carámbano;;3;999999976
+aguja de pino;pinocha;3;999999975
+hoja de acebo;acebo;3;999999974
+cardo;;3;999999973
+ortiga;;3;999999972
+zarza;;3;999999971
+chumbera;;3;999999970
+pez espada;;3;999999969
+narval;;3;999999968
+pez sierra;;3;999999967
+marlín;;3;999999966
+pez aguja;;3;999999965
+colibrí;;3;999999964
+pájaro carpintero;;3;999999963
+garza;;3;999999962
+cigüeña;;3;999999961
+erizo de mar;;3;999999960
+escorpión;;3;999999959
+avispa;;3;999999958
+abeja;;3;999999957
+mosquito;;3;999999956
+rinoceronte;;3;999999955
+ciervo;cuerna|astas;3;999999954
+toro;;3;999999953
+cabra;;3;999999952
+aguja gótica;;3;999999951
+pináculo;;3;999999950
+chapitel;;3;999999949
+flecha de la catedral;;3;999999948
+minarete;alminar;3;999999947
+pagoda;;3;999999946
+pararrayos;;3;999999945
+antena;;3;999999944
+Burj Khalifa;;3;999999943
+Empire State;;3;999999942
+Sagrada Familia;;3;999999941
+pirámide del Louvre;;3;999999940
+Big Ben;;3;999999939
+Giralda;;3;999999938
+cometa;;3;999999937
+estrella fugaz;;3;999999936
+luna creciente;cuernos de la luna;3;999999935
+rayo;;3;999999934
+cabo;punta de tierra;3;999999933
+península;;3;999999932
+punta de flecha;;3;999999931
+sílex;;3;999999930
+hacha de piedra;;3;999999929
+bisel;;3;999999928
+gancho;;3;999999927
+garfio;;3;999999926
+ancla;;3;999999925
+rejón;;3;999999924
+puya;;3;999999923
+aguijada;;3;999999922
+chuzo;;3;999999921
+alabarda;;3;999999920
+partesana;;3;999999919
+shuriken;estrella ninja;3;999999918
+kunai;;3;999999917
+sai;;3;999999916
+katana;;3;999999915
+cimitarra;;3;999999914
+machete;;3;999999913
+kukri;;3;999999912
+tomahawk;;3;999999911
+ballesta;virote;3;999999910
+lápiz de carpintero;;3;999999909
+portaminas;;3;999999908
+minas;;3;999999907
+punta de bolígrafo;;3;999999906
+plumín;;3;999999905
+punta de rotulador;;3;999999904
+pluma de ave;;3;999999903
+zapato de bufón;;3;999999902
+babuchas;;3;999999901
+zapato de punta;;3;999999900
+gorro de elfo;;3;999999899
+gorro de Papá Noel;;3;999999898
+gorro de pitufo;;3;999999897
+cucurucho de papel;;3;999999896
+embudo;;3;999999895
+cono de tráfico;;3;999999894
+punta del iceberg;;3;999999893
+punta de lanza;;3;999999892
+codo;;3;999999891
+barbilla;;3;999999890
+cursor del ratón;cursor|puntero;3;999999889
+puntero láser;;3;999999888
+nabo;;3;999999887
+rábano;;3;999999886
+cuerno de la abundancia;;3;999999885
+signo de mayor que;;3;999999884
+aguja de crochet;;3;999999883
+aguja de bordar;;3;999999882
+aguja de lana;;3;999999881
+aguja de colchonero;;3;999999880
+ganzúa;;3;999999879
+sonda;;3;999999878
+escalpelo;;3;999999877
+espadín;;3;999999876
+colmillo de narval;;3;999999875
+cuerno de alce;;3;999999874
+Picos de Europa;;3;999999873
+Aneto;;3;999999872
+Teide;;3;999999871
+Mulhacén;;3;999999870
+Cervino;Matterhorn;3;999999869
+Everest;;3;999999868
+Mont Blanc;;3;999999867
+Pinocho;nariz de Pinocho;3;999999866
+Maléfica;;3;999999865
+orejas de Batman;Batman;3;999999864
+orejas de Spock;Spock;3;999999863
+Legolas;;3;999999862
+diamante;;3;999999860
+pirámides de Egipto;pirámides de Giza;3;999999859
+zigurat;;3;999999858
+tipi;tienda india;3;999999857
+tienda de campaña;;3;999999856
