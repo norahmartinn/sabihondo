@@ -1,0 +1,123 @@
+respuesta;alias;nivel;orden_a_mano
+avión;aviones;1;1000000000
+helicóptero;helicópteros;1;999999999
+barco;barcos;1;999999998
+ventilador;ventiladores;1;999999997
+molino;molino de viento|molinos|molinos de viento;1;999999996
+aerogenerador;molino eólico|aerogeneradores|molinos eólicos;1;999999995
+dron;drones;1;999999994
+submarino;;1;999999993
+lancha;lancha motora;1;999999992
+avioneta;;1;999999991
+batidora;;1;999999990
+motor fueraborda;fueraborda;1;999999989
+yate;;1;999999988
+hidroavión;;2;1000000000
+avión de hélice;;2;999999999
+ultraligero;;2;999999998
+autogiro;girocóptero;2;999999997
+zepelín;dirigible;2;999999996
+aerodeslizador;hovercraft;2;999999995
+hidrodeslizador;aerobote;2;999999994
+paramotor;;2;999999993
+moto de agua;moto acuática|jet ski;2;999999992
+ferry;;2;999999991
+transatlántico;;2;999999990
+crucero;;2;999999989
+buque;;2;999999988
+petrolero;;2;999999987
+carguero;;2;999999986
+portaaviones;;2;999999985
+fragata;;2;999999984
+pesquero;barco de pesca;2;999999983
+remolcador;;2;999999982
+zodiac;;2;999999981
+velero;;2;999999980
+barco de vapor;;2;999999979
+torpedo;;2;999999978
+batiscafo;;2;999999977
+ventilador de techo;;2;999999976
+ventilador de pie;;2;999999975
+ventilador de mano;ventilador portátil;2;999999974
+ventilador del ordenador;;2;999999973
+extractor;extractor de humos;2;999999972
+campana extractora;campana;2;999999971
+aire acondicionado;;2;999999970
+secador;secador de pelo;2;999999969
+secamanos;;2;999999968
+calefactor;termoventilador|estufa de aire;2;999999967
+horno;horno con ventilador;2;999999966
+aspiradora;;2;999999965
+deshumidificador;;2;999999964
+purificador de aire;purificador;2;999999963
+ordenador;PC|CPU|torre;2;999999962
+portátil;;2;999999961
+consola;PlayStation|PS5|Xbox;2;999999960
+tarjeta gráfica;;2;999999959
+coche;radiador del coche;2;999999958
+turbina;;2;999999957
+motor de avión;;2;999999956
+turbohélice;;2;999999955
+molinillo;molinillo de viento;2;999999954
+gorro con hélice;gorra con hélice;2;999999953
+helicóptero de juguete;;2;999999952
+gorrocóptero;Doraemon;2;999999951
+Inspector Gadget;;2;999999950
+Karlsson del tejado;Karlsson;2;999999949
+Spitfire;;2;999999948
+Cessna;;2;999999947
+Canadair;hidroavión de bomberos;2;999999946
+Hércules;C-130;2;999999945
+A400M;;2;999999944
+avión de la Segunda Guerra Mundial;;2;999999943
+ventilador industrial;;2;999999942
+túnel de viento;;2;999999941
+ala delta motorizada;;3;1000000000
+paratrike;;3;999999999
+helicóptero de rescate;;3;999999998
+ambulancia aérea;;3;999999997
+Osprey;V-22;3;999999996
+hidroala;;3;999999995
+kayak a pedales;;3;999999994
+propulsor submarino;scooter submarino;3;999999993
+vehículo submarino;;3;999999992
+trimotor;;3;999999991
+bimotor;;3;999999990
+cuatrimotor;;3;999999989
+Junkers;;3;999999988
+Fokker;;3;999999987
+Dornier;;3;999999986
+Antonov;;3;999999985
+Twin Otter;;3;999999984
+ATR;;3;999999983
+Dash 8;;3;999999982
+Avro;;3;999999981
+Bombardier Q400;;3;999999980
+anemómetro;;3;999999979
+turbocompresor;turbo;3;999999978
+compresor;;3;999999977
+bomba de agua;;3;999999976
+ventilador de la fuente de alimentación;;3;999999975
+disipador;;3;999999974
+refrigeración líquida;;3;999999973
+fuente de alimentación;;3;999999972
+torre de refrigeración;;3;999999971
+generador eólico;;3;999999970
+ventilador de terraza;nebulizador;3;999999969
+peonza voladora;;3;999999968
+Pegaso de la DGT;;3;999999967
+turbina hidráulica;;3;999999966
+bombardero;;3;999999965
+caza;;3;999999964
+Cierva;autogiro de La Cierva;3;999999963
+hélice de paso variable;;4;1000000000
+propulsor de proa;hélice de proa;4;999999999
+timón activo;;4;999999998
+azipod;;4;999999997
+hélice contrarrotativa;;4;999999996
+rotor;;4;999999995
+rotor de cola;;4;999999994
+ducted fan;;4;999999993
+impulsor;;4;999999992
+aerogenerador marino;;4;999999991
+eólica marina;;4;999999990

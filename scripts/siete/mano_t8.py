@@ -5665,3 +5665,331 @@ MANO.update({
  5: "",
 },
 })
+
+MANO.update({
+"forma_mentira": {
+ 1: "trola=trolas=trolazo, bola=bolas=bolaza=bolazo, embuste=embustes, cuento=cuentos, farol=tirarse un farol, patraña=patrañas, bulo=bulos, "
+    "mentirijilla=mentirilla=mentirijillas, engaño, falsedad, invento=invención, fake=fake news=noticias falsas=noticia falsa, mentira piadosa",
+ 2: "camelo, milonga=milongas=contar milongas, cuento chino, película=montarse una película, historia=historias=historieta, "
+    "fantasmada=fantasmadas, fanfarronada, farsa, montaje, paparrucha=paparruchas, infundio, calumnia, difamación, falacia, filfa, "
+    "mentira blanca, media verdad, mentira gorda=mentirota=bola como una casa, mentira podrida, falso testimonio, perjurio, "
+    "posverdad, desinformación, hoax, leyenda urbana, mito, ficción, fábula, fantasía, cuento de hadas, cuento de viejas, "
+    "excusa, pretexto, engañifa, trampa, chamullo, chisme falso, rumor, "
+    "teatro=puro teatro, paripé=hacer el paripé, pantomima, enredo, embrollo, artimaña, argucia, ardid, triquiñuela, "
+    "pegote=tirarse un pegote, tirarse el moco, decir mentiras=mentir, faltar a la verdad, bluf=bluff, fraude",
+ 3: "trápala, embeleco, superchería, impostura, fingimiento, simulación, mendacidad, falsía, añagaza, fullería, embaucamiento, "
+    "gazapo, trufa, pajarota=pajarotada, macana, guayaba, inexactitud",
+ 4: "andrómina, arana, bernardina, volandera, borrego",
+ 5: "",
+},
+"tiene_helice": {
+ 1: "avión=aviones, helicóptero=helicópteros, barco=barcos, ventilador=ventiladores, molino=molino de viento=molinos=molinos de viento, "
+    "aerogenerador=molino eólico=aerogeneradores=molinos eólicos, dron=drones, submarino, lancha=lancha motora, avioneta, batidora, motor fueraborda=fueraborda, yate",
+ 2: "hidroavión, avión de hélice, ultraligero, autogiro=girocóptero, zepelín=dirigible, aerodeslizador=hovercraft, "
+    "hidrodeslizador=aerobote, paramotor, moto de agua=moto acuática=jet ski, ferry, transatlántico, crucero, buque, petrolero, carguero, "
+    "portaaviones, fragata, pesquero=barco de pesca, remolcador, zodiac, velero, barco de vapor, torpedo, batiscafo, "
+    "ventilador de techo, ventilador de pie, ventilador de mano=ventilador portátil, ventilador del ordenador, "
+    "extractor=extractor de humos, campana extractora=campana, aire acondicionado, secador=secador de pelo, secamanos, "
+    "calefactor=termoventilador=estufa de aire, horno=horno con ventilador, aspiradora, deshumidificador, purificador de aire=purificador, "
+    "ordenador=PC=CPU=torre, portátil, consola=PlayStation=PS5=Xbox, tarjeta gráfica, coche=radiador del coche, turbina, "
+    "motor de avión, turbohélice, molinillo=molinillo de viento, gorro con hélice=gorra con hélice, helicóptero de juguete, "
+    "gorrocóptero=Doraemon, Inspector Gadget, Karlsson del tejado=Karlsson, Spitfire, Cessna, Canadair=hidroavión de bomberos, "
+    "Hércules=C-130, A400M, avión de la Segunda Guerra Mundial, "
+    " ventilador industrial, túnel de viento",
+ 3: "ala delta motorizada, paratrike, helicóptero de rescate, ambulancia aérea, Osprey=V-22, "
+    "hidroala, kayak a pedales, propulsor submarino=scooter submarino, vehículo submarino, "
+    "trimotor, bimotor, cuatrimotor, Junkers, Fokker, Dornier, Antonov, Twin Otter, ATR, Dash 8, Avro, Bombardier Q400, "
+    "anemómetro, turbocompresor=turbo, compresor, bomba de agua, "
+    "ventilador de la fuente de alimentación, disipador, refrigeración líquida, fuente de alimentación, "
+    "torre de refrigeración, generador eólico, ventilador de terraza=nebulizador, peonza voladora, "
+    "Pegaso de la DGT, turbina hidráulica, "
+    "bombardero, caza, Cierva=autogiro de La Cierva",
+ 4: "hélice de paso variable, propulsor de proa=hélice de proa, timón activo, azipod, "
+    "hélice contrarrotativa, rotor, rotor de cola, ducted fan, impulsor, aerogenerador marino, eólica marina",
+ 5: "",
+},
+"cancion_hombresg": {
+ 1: "Devuélveme a mi chica=Sufre mamón, Venecia, Marta tiene un marcapasos=Marta, Te quiero, Visite nuestro bar, Voy a pasármelo bien, Indiana",
+ 2: "Temblando, El ataque de las chicas cocodrilo, Hace un año, Dejad que las niñas se acerquen a mí, Un par de palabras, Nassau, "
+    "Lo noto, En la playa, La cagaste Burt Lancaster=La cagaste, Chico tienes que cuidarte, Dulce Belén, Por qué no ser amigos, "
+    "Un minuto nada más, Si no te tengo a ti",
+ 3: "",
+ 4: "",
+ 5: "",
+},
+"personaje_gru": {
+ 1: "Gru=Felonius Gru, Minions=minion=los minions, Kevin, Stuart, Bob, Margo, Edith, Agnes, Dr. Nefario=Nefario=doctor Nefario, "
+    "Lucy=Lucy Wilde, Vector",
+ 2: "El Macho=Eduardo=Eduardo Pérez, Dru, Balthazar Bratt=Bratt, Scarlet Overkill=Scarlet, Herb=Herb Overkill, Gru Jr.=Gru Junior=bebé de Gru, "
+    "Maxime Le Mal=Maxime, Valentina, Poppy=Poppy Prescott, Kyle=perro de Gru=el perro de Gru, Marlena=madre de Gru=mamá de Gru, Sr. Perkins=Perkins, "
+    "Silas Ramsbottom=Silas, Antonio, Fritz, Dave, Jerry, Carl, Phil, Tim, Mel, Norbert, Otto, minion morado=minions morados=minions malvados, "
+    "Wild Knuckles, Belle Bottom, Jean-Clawed, Svengeance, Nun-chuck, Stronghold, Los Salvajes Seis=Vicious 6, Master Chow, Miss Hattie=señorita Hattie, Walter Nelson, Madge Nelson, Binky Nelson",
+ 3: "Mega Minions=megaminions, Jillian, Shannon, Fred McDade, "
+    "",
+ 4: "",
+ 5: "",
+},
+"ciudad_reinounido": {
+ 1: "Londres=London, Mánchester=Manchester, Liverpool, Edimburgo=Edinburgh, Glasgow, Birmingham, Oxford, Cambridge, Brighton, "
+    "Bristol, Leeds, Belfast, Cardiff, Newcastle, York",
+ 2: "Sheffield, Croydon, Nottingham, Southampton, Bath, Leicester, Aberdeen, Plymouth, Portsmouth, Dover, Canterbury, Windsor, "
+    "Stratford-upon-Avon=Stratford, Swansea, Bournemouth, Blackpool, Norwich, Coventry, Wolverhampton, Sunderland, Middlesbrough, "
+    "Hull=Kingston upon Hull, Bradford, Derby, Stoke=Stoke-on-Trent, Reading, Luton, Watford, Ipswich, Exeter, Inverness, Dundee, "
+    "Stirling, St Andrews=Saint Andrews, Londonderry=Derry, Salisbury, Winchester, Chester, Lancaster, Durham, Bolton, Wigan, Burnley, "
+    "Blackburn, Preston, Huddersfield, Milton Keynes, Cheltenham, Gloucester, Newport, Wrexham, Perth, "
+    " Grimsby, Scarborough, Whitby, Torquay, "
+    "Penzance, Saint Ives=St Ives, Truro, Eastbourne, Hastings, Margate, Southend=Southend-on-Sea, Colchester, Chelmsford, "
+    "Bedford, Slough, Guildford, Crawley, Basingstoke, Swindon, Walsall, West Bromwich, Shrewsbury, Stockport, Salford, Oldham, "
+    "Rochdale, Warrington, Birkenhead, Southport, Harrogate, Lincoln, Peterborough, Northampton, Worcester, Hereford, Bangor, "
+    "Llandudno, Aberystwyth, Paisley, Kilmarnock, Oban, Fort William, Ely, St Albans=Saint Albans, Lichfield, Glastonbury, Wells, "
+    "Barnsley, Rotherham, Doncaster, Wakefield, Carlisle, Kendal, Keswick, Windermere, Gateshead, Bury",
+ 3: "Armagh, Lisburn, Newry, Coleraine, Omagh, Enniskillen, Portrush, Ballymena, Larne, Newtownabbey, "
+    "Livingston, Falkirk, Motherwell, Hamilton, East Kilbride, Cumbernauld, Ayr, Dumfries, Kirkcaldy, Dunfermline, Montrose, Arbroath, "
+    "Elgin, Nairn, Thurso, Wick, Kirkwall, Lerwick, Stornoway, Portree, Pitlochry, Aviemore, Greenock, Peterhead, Fraserburgh, "
+    "Tenby, Holyhead, Caernarfon, Conwy, Merthyr Tydfil, Llanelli, Neath, Port Talbot, Bridgend, Pontypridd, Barry, Rhyl, Brecon, "
+    "Hay-on-Wye, Carmarthen, Pembroke, St Davids=Saint Davids, Penrith, Barrow-in-Furness, Workington, Whitehaven, Morecambe, "
+    " Lytham St Annes, Chorley, Accrington, Macclesfield, Crewe, Nantwich, Telford, Kidderminster, Redditch, "
+    "Nuneaton, Rugby, Leamington Spa, Warwick, Kenilworth, Banbury, Bicester, Abingdon, Henley-on-Thames=Henley, Maidenhead, Eton, "
+    "Ascot, Epsom, Bracknell, Woking, Reigate, Dorking, Horsham, Chichester, Worthing, Bognor Regis, Hove, Lewes, Tunbridge Wells, "
+    "Maidstone, Rochester, Chatham, Gillingham, Folkestone, Ramsgate, Broadstairs, Whitstable, Faversham, Ashford, Sevenoaks, "
+    "Basildon, Harlow, Stevenage, Hemel Hempstead, Hatfield, Welwyn Garden City, Letchworth, Hitchin, Aylesbury, High Wycombe, "
+    "Newbury, Andover, Poole, Weymouth, Dorchester, Yeovil, Taunton, Bridgwater, Weston-super-Mare, Cheddar, Frome, Trowbridge, "
+    "Chippenham, Cirencester, Stroud, Tewkesbury, Evesham, Malvern, Ludlow, Bridgnorth, Leominster, Ross-on-Wye, Monmouth, "
+    "Chepstow, Barnstaple, Bideford, Ilfracombe, Newquay, Falmouth, St Austell, Bodmin, Launceston, Tintagel, Padstow, Torbay, "
+    "Paignton, Exmouth, Dartmouth, Totnes, Newton Abbot, Tiverton, King's Lynn, Great Yarmouth, Lowestoft, Cromer, Thetford, "
+    "Bury St Edmunds, Sudbury, Felixstowe, Huntingdon, St Neots, Wisbech, Boston, Skegness, Grantham, Stamford, Spalding, Louth, "
+    "Scunthorpe, Gainsborough, Mansfield, Newark, Worksop, Chesterfield, Buxton, Matlock, Bakewell, Burton upon Trent=Burton, Stafford, "
+    "Tamworth, Cannock, Leek, Uttoxeter, Loughborough, Hinckley, Melton Mowbray, Market Harborough, Corby, Kettering, Wellingborough, "
+    "Halifax, Keighley, Skipton, Ilkley, Ripon, Knaresborough, Selby, Beverley, Bridlington, Goole, Northallerton, Darlington, "
+    "Hartlepool, Stockton-on-Tees, Redcar, Consett, Hexham, Morpeth, Berwick-upon-Tweed=Berwick, Alnwick, Bamburgh, "
+    "Tynemouth, South Shields, North Shields, Jarrow, Washington, Huyton, St Helens, Widnes, Runcorn, Ellesmere Port, Wallasey, "
+    "Leigh, Bootle, Formby, Ormskirk, Skelmersdale, Altrincham, Sale, Stretford, Ashton-under-Lyne, Stalybridge, "
+    "Hyde, Glossop, Dudley, Solihull, Sutton Coldfield, Bromsgrove, Halesowen, Stourbridge, Oldbury, Smethwick",
+ 4: "",
+ 5: "",
+},
+"animal_australia": {
+ 1: "canguro=canguros, koala=koalas, ornitorrinco=ornitorrincos, emú, cocodrilo, wombat=uombat, dingo, demonio de Tasmania=diablo de Tasmania, "
+    "ualabí=walabi=wallaby=ualabíes=wallabies, cacatúa=cacatúas, equidna, kookaburra=cucaburra, tiburón=tiburón blanco",
+ 2: "casuario, periquito, cacatúa galerita, cacatúa rosa=galah, cacatúa ninfa=ninfa=carolina, loro, cisne negro, pitón, serpiente marrón, "
+    "taipán, cocodrilo de agua salada=cocodrilo marino, lagarto de gorguera=clamidosaurio, diablo espinoso=moloch, "
+    "araña de embudo=araña de tela de embudo, araña de espalda roja=viuda negra australiana=viuda negra=redback, araña=arañas, serpiente=serpientes, medusa=medusas, "
+    "avispa de mar=medusa avispa de mar=medusa de caja=cubomedusa, irukandji=medusa irukandji, pez piedra, pulpo de anillos azules, "
+    "raya, mantarraya=manta raya, tiburón tigre, tiburón ballena, ballena jorobada, delfín, dugongo, pingüino azul=pingüino pequeño=pingüino enano, "
+    "tigre de Tasmania=tilacino=lobo de Tasmania, zarigüeya=possum=pósum, falangero, petauro del azúcar=sugar glider=petauro, quokka, "
+    "numbat, bilby=bilbi, wallaroo, canguro rojo, canguro gris, conejo, dromedario=camello, sapo de caña=sapo marino=sapo gigante, "
+    "varano=goanna, ave lira=pájaro lira, lori arcoíris=loris arcoíris, tortuga, tortuga marina, tortuga boba, tortuga verde, "
+    "pez payaso=Nemo, lagarto de lengua azul=escinco de lengua azul, diamante mandarín, diamante de Gould, rosella, "
+    "cacatúa negra, quol=quoll=gato marsupial, bandicut, ualabí de las rocas, canguro arborícola, pelícano, pelícano australiano, "
+    "ibis, brolga, jabirú, cocodrilo de agua dulce, serpiente tigre, víbora de la muerte, serpiente de mar, araña cazadora=huntsman, "
+    "araña lobo, foca, lobo marino=león marino, búho, mosca, termita=termitas, hormiga, hormiga verde, cucaracha, caracol, "
+    "murciélago, zorro volador=murciélago de la fruta, mosquito",
+ 3: "potoroo, pademelón, rata canguro, topo marsupial, planigale, cúscus=cuscús, dasiuro, antequino, ratón marsupial, "
+    "pez pulmonado australiano=pez pulmonado, barramundi, dragón de mar foliáceo=dragón de mar, caballito de mar, pez globo, "
+    "tiburón alfombra=wobbegong, tiburón de Port Jackson, mero, morena, peregrino, pez loro, pez ángel, "
+    "chorlito, martín pescador, ave del paraíso=riflero, ave glorieta=pájaro glorieta=pergolero, talégalo, "
+    "cucal faisán, mielero, pardalote, maluro=ratona azul, petirrojo australiano, urraca australiana=urraca, "
+    "cuervo, currawong, emú de la isla Canguro, pato rosado, ganso australiano=ganso de Cereopsis, "
+    "cotorra=perico, cacatúa de moño amarillo, cacatúa de Banks, loro nocturno, "
+    "galápago, tortuga de cuello largo, tortuga de nariz de cerdo, gecko, escinco, lagarto, "
+    " ciempiés, escorpión, garrapata, saltamontes, langosta, cigarra, mariposa Ulises, "
+    "camello salvaje, caballo salvaje=brumby, búfalo de agua, jabalí, cerdo salvaje, zorro, gato salvaje, cabra salvaje",
+ 4: "bettong, ningaui, phascogale, tilacoleo, kowari, mulgara, falangero zorruno, falangero pigmeo, petauro gigante, "
+    "diprotodonte, quokka de la isla Rottnest, rata de agua australiana=rakali, ratón saltador, wombat de nariz peluda, "
+    "dragón barbudo=pogona, dragón de agua, varano de arena, taipán del interior, "
+    "dunnart, liebre wallaby, emu-wren, podargo=podargo australiano, "
+    "boobook=nínox, lechuza enmascarada, águila audaz, milano silbador, halcón peregrino",
+ 5: "",
+},
+"en_piscina": {
+ 1: "agua, socorrista=socorristas, toalla=toallas, bañador=bañadores, bikini=biquini, flotador=flotadores, gorro=gorro de baño=gorro de piscina, "
+    "gafas=gafas de natación=gafas de bucear=gafas de buceo, cloro, trampolín=trampolines, tumbona=tumbonas=hamaca=hamacas, ducha=duchas, "
+    "escalera=escalerilla=escaleras, niños, sombrilla=sombrillas, crema solar=protector solar=crema, gente, bañistas, nadadores",
+ 2: "churro=churros=churro de piscina, manguitos, colchoneta=colchonetas, tobogán=toboganes, vestuario=vestuarios, taquilla=taquillas, "
+    "chanclas=chancletas, calles, corcheras=corchera, bordillo=borde, depuradora, skimmer, césped=hierba, piscina infantil=piscina de niños=chapoteadero, "
+    "zona profunda=parte honda=parte que cubre=lo hondo, parte que no cubre=lo bajo, pelota=balón=pelota de playa, aletas, tabla=tabla de natación=tabla de corcho, "
+    "pull buoy=pullbuoy, monitor=monitores, entrenador, clases de natación=cursillo=cursillo de natación, aquagym, waterpolo, saltos, "
+    "plataforma de saltos=palanca, silla de socorrista, salvavidas=aro salvavidas=flotador salvavidas, botiquín, enfermería, silbato=pito, "
+    "normas=cartel de normas, prohibido correr, prohibido tirarse de cabeza, pediluvio=lavapiés, bar=chiringuito=cafetería=kiosco, "
+    "helados=helado, polos=polo, refrescos, máquina expendedora, entradas=entrada=abono, taquilla de entrada, torno, "
+    "cronómetro=reloj, marcador, podio, azulejos, desagüe=sumidero, rejilla=rebosadero, filtro, bomba, "
+    "sal, medidor de pH=pH, termómetro, lona=cubierta=cubrepiscinas, limpiafondos=robot limpiafondos, recogehojas=red, hojas, "
+    "avispas, insectos=bichos, pis=pipí, tiritas, jacuzzi=hidromasaje, sauna, baño turco, chorros, cascada, piscina de olas=olas, "
+    "vigilante, gafas de sol, libro=libros, revista, móvil, música, nevera=nevera portátil, táper=tupper, bocadillo=bocadillos, "
+    "sandía, tortilla de patatas=tortilla, pinza de nariz=pinza para la nariz, tapones para los oídos=tapones, neopreno, "
+    "bañador de competición, gorro de silicona, natación, nadar, bucear, ahogadilla=ahogadillas, "
+    "sol, sombra, verano, pelo mojado, ojos rojos, hongos, flotador de donut, flotador de unicornio, flotador de flamenco, "
+    "barbacoa, mesa, sillas, valla, puerta, vestuario de hombres, vestuario de mujeres, secador=secadores, perchas, "
+    " carteles, cloro en los ojos, piscina cubierta, "
+    "piscina municipal, piscina olímpica, piscina climatizada",
+ 3: "rampa, grúa=grúa elevadora=elevador para piscina, calle rápida, calle lenta, tabla de patada, palas=palas de natación=manoplas, "
+    "aletas cortas, tubo de buceo=snorkel=tubo, cinturón de aquarunning, pesas acuáticas=mancuernas acuáticas, churro de aquagym, "
+    "banderines=banderines de espalda, cuerda de salida falsa, placas de toque, cronometradores, juez de salida, jueces, "
+    "dorsal, pódium, gradas=grada, termo, clorador salino, dosificador, floculante, alguicida, pastillas de cloro, "
+    "test de cloro, sala de máquinas, foco=focos=luces subacuáticas, boquillas de impulsión, válvula selectora, "
+    "contracorriente=nado contracorriente, isla, puente, playa de arena, solárium, ducha exterior, alfombrilla, "
+    "hamaca balinesa, cama balinesa, toalla de microfibra, mochila, bolsa de playa, chiringuito, tumbonas de pago, "
+    "hielo, cubitos, mojito, cerveza, vino de verano=tinto de verano, horchata, granizado, patatas fritas=patatas, "
+    "aquapark=parque acuático, kamikaze, rio lento=río lento, lazy river, pistola de agua=pistolas de agua, globos de agua, "
+    "gafas de buceo de niño, chaleco flotador, bracitos, burbuja=flotador burbuja, cinturón flotador",
+ 4: "",
+ 5: "",
+},
+})
+
+MANO.update({
+"forma_besar": {
+ 1: "morrear=morreo=morrearse=morreos, liarse=liarse con alguien, enrollarse=enrollarse con alguien, pico=piquito=dar un pico=darse un pico, "
+    "dar un beso=beso=besito=besos=besitos, comer la boca=comerse la boca=comerse los morros=comer los morros, darse el lote=pegarse el lote, "
+    "beso con lengua=beso francés=beso a la francesa, muerdo=darse un muerdo=dar un muerdo, pillar=pillar cacho, besuquear=besuqueo=besuquearse",
+ 2: "besarse, dar un morreo=pegarse un morreo, darse un beso, besar en la boca, besar en la mejilla, dar dos besos=dos besos, "
+    "beso de tornillo, meter la lengua=meter lengua, beso de película, darse el filete=filete, comerse a besos, llenar de besos, "
+    "beso esquimal, beso de mariposa, kiss, muá=mua=muac, besazo, beso de buenas noches, beso de despedida, beso robado, "
+    "beso en la frente, besar la mano=besamanos, beso de Judas, comerse la cara, intercambiar saliva, "
+    " smack, bisous=bisou",
+ 3: "ósculo, buz=hacer el buz, besiquear, darse el pico, pegarse el filete, rozar los labios, "
+    "",
+ 4: "",
+ 5: "",
+},
+"tiene_correa": {
+ 1: "reloj=reloj de pulsera, perro=correa del perro, bolso=bolsos, mochila, cinturón, cámara=cámara de fotos, guitarra, sandalias, "
+    "zapatos, motor=motor del coche=correa de distribución, coche, maleta, collar=collar de perro, casco",
+ 2: "guitarra eléctrica, bajo, acordeón, bandolera=bolso bandolera, riñonera, bolsa de deporte, funda del portátil=maletín, "
+    "cartera=cartera del colegio, nevera portátil, termo, cantimplora, prismáticos, arnés, silla de montar, caballo=riendas=brida, "
+    "bozal, gato=arnés de gato, patines=patines en línea, botas de esquí, snowboard=tabla de snowboard, casco de moto, casco de bici, "
+    "gafas de esquí, aletas=aletas de buceo, gafas de buceo, crocs=zuecos, merceditas, zapatos de tacón=tacones, botas, "
+    "Apple Watch=smartwatch, pulsera de actividad, cámara de vídeo, GoPro, portabebés=mochila portabebés, carrito de bebé=carrito=cochecito, "
+    "silla de coche=sillita, trona, cinturón de seguridad, paracaídas, arnés de escalada, lavadora, secadora, cortacésped, "
+    "moto=scooter=Vespa, alternador, cinta transportadora, máquina de coser, tocadiscos, persiana, fusil=rifle=escopeta, "
+    "tambor, bombo, saxofón, bandurria, ukelele, banjo, keytar, gorra, casco de bombero, chaleco salvavidas, rodilleras, coderas, "
+    "espinilleras, muñequera, perro guía, mascota, burro=mula, vaca=cencerro, látigo, maletín, "
+    "funda de la cámara, bolso de mano, bolsito, cartuchera=pistolera, carcaj, vaina, escudo, "
+    "mochila de hidratación, cámara réflex, maleta de cabina, trolley, monitor de frecuencia cardiaca=pulsómetro=banda de pecho",
+ 3: "aspiradora, motor de la lavadora, compresor, ventilador del coche, correa de accesorios, bicicleta eléctrica, "
+    "cinta de correr, máquina de remo, bici estática=bicicleta estática, sierra de cinta, lijadora de banda, "
+    " "
+    "sujetador=sostén=tirantes, peto, mono, delantal, bañador de tirantes, vestido de tirantes, sandalias romanas, "
+    " chanclas de tira, botas de montar, espuelas, polainas, sombrero=barbuquejo, casco de obra, mascarilla, "
+    " collar antiparasitario, arnés de perro, correa extensible, correa retráctil, "
+    " "
+    "videocámara, flash, trípode, walkie-talkie=walkie, linterna, frontal=linterna frontal, "
+    "cuchillo de buceo, botella de buceo, chaleco de buceo, mochila de paracaídas, casco de esgrima, guante de béisbol, "
+    "guantes de boxeo, pala de pádel=raqueta de pádel",
+ 4: "",
+ 5: "",
+},
+"cancion_britney": {
+ 1: "Baby One More Time=...Baby One More Time=Baby=Hit Me Baby One More Time, Oops I Did It Again=Oops, Toxic, Womanizer, Circus, Gimme More, "
+    "Everytime, Sometimes, Lucky, Stronger, I'm a Slave 4 U=I'm a Slave for You=Slave 4 U, Hold Me Closer",
+ 2: "Crazy=You Drive Me Crazy=(You Drive Me) Crazy, Piece of Me, Overprotected, I'm Not a Girl Not Yet a Woman, Boys, "
+    "Me Against the Music, My Prerogative, Do Somethin', Radar, 3=Three, If U Seek Amy, Hold It Against Me, Till the World Ends, "
+    "I Wanna Go, Criminal, Scream & Shout=Scream and Shout, Ooh La La, Work Bitch, Perfume, Make Me, Slumber Party, "
+    "Born to Make You Happy, From the Bottom of My Broken Heart, Don't Let Me Be the Last to Know, I Love Rock 'n' Roll=I Love Rock and Roll, "
+    "Anticipating, Outrageous, Breathe on Me, Shadow, Mind Your Business, Mood Ring, Matches",
+ 3: "Showdown, Unusual You, Kill the Lights, Mmm Papi, Lace and Leather, Mannequin, Blur, Alien, Body Ache, Passenger, Tik Tik Boom, "
+    "Inside Out, Big Fat Bass, Trouble for Me, Gasoline, Clumsy, Cold as Fire, Dear Diary, Bombastic Love, Lonely, "
+    "That's Where You Take Me, Soda Pop, E-Mail My Heart, The Beat Goes On, Thinkin' About You, Where Are You Now, "
+    "Can't Make You Love Me, When Your Eyes Say It, What U See Is What U Get, Don't Go Knockin' on My Door, Cinderella, Let Me Be, "
+    " Touch of My Hand, Early Mornin', Brave New Girl, "
+    " Freakshow, Get Back, Heaven on Earth, Why Should I Be Sad, Hot as Ice, Ooh Ooh Baby, Toy Soldier, "
+    "Out from Under, Phonography, Rock Me In, Trip to Your Heart, Seal It with a Kiss, Up n' Down, "
+    "Selfish, How I Roll, Now That I Found You, Change Your Mind, It Should Be Easy, "
+    " Til It's Gone, Chillin' with You, Brightest Morning Star, Private Show, Just Luv Me, Invitation, "
+    "Do You Wanna Come Over, Better, Love Me Down, Coupure Électrique, Swimming in the Stars, "
+    "Sweet Dreams",
+ 4: "",
+ 5: "",
+},
+"personaje_frozen": {
+ 1: "Elsa=reina Elsa, Anna=princesa Anna, Olaf=muñeco de nieve, Kristoff, Sven=reno=el reno, Hans=príncipe Hans",
+ 2: "Duque de Weselton=Weselton=el duque, Oaken, Gran Pabbie=Pabbie, Bulda, Malvavisco=Marshmallow, trolls=los trolls, "
+    "Agnarr=rey Agnarr, Iduna=reina Iduna, Honeymaren, Ryder, teniente Mattias=Mattias, Yelena, Bruni=salamandra, "
+    "Nokk=caballo de agua, Gale=espíritu del viento, gigantes de tierra=gigantes, Runeard=rey Runeard, Kai, Gerda, "
+    "Snowgies=muñequitos de nieve, padres de Elsa y Anna=los reyes=padres de Elsa, espíritus del bosque, Sitron, Erik, Francis, northuldra=los northuldra",
+ 3: "espíritu del fuego, espíritu del agua, espíritu de la tierra, "
+    "",
+ 4: "",
+ 5: "",
+},
+"ciudad_mexico": {
+ 1: "Ciudad de México=México DF=DF=CDMX=México, Guadalajara, Monterrey, Cancún, Acapulco, Tijuana, Puebla, Oaxaca, Veracruz, Mérida, "
+    "Playa del Carmen, Tulum",
+ 2: "Puerto Vallarta, Los Cabos=Cabo San Lucas, San Cristóbal de las Casas, Ciudad Juárez=Juárez, Culiacán, Chihuahua, Toluca, León, "
+    "Querétaro, Morelia, Aguascalientes, Hermosillo, Mazatlán, Saltillo, Torreón, San Luis Potosí, Zacatecas, Guanajuato, "
+    "San Miguel de Allende, Cuernavaca, Taxco=Taxco de Alarcón, Durango, Tampico, Villahermosa, Campeche, Chetumal, Tuxtla Gutiérrez, Xalapa=Jalapa, "
+    "Pachuca, Tlaxcala, Colima, Tepic, La Paz, Mexicali, Ensenada, Nuevo Laredo, Reynosa, Matamoros, Ciudad Victoria, Cozumel, "
+    "Isla Mujeres, Valladolid, Palenque, Teotihuacán, Zihuatanejo, Ixtapa, Huatulco, Puerto Escondido, Manzanillo, Tequila, "
+    "Cholula, Zapopan, Tlaquepaque, Ecatepec, Nezahualcóyotl, "
+    " Bacalar, Holbox, Sayulita, Valle de Bravo",
+ 3: "Naucalpan, Tlalnepantla, Tonalá, Guadalupe, San Nicolás de los Garza, Apodaca, San Pedro Garza García, Santa Catarina, "
+    "Irapuato, Celaya, Salamanca, Uruapan, Pátzcuaro, Zamora, Lázaro Cárdenas, Atlixco, Tehuacán, Orizaba, Córdoba, "
+    "Coatzacoalcos, Poza Rica, Papantla, Tuxpan, Minatitlán, Tapachula, Comitán, Ciudad Obregón, Navojoa, Guaymas, Nogales, "
+    "Los Mochis, Ciudad del Carmen, Tula, Real de Catorce, Iguala, Chilpancingo, Ciudad Madero, Monclova, Piedras Negras, "
+    "Ciudad Acuña, Gómez Palacio, Lerdo, Fresnillo, Delicias, Cuauhtémoc, Parral=Hidalgo del Parral, Creel, Ojinaga, "
+    "San José del Cabo, Loreto, Todos Santos, Rosarito, Tecate, San Felipe, Puerto Peñasco, Álamos, Bahía de Banderas, "
+    "Nuevo Vallarta, Puerto Morelos, Akumal, Mahahual, Izamal, Progreso, Tizimín, Motul, "
+    "Comalcalco, Cárdenas, Juchitán, Salina Cruz, Tehuantepec, Mitla, Huajuapan, Tuxtepec, Pochutla, Mazunte, Zipolite, "
+    " Tepoztlán, Cuautla, Jiutepec, Texcoco, Chalco, Ixtapaluca, Chimalhuacán, Metepec, Atizapán, "
+    "Cuautitlán, Tultitlán, Huixquilucan, Zumpango, Tecámac, Tizayuca, Tulancingo, Real del Monte, Huasca, Ixmiquilpan, "
+    "Tequisquiapan, Bernal, San Juan del Río, Dolores Hidalgo, Silao, Pénjamo, Lagos de Moreno, Tepatitlán, Ajijic, Chapala, "
+    "Ciudad Guzmán, Autlán, Ameca, Ocotlán, Cajititlán, Tlajomulco, El Salto, Compostela, San Blas, Jerez, Sombrerete, "
+    "Matehuala, Ciudad Valles, Xilitla, Rioverde, Tamazunchale, Ciudad Mante, Altamira, Soto la Marina, Linares, "
+    "Cadereyta, Montemorelos, Sabinas, Parras, Cuatro Ciénegas, Arteaga, Ramos Arizpe",
+ 4: "",
+ 5: "",
+},
+"animal_montana": {
+ 1: "cabra=cabra montés=cabras, águila=águila real=águilas, oso=osos, lobo=lobos, marmota, rebeco=sarrio=gamuza, buitre, llama, yak, puma, "
+    "cóndor, leopardo de las nieves=pantera de las nieves, alpaca, íbice",
+ 2: "quebrantahuesos, muflón, ciervo, corzo, jabalí, zorro, lince, armiño, comadreja, garduña, marta, tejón, liebre, "
+    "liebre de montaña=liebre variable=liebre ártica, perdiz nival=lagópodo, urogallo, perdiz, chova=chova piquirroja, chova piquigualda, "
+    "treparriscos, acentor alpino, buitre leonado, alimoche, halcón, búho real=búho, vicuña, guanaco, chinchilla, oso de anteojos, "
+    "oso pardo, panda=panda gigante, panda rojo, cabra de las Rocosas=cabra blanca, carnero de las Rocosas=borrego cimarrón, takin, "
+    "markhor, tahr, argalí, gorila de montaña=gorila, macaco japonés, tritón pirenaico=tritón, salamandra, víbora=víbora áspid, "
+    "lagartija pirenaica=lagartija, mariposa apolo, lobo ibérico, desmán ibérico=desmán, ardilla, lirón, topillo nival, musaraña, "
+    "bucardo=cabra pirenaica, San Bernardo, oso negro, grizzly, cuervo, "
+    "águila perdicera, cóndor andino, lince boreal, glotón, pika, vizcacha, cabra alpina, "
+    "ciervo almizclero, oso tibetano, mono dorado, gato montés, cernícalo, milano, azor, gavilán, "
+    "carbonero, pinzón, petirrojo, mirlo, picamaderos, pito negro",
+ 3: "verderón serrano, gorrión alpino, colirrojo tizón, roquero rojo, bisbita, alondra, escribano, pito real, pico mediano, "
+    "mochuelo boreal, lechuza, autillo, cárabo, búho chico, buitre negro, águila culebrera, águila calzada, halcón peregrino, "
+    "cabra montés de Gredos, uapití=wapití, ciervo rojo, serau, goral, tur, bharal, cabra azul, "
+    "pudú, huemul, taruca, gato andino, zorro andino, tapir de montaña, chinchilla de cola corta, "
+    "pájaro carpintero, pinzón de montaña, gorrión nival, chorlito carambolo, perdiz pardilla, gallo lira, grévol, "
+    "víbora de Seoane, culebra lisa, rana bermeja, sapo partero, tritón alpino, salamandra rabilarga",
+ 4: "",
+ 5: "",
+},
+"en_cumpleanos": {
+ 1: "tarta=tarta de cumpleaños=pastel, velas=vela, regalos=regalo, globos=globo, piñata, cumpleañero=cumpleañera, invitados=amigos, "
+    "familia, fiesta, cumpleaños feliz=canción=canción de cumpleaños=happy birthday, gorros=gorritos=gorro de fiesta, chuches=golosinas, "
+    "confeti, tarjeta=felicitación=tarjeta de felicitación, música, soplar las velas",
+ 2: "matasuegras, guirnaldas=guirnalda, serpentinas, cartel de feliz cumpleaños=cartel, sándwiches=sandwiches=sandwichitos, "
+    "patatas=patatas fritas, ganchitos=gusanitos, refrescos, Coca-Cola=Coca Cola, zumo=zumos, pizza, bocadillos=bocatas, "
+    "tirón de orejas=tirar de las orejas=estirar las orejas, deseo=pedir un deseo, fotos, vídeo, payaso, mago, animador=animadores, "
+    "castillo hinchable, juegos, juego de la silla, gallinita ciega, pintacaras=pinta caras, bolsitas de chuches=bolsa de chuches, "
+    "platos de plástico=platos, vasos de plástico=vasos, servilletas, mantel, cuchillo, champán=cava, brindis, discurso, "
+    "vela con número=velas de número, edad, años, dinero=sobre con dinero=sobre, papel de regalo=envoltorio, lazo, abrazos, besos, "
+    "llamadas, mensajes, WhatsApp, Instagram, felicitaciones, bengalas, karaoke, baile, DJ, cena, comida, restaurante, "
+    "parque de bolas, McDonald's=Burger King, chiquipark, invitaciones=invitación, bizcocho, nata, chocolate, fondant, "
+    "fiesta sorpresa=sorpresa, decoración, mesa de dulces=candy bar, palomitas, helado, magdalenas=cupcakes=muffins, donuts, "
+    "vino, cerveza, chupitos, resaca, bote=regalo conjunto, vale regalo=tarjeta regalo, pinchos=pinchitos, tortilla=tortilla de patatas, "
+    "empanada, croquetas, jamón, aperitivos=picoteo, Doritos, Cheetos, Lacasitos, nubes=nubes de golosina, piruletas, gominolas, "
+    "corona, banda=banda de cumpleaños, tiara, photocall=fotomatón, globos de helio, globos de números, cotillón, pitos=silbatos, "
+    "Las mañanitas, cumpleaños, cumple, niños, abuelos, primos, tíos, padres, Nocilla=sandwiches de Nocilla, bollos, "
+    "fiesta temática, disfraces=disfraz, máscaras, caretas, collares hawaianos, gafas divertidas, pajitas, purpurina",
+ 3: "velas mágicas=velas que no se apagan, velas chispeantes, topper=topper de tarta, figuritas de la tarta, letras de feliz cumpleaños, "
+    "número de la edad, barra libre, cubata=cubatas, tarta de la abuela, tarta de galletas, tarta de chuches, "
+    "bizcocho de yogur, brownie, galletas, tarta de queso, tarta de fresa, tarta de trufa, Sacher, tarta Selva Negra, "
+    "Happy birthday to you, Que los cumplas feliz, Feliz feliz en tu día, Cumpleaños feliz te deseamos a ti, "
+    " recordatorio de Facebook, muro de Facebook, story de Instagram, "
+    "lista de deseos, ticket regalo, bollería en la oficina, bollos para la oficina, "
+    "bolsa de cotillón, piñata de cartón, palo de la piñata, ojos vendados, gymkana=gincana=yincana, "
+    "búsqueda del tesoro, juego de las sillas, pasar la patata caliente, sillas musicales, carrera de sacos, "
+    "pintar camisetas, manualidades, cuentacuentos, títeres=guiñol, burbujas=pompas de jabón, globoflexia, "
+    "trampolín, cama elástica, bolera, láser tag, escape room, karting, cine, piscina de bolas, ludoteca",
+ 4: "",
+ 5: "",
+},
+})
