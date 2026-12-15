@@ -1,0 +1,298 @@
+respuesta;alias;nivel;orden_a_mano
+comida;;1;1000000000
+carro;carrito|carro de la compra;1;999999999
+cesta;cestas;1;999999998
+caja;cajas;1;999999997
+cajero;cajera|cajeros;1;999999996
+fruta;frutas;1;999999995
+verdura;verduras;1;999999994
+pan;;1;999999993
+leche;;1;999999992
+carne;;1;999999991
+pescado;;1;999999990
+bebidas;;1;999999989
+ofertas;oferta;1;999999988
+bolsas;bolsa;1;999999987
+estanterías;estantes;1;999999986
+pasillos;pasillo;1;999999985
+gente;clientes;1;999999984
+frutería;;2;1000000000
+carnicería;;2;999999999
+pescadería;;2;999999998
+charcutería;;2;999999997
+panadería;;2;999999996
+congelados;arcón congelador|congeladores;2;999999995
+neveras;nevera;2;999999994
+lácteos;;2;999999993
+yogures;yogur;2;999999992
+huevos;;2;999999991
+queso;;2;999999990
+jamón;;2;999999989
+embutido;;2;999999988
+fiambre;;2;999999987
+pollo;;2;999999986
+agua;;2;999999985
+refrescos;;2;999999984
+cerveza;;2;999999983
+vino;;2;999999982
+zumos;zumo;2;999999981
+galletas;;2;999999980
+cereales;;2;999999979
+chocolate;;2;999999978
+café;;2;999999977
+té;;2;999999976
+azúcar;;2;999999975
+sal;;2;999999974
+aceite;;2;999999973
+vinagre;;2;999999972
+arroz;;2;999999971
+pasta;;2;999999970
+legumbres;;2;999999969
+conservas;latas;2;999999968
+patatas;;2;999999967
+patatas fritas;snacks;2;999999966
+chuches;golosinas;2;999999965
+helados;;2;999999964
+pizzas;pizza;2;999999963
+platos preparados;;2;999999962
+productos de limpieza;limpieza;2;999999961
+detergente;;2;999999960
+lejía;;2;999999959
+papel higiénico;;2;999999958
+servilletas;;2;999999957
+champú;;2;999999956
+gel;;2;999999955
+pasta de dientes;dentífrico;2;999999954
+desodorante;;2;999999953
+compresas;;2;999999952
+pañales;;2;999999951
+comida para perros;comida de mascotas;2;999999950
+reponedor;reponedores;2;999999949
+guardia de seguridad;seguridad|vigilante;2;999999948
+encargado;;2;999999947
+dependiente;dependientes;2;999999946
+carnicero;;2;999999945
+pescadero;;2;999999944
+frutero;;2;999999943
+panadero;;2;999999942
+charcutero;;2;999999941
+caja de autocobro;autocobro|autopago|cajas automáticas;2;999999940
+cinta;cinta de la caja;2;999999939
+datáfono;;2;999999938
+tarjeta;;2;999999937
+dinero;;2;999999936
+monedas;;2;999999935
+ticket;tique|tiquet|recibo;2;999999934
+precios;etiquetas|etiquetas de precio;2;999999933
+código de barras;lector de código de barras;2;999999932
+escáner;;2;999999931
+báscula;balanza;2;999999930
+número;turno|dispensador de números|coger número;2;999999929
+cola;colas;2;999999928
+carteles;;2;999999927
+folletos;catálogo;2;999999926
+tarjeta de cliente;tarjeta de puntos;2;999999925
+puerta automática;;2;999999924
+aparcamiento;parking;2;999999923
+carros en fila;;2;999999922
+monedas para el carro;;2;999999921
+guantes;guantes de plástico;2;999999920
+bolsas de fruta;bolsas de plástico;2;999999919
+cupones;cupón;2;999999918
+2x1;;2;999999917
+marca blanca;;2;999999916
+Hacendado;;2;999999915
+Mercadona;;2;999999914
+Carrefour;;2;999999913
+Lidl;;2;999999912
+Dia;;2;999999911
+Alcampo;;2;999999910
+Eroski;;2;999999909
+música;hilo musical;2;999999908
+megafonía;;2;999999907
+cámaras;;2;999999906
+alarma;;2;999999905
+chicles;chicles de la caja;2;999999904
+pilas;;2;999999903
+revistas;;2;999999902
+flores;;2;999999901
+productos frescos;;2;999999900
+pasillo de bebés;;2;999999899
+perfumería;;2;999999898
+droguería;;2;999999897
+bazar;;2;999999896
+menaje;;2;999999895
+sección ecológica;;2;999999894
+panes de molde;pan de molde;2;999999893
+bollería;;2;999999892
+dulces;;2;999999891
+harina;;2;999999890
+levadura;;2;999999889
+especias;;2;999999888
+salsas;;2;999999887
+kétchup;;2;999999886
+mayonesa;;2;999999885
+mostaza;;2;999999884
+tomate frito;;2;999999883
+atún;;2;999999882
+sardinas;;2;999999881
+aceitunas;;2;999999880
+frutos secos;;2;999999879
+pipas;;2;999999878
+bombones;;2;999999877
+turrones;;2;999999876
+polvorones;;2;999999875
+sushi;puesto de sushi;3;1000000000
+zumo de naranja natural;máquina de zumo;3;999999999
+horno de pan;horno;3;999999998
+pollos asados;pollo asado;3;999999997
+sección de comida preparada;comida para llevar;3;999999996
+cafetería;;3;999999995
+bar;;3;999999994
+zona de degustación;degustación|promotora|azafata;3;999999993
+cava;;3;999999992
+licores;;3;999999991
+whisky;;3;999999990
+ginebra;;3;999999989
+ron;;3;999999988
+vodka;;3;999999987
+cubitos de hielo;hielo;3;999999986
+mostrador;;3;999999985
+vitrina;;3;999999984
+expositor;;3;999999983
+cabecera de góndola;góndola;3;999999982
+isla;;3;999999981
+palés;palets;3;999999980
+cajas de cartón;;3;999999979
+transpaleta;;3;999999978
+toro;carretilla;3;999999977
+almacén;;3;999999976
+muelle de carga;;3;999999975
+camión;;3;999999974
+repartidor;;3;999999973
+compra online;pedido online|pedidos;3;999999972
+preparador de pedidos;;3;999999971
+punto de recogida;;3;999999970
+taquillas;consigna;3;999999969
+baño;aseos;3;999999968
+fuente de agua;;3;999999967
+desfibrilador;;3;999999966
+extintor;;3;999999965
+salida de emergencia;;3;999999964
+cesta de oferta;cesta de rebajas;3;999999963
+productos a punto de caducar;fecha de caducidad|caducidad;3;999999962
+descuento;pegatina de descuento;3;999999961
+cartel de oferta;;3;999999960
+precio por kilo;;3;999999959
+precio por litro;;3;999999958
+IVA;;3;999999957
+devolución;devoluciones;3;999999956
+hoja de reclamaciones;;3;999999955
+atención al cliente;;3;999999954
+cajero automático;;3;999999953
+máquina de reciclaje;máquina de envases|reciclaje;3;999999952
+contenedor de pilas;;3;999999951
+papelera;;3;999999950
+recogida de alimentos;banco de alimentos;3;999999949
+carro de bebé;;3;999999948
+carro pequeño;;3;999999947
+carrito con ruedas;;3;999999946
+carro de dos pisos;;3;999999945
+carro infantil;carro de coche para niños;3;999999944
+sillita para bebés;;3;999999943
+mopa;;3;999999942
+fregona;;3;999999941
+limpiador;;3;999999940
+cartel de suelo mojado;;3;999999939
+lechuga;;3;999999938
+tomate;;3;999999937
+cebolla;;3;999999936
+plátano;;3;999999935
+manzana;;3;999999934
+naranja;;3;999999933
+pera;;3;999999932
+uvas;;3;999999931
+fresas;;3;999999930
+melón;;3;999999929
+sandía;;3;999999928
+piña;;3;999999927
+aguacate;;3;999999926
+ternera;;3;999999925
+cerdo;;3;999999924
+cordero;;3;999999923
+chuletas;;3;999999922
+filetes;;3;999999921
+carne picada;;3;999999920
+salchichas;;3;999999919
+hamburguesas;;3;999999918
+merluza;;3;999999917
+salmón;;3;999999916
+gambas;;3;999999915
+mejillones;;3;999999914
+pulpo;;3;999999913
+calamares;;3;999999912
+bacalao;;3;999999911
+lomo;;3;999999910
+chorizo;;3;999999909
+salchichón;;3;999999908
+mortadela;;3;999999907
+pavo;;3;999999906
+Nocilla;;3;999999905
+Nutella;;3;999999904
+ColaCao;;3;999999903
+Nesquik;;3;999999902
+Coca-Cola;;3;999999901
+Fanta;;3;999999900
+Aquarius;;3;999999899
+Mahou;;3;999999898
+Estrella Galicia;;3;999999897
+pañuelos;;3;999999896
+cuchillas;;3;999999895
+maquinillas;;3;999999894
+tampones;;3;999999893
+toallitas;;3;999999892
+biberones;;3;999999891
+potitos;;3;999999890
+leche de fórmula;;3;999999889
+pienso;;3;999999888
+arena para gatos;;3;999999887
+fregasuelos;;3;999999886
+suavizante;;3;999999885
+lavavajillas;;3;999999884
+estropajo;;3;999999883
+bayetas;;3;999999882
+bolsas de basura;;3;999999881
+papel de aluminio;papel albal;3;999999880
+papel film;;3;999999879
+papel de cocina;;3;999999878
+velas;;3;999999877
+cerillas;;3;999999876
+mecheros;;3;999999875
+bombillas;;3;999999874
+tuppers;;3;999999873
+Aldi;;3;999999872
+Consum;;3;999999871
+Ahorramas;;3;999999870
+BM;;3;999999869
+Gadis;;3;999999868
+Froiz;;3;999999867
+Hipercor;;3;999999866
+El Corte Inglés;;3;999999865
+Supercor;;3;999999864
+Caprabo;;3;999999863
+Bonpreu;;3;999999862
+Condis;;3;999999861
+Covirán;;3;999999860
+Spar;;3;999999859
+Simply;;3;999999858
+Masymas;;3;999999857
+Family Cash;;3;999999856
+Lupa;;3;999999855
+Alimerka;;3;999999854
+Carrefour Express;;3;999999853
+listas de la compra;lista de la compra;3;999999852
+señora mayor;;3;999999851
+niños;;3;999999850
+abuelos;;3;999999849
+colado;colarse;3;999999848
+gente que se cuela;;3;999999847

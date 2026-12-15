@@ -1,0 +1,218 @@
+respuesta;alias;nivel;orden_a_mano
+puerta;puertas|puerta de casa;1;1000000000
+casa;casas;1;999999999
+bici;bicicleta|bicis;1;999999998
+teléfono;teléfonos;1;999999997
+portero automático;portero|telefonillo|interfono;1;999999996
+colegio;cole|escuela;1;999999995
+autobús;bus|autobuses;1;999999994
+despertador;reloj despertador;1;999999993
+reloj;;1;999999992
+móvil;teléfono móvil;1;999999991
+piso;pisos;1;999999990
+tren;;1;999999989
+tranvía;;1;999999988
+ascensor;;1;999999987
+campana;;1;999999986
+instituto;insti;2;1000000000
+recepción;hotel|recepción de hotel;2;999999999
+mostrador;;2;999999998
+tienda;tiendas;2;999999997
+portal;;2;999999996
+edificio;;2;999999995
+chalet;chalé;2;999999994
+videoportero;;2;999999993
+alarma;alarmas|alarma de incendios;2;999999992
+alarma antirrobo;;2;999999991
+detector de humo;;2;999999990
+microondas;;2;999999989
+horno;;2;999999988
+lavadora;;2;999999987
+secadora;;2;999999986
+lavavajillas;lavaplatos;2;999999985
+temporizador de cocina;temporizador;2;999999984
+reloj de cocina;;2;999999983
+campanilla;campanilla de recepción|timbre de hotel;2;999999982
+ring de boxeo;boxeo|combate de boxeo;2;999999981
+campana de la iglesia;;2;999999980
+concurso de la tele;concurso|pulsador de concurso|pulsador;2;999999979
+Pasapalabra;;2;999999978
+Saber y ganar;;2;999999977
+Alta tensión;;2;999999976
+El precio justo;;2;999999975
+metro;;2;999999974
+cercanías;;2;999999973
+taxi;;2;999999972
+patinete;patinete eléctrico;2;999999971
+triciclo;;2;999999970
+coche;;2;999999969
+moto;;2;999999968
+fábrica;sirena de fábrica;2;999999967
+oficina;;2;999999966
+consulta;consulta del médico;2;999999965
+hospital;;2;999999964
+cama de hospital;;2;999999963
+llamador de enfermería;;2;999999962
+habitación de hospital;;2;999999961
+residencia;residencia de ancianos;2;999999960
+avión;botón de llamada del avión;2;999999959
+teléfono fijo;;2;999999958
+teléfono antiguo;;2;999999957
+cabina;cabina telefónica;2;999999956
+fax;;2;999999955
+walkie-talkie;walkie;2;999999954
+buscapersonas;busca|pager;2;999999953
+reloj inteligente;smartwatch;2;999999952
+voz;;2;999999951
+instrumento;instrumentos|instrumento musical;2;999999950
+guitarra;;2;999999949
+piano;;2;999999948
+violín;;2;999999947
+trompeta;;2;999999946
+saxofón;;2;999999945
+flauta;;2;999999944
+tambor;;2;999999943
+xilófono;;2;999999942
+cantante;cantantes;2;999999941
+Alexa;;2;999999940
+aula;clase;2;999999939
+recreo;;2;999999938
+universidad;;2;999999937
+panadería;pastelería;2;999999936
+carnicería;;2;999999935
+farmacia;;2;999999934
+farmacia de guardia;;2;999999933
+banco;;2;999999932
+puerta de garaje;garaje;2;999999931
+verja;;2;999999930
+cancela;;2;999999929
+iglesia;;2;999999928
+convento;;2;999999927
+monasterio;;2;999999926
+cocina de restaurante;cocina;2;999999925
+restaurante;;2;999999924
+bar;;2;999999923
+Correos;;2;999999922
+ayuntamiento;;2;999999921
+fin de clase;timbre de salida;2;999999920
+timbre de entrada;;2;999999919
+sirena;;2;999999918
+ambulancia;;2;999999917
+bomberos;camión de bomberos;2;999999916
+policía;coche de policía;2;999999915
+carrito de los helados;furgoneta de los helados|heladero;2;999999914
+afilador;;2;999999913
+caja registradora;;2;999999912
+caja fuerte;;2;999999911
+juguete;juguetes;2;999999910
+vigilabebés;intercomunicador|escucha bebés;2;999999909
+campanilla de la puerta;campanita de la tienda;2;999999908
+llamador;aldaba;2;999999907
+sello;sellos|timbre fiscal;3;1000000000
+póliza;;3;999999999
+papel timbrado;papel sellado;3;999999998
+documento oficial;;3;999999997
+escritura;;3;999999996
+letra de cambio;;3;999999995
+timbre de voz;;3;999999994
+oboe;;3;999999993
+clarinete;;3;999999992
+fagot;;3;999999991
+trompa;;3;999999990
+tuba;;3;999999989
+trombón;;3;999999988
+violonchelo;chelo;3;999999987
+contrabajo;;3;999999986
+arpa;;3;999999985
+órgano;;3;999999984
+acordeón;;3;999999983
+gaita;;3;999999982
+castañuelas;;3;999999981
+pandereta;;3;999999980
+batería;;3;999999979
+marimba;;3;999999978
+celesta;;3;999999977
+triángulo;;3;999999976
+carillón;carrillón;3;999999975
+campanario;;3;999999974
+catedral;;3;999999973
+ermita;;3;999999972
+Big Ben;;3;999999971
+reloj de pared;;3;999999970
+reloj de cuco;cuco;3;999999969
+centralita;;3;999999968
+telégrafo;;3;999999967
+radio;;3;999999966
+barco;;3;999999965
+faro;;3;999999964
+sirena de niebla;;3;999999963
+submarino;;3;999999962
+cuartel;;3;999999961
+cárcel;prisión;3;999999960
+colegio mayor;;3;999999959
+residencia de estudiantes;;3;999999958
+internado;;3;999999957
+guardería;;3;999999956
+academia;;3;999999955
+autoescuela;;3;999999954
+teatro;campana del teatro;3;999999953
+cine;;3;999999952
+ópera;;3;999999951
+auditorio;;3;999999950
+frontón;;3;999999949
+máquina del millón;pinball;3;999999948
+recreativa;máquina recreativa;3;999999947
+bingo;;3;999999946
+tragaperras;;3;999999945
+Ahora caigo;;3;999999944
+Boom;;3;999999943
+Quién quiere ser millonario;;3;999999942
+Atrapa un millón;;3;999999941
+Jeopardy;;3;999999940
+tostadora;;3;999999939
+freidora de aire;airfryer;3;999999938
+panificadora;;3;999999937
+Thermomix;robot de cocina;3;999999936
+olla exprés;olla express;3;999999935
+nevera;frigorífico;3;999999934
+portería;conserje;3;999999933
+palacio;;3;999999932
+mansión;;3;999999931
+campanilla del servicio;campanilla del mayordomo;3;999999930
+Downton Abbey;;3;999999929
+sillón de dentista;;3;999999928
+urgencias;;3;999999927
+vagón;;3;999999926
+coche cama;;3;999999925
+autobús urbano;botón de parada|parada solicitada;3;999999924
+funicular;;3;999999923
+teleférico;;3;999999922
+ferry;;3;999999921
+crucero;;3;999999920
+kiosco;quiosco;3;999999919
+ferretería;;3;999999918
+mercería;;3;999999917
+zapatería;;3;999999916
+joyería;;3;999999915
+relojería;;3;999999914
+botón del timbre;botón;3;999999913
+Ring;;3;999999912
+mirilla digital;;3;999999911
+timbre inalámbrico;;3;999999910
+Congreso;timbre de votación;3;999999909
+Senado;;3;999999908
+Parlamento;;3;999999907
+juez;campanilla del juez;3;999999906
+ding-dong;;3;999999905
+gong;;3;999999904
+carrillón de la puerta;;3;999999903
+locomotora;;3;999999902
+paso a nivel;;3;999999901
+semáforo sonoro;semáforo para ciegos;3;999999900
+sirena antiaérea;;3;999999899
+simulacro;;3;999999898
+timbre de evacuación;;3;999999897
+furgoneta de reparto;;3;999999896
+cartero;;3;999999895
+pantalla de turnos;turno;3;999999894
+metrónomo;;3;999999893

@@ -5993,3 +5993,208 @@ MANO.update({
  5: "",
 },
 })
+MANO.update({
+"forma_feo": {
+ 1: "feo=fea=feos=feas, callo=un callo, cardo=un cardo, adefesio, horrible, feísimo=feísima, espantoso=espantosa, "
+    "esperpento, monstruo=un monstruo, orco=un orco, más feo que pegar a un padre=más feo que pegarle a un padre, "
+    "coco=un coco, engendro, poco agraciado=poco agraciada",
+ 2: "feúcho=feúcha=feíto=feíta=feote=feota, horroroso=horrorosa, espantajo, birria=una birria, mamarracho=mamarracha, esperpéntico, "
+    "más feo que Picio=feo como Picio=Picio, aborto, cardo borriquero, petardo=un petardo, bicho=un bicho, bicharraco, "
+    "gárgola, feo con ganas, feo de cojones, feo como un demonio=feo como el demonio, más feo que el hambre, "
+    "feo a rabiar, de mal ver, no muy agraciado=no muy agraciada=nada agraciado, poco favorecido=poco favorecida, desagradable, "
+    "repugnante, asqueroso=asquerosa, grotesco=grotesca, deforme, contrahecho, malcarado=malencarado, "
+    "cara de acelga, cara de mono=mono, troll, gremlin, Gollum, ogro, Shrek, Frankenstein, Quasimodo=Cuasimodo, Betty la fea, "
+    "aborto de la naturaleza=un aborto de la naturaleza, monstruito, cara de pie=tiene cara de pie, "
+    "feo como un susto, feo como el pecado=más feo que el pecado, más feo que un frigorífico por detrás, "
+    "un horror=horror, un desastre, ugly, callo malayo, cara de rata, cara de sapo=sapo, escuerzo, "
+    "mal parecido=malparecido=mal parecida, poco atractivo=poco atractiva, aberración, bagre, "
+    "horripilante, horrendo=horrenda, monstruoso=monstruosa, bestia, cromo=un cromo, careto",
+ 3: "lagarto=lagarta, adefesio con patas, feo de pelotas, atroz, antiestético, desgarbado, desfavorecido, "
+    "loro=un loro, cacatúa=una cacatúa, macaco, orangután, bruja=una bruja, arpía=harpía, "
+    "da miedo=feo que da miedo, más feo que un dolor, más feo que un coche por debajo, "
+    "más feo que Carracuca=Carracuca, feo como un sapo, feo como un tiro=más feo que un tiro, feo de narices, feo de la leche, "
+    "feo que te cagas, le pegó el árbol de la fealdad=árbol de la fealdad, se cayó del árbol de la fealdad=se cayó del árbol de los feos, "
+    "se dio con todas las ramas=le dio con todas las ramas, bichejo, criatura, chungo=chunga, "
+    "no se lo salta un gitano=que no se lo salta un gitano, no se lo salta un torero, no tiene un pase=no tiene ni un pase, "
+    "tiene buena personalidad=buena personalidad, es muy simpático, guapo por dentro, normalito=normalita, del montón, "
+    "feo pero con gracia, feo pero simpático, cardo de narices, cara de susto, cara de perro, cara de pocos amigos, cara de bulldog, "
+    "estantigua, mostrenco, zarrapastroso, hórrido, disforme, mal hecho=malhecho, malagestado=mal agestado, "
+    "tarasca, cuco, hombre del saco, espantapájaros, monigote, bodrio, gañán, chupacabras, bulldog, "
+    "más feo que el sobaco de un mono, más feo que el culo de un mono, más feo que un pie=feo como un pie, "
+    "más feo que una patada en los huevos=más feo que una patada en la boca, más feo que una nevera por detrás, "
+    "feo como un bicho, feo como un mono, más feo que un mono, feo como una noche sin luna, más feo que un camión de frente",
+ 4: "",
+ 5: "",
+},
+"tiene_timbre": {
+ 1: "puerta=puertas=puerta de casa, casa=casas, bici=bicicleta=bicis, teléfono=teléfonos, portero automático=portero=telefonillo=interfono, "
+    "colegio=cole=escuela, autobús=bus=autobuses, despertador=reloj despertador, reloj, móvil=teléfono móvil, piso=pisos, "
+    "tren, tranvía, ascensor, campana",
+ 2: "instituto=insti, recepción=hotel=recepción de hotel, mostrador, tienda=tiendas, portal, edificio, chalet=chalé, "
+    "videoportero, alarma=alarmas=alarma de incendios, alarma antirrobo, detector de humo, "
+    "microondas, horno, lavadora, secadora, lavavajillas=lavaplatos, temporizador de cocina=temporizador, reloj de cocina, "
+    "campanilla=campanilla de recepción=timbre de hotel, ring de boxeo=boxeo=combate de boxeo, campana de la iglesia, "
+    "concurso de la tele=concurso=pulsador de concurso=pulsador, Pasapalabra, Saber y ganar, Alta tensión, El precio justo, "
+    "metro, cercanías, taxi, patinete=patinete eléctrico, triciclo, coche, moto, "
+    "fábrica=sirena de fábrica, oficina, consulta=consulta del médico, hospital, cama de hospital, "
+    "llamador de enfermería, habitación de hospital, residencia=residencia de ancianos, avión=botón de llamada del avión, "
+    "teléfono fijo, teléfono antiguo, cabina=cabina telefónica, fax, walkie-talkie=walkie, buscapersonas=busca=pager, "
+    "reloj inteligente=smartwatch, voz=la voz, instrumento=instrumentos=instrumento musical, guitarra, piano, "
+    "violín, trompeta, saxofón, flauta, tambor, xilófono, cantante=cantantes, Alexa, "
+    "aula=clase, recreo, universidad, panadería=pastelería, carnicería, farmacia, farmacia de guardia, banco, "
+    "puerta de garaje=garaje, verja, cancela, iglesia, convento, monasterio, "
+    "cocina de restaurante=cocina, restaurante, bar, Correos, ayuntamiento, "
+    "fin de clase=timbre de salida, timbre de entrada, sirena, ambulancia, bomberos=camión de bomberos, policía=coche de policía, "
+    "carrito de los helados=furgoneta de los helados=heladero, afilador, caja registradora, caja fuerte, juguete=juguetes, "
+    "vigilabebés=intercomunicador=escucha bebés, campanilla de la puerta=campanita de la tienda, llamador=aldaba",
+ 3: "sello=sellos=timbre fiscal, póliza, papel timbrado=papel sellado, documento oficial, escritura, letra de cambio, "
+    "timbre de voz, oboe, clarinete, fagot, trompa, tuba, trombón, violonchelo=chelo, contrabajo, arpa, órgano, acordeón, gaita, "
+    "castañuelas, pandereta, batería, marimba, celesta, triángulo, carillón=carrillón, campanario, catedral, ermita, Big Ben, "
+    "reloj de pared, reloj de cuco=cuco, centralita, telégrafo, radio, "
+    "barco, faro, sirena de niebla, submarino, cuartel, cárcel=prisión, colegio mayor, residencia de estudiantes, internado, "
+    "guardería, academia, autoescuela, teatro=campana del teatro, cine, ópera, auditorio, frontón, "
+    "máquina del millón=pinball, recreativa=máquina recreativa, bingo, tragaperras, "
+    "Ahora caigo, Boom, Quién quiere ser millonario, Atrapa un millón, Jeopardy, "
+    "tostadora, freidora de aire=airfryer, panificadora, Thermomix=robot de cocina, olla exprés=olla express, nevera=frigorífico, "
+    "portería=conserje, palacio, mansión, campanilla del servicio=campanilla del mayordomo, Downton Abbey, "
+    "sillón de dentista, urgencias, vagón, coche cama, autobús urbano=botón de parada=parada solicitada, "
+    "funicular, teleférico, ferry, crucero, kiosco=quiosco, ferretería, mercería, zapatería, joyería, relojería, "
+    "botón del timbre=botón, Ring, mirilla digital, timbre inalámbrico, Congreso=timbre de votación, Senado, Parlamento, "
+    "juez=campanilla del juez, ding-dong=ding dong, gong, carrillón de la puerta, "
+    "locomotora, paso a nivel, semáforo sonoro=semáforo para ciegos, sirena antiaérea, simulacro, timbre de evacuación, "
+    "furgoneta de reparto, cartero, pantalla de turnos=turno, metrónomo",
+ 4: "",
+ 5: "",
+},
+"cancion_adele": {
+ 1: "Hello, Someone Like You=Someone Like U, Rolling in the Deep=Rolling, Set Fire to the Rain=Set Fire, Skyfall, Easy on Me, Rumour Has It=Rumor Has It, Chasing Pavements, "
+    "Make You Feel My Love, When We Were Young, Send My Love=Send My Love (To Your New Lover)=Send My Love to Your New Lover",
+ 2: "Turning Tables, Water Under the Bridge, Hometown Glory=Hometown, Love in the Dark, Remedy, Million Years Ago, All I Ask, I Drink Wine, "
+    "Oh My God, Hold On, To Be Loved, Cold Shoulder, Daydreamer, Right as Rain, Melt My Heart to Stone, Best for Last, "
+    "Don't You Remember=Dont You Remember, He Won't Go, Take It All, I'll Be Waiting, One and Only, Lovesong, I Miss You, "
+    "Sweetest Devotion, River Lea, Cry Your Heart Out, Woman Like Me, Love Is a Game, Strangers by Nature, My Little Love, "
+    "Can I Get It, Lay Me Down, Crazy for You, First Love, Tired, My Same",
+ 3: "All Night Parking, Hiding My Heart, Fool That I Am, Many Shades of Black, That's It I Quit I'm Moving On, "
+    "If It Hadn't Been for Love, Why Do You Love Me, Can't Let Go",
+ 4: "",
+ 5: "",
+},
+"personaje_monstruos": {
+ 1: "Sulley=Sullivan=James P. Sullivan=James Sullivan=Sully, Mike=Mike Wazowski=Wazowski, Boo, Randall=Randall Boggs, "
+    "Waternoose=Henry J. Waternoose=Henry Waternoose=señor Waternoose, Celia=Celia Mae, Roz, Yeti=el Abominable=Abominable Hombre de las Nieves",
+ 2: "Fungus=Jeff Fungus, George Sanderson=George, Needleman, Smitty, Jerry=Jerry Slugworth, agentes de la CDA=CDA, "
+    "Hardscrabble=decana Hardscrabble=Abigail Hardscrabble, Squishy=Scott Squibbles, Don Carlton=Don, Art, Terri y Terry=Terri=Terry, "
+    "Johnny Worthington=Johnny, Archie=Archie el cerdo, profesor Knight=Derek Knight, Sherri Squibbles=madre de Squishy, "
+    "Oozma Kappa=OK, Roar Omega Roar=ROR, Chet Alexander=Chet, Frank McCay, Javier Rios, Claire Wheeler, Brock Pearson, Carrie Williams, "
+    "Tylor Tuskmon=Tylor, Val Little=Val, Fritz, Duncan, Cutter, Millie, Roze, Thaddeus Bile=Bile, Ricky Plesuski, Charlie Proctor=Charlie",
+ 3: "Mike y Sulley",
+ 4: "",
+ 5: "",
+},
+"ciudad_japon": {
+ 1: "Tokio=Tokyo=Tokio-to, Kioto=Kyoto, Osaka, Hiroshima, Nagasaki, Yokohama, Nara, Sapporo, Kobe, Nagoya, Fukushima, Okinawa",
+ 2: "Fukuoka, Sendai, Kawasaki, Saitama, Chiba, Kitakyushu, Sakai, Niigata, Hamamatsu, Kumamoto, Sagamihara, Okayama, "
+    "Shizuoka, Kagoshima, Hakodate, Kanazawa, Nikko, Kamakura, Hakone, Himeji, Naha, Matsuyama, Takayama, Nagano, Matsumoto, "
+    "Aomori, Akita, Morioka, Yamagata, Kochi, Takamatsu, Tokushima, Toyama, Fukui, Gifu, Shirakawa-go=Shirakawa, "
+    "Narita, Ise, Wakayama, Otaru, Asahikawa, Kushiro, Obihiro, Miyajima=Itsukushima, Beppu, Oita, Miyazaki, Saga, Kurashiki, "
+    "Matsue, Tottori, Izumo, Utsunomiya, Mito, Maebashi, Kofu, Tsu, Otsu, Yamaguchi, Shimonoseki, Kagawa, "
+    "Shinjuku, Shibuya, "
+    "Fujiyoshida, Kawaguchiko, Kawagoe, Funabashi, Hachioji, Toyota, Toyohashi, Okazaki, Kurume, Uji",
+ 3: "Higashiosaka, Amagasaki, Nishinomiya, Fukuyama, Kure, Onomichi, Hirosaki, Hachinohe, Iwaki, Koriyama, "
+    "Aizuwakamatsu, Tsuruoka, Sakata, Ishinomaki, Kesennuma, Rikuzentakata, Hanamaki, Ichinoseki, Hiraizumi, Tono, "
+    "Kakunodate, Noshiro, Yokote, Joetsu, Nagaoka, Sado, Kashiwazaki, Takaoka, Himi, Wajima, Kaga, Komatsu, Tsuruga, "
+    "Obama, Maizuru, Fukuchiyama, Amanohashidate, Miyazu, Kameoka, Takatsuki, Hirakata, Toyonaka, Suita, Ibaraki, Neyagawa, "
+    "Yao, Kishiwada, Izumisano, Ashiya, Takarazuka, Akashi, Kakogawa, Ako, Toyooka, Kinosaki, Awaji, Sumoto, Naruto, "
+    "Anan, Imabari, Uwajima, Niihama, Saijo, Ozu, Uchiko, Kotohira, Marugame, Sakaide, Shodoshima, Naoshima, Tamano, "
+    "Tsuyama, Kasaoka, Bizen, Iwakuni, Hagi, Hofu, Ube, Shunan, Tokuyama, Iizuka, Dazaifu, Yanagawa, Omuta, "
+    "Karatsu, Arita, Imari, Sasebo, Isahaya, Omura, Shimabara, Unzen, Goto, Tsushima, Iki, Hitoyoshi, Yatsushiro, Aso, "
+    "Amakusa, Usuki, Yufu=Yufuin, Nobeoka, Miyakonojo, Nichinan, Takachiho, Kanoya, Ibusuki, Kirishima, Yakushima, Amami, "
+    "Ishigaki, Miyako=Miyakojima, Nago, Urasoe, Ginowan, Itoman, Tomakomai, Muroran, Noboribetsu, "
+    "Chitose, Ebetsu, Kitami, Abashiri, Wakkanai, Nemuro, Furano, Biei, Niseko, Rumoi, Machida, Fuchu, Chofu, "
+    "Mitaka, Musashino, Tachikawa, Ome, Kawaguchi, Tokorozawa, Koshigaya, Kasukabe, Kumagaya, Chichibu, "
+    "Matsudo, Kashiwa, Ichikawa, Urayasu, Kisarazu, Choshi, Tateyama, Kamogawa, Yokosuka, Fujisawa, Hiratsuka, Odawara, "
+    "Atami, Ito, Shimoda, Numazu, Fuji, Fujinomiya, Gotemba, Mishima, Kakegawa, Iwata, Kosai, Toyokawa, Kariya, Anjo, "
+    "Ichinomiya, Kasugai, Inuyama, Seto, Tokoname, Handa, Gamagori, Ogaki, Seki, Gujo, Gero, Hida=Hida-Takayama, "
+    "Yokkaichi, Suzuka, Kuwana, Matsusaka, Toba, Nabari, Iga, Shingu, Tanabe, Shirahama, Koya=Koyasan, Yoshino, "
+    "Kashihara, Ikoma, Hikone, Nagahama, Kusatsu, Omihachiman, Koka, Ueda, Saku, Suwa, Ina, Iida, Karuizawa, Hakuba, "
+    "Fujikawaguchiko, Ashikaga, Tochigi, Oyama, Nasu, Tsukuba, Hitachi, Kasama, Takasaki, Kiryu, Ota, "
+    "Kusatsu Onsen, Minakami",
+ 4: "",
+ 5: "",
+},
+"animal_asia": {
+ 1: "panda=oso panda=panda gigante, tigre=tigre de Bengala=tigre siberiano, elefante asiático=elefante=elefante indio, orangután, "
+    "yak, camello=camello bactriano, dragón de Komodo, cobra=cobra real, pavo real, panda rojo, leopardo de las nieves, mono=macaco",
+ 2: "gibón, tarsero, tapir malayo=tapir, rinoceronte indio=rinoceronte=rinoceronte de Java=rinoceronte de Sumatra, búfalo de agua=búfalo, "
+    "oso malayo, oso tibetano=oso negro asiático=oso negro, ciervo, cabra, oso bezudo, leopardo, pantera negra, leopardo nebuloso, guepardo asiático, león asiático, "
+    "tigre de Sumatra, tigre de Malasia, macaco japonés=mono de las nieves, mono narigudo, mono dorado=mono de nariz chata, langur, "
+    "loris=loris perezoso, pangolín, cálao, faisán, gallo bankiva=gallo, grulla de Manchuria=grulla, mandarín=pato mandarín, "
+    "pitón=pitón reticulada=pitón birmana, krait, víbora de Russell, gavial, cocodrilo de agua salada=cocodrilo, "
+    "rata, ciervo sika, ciervo almizclero, muntíaco, chital=ciervo axis, sambar, banteng, gaur, nilgó, antílope tibetano=chiru, "
+    "takin, onagro, kiang, caballo de Przewalski, saiga, argalí, íbice siberiano, markhor, serau, goral, lobo, chacal, dhole=perro salvaje asiático, "
+    "mangosta, civeta, binturong, nutria, irbis, lince, gato de Pallas=manul, gato pescador, gato leopardo, "
+    "dugongo, delfín del Irrawaddy, baiji=delfín del Yangtsé, salamandra gigante china=salamandra gigante, "
+    "pez koi=carpa koi=koi, pez dorado, pez betta=luchador de Siam, gusano de seda, mantis orquídea, "
+    "periquito, loro, minah, águila, garza, flamenco, ganso, cisne, cuervo, gorrión, "
+    "hámster=hámster ruso=hámster dorado, jerbo, ardilla voladora, conejo, liebre",
+ 3: "saola, kouprey, tamaraw, anoa, babirusa, cerdo barbudo, ciervo ratón=chevrotain, ciervo de Eld, ciervo del padre David, "
+    "ciervo porcino, gato de Borneo, gato de cabeza plana, gato de Temminck, gato jaspeado, gato de la jungla, "
+    "lirón, marta de garganta amarilla, tejón melero, tejón japonés, perro mapache=tanuki, zorro rojo, zorro de Bengala, "
+    "zorro tibetano, oso de Gobi, gacela de Mongolia, gacela persa, tahr, bharal=cabra azul, urial, "
+    "macaco rhesus, macaco de cola de león, macaco cangrejero, siamang, mono de hocico chato, "
+    "lémur volador=colugo, musaraña arborícola=tupaya, rata topo, puercoespín, "
+    "salamandra gigante japonesa, tritón cocodrilo, rana de árbol, cobra escupidora, víbora de Wagler, culebra voladora, "
+    "lagarto monitor=varano, gecko=geco=gecko tokay, dragón volador, dragón de agua chino, tortuga de caparazón blando, "
+    "tortuga estrellada, cálao bicorne, faisán dorado, faisán plateado, argo real, pavo real verde, tragopán, "
+    "periquito de Alejandro=loro de Alejandro, martín pescador, mainate, bulbul, drongo, "
+    "cocodrilo siamés, cocodrilo de las marismas, falso gavial, delfín del Ganges, marsopa sin aleta, "
+    "tiburón ballena, manta raya, pez globo=fugu, pez arquero, pez payaso, "
+    "escarabajo Hércules, escarabajo rinoceronte, mariposa atlas=polilla atlas, avispa gigante asiática=avispón asiático=avispa asiática, "
+    "ciempiés gigante, escorpión, tarántula, araña, sanguijuela, mosquito",
+ 4: "",
+ 5: "",
+},
+"en_supermercado": {
+ 1: "comida, carro=carrito=carro de la compra, cesta=cestas, caja=cajas, cajero=cajera=cajeros, fruta=frutas, verdura=verduras, "
+    "pan, leche, carne, pescado, bebidas, ofertas=oferta, bolsas=bolsa, estanterías=estantes, pasillos=pasillo, gente=clientes",
+ 2: "frutería, carnicería, pescadería, charcutería, panadería, congelados=arcón congelador=congeladores, neveras=nevera, "
+    "lácteos, yogures=yogur, huevos, queso, jamón, embutido, fiambre, pollo, agua, refrescos, cerveza, vino, zumos=zumo, "
+    "galletas, cereales, chocolate, café, té, azúcar, sal, aceite, vinagre, arroz, pasta, legumbres, conservas=latas, "
+    "patatas, patatas fritas=snacks, chuches=golosinas, helados, pizzas=pizza, platos preparados, productos de limpieza=limpieza, "
+    "detergente, lejía, papel higiénico, servilletas, champú, gel, pasta de dientes=dentífrico, desodorante, compresas, pañales, "
+    "comida para perros=comida de mascotas, reponedor=reponedores, guardia de seguridad=seguridad=vigilante, "
+    "encargado, dependiente=dependientes, carnicero, pescadero, frutero, panadero, charcutero, "
+    "caja de autocobro=autocobro=autopago=cajas automáticas, cinta=cinta de la caja, datáfono, tarjeta, dinero, monedas, "
+    "ticket=tique=tiquet=recibo, precios=etiquetas=etiquetas de precio, código de barras=lector de código de barras, escáner, báscula=balanza, "
+    "número=turno=dispensador de números=coger número, cola=colas, carteles, folletos=catálogo, tarjeta de cliente=tarjeta de puntos, "
+    "puerta automática, aparcamiento=parking, carros en fila, monedas para el carro, guantes=guantes de plástico, "
+    "bolsas de fruta=bolsas de plástico, cupones=cupón, 2x1, marca blanca, Hacendado, Mercadona, Carrefour, Lidl, Dia, Alcampo, Eroski, "
+    "música=hilo musical, megafonía, cámaras, alarma, chicles=chicles de la caja, pilas, revistas, flores, "
+    "productos frescos, pasillo de bebés, perfumería, droguería, bazar, menaje, sección ecológica, "
+    "panes de molde=pan de molde, bollería, dulces, harina, levadura, especias, salsas, kétchup=ketchup, mayonesa, mostaza, "
+    "tomate frito, atún, sardinas, aceitunas, frutos secos, pipas, bombones, turrones, polvorones",
+ 3: "sushi=puesto de sushi, zumo de naranja natural=máquina de zumo, horno de pan=horno, pollos asados=pollo asado, "
+    "sección de comida preparada=comida para llevar, cafetería, bar, zona de degustación=degustación=promotora=azafata, "
+    "cava, licores, whisky, ginebra, ron, vodka, cubitos de hielo=hielo, "
+    "mostrador, vitrina, expositor, cabecera de góndola=góndola, isla, palés=palets, cajas de cartón, transpaleta, toro=carretilla, "
+    "almacén, muelle de carga, camión, repartidor, compra online=pedido online=pedidos, preparador de pedidos, "
+    "punto de recogida, taquillas=consigna, baño=aseos, fuente de agua, desfibrilador, extintor, salida de emergencia, "
+    "cesta de oferta=cesta de rebajas, productos a punto de caducar=fecha de caducidad=caducidad, descuento=pegatina de descuento, "
+    "cartel de oferta, precio por kilo, precio por litro, IVA, devolución=devoluciones, hoja de reclamaciones, atención al cliente, "
+    "cajero automático, máquina de reciclaje=máquina de envases=reciclaje, contenedor de pilas, papelera, "
+    "recogida de alimentos=banco de alimentos, carro de bebé, carro pequeño, carrito con ruedas, carro de dos pisos, "
+    "carro infantil=carro de coche para niños, sillita para bebés, mopa, fregona, limpiador, cartel de suelo mojado, "
+    "lechuga, tomate, cebolla, plátano, manzana, naranja, pera, uvas, fresas, melón, sandía, piña, aguacate, "
+    "ternera, cerdo, cordero, chuletas, filetes, carne picada, salchichas, hamburguesas, merluza, salmón, gambas, mejillones, "
+    "pulpo, calamares, bacalao, lomo, chorizo, salchichón, mortadela, pavo, "
+    "Nocilla, Nutella, ColaCao=Cola Cao, Nesquik, Coca-Cola=Coca Cola, Fanta, Aquarius, Mahou, Estrella Galicia, "
+    "pañuelos, cuchillas, maquinillas, tampones, toallitas, biberones, potitos, leche de fórmula, "
+    "pienso, arena para gatos, fregasuelos, suavizante, lavavajillas, estropajo, bayetas, bolsas de basura, "
+    "papel de aluminio=papel albal, papel film, papel de cocina, velas, cerillas, mecheros, bombillas, "
+    "tuppers, Aldi, Consum, Ahorramas, BM, Gadis, Froiz, Hipercor, El Corte Inglés, Supercor, Caprabo, Bonpreu, Condis, "
+    "Covirán=Coviran, Spar, Simply, Masymas, Family Cash, Lupa, Alimerka, Carrefour Express, "
+    "listas de la compra=lista de la compra, señora mayor, niños, abuelos, colado=colarse, gente que se cuela",
+ 4: "",
+ 5: "",
+},
+})
