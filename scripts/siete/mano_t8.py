@@ -6198,3 +6198,254 @@ MANO.update({
  5: "",
 },
 })
+
+MANO.update({
+"forma_amigo": {
+ 1: "amigo=amiga=amigos=amigas, colega=colegas, compañero=compañera=compañeros, tío=tía, tronco=tronca, socio=socia, "
+    "compi=compis, colegui=coleguis, hermano=hermana=hermanos, bro=brother=brothers, mejor amigo=mejor amiga=bff, "
+    "compadre=compadres, pana=panas, amiguete=amiguetes=amiguito=amiguita",
+ 2: "compinche=compinches, camarada=camaradas, cuate=cuates, parcero=parce=parcera, carnal=carnala, broder=bróder=brou, "
+    "hermanito=hermanita, sis=sister, besti=bestie=besty=bestis, amigui=amiguis, alma gemela, uña y carne=uña y mugre, "
+    "inseparable=inseparables, confidente, aliado=aliada, allegado=allegada, compa=compas, comadre, "
+    "compañero de piso=compi de piso, compañero de clase=compi de clase, compañero de trabajo=compi de trabajo, "
+    "amigo del alma=amiga del alma, amigo íntimo=amiga íntima=íntimo=íntima, amigo de toda la vida=amiga de toda la vida, "
+    "amigo de la infancia=amiga de la infancia, amigo de verdad=amigo verdadero, amigo de confianza, "
+    "coleguita=coleguilla=colegueta, tronqui=tronquete, primo=prima, tete=tet, nano=nana, macho, nen=nena, chamo=chama, "
+    "cómplice, partner, amigote=amigotes, amigacho=amigachos",
+ 3: "pata, causa, mae, asere, ñaño=ñaña, llave, compay, valedor, manín=manina, manito=mano, "
+    "follamigo=follamiga=amigo con derecho a roce=amigo con derechos=amigovio=amigovia, amigo invisible, amigo imaginario, "
+    "amigo por correspondencia, escudero=fiel escudero, compañero de fatigas, compañero de batallas, compañero de viaje, "
+    "compañero de armas=hermano de armas, compañero de pupitre, compañero de juergas=compañero de farra, compañero de equipo, "
+    "hermano de otra madre, hermano de sangre, friend=friends, buddy, pal, mate, ami, amico, amic, lagun, "
+    "gomía, cumpa, yunta, adlátere, conmilitón, cofrade, correligionario, contertulio, conocido=conocida",
+ 4: "amigazo=amigaza, amiguísimo=amiguísima, carnalito, compañerito=compañerita, consocio, colleguita, "
+    "amigo del colegio, amigo del barrio, amigo del pueblo, amigo de clase, amigo de fiesta, amigo de Instagram, "
+    "amigo de Facebook, amigo virtual, amigo online, best friend, buddy buddy, homie, dude, bro de mi vida, "
+    "pibe, compadrito, colega del alma",
+ 5: "fratello, Freund, amigo entrañable, acompañante, camarada de armas, colega de profesión, colega de trabajo, "
+    "socio de negocios, compañero de aventuras, compañero de vida, amigo fiel, amigo leal",
+},
+"tiene_ventanas": {
+ 1: "casa=casas, coche=coches, edificio=edificios, avión=aviones, tren=trenes, autobús=autobuses=bus, piso=pisos, "
+    "habitación=habitaciones=cuarto, oficina=oficinas, colegio=escuela, tienda=tiendas, barco=barcos, rascacielos, "
+    "iglesia, castillo, Windows=sistema operativo Windows=ordenador=ordenadores",
+ 2: "hospital, catedral, furgoneta, camión, caravana=autocaravana=camper, tranvía, metro, taxi, ambulancia, "
+    "coche de policía, helicóptero, avioneta, cabaña, chalet=chalé, ático, buhardilla, cocina, salón, dormitorio, "
+    "baño=cuarto de baño, aula=clase, biblioteca, museo, hotel, palacio, ayuntamiento, estación, aeropuerto, "
+    "centro comercial, cafetería, restaurante, bar, banco, comisaría, nave espacial, cohete, tractor, grúa, "
+    "cabina de teléfono, ascensor, teleférico, telecabina, noria, casa de muñecas, casita del árbol=casa del árbol, "
+    "caseta, quiosco=kiosco, invernadero, tienda de campaña, yate, crucero, ferry, velero, cárcel=prisión, convento, "
+    "monasterio, mezquita, sinagoga, templo, fábrica, granja, rulot=roulotte, casa rural, masía, cortijo, bloque de pisos, "
+    "torre, faro, teatro, estadio, sobre=sobres, escaparate=escaparates, microondas, horno, lavadora, autocar, limusina, "
+    "todoterreno, monovolumen, furgo, AVE, cercanías, tren de alta velocidad, submarino",
+ 3: "ojo de buey, claraboya=tragaluz, buque, portaaviones, trasatlántico, camarote, carroza=carruaje=diligencia, "
+    "góndola, funicular, tren cremallera, minibús, dirigible=zepelín, estación espacial=ISS=Estación Espacial Internacional, "
+    "cápsula espacial, transbordador espacial, módulo lunar, torre de control, garita, atalaya, campanario, mansarda, "
+    "desván, cobertizo, caseta de obra, barracón, chabola, ermita, capilla, basílica, mezquita, pastelería, panadería, "
+    "farmacia, peluquería, gimnasio, guardería, instituto, universidad, facultad, hangar, nave industrial, taller, "
+    "secadora, calendario de adviento, sobre de ventanilla, taquilla=ventanilla, cabina de peaje=peaje, food truck, "
+    "camión de bomberos, coche de bomberos, autobús escolar, autobús de dos pisos, tren de vapor, locomotora, vagón, "
+    "cabina del camión=cabina, puente de mando, dúplex, loft, estudio, apartamento, adosado, casa de campo, refugio, "
+    "albergue, hostal, pensión, motel, mansión, villa, pazo, caserío, alquería, barraca, "
+    "navegador=ventanas del navegador, programa de ordenador",
+ 4: "casa de Barbie, casita de juguete, maqueta, casa de Lego=Lego, caja de muñeca, caja de pasta=caja de espaguetis, "
+    "caja de galletas, carroza de Cenicienta, coche de juguete, nave nodriza, Halcón Milenario, "
+    "minarete, colegiata, alcázar, fortaleza, torreón, molino, molino de viento, granero, establo, cuadra, palomar, "
+    "observatorio, planetario, laboratorio, quirófano, sala de interrogatorios, "
+    "puerta=puertas, portal, vestíbulo, galería, invernadero, mirador, balcón, terraza acristalada, porche acristalado, "
+    "vidriera, rosetón, tren de juguete, autobús turístico, barco de pasajeros, catamarán, hidroavión, jet privado, "
+    "camión cisterna, hormigonera, excavadora, cosechadora, carretilla elevadora, tanque, batiscafo",
+ 5: "nariz=ventanas de la nariz=ventanas nasales, oído=oído interno=ventana oval=ventana redonda, "
+    "programa=apps, Excel, Word, sobre de carta, factura, carta del banco, funda de móvil con ventana, "
+    "caja de juguete, envase, embalaje, horno de pan, horno microondas, estufa de leña=chimenea con cristal, "
+    "puerta de horno, puerta del microondas, "
+    "casa encantada, Casa Blanca, Empire State, Burj Khalifa, Sagrada Familia, El Escorial, Alhambra, "
+    "Rapunzel=torre de Rapunzel, castillo de Disney, Hogwarts, Titanic, Orient Express, Hogwarts Express",
+},
+})
+
+MANO.update({
+"cancion_alboran": {
+ 1: "Solamente tú=Solamente tu, Perdóname=Perdoname, Miedo, Te he echado de menos, Por fin, Saturno, Prometo, Tanto, "
+    "La llave, No vaya a ser, Pasos de cero, Recuérdame=Recuerdame",
+ 2: "Quién=Quien, El beso, Éxtasis=Extasis, Dónde está el amor=Donde esta el amor, Vívela=Vivela, Caramelo, "
+    "Desencuentro, Deja de volverme loca, Tu refugio, Vuelvo a verte, Está permitido=Esta permitido, "
+    "Quimera, La escalera, Boca de hule, Si hubieras querido, Tabú=Tabu, La cuarta hoja=La cu4rta hoja",
+ 3: "Perdóname con Carminho=Perdoname con Carminho, "
+    "Dónde está el amor con Jesse y Joy, Vuelvo a verte con Malú=Vuelvo a verte con Malu, "
+    "Tabú con Ava Max=Tabu con Ava Max, La cuarta hoja con Aitana y Sebastián Yatra",
+ 4: "",
+ 5: "",
+},
+"personaje_looney": {
+ 1: "Bugs Bunny=Bugs=Bugs Bunny el conejo=el conejo de la suerte, Pato Lucas=Lucas=Daffy Duck=Daffy, "
+    "Porky=Porky Pig=el cerdito Porky=cerdito Porky, Piolín=Piolin=Tweety, Silvestre=Sylvester=el gato Silvestre=gato Silvestre, "
+    "Correcaminos=Road Runner=el correcaminos, Coyote=Wile E. Coyote=el coyote=Wile E Coyote, "
+    "Taz=Demonio de Tasmania=Taz el demonio de Tasmania=Tasmanian Devil, Speedy González=Speedy Gonzalez=Speedy, "
+    "Lola Bunny=Lola, Pepe Le Pew=Pepe le Pew=Pepe Le Piu=la mofeta, Elmer Gruñón=Elmer Grunon=Elmer=Elmer Fudd",
+ 2: "Sam Bigotes=Yosemite Sam=Sam, Gallo Claudio=Claudio=Foghorn Leghorn, Marvin el Marciano=Marvin=Marvin the Martian=el marciano, "
+    "Abuelita=Granny=la abuelita, Héctor=Hector=Hector el bulldog=el bulldog, Gossamer=el monstruo peludo, "
+    "Michigan J. Frog=la rana Michigan=rana Michigan=la rana cantante, Henery Hawk=el halcón Henery=Henery, "
+    "Ralph Wolf=Ralph el lobo=el lobo Ralph, Sam Sheepdog=Sam el perro pastor=el perro pastor, "
+    "Penélope=Penelope=Penelope Pussycat=la gata Penélope, Cecil=Cecil la tortuga=la tortuga Cecil, "
+    "Charlie Dog=Charlie el perro, Pete Puma=Pete el puma, Barnyard Dawg=el perro del corral, "
+    "Hippety Hopper=el canguro, Slowpoke Rodríguez=Slowpoke Rodriguez=Lento Rodríguez, "
+    "Bruja Hazel=Witch Hazel=Hazel=la bruja Hazel, Beaky Buzzard=el buitre, K-9=K9=el perro de Marvin, "
+    "Duck Dodgers=Dodgers, Petunia Pig=Petunia, Taz chica=She-Devil=Tasmanian She-Devil, "
+    "Buster Bunny=Buster, Babs Bunny=Babs, Plucky Duck=Plucky, Hamton, Elmyra, Montana Max, Dizzy Devil, Furrball, "
+    "Gogo Dodo, Fifi La Fume, Monstars, Swackhammer=Mister Swackhammer, Michael Jordan, LeBron James",
+ 3: "Bosko, Buddy, Beans, Inki, Sniffles, Claude Cat=el gato Claude, Hubie y Bertie=Hubie=Bertie, Marc Antony, Pussyfoot, "
+    "Cool Cat, Merlin the Magic Mouse, Bunny y Claude, Blacque Jacque Shellacque, Nasty Canasta, Rocky y Mugsy=Rocky=Mugsy, "
+    "Willoughby, The Crusher, Toro el toro, Egghead, Gabby Goat, Ham y Ex, Piggy, Conrad the Cat, Minah Bird, "
+    "Instant Martians=los marcianos instantáneos, Count Bloodcount=conde Bloodcount, Mac y Tosh=los topos Mac y Tosh, "
+    "los Goofy Gophers, Sweetie, Shirley the Loon, Calamity Coyote, Little Beeper, Fowlmouth, Concord Condor, "
+    "Tina Russo, Ace Bunny, Lexi Bunny, Danger Duck, Rev Runner, Tech E. Coyote, Slam Tasmanian, Loonatics, "
+    "Baby Bugs, Baby Lucas=Baby Daffy, Baby Taz, Baby Piolín=Baby Tweety, Baby Silvestre=Baby Sylvester, Baby Lola, "
+    "Silvestre Junior=Sylvester Junior",
+ 4: "",
+ 5: "",
+},
+})
+
+MANO.update({
+"ciudad_brasil": {
+ 1: "São Paulo=Sao Paulo=San Pablo=San Paulo, Río de Janeiro=Rio de Janeiro=Río=Rio, Brasilia=Brasília, "
+    "Salvador=Salvador de Bahía=Salvador de Bahia=Bahía=Bahia, Fortaleza, Recife, Manaos=Manaus, Belo Horizonte, "
+    "Curitiba, Porto Alegre=Puerto Alegre, Florianópolis=Florianopolis",
+ 2: "Belém=Belem=Belén do Pará=Belém do Pará, Natal, Foz do Iguaçu=Foz do Iguacu=Foz de Iguazú=Foz de Iguazu=Iguazú=Iguazu=Iguaçu, Santos, "
+    "Campinas, Goiânia=Goiania, São Luís=Sao Luis=San Luis de Marañón, Maceió=Maceio, João Pessoa=Joao Pessoa, "
+    "Teresina, Aracaju, Vitória=Vitoria, Cuiabá=Cuiaba, Campo Grande, Porto Velho, Macapá=Macapa, Boa Vista, Palmas, "
+    "Rio Branco, Niterói=Niteroi, Guarulhos, Petrópolis=Petropolis, Paraty=Parati, Búzios=Buzios=Armação dos Búzios, "
+    "Ouro Preto, Olinda, Porto Seguro, Ilhéus=Ilheus, Juiz de Fora, Ribeirão Preto=Ribeirao Preto, Uberlândia=Uberlandia, "
+    "Sorocaba, Joinville, Blumenau, Londrina, Maringá=Maringa, Pelotas, Caxias do Sul, Santo André=Santo Andre, "
+    "São Bernardo do Campo=Sao Bernardo do Campo, Osasco, Duque de Caxias, Nova Iguaçu=Nova Iguacu, "
+    "São Gonçalo=Sao Goncalo, Feira de Santana, Campina Grande, Jericoacoara, Gramado, Angra dos Reis, "
+    "Fernando de Noronha, São José dos Campos=Sao Jose dos Campos, Jundiaí=Jundiai, Cabo Frio, Arraial do Cabo, "
+    "Balneário Camboriú=Balneario Camboriu=Camboriú, Ubatuba, Guarujá=Guaruja, Ilhabela, Bonito, Manaus",
+ 3: "Petrolina, Juazeiro, Mossoró=Mossoro, Santarém=Santarem, Bauru, Piracicaba, Taubaté=Taubate, Volta Redonda, "
+    "Campos dos Goytacazes, Itajaí=Itajai, Chapecó=Chapeco, Cascavel, Ponta Grossa, Santa Maria, Canoas, Novo Hamburgo, "
+    "Anápolis=Anapolis, Montes Claros, Ipatinga, Governador Valadares, Uberaba, Divinópolis=Divinopolis, Sete Lagoas, "
+    "Diamantina, Tiradentes, Mariana, Congonhas, Lençóis=Lencois, Corumbá=Corumba, Dourados, Rondonópolis=Rondonopolis, "
+    "Sinop, Ji-Paraná=Ji-Parana, Imperatriz, Caruaru, Garanhuns, Arapiraca, Vitória da Conquista=Vitoria da Conquista, "
+    "Itabuna, Camaçari=Camacari, Lauro de Freitas, Parintins, Tabatinga, Marabá=Maraba, Altamira, Parauapebas, Ananindeua, "
+    "Vila Velha, Serra, Cariacica, Guarapari, São Vicente=Sao Vicente, Praia Grande, Bertioga, Campos do Jordão=Campos do Jordao, "
+    "Aparecida, Holambra, Franca, São Carlos=Sao Carlos, Araraquara, Presidente Prudente, Marília=Marilia, Limeira, "
+    "Americana, Barueri, Diadema, Mauá=Maua, Carapicuíba=Carapicuiba, Mogi das Cruzes, Itaquaquecetuba, Taboão da Serra, "
+    "Suzano, Belford Roxo, São João de Meriti=Sao Joao de Meriti, Nova Friburgo, Teresópolis=Teresopolis, Macaé=Macae, "
+    "Resende, Barra Mansa, Itaboraí=Itaborai, Juazeiro do Norte, Sobral, Crato, Caucaia, Maracanaú=Maracanau, "
+    "Parnaíba=Parnaiba, Bagé=Bage, Uruguaiana, Rio Grande, Passo Fundo, Gravataí=Gravatai, Viamão=Viamao, "
+    "Jaboatão dos Guararapes=Jaboatao dos Guararapes, Contagem, Betim, Porto de Galinhas, Maragogi, Pipa, Itacaré=Itacare, "
+    "Morro de São Paulo, Trancoso, Canoa Quebrada, Arraial d'Ajuda, Ilha Grande, Bombinhas, Garopaba, Torres, "
+    "Canela, Bento Gonçalves=Bento Goncalves, Pirenópolis=Pirenopolis, Alto Paraíso de Goiás, Chapada dos Guimarães, "
+    "Barreirinhas, São Sebastião=Sao Sebastiao, Paranaguá=Paranagua, Foz, Guaíra=Guaira",
+ 4: "Cachoeiro de Itapemirim, Linhares, Colatina, Teixeira de Freitas, Eunápolis=Eunapolis, Jequié=Jequie, Alagoinhas, "
+    "Barreiras, Luís Eduardo Magalhães, Paulo Afonso, Juazeiro da Bahia, Santo Antônio de Jesus, Valença, Cruz das Almas, "
+    "Vitória de Santo Antão, Cabo de Santo Agostinho, Paulista, Igarassu, Goiana, Serra Talhada, Arcoverde, "
+    "Patos, Sousa, Cajazeiras, Bayeux, Santa Rita, Parnamirim, Caicó=Caico, Açu, Iguatu, Quixadá=Quixada, Crateús, "
+    "Picos, Floriano, Timon, Caxias, Codó, Bacabal, Açailândia, Balsas, São José de Ribamar, Castanhal, Abaetetuba, "
+    "Cametá, Bragança, Itaituba, Redenção, Tucuruí, Itacoatiara, Manacapuru, Tefé, Coari, Humaitá, Cruzeiro do Sul, "
+    "Araguaína=Araguaina, Gurupi, Porto Nacional, Rio Verde, Jataí, Catalão, Itumbiara, Luziânia, Águas Lindas de Goiás, "
+    "Aparecida de Goiânia, Valparaíso de Goiás, Formosa, Caldas Novas, Três Lagoas, Ponta Porã, Naviraí, Várzea Grande, "
+    "Cáceres, Barra do Garças, Tangará da Serra, Lucas do Rio Verde, Sorriso, Vilhena, Ariquemes, Cacoal, "
+    "Poços de Caldas, Pouso Alegre, Varginha, Lavras, Barbacena, São João del-Rei=Sao Joao del Rei, Conselheiro Lafaiete, "
+    "Itabira, Teófilo Otoni, Patos de Minas, Araxá=Araxa, Passos, Muriaé, Ubá, Viçosa, Itajubá, Poá, Cotia, Itapevi, "
+    "Embu das Artes, Hortolândia, Sumaré, Indaiatuba, Itu, Salto, Atibaia, Bragança Paulista, Jacareí, Pindamonhangaba, "
+    "Guaratinguetá, Lorena, Caraguatatuba, São José do Rio Preto, Araçatuba, Birigui, Botucatu, Ourinhos, Assis, "
+    "Itapetininga, Registro, Rio Claro, São Caetano do Sul, Ribeirão Pires, Santana de Parnaíba, Angra, Paracambi, "
+    "Queimados, Nilópolis, Mesquita, Magé, Maricá, Saquarema, Araruama, Rio das Ostras, Itaperuna, Três Rios, "
+    "Foz do Iguaçu, Toledo, Guarapuava, Apucarana, Arapongas, Umuarama, Paranavaí, Campo Mourão, Francisco Beltrão, "
+    "Pato Branco, São José dos Pinhais, Colombo, Araucária, Lages, Criciúma=Criciuma, Tubarão, Palhoça, São José, "
+    "Brusque, Jaraguá do Sul, Rio do Sul, Concórdia, Joaçaba, Erechim, Santa Cruz do Sul, Lajeado, Santo Ângelo, "
+    "Santana do Livramento, Alegrete, Cachoeira do Sul, São Leopoldo, Sapucaia do Sul, Esteio, Alvorada, Cachoeirinha",
+ 5: "Ouro Branco, Sabará, Caeté, Nova Lima, Santa Luzia, Ribeirão das Neves, Vespasiano, Lagoa Santa, Brumadinho, "
+    "São Lourenço, Caxambu, Monte Verde, Penedo, Visconde de Mauá, Vassouras, Valença do Rio, Conservatória, "
+    "Cunha, São Luiz do Paraitinga, Paraibuna, Iguape, Cananéia, Ilha Comprida, Peruíbe, Itanhaém, Mongaguá, "
+    "Brotas, São Pedro, Águas de Lindóia, Serra Negra, Socorro, Amparo, Pedreira, Embu, Mairiporã, Nazaré Paulista, "
+    "Penha, Navegantes, Porto Belo, Imbituba, Laguna, Urubici, São Joaquim, Nova Petrópolis, Cambará do Sul, "
+    "São Miguel das Missões, Chuí, Jaguarão, Antonina, Morretes, Guaratuba, Matinhos, Pontal do Paraná, Ilha do Mel, "
+    "Tibau do Sul, São Miguel do Gostoso, Galinhos, Touros, Cumbuco, Aquiraz, Beberibe, Camocim, Jijoca de Jericoacoara, "
+    "Tutóia, Santo Amaro do Maranhão, Alcântara, Salinópolis, Soure, Alter do Chão, Novo Airão, Presidente Figueiredo, "
+    "Barcelos, São Gabriel da Cachoeira, Oiapoque, Pacaraima, Xapuri, Brasileia, Guajará-Mirim, Chapada Diamantina, "
+    "Mucugê, Igatu, Caravelas, Prado, Cumuruxatiba, Santa Cruz Cabrália, Canavieiras, Una, Barra Grande, Maraú, "
+    "Itacimirim, Praia do Forte, Mata de São João, Cachoeira, São Félix, Penedo de Alagoas, Piranhas, São Miguel dos Milagres, "
+    "Japaratinga, Barra de São Miguel, Marechal Deodoro, Tamandaré, Sirinhaém, Ipojuca, Itamaracá, Conde, Pitimbu, "
+    "Cabedelo, Baía Formosa, Areia Branca, Natividade, Mateiros, Pirenópolis, Cidade de Goiás=Goiás, São Jorge, "
+    "Nobres, Poconé, Bonito de Mato Grosso, Miranda, Aquidauana, Jardim, Ladário",
+},
+"animal_bajo_tierra": {
+ 1: "topo=topos, lombriz=lombrices=gusano=gusanos, conejo=conejos, hormiga=hormigas, ratón=raton=ratones, rata=ratas, "
+    "suricata=suricato=suricatas=suricatos, marmota=marmotas, tejón=tejon=tejones, zorro=zorros, serpiente=serpientes, "
+    "escarabajo=escarabajos, termita=termitas",
+ 2: "lombriz de tierra=gusano de tierra, tarántula=tarantula, ardilla terrestre=ardilla de tierra=ardilla listada=chipmunk=ardilla=ardillas, "
+    "perrito de las praderas=perritos de las praderas, armadillo, ornitorrinco, wombat=uombat, "
+    "tortuga del desierto=tortuga gopher=tortuga=tortugas, cigarra=cigarras=chicharra, grillotopo=grillo topo=alacrán cebollero, grillo, "
+    "larva=larvas, cochinilla=bicho bola, ciempiés=ciempies, milpiés=milpies, escorpión=escorpion=alacrán=alacran, "
+    "hámster=hamster, jerbo=jerbos, topillo=topillos=ratón de campo, rata topo=rata topo desnuda=rata lampiña, "
+    "tuza=gopher, musaraña=musarana, fénec=fenec=feneco=zorro del desierto, mangosta, tejón de la miel=ratel, "
+    "pangolín=pangolin, cerdo hormiguero=oricteropo, chinchilla, vizcacha, escarabajo pelotero=escarabajo estercolero, "
+    "araña=arañas, oso=osos, sapo=sapos, rana=ranas, avispa=avispas, abejorro=abejorros, cangrejo=cangrejos, "
+    "salamandra, puercoespín=puercoespin, conejo de campo, conejo salvaje, hiena=hienas, lobo=lobos",
+ 3: "lechuza de madriguera=mochuelo de madriguera=búho de madriguera, frailecillo=frailecillos, "
+    "pingüino de Magallanes=pinguino de Magallanes, abejaruco, martín pescador=martin pescador, avión zapador, "
+    "cecilia=cecilias, anfisbena=culebrilla ciega, gusano blanco=gallina ciega, nematodo=nematodos, "
+    "hormiga león, almeja=almejas, navaja=navajas, berberecho=berberechos, pez pulmonado, degú=degu, tuco-tuco=tucotuco, "
+    "bilby=bilbi, dragón de Komodo, cocodrilo, cangrejo violinista, lagartija, eslizón, culebra, boa de arena, "
+    "víbora cornuda=víbora del desierto, sapo de espuelas, sapo excavador, rana excavadora, cigarra periódica, "
+    "hormiga cortadora=hormigas cortadoras de hojas, hormiga roja, hormiga de fuego, abeja minera=abejas solitarias, "
+    "avispa excavadora, escarabajo rinoceronte, larva de escarabajo, oruga, crisálida=pupa, "
+    "conejo europeo, ardilla de Belding, ardilla terrestre de California, marmota alpina, hurón de patas negras, "
+    "zorro ártico, zorro rojo, coyote, castor, rata canguro, ratón espinoso, ratón de abazones, "
+    "topo dorado, topo de nariz estrellada, puerco espín, equidna, rata almizclera, "
+    "tarántula de Chile, araña lobo, araña de trampilla=araña trampera, solífugo=araña camello, "
+    "escolopendra, colémbolo=colémbolos, cochinilla de humedad, tijereta, gusano de arena=gusano de la arena",
+ 4: "pingüino africano, petrel, pardela, paíño, golondrina de ribera=avión zapador, "
+    "tortuga mora, galápago, lagarto ocelado, "
+    "monstruo de Gila, eslizón tridáctilo, "
+    "anguila, anguila de arena=lanzón, poliqueto=gusano marino, "
+    "gusano tubícola, gusano cacahuete, sipuncúlido, lombriz marina, cangrejo de río, "
+    "cangrejo fantasma, cangrejo de tierra, grillo de campo, "
+    "escarabajo tigre, gusano de alambre, gusano gris, "
+    "tipula=larva de típula, hormiga melífera, hormiga legionaria, termita reina, avispa de tierra, "
+    "abeja de tierra",
+ 5: "",
+},
+"en_garaje": {
+ 1: "coche=coches, moto=motos, bici=bicicleta=bicis=bicicletas, herramientas=herramienta, cajas=caja, "
+    "plaza de aparcamiento=plaza=plazas=plaza de garaje, puerta=portón=porton=puerta del garaje, rampa, "
+    "columna=columnas, mando=mando del garaje, aceite, trastos=trasto, estanterías=estanteria=estante, "
+    "neumáticos=neumaticos=ruedas=rueda, luz=luces=fluorescentes=fluorescente, furgoneta",
+ 2: "patinete=patinetes, rueda de repuesto, gato, llave inglesa, destornillador, martillo, taladro, "
+    "banco de trabajo, caja de herramientas, gasolina, bidón=bidon, garrafa, manguera, cortacésped=cortacesped, "
+    "escalera, cubo, aspiradora, extintor, salida de emergencia, ascensor, trastero, barrera, número de plaza, "
+    "plaza de minusválidos, líneas=rayas=línea, señales, espejo=espejo convexo, cámara=cámaras, cadena, candado, "
+    "bombilla, polvo, telarañas, arañas, ratones, humedad, mancha de aceite=manchas=manchas de aceite, olor a gasolina, "
+    "bicis colgadas, gancho=ganchos, tabla de surf, esquís=esquis, tienda de campaña, nevera portátil, "
+    "árbol de Navidad=adornos de Navidad, maleta=maletas, carrito de bebé=cochecito=carrito=carrito de la compra, sillas plegables, mesa plegable, "
+    "pintura=botes de pintura, brocha, rodillo, sierra, serrucho, alicates, tornillos, clavos, cinta americana, "
+    "compresor, cargador de coche eléctrico=punto de carga=cargador=cargador eléctrico, coche eléctrico=coches eléctricos, enchufe, cuadro eléctrico, contador, "
+    "congelador=arcón congelador=arcón, nevera, funda del coche=lona, bomba de aire=inflador, cadenas para nieve=cadenas, "
+    "triángulos, chaleco reflectante=chaleco, cajas de mudanza, baliza V16=baliza, líquido de frenos, anticongelante, taller, mecánico, "
+    "elevador, foso, máquina de pago=cajero=ticket, vigilante, cabina, extractor, cubos de basura=contenedores, "
+    "carretilla, pala, rastrillo, tablones=maderas, remolque, caravana, skate=monopatín, patines, balón=pelotas, "
+    "juguetes, bombona de butano=bombona, trapos, guantes, coche viejo, vecinos=vecino,",
+ 3: "local de ensayo=grupo de música=banda, batería, mesa de ping pong=ping pong, futbolín, billar, gimnasio=pesas, "
+    "rociadores=sprinklers, detector de humo, aparcacoches, desbrozadora, motosierra, sopladora, sacos de cemento=cemento, "
+    "ladrillos, palés=palets, kayak=piragua, barca, quad, canasta, piscina hinchable, barbacoa, sombrilla, tumbonas, "
+    "colchoneta, esponja, cera, pulidora, mono de trabajo=mono, botas, botellero=vino, latas, garrafas de agua, "
+    "lijadora, sierra de calar, radial, soldador, tornillo de banco, nivel, metro, sargentos, llaves Allen, "
+    "juego de llaves, llave de vaso, gato hidráulico, borriquetas, caballete, aceitera, embudo, aceite de motor, "
+    "líquido limpiaparabrisas, escobillas, batería del coche, pinzas de batería, coche clásico, coche de época, "
+    "moto antigua, ciclomotor, Vespa, bici estática, cinta de correr, saco de boxeo, leña, carbón, abono, "
+    "macetas, tierra, semillas, herramientas de jardín, tijeras de podar, azada, regadera, aspersor, "
+    "puerta automática, puerta basculante, puerta seccional, sensor de movimiento, ventilador, radiador, "
+    "termo, calderas=caldera, lavadora, secadora, tendedero, ropa vieja, colchón viejo, muebles viejos, "
+    "sofá viejo, cuna vieja, televisor viejo, libros viejos, revistas, periódicos, fotos antiguas, discos, cintas de vídeo, "
+    "maqueta, tren eléctrico, scalextric, trineo, sacos de dormir, mochilas, cañas de pescar, bolsa de golf, "
+    "raquetas, red de tenis, porterías, conos, colchón inflable, bomba de agua, generador, motocultor, "
+    "cortasetos, hidrolimpiadora=Kärcher=karcher, aspirador de coche, cera para coche, ambientador, "
+    "cartel de prohibido fumar, cartel de salida, flechas, espejo de esquina, topes=tope, badén, "
+    "pasillo, vado, tarjeta de acceso, llavero, interfono=telefonillo, conserje, garajista, cobrador",
+ 4: "",
+ 5: "",
+},
+})

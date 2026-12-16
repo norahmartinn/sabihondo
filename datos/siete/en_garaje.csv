@@ -1,0 +1,246 @@
+respuesta;alias;nivel;orden_a_mano
+coche;coches;1;1000000000
+moto;motos;1;999999999
+bici;bicicleta|bicis|bicicletas;1;999999998
+herramientas;herramienta;1;999999997
+cajas;caja;1;999999996
+plaza de aparcamiento;plaza|plazas|plaza de garaje;1;999999995
+puerta;portón|puerta del garaje;1;999999994
+rampa;;1;999999993
+columna;columnas;1;999999992
+mando;mando del garaje;1;999999991
+aceite;;1;999999990
+trastos;trasto;1;999999989
+estanterías;estanteria|estante;1;999999988
+neumáticos;ruedas|rueda;1;999999987
+luz;luces|fluorescentes|fluorescente;1;999999986
+furgoneta;;1;999999985
+patinete;patinetes;2;1000000000
+rueda de repuesto;;2;999999999
+gato;;2;999999998
+llave inglesa;;2;999999997
+destornillador;;2;999999996
+martillo;;2;999999995
+taladro;;2;999999994
+banco de trabajo;;2;999999993
+caja de herramientas;;2;999999992
+gasolina;;2;999999991
+bidón;;2;999999990
+garrafa;;2;999999989
+manguera;;2;999999988
+cortacésped;;2;999999987
+escalera;;2;999999986
+cubo;;2;999999985
+aspiradora;;2;999999984
+extintor;;2;999999983
+salida de emergencia;;2;999999982
+ascensor;;2;999999981
+trastero;;2;999999980
+barrera;;2;999999979
+número de plaza;;2;999999978
+plaza de minusválidos;;2;999999977
+líneas;rayas|línea;2;999999976
+señales;;2;999999975
+espejo;espejo convexo;2;999999974
+cámara;cámaras;2;999999973
+cadena;;2;999999972
+candado;;2;999999971
+bombilla;;2;999999970
+polvo;;2;999999969
+telarañas;;2;999999968
+arañas;;2;999999967
+ratones;;2;999999966
+humedad;;2;999999965
+mancha de aceite;manchas|manchas de aceite;2;999999964
+olor a gasolina;;2;999999963
+bicis colgadas;;2;999999962
+gancho;ganchos;2;999999961
+tabla de surf;;2;999999960
+esquís;;2;999999959
+tienda de campaña;;2;999999958
+nevera portátil;;2;999999957
+árbol de Navidad;adornos de Navidad;2;999999956
+maleta;maletas;2;999999955
+carrito de bebé;cochecito|carrito|carrito de la compra;2;999999954
+sillas plegables;;2;999999953
+mesa plegable;;2;999999952
+pintura;botes de pintura;2;999999951
+brocha;;2;999999950
+rodillo;;2;999999949
+sierra;;2;999999948
+serrucho;;2;999999947
+alicates;;2;999999946
+tornillos;;2;999999945
+clavos;;2;999999944
+cinta americana;;2;999999943
+compresor;;2;999999942
+cargador de coche eléctrico;punto de carga|cargador|cargador eléctrico;2;999999941
+coche eléctrico;coches eléctricos;2;999999940
+enchufe;;2;999999939
+cuadro eléctrico;;2;999999938
+contador;;2;999999937
+congelador;arcón congelador|arcón;2;999999936
+nevera;;2;999999935
+funda del coche;lona;2;999999934
+bomba de aire;inflador;2;999999933
+cadenas para nieve;cadenas;2;999999932
+triángulos;;2;999999931
+chaleco reflectante;chaleco;2;999999930
+cajas de mudanza;;2;999999929
+baliza V16;baliza;2;999999928
+líquido de frenos;;2;999999927
+anticongelante;;2;999999926
+taller;;2;999999925
+mecánico;;2;999999924
+elevador;;2;999999923
+foso;;2;999999922
+máquina de pago;cajero|ticket;2;999999921
+vigilante;;2;999999920
+cabina;;2;999999919
+extractor;;2;999999918
+cubos de basura;contenedores;2;999999917
+carretilla;;2;999999916
+pala;;2;999999915
+rastrillo;;2;999999914
+tablones;maderas;2;999999913
+remolque;;2;999999912
+caravana;;2;999999911
+skate;monopatín;2;999999910
+patines;;2;999999909
+balón;pelotas;2;999999908
+juguetes;;2;999999907
+bombona de butano;bombona;2;999999906
+trapos;;2;999999905
+guantes;;2;999999904
+coche viejo;;2;999999903
+vecinos;vecino;2;999999902
+local de ensayo;grupo de música|banda;3;1000000000
+batería;;3;999999999
+mesa de ping pong;ping pong;3;999999998
+futbolín;;3;999999997
+billar;;3;999999996
+gimnasio;pesas;3;999999995
+rociadores;sprinklers;3;999999994
+detector de humo;;3;999999993
+aparcacoches;;3;999999992
+desbrozadora;;3;999999991
+motosierra;;3;999999990
+sopladora;;3;999999989
+sacos de cemento;cemento;3;999999988
+ladrillos;;3;999999987
+palés;palets;3;999999986
+kayak;piragua;3;999999985
+barca;;3;999999984
+quad;;3;999999983
+canasta;;3;999999982
+piscina hinchable;;3;999999981
+barbacoa;;3;999999980
+sombrilla;;3;999999979
+tumbonas;;3;999999978
+colchoneta;;3;999999977
+esponja;;3;999999976
+cera;;3;999999975
+pulidora;;3;999999974
+mono de trabajo;mono;3;999999973
+botas;;3;999999972
+botellero;vino;3;999999971
+latas;;3;999999970
+garrafas de agua;;3;999999969
+lijadora;;3;999999968
+sierra de calar;;3;999999967
+radial;;3;999999966
+soldador;;3;999999965
+tornillo de banco;;3;999999964
+nivel;;3;999999963
+metro;;3;999999962
+sargentos;;3;999999961
+llaves Allen;;3;999999960
+juego de llaves;;3;999999959
+llave de vaso;;3;999999958
+gato hidráulico;;3;999999957
+borriquetas;;3;999999956
+caballete;;3;999999955
+aceitera;;3;999999954
+embudo;;3;999999953
+aceite de motor;;3;999999952
+líquido limpiaparabrisas;;3;999999951
+escobillas;;3;999999950
+batería del coche;;3;999999949
+pinzas de batería;;3;999999948
+coche clásico;;3;999999947
+coche de época;;3;999999946
+moto antigua;;3;999999945
+ciclomotor;;3;999999944
+Vespa;;3;999999943
+bici estática;;3;999999942
+cinta de correr;;3;999999941
+saco de boxeo;;3;999999940
+leña;;3;999999939
+carbón;;3;999999938
+abono;;3;999999937
+macetas;;3;999999936
+tierra;;3;999999935
+semillas;;3;999999934
+herramientas de jardín;;3;999999933
+tijeras de podar;;3;999999932
+azada;;3;999999931
+regadera;;3;999999930
+aspersor;;3;999999929
+puerta automática;;3;999999928
+puerta basculante;;3;999999927
+puerta seccional;;3;999999926
+sensor de movimiento;;3;999999925
+ventilador;;3;999999924
+radiador;;3;999999923
+termo;;3;999999922
+calderas;caldera;3;999999921
+lavadora;;3;999999920
+secadora;;3;999999919
+tendedero;;3;999999918
+ropa vieja;;3;999999917
+colchón viejo;;3;999999916
+muebles viejos;;3;999999915
+sofá viejo;;3;999999914
+cuna vieja;;3;999999913
+televisor viejo;;3;999999912
+libros viejos;;3;999999911
+revistas;;3;999999910
+periódicos;;3;999999909
+fotos antiguas;;3;999999908
+discos;;3;999999907
+cintas de vídeo;;3;999999906
+maqueta;;3;999999905
+tren eléctrico;;3;999999904
+scalextric;;3;999999903
+trineo;;3;999999902
+sacos de dormir;;3;999999901
+mochilas;;3;999999900
+cañas de pescar;;3;999999899
+bolsa de golf;;3;999999898
+raquetas;;3;999999897
+red de tenis;;3;999999896
+porterías;;3;999999895
+conos;;3;999999894
+colchón inflable;;3;999999893
+bomba de agua;;3;999999892
+generador;;3;999999891
+motocultor;;3;999999890
+cortasetos;;3;999999889
+hidrolimpiadora;Kärcher;3;999999888
+aspirador de coche;;3;999999887
+cera para coche;;3;999999886
+ambientador;;3;999999885
+cartel de prohibido fumar;;3;999999884
+cartel de salida;;3;999999883
+flechas;;3;999999882
+espejo de esquina;;3;999999881
+topes;tope;3;999999880
+badén;;3;999999879
+pasillo;;3;999999878
+vado;;3;999999877
+tarjeta de acceso;;3;999999876
+llavero;;3;999999875
+interfono;telefonillo;3;999999874
+conserje;;3;999999873
+garajista;;3;999999872
+cobrador;;3;999999871
