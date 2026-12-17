@@ -1,0 +1,174 @@
+respuesta;alias;nivel;orden_a_mano
+vaca;vacas;1;1000000000
+caballo;caballos;1;999999999
+conejo;conejos;1;999999998
+jirafa;jirafas;1;999999997
+elefante;elefantes;1;999999996
+cebra;cebras;1;999999995
+oveja;ovejas;1;999999994
+cabra;cabras;1;999999993
+hipopótamo;hipopótamos|hipo;1;999999992
+rinoceronte;rinocerontes;1;999999991
+ciervo;ciervos|venado;1;999999990
+koala;koalas;1;999999989
+panda;oso panda|pandas;1;999999988
+canguro;canguros;1;999999987
+burro;burros|asno;1;999999986
+toro;toros;2;1000000000
+buey;bueyes;2;999999999
+camello;camellos;2;999999998
+dromedario;;2;999999997
+llama;llamas;2;999999996
+alpaca;;2;999999995
+vicuña;;2;999999994
+guanaco;;2;999999993
+búfalo;búfalos;2;999999992
+bisonte;;2;999999991
+yak;;2;999999990
+ñu;ñus;2;999999989
+antílope;;2;999999988
+gacela;gacelas;2;999999987
+impala;;2;999999986
+alce;;2;999999985
+reno;renos;2;999999984
+corzo;;2;999999983
+gamo;;2;999999982
+cabra montés;;2;999999981
+rebeco;gamuza;2;999999980
+muflón;;2;999999979
+tortuga;tortuga terrestre;2;999999978
+cobaya;conejillo de indias|cuy|cobayo;2;999999977
+chinchilla;;2;999999976
+liebre;;2;999999975
+castor;;2;999999974
+capibara;carpincho;2;999999973
+tapir;;2;999999972
+manatí;;2;999999971
+mula;;2;999999970
+poni;pony;2;999999969
+iguana;;2;999999968
+gorila;;2;999999967
+perezoso;;2;999999966
+okapi;;2;999999965
+oveja merina;;2;999999964
+cordero;;2;999999963
+ternero;ternera;2;999999962
+potro;;2;999999961
+caracol;;2;999999960
+saltamontes;;2;999999959
+marmota;;2;999999958
+puercoespín;;2;999999957
+panda rojo;;2;999999956
+mamut;;2;999999955
+triceratops;;2;999999954
+diplodocus;;2;999999953
+brontosaurio;;2;999999952
+braquiosaurio;;2;999999951
+estegosaurio;;2;999999950
+dugongo;;3;1000000000
+wombat;uombat;3;999999999
+wallaby;;3;999999998
+ualabí;;3;999999997
+órix;oryx;3;999999996
+kudu;cudú;3;999999995
+eland;;3;999999994
+nilgó;;3;999999993
+saiga;;3;999999992
+springbok;;3;999999991
+gacela de Thomson;;3;999999990
+dik-dik;;3;999999989
+topi;;3;999999988
+búfalo de agua;;3;999999987
+cebú;;3;999999986
+uro;;3;999999985
+megaterio;;3;999999984
+babosa;;3;999999983
+oruga;;3;999999982
+gusano de seda;;3;999999981
+pulgón;;3;999999980
+loro;;3;999999979
+periquito;;3;999999978
+canario;;3;999999977
+ganso;oca;3;999999976
+cisne;;3;999999975
+paloma;;3;999999974
+cabrito;;3;999999973
+borrego;;3;999999972
+mono aullador;;3;999999971
+orangután;;3;999999970
+degú;;3;999999969
+jerbo;;3;999999968
+conejo de angora;;3;999999967
+elefante asiático;;3;999999966
+elefante africano;;3;999999965
+rinoceronte blanco;;3;999999964
+rinoceronte negro;;3;999999963
+hipopótamo pigmeo;;3;999999962
+jirafa reticulada;;3;999999961
+cebra de Grevy;;3;999999960
+caballo de Przewalski;;3;999999959
+onagro;;3;999999958
+asno salvaje;;3;999999957
+parasaurolophus;;3;999999956
+iguanodon;;3;999999955
+anquilosaurio;;3;999999954
+ankylosaurus;;3;999999953
+argentinosaurio;;3;999999952
+apatosaurio;;3;999999951
+cabra enana;;3;999999950
+tortuga gigante;tortuga de Galápagos;3;999999949
+mariposa;;3;999999948
+abeja;;3;999999947
+ñandú;;4;1000000000
+guacamayo;;4;999999999
+cotorra;;4;999999998
+agutí;;4;999999997
+paca;;4;999999996
+mara;;4;999999995
+viscacha;;4;999999994
+pika;;4;999999993
+damán;;4;999999992
+hirax;;4;999999991
+takin;;4;999999990
+goral;;4;999999989
+serow;;4;999999988
+ibex;;4;999999987
+markhor;;4;999999986
+argali;;4;999999985
+tahr;;4;999999984
+gaur;;4;999999983
+banteng;;4;999999982
+anoa;;4;999999981
+bongo;;4;999999980
+sitatunga;;4;999999979
+gerenuk;;4;999999978
+duiker;;4;999999977
+kob;;4;999999976
+cobo;;4;999999975
+ciervo almizclero;;4;999999974
+muntíaco;;4;999999973
+chital;;4;999999972
+sambar;;4;999999971
+wapití;;4;999999970
+caribú;;4;999999969
+buey almizclero;;4;999999968
+berrendo;;4;999999967
+tapir malayo;;4;999999966
+rinoceronte de Sumatra;;4;999999965
+rinoceronte de Java;;4;999999964
+hipopótamo enano;;4;999999963
+kiang;;4;999999962
+cebra de montaña;;4;999999961
+cuaga;;4;999999960
+vaca marina de Steller;;4;999999959
+langosta del desierto;;4;999999958
+chicharra;;4;999999957
+cigarra;;4;999999956
+pulgón verde;;4;999999955
+escarabajo pelotero;;4;999999954
+tortuga mediterránea;;4;999999953
+tortuga mora;;4;999999952
+iguana verde;;4;999999951
+iguana marina;;4;999999950
+chuckwalla;;4;999999949
+lagarto cornudo;;4;999999948

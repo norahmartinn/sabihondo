@@ -1,0 +1,72 @@
+respuesta;alias;nivel;orden_a_mano
+puerta;puertas;1;1000000000
+ventana;ventanas;1;999999999
+cuadro;cuadros|pintura;1;999999998
+foto;fotos|fotografía|portarretratos|portafotos|marco de fotos|cuadro de fotos;1;999999997
+espejo;espejos;1;999999996
+gafas;gafas de sol;1;999999995
+diploma;título|título universitario;1;999999994
+pizarra;;1;999999993
+portería;porterías|marco de la portería;2;1000000000
+lámina;póster;2;999999999
+lienzo;;2;999999998
+orla;;2;999999997
+certificado;;2;999999996
+ventanal;;2;999999995
+claraboya;tragaluz|velux;2;999999994
+mampara;mampara de ducha;2;999999993
+escaparate;;2;999999992
+televisión;tele|televisor;2;999999991
+pantalla;monitor;2;999999990
+tablet;tableta;2;999999989
+móvil;teléfono móvil;2;999999988
+portátil;ordenador portátil;2;999999987
+vitrina;;2;999999986
+puerta corredera;;2;999999985
+contraventana;;2;999999984
+mosquitera;mosquitero;2;999999983
+vidriera;vitral;2;999999982
+ventanilla;;2;999999981
+armario;;2;999999980
+puerta de cristal;;2;999999979
+puerta de entrada;puerta de casa;2;999999978
+puerta del garaje;;2;999999977
+portón;;2;999999976
+espejo retrovisor;retrovisor;2;999999975
+corcho;tablón de corcho;2;999999974
+chimenea;;2;999999973
+raqueta;raqueta de tenis;3;1000000000
+colmena;panal;3;999999999
+bastidor;bastidor de bordar;3;999999998
+telar;;3;999999997
+ábaco;;3;999999996
+diapositiva;;3;999999995
+panel solar;placa solar;3;999999994
+biombo;;3;999999993
+trampilla;;3;999999992
+ojo de buey;;3;999999991
+viñeta;;3;999999990
+puerta de armario;;3;999999989
+pizarra digital;;3;999999988
+retablo;;3;999999987
+placa conmemorativa;;3;999999986
+puzle enmarcado;puzzle;3;999999985
+mapa enmarcado;;3;999999984
+espejo de cuerpo entero;;3;999999983
+ventana de PVC;;3;999999982
+ventana de aluminio;;3;999999981
+Gioconda;Mona Lisa;3;999999980
+cuadro de museo;;3;999999979
+gafas graduadas;;3;999999978
+ventana del avión;;3;999999977
+buhardilla;;3;999999976
+pantalla de cine;;3;999999975
+criba;tamiz|cedazo;3;999999974
+piano;;4;1000000000
+mosquitera de puerta;;4;999999999
+cuadro eléctrico;;4;999999998
+foto de boda;;4;999999997
+orla de graduación;;4;999999996
+álbum de fotos;;4;999999995
+marco digital;marco de fotos digital;4;999999994
+espejo del baño;;4;999999993

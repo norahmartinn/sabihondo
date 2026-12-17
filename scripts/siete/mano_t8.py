@@ -6449,3 +6449,161 @@ MANO.update({
  5: "",
 },
 })
+
+MANO.update({
+"forma_cara": {
+ 1: "cara=caras=carita, jeta=jetas=geta, careto=caretos, rostro=rostros, morro=morros, faz",
+ 2: "semblante, fisonomía=fisionomía, facciones, rasgos=rasgos faciales, cutis, tez, hocico, fachada, "
+    "jeró=jero, pinta, facha, expresión, carota",
+ 3: "caripela, gesto, aspecto, perfil, face, visage, faccia, rosto, catadura, haz",
+ 4: "visaje, efigie, facies, continente, Gesicht",
+ 5: "",
+},
+"tiene_marco": {
+ 1: "puerta=puertas, ventana=ventanas, cuadro=cuadros=pintura, foto=fotos=fotografía=portarretratos=portafotos=marco de fotos=cuadro de fotos, "
+    "espejo=espejos, gafas=gafas de sol, diploma=título=título universitario, pizarra",
+ 2: "portería=porterías=marco de la portería, lámina=póster=poster, lienzo, orla, certificado, ventanal, "
+    "claraboya=tragaluz=velux, mampara=mampara de ducha, escaparate, televisión=tele=televisor, pantalla=monitor, "
+    "tablet=tableta, móvil=teléfono móvil, portátil=ordenador portátil, vitrina, puerta corredera, contraventana, "
+    "mosquitera=mosquitero, vidriera=vitral, ventanilla, armario, puerta de cristal, puerta de entrada=puerta de casa, "
+    "puerta del garaje, portón, espejo retrovisor=retrovisor, corcho=tablón de corcho, chimenea",
+ 3: "raqueta=raqueta de tenis, colmena=panal, bastidor=bastidor de bordar, telar, ábaco, diapositiva, panel solar=placa solar, "
+    "biombo, trampilla, ojo de buey, viñeta, puerta de armario, pizarra digital, retablo, placa conmemorativa, "
+    "puzle enmarcado=puzzle, mapa enmarcado, espejo de cuerpo entero, ventana de PVC, ventana de aluminio, "
+    "Gioconda=Mona Lisa, cuadro de museo, gafas graduadas, ventana del avión, buhardilla, "
+    "pantalla de cine, criba=tamiz=cedazo",
+ 4: "piano, mosquitera de puerta, cuadro eléctrico, foto de boda, orla de graduación, "
+    "álbum de fotos, marco digital=marco de fotos digital, espejo del baño",
+ 5: "",
+},
+"cancion_villancico": {
+ 1: "Campana sobre campana=Campanas de Belén, Los peces en el río=Pero mira cómo beben=Peces en el río=Brincan y bailan, "
+    "Noche de paz=Stille Nacht=Silent Night, Jingle Bells=Navidad Navidad=Navidad Navidad hoy es Navidad=Cascabel=Cascabeles, "
+    "El tamborilero=El niño del tambor=The Little Drummer Boy=Little Drummer Boy=Ropopompom, "
+    "Mi burrito sabanero=El burrito sabanero=Burrito sabanero=El burrito de Belén, "
+    "Hacia Belén va una burra=Hacia Belén=Hacia Belén va una burra rin rin=Rin rin, Feliz Navidad=Feliz Navidad próspero año y felicidad, "
+    "Ya vienen los Reyes Magos=Ya vienen los Reyes, Arre borriquito=Arre borriquito vamos a Belén, "
+    "Blanca Navidad=White Christmas, All I Want for Christmas Is You=All I Want for Christmas, Last Christmas, "
+    "La Marimorena=Ande ande ande=Ande ande ande la Marimorena, Los pastores a Belén=A Belén pastores=Los pastores",
+ 2: "Riu riu chiu=Riu chiu, Adeste fideles=Adeste fidelis=Venid fieles todos=Oh venid fieles=O Come All Ye Faithful, Fum fum fum, "
+    "La Virgen se está peinando=Los peces, Dime niño de quién eres, Pastores venid, Los campanilleros, Gatatumba, "
+    "Zumba zumba, Vamos pastores vamos, El chiquirritín=Ay del chiquirritín, Esta noche es Nochebuena, "
+    "Una pandereta suena, En el portal de Belén, Un pastor comiendo sopas, La Nochebuena se viene, "
+    "Madre en la puerta hay un niño, La Virgen lava pañales, Alegría alegría alegría, A la nanita nana, "
+    "Jingle Bell Rock, Let It Snow, Santa Claus Is Coming to Town=Santa Claus llegó a la ciudad, "
+    "Rudolph the Red-Nosed Reindeer=Rodolfo el reno=Rudolph el reno=Rudolph, Joy to the World, "
+    "Oh Holy Night=O Holy Night=Oh noche santa, We Wish You a Merry Christmas=Os deseamos feliz Navidad=Te deseamos feliz Navidad, "
+    "Ven a mi casa esta Navidad, Gloria in excelsis Deo=Gloria, Rockin' Around the Christmas Tree, "
+    "Mistletoe, Santa Tell Me, Underneath the Tree, Snowman, Merry Christmas, Frosty the Snowman, Carol of the Bells, "
+    "",
+ 3: "El cant dels ocells, El noi de la mare, La pastora Caterina, A Betlem me'n vull anar, El desembre congelat, "
+    "Hator hator=Ator ator, Olentzero=Olentzero buru handia, Santa Nit, Les dotze van tocant, "
+    "Deck the Halls, Hark the Herald Angels Sing, God Rest Ye Merry Gentlemen, The First Noel=Noel, Away in a Manger, "
+    "It's Beginning to Look a Lot Like Christmas, Have Yourself a Merry Little Christmas, Happy Xmas (War Is Over)=Happy Xmas, "
+    "Do They Know It's Christmas, Wonderful Christmastime, Driving Home for Christmas, Merry Christmas Everyone, "
+    "Fairytale of New York, Step into Christmas, Christmas Tree Farm, Blue Christmas, Santa Baby, Sleigh Ride, "
+    "Winter Wonderland, Here Comes Santa Claus, A Holly Jolly Christmas=Holly Jolly Christmas, "
+    "It's the Most Wonderful Time of the Year, O Tannenbaum=Oh árbol de Navidad, Christmas Lights, "
+    "The Twelve Days of Christmas=Los doce días de Navidad, O Little Town of Bethlehem, Bajad pastorcillos, Ya viene la vieja, "
+    "Tutaina, Run Rudolph Run, Little Saint Nick, Mary's Boy Child, One More Sleep",
+ 4: "Ding Dong Merrily on High, Good King Wenceslas, Angels We Have Heard on High, El Rorro",
+ 5: "",
+},
+"personaje_hora_aventuras": {
+ 1: "Finn=Finn el humano=Finn Mertens, Jake=Jake el perro, "
+    "Princesa Chicle=Dulce Princesa=Princess Bubblegum=Bonnibel=Bonnibel Bubblegum=PB, "
+    "Marceline=Marceline la reina de los vampiros=Marcy, Rey Hielo=Ice King=Simon=Simon Petrikov, "
+    "BMO=Beemo=Bimo=Bmo, Princesa Bultos=Lumpy Space Princess=LSP=Princesa del Espacio Bultos=Princesa Grumosa, "
+    "Lady Arcoíris=Lady Rainicorn=Lady, Gunter=Günter=Gúnter",
+ 2: "Princesa Flama=Flame Princess=Phoebe, Fionna, Cake, Mentita=Peppermint Butler=Mayordomo Menta=Mayordomo Mentita, "
+    "Árbol Tronco=Tree Trunks=Tronquitos, Lich=el Lich, Canelito=Cinnamon Bun=Bollo de canela, "
+    "Conde Limonagrio=Earl of Lemongrab=Lemongrab=Limonagrio, Hunson Abadeer=padre de Marceline, Magic Man=Hombre Mágico, "
+    "Billy, Susan Strong, Martin=Martin Mertens=padre de Finn, Joshua, Margaret, Jermaine, Prismo, NEPTR, "
+    "Betty=Betty Grof, Príncipe Chicle=Prince Gumball, Marshall Lee, Reina Hielo=Ice Queen, Rey Flama=Flame King, "
+    "Fern, Guardias Banana=Banana Guards, Señor Cerdo=Mr. Pig, Jake Jr=Jake Junior, Charlie, T.V., Kim Kil Whan, Viola, "
+    "Hechicera Cazadora=Huntress Wizard, Ricardio, Gumbald, Princesa Fantasma=Ghost Princess, Princesa Tortuga=Turtle Princess, "
+    "Princesa Desayuno=Breakfast Princess, Princesa Slime=Slime Princess, Shoko, Ash, Abracadaniel",
+ 3: "Monocromicornio=Lord Monochromicorn, Golb, Orgalorg, Kee-Oth, Hambo, Schwabl, Sweet P=Sweet Pea, Choose Goose, "
+    "Guardianes Chicle=Gumball Guardians, Neddy, Starchy, Rattleballs, Tiffany, "
+    "Rey Gusano=Worm King, Rey de Ooo=King of Ooo, Duque de las Nueces",
+ 4: "",
+ 5: "",
+},
+"ciudad_argentina": {
+ 1: "Buenos Aires, Córdoba, Rosario, Mendoza, Mar del Plata, La Plata, Ushuaia, Bariloche=San Carlos de Bariloche, Salta, "
+    "Tucumán=San Miguel de Tucumán",
+ 2: "Santa Fe, San Juan, Neuquén, Bahía Blanca, Jujuy=San Salvador de Jujuy, Corrientes, El Calafate, Puerto Madryn, "
+    "Puerto Iguazú=Iguazú, Paraná, Posadas, Resistencia, San Luis, La Rioja, Catamarca=San Fernando del Valle de Catamarca, "
+    "Santiago del Estero, Formosa, Río Gallegos, Comodoro Rivadavia, Trelew, Rawson, Viedma, Santa Rosa, Quilmes, "
+    "Avellaneda, Lanús, Tigre, San Isidro, Luján, Villa Carlos Paz=Carlos Paz, Río Cuarto, Tandil, Río Grande, "
+    "Lomas de Zamora, La Matanza, Morón, Pilar, Villa Gesell, Pinamar, Godoy Cruz",
+ 3: "San Justo, Merlo, Moreno, Olavarría, Necochea, Pergamino, Junín, Zárate, Campana, San Nicolás=San Nicolás de los Arroyos, "
+    "Villa María, Rafaela, Venado Tuerto, Gualeguaychú, Concordia, San Rafael, El Chaltén, San Martín de los Andes, "
+    "Villa La Angostura, Tilcara, Humahuaca, Cafayate, Purmamarca, Esquel, Miramar, San Fernando, Vicente López, "
+    "Florencio Varela, Berazategui, Tres de Febrero, Hurlingham, Ituzaingó, José C. Paz, Escobar, Ezeiza, Banfield, "
+    "Adrogué, Temperley, Ramos Mejía, Caseros, Castelar, Haedo, Olivos, Martínez, Bernal, Wilde, Sarandí, Berisso, Ensenada, "
+    "Chascomús, Dolores, Azul, Tres Arroyos, Trenque Lauquen, Chivilcoy, Mercedes, San Pedro, Goya, Oberá, "
+    "Caleta Olivia, Cipolletti, General Roca, Villa Mercedes, Alta Gracia, Cosquín, Villa General Belgrano, "
+    "Tafí del Valle, Guaymallén, Luján de Cuyo, Maipú, Malargüe, Gaiman, Trevelin, El Bolsón, Las Grutas, Puerto Pirámides",
+ 4: "Coronel Suárez, Baradero, Bragado, Nueve de Julio=9 de Julio, Paso de los Libres, Eldorado, Puerto Deseado, "
+    "Puerto San Julián=San Julián, Tolhuin, Plottier, Cutral Có, Zapala, Junín de los Andes, San Francisco, Jesús María, "
+    "La Falda, Río Tercero, Bell Ville, Marcos Juárez, Reconquista, Esperanza, Santo Tomé, Villa Constitución, Casilda, "
+    "Cañada de Gómez, Tartagal, Orán=San Ramón de la Nueva Orán, Metán, Palpalá, Tafí Viejo, Yerba Buena, Concepción, "
+    "Termas de Río Hondo, La Banda, Chilecito, Andalgalá, Clorinda, Presidencia Roque Sáenz Peña=Sáenz Peña, Charata, "
+    "Villa Ángela, Barranqueras, Las Heras, Tunuyán, Rivadavia, Caucete, Carmen de Patagones, San Antonio Oeste, "
+    "Libertador General San Martín, San Pedro de Jujuy, Mina Clavero, Monte Hermoso, San Clemente del Tuyú, "
+    "Santa Teresita, Mar de Ajó, Chacabuco, Lobos, Cañuelas, San Vicente, Brandsen, Gualeguay, Colón, Federación, "
+    "Victoria, Villaguay, Mercedes de Corrientes, Ituzaingó de Corrientes, Apóstoles, Puerto Rico, Leandro N. Alem",
+ 5: "",
+},
+"animal_herbivoro": {
+ 1: "vaca=vacas, caballo=caballos, conejo=conejos, jirafa=jirafas, elefante=elefantes, cebra=cebras, oveja=ovejas, "
+    "cabra=cabras, hipopótamo=hipopótamos=hipo, rinoceronte=rinocerontes, ciervo=ciervos=venado, koala=koalas, "
+    "panda=oso panda=pandas, canguro=canguros, burro=burros=asno",
+ 2: "toro=toros, buey=bueyes, camello=camellos, dromedario, llama=llamas, alpaca, vicuña, guanaco, búfalo=búfalos, "
+    "bisonte, yak, ñu=ñus, antílope, gacela=gacelas, impala, alce, reno=renos, corzo, gamo, cabra montés, "
+    "rebeco=gamuza, muflón, tortuga=tortuga terrestre, cobaya=conejillo de indias=cuy=cobayo, chinchilla, liebre, "
+    "castor, capibara=carpincho, tapir, manatí, mula, poni=pony, iguana, gorila, perezoso, okapi, "
+    "oveja merina, cordero, ternero=ternera, potro, caracol, saltamontes, marmota, puercoespín, panda rojo, "
+    "mamut, triceratops, diplodocus, brontosaurio, braquiosaurio, estegosaurio",
+ 3: "dugongo, wombat=uombat, wallaby, ualabí, órix=oryx, kudu=cudú, eland, nilgó, saiga, springbok, gacela de Thomson, "
+    "dik-dik, topi, búfalo de agua, cebú, uro, megaterio, babosa, oruga, gusano de seda, pulgón, loro, periquito, "
+    "canario, ganso=oca, cisne, paloma, cabrito, borrego, mono aullador, orangután, degú, "
+    "jerbo, conejo de angora, elefante asiático, elefante africano, rinoceronte blanco, rinoceronte negro, "
+    "hipopótamo pigmeo, jirafa reticulada, cebra de Grevy, caballo de Przewalski, onagro, asno salvaje, "
+    "parasaurolophus, iguanodon, anquilosaurio, ankylosaurus, argentinosaurio, apatosaurio, cabra enana, "
+    "tortuga gigante=tortuga de Galápagos, mariposa, abeja",
+ 4: "ñandú, guacamayo, cotorra, agutí, paca, mara, viscacha, pika, damán, hirax, takin, goral, serow, ibex, markhor, "
+    "argali, tahr, gaur, banteng, anoa, bongo, sitatunga, gerenuk, duiker, kob, cobo, ciervo almizclero, muntíaco, "
+    "chital, sambar, wapití, caribú, buey almizclero, berrendo, tapir malayo, rinoceronte de Sumatra, "
+    "rinoceronte de Java, hipopótamo enano, kiang, cebra de montaña, cuaga, vaca marina de Steller, "
+    "langosta del desierto, chicharra, cigarra, pulgón verde, escarabajo pelotero, tortuga mediterránea, "
+    "tortuga mora, iguana verde, iguana marina, chuckwalla, lagarto cornudo",
+ 5: "",
+},
+"en_belen": {
+ 1: "Niño Jesús=Jesús=Jesusito=el niño=niño, Virgen María=María=la Virgen=Virgen, San José=José, "
+    "buey=vaca=bueyes, mula=burro=burra=asno=mulita, Reyes Magos=los Reyes=reyes, pastores=pastor=pastorcillo=pastorcillos, "
+    "ovejas=oveja=corderos=cordero, ángel=ángeles=angelito, estrella=estrella de Belén=estrella de Oriente=cometa, "
+    "portal=pesebre=establo=cuadra, camellos=camello, caganer, musgo, río=papel de plata, castillo=castillo de Herodes=palacio de Herodes",
+ 2: "Melchor, Gaspar, Baltasar, Herodes=rey Herodes, lavandera=lavanderas, herrero, panadero=panadera, carpintero, "
+    "pescador, leñador, hilandera, molino, puente, pozo, palmeras=palmera, casitas=casas=casa, fuego=hoguera, "
+    "gallinas=gallina, gallo, patos=pato, cerdos=cerdo, perro=perros, pajes=paje, mercado, posada, arena, serrín, corcho, "
+    "montañas=montaña, cascada, lago, huerto, pastora, paja=heno, luces=lucecitas, cuna, cueva, desierto, "
+    "soldados romanos=romanos=soldados, regalos=oro, incienso, mirra, árboles, piedras, fuente, castañera, "
+    "cabras=cabra, conejos=conejo, gansos=ocas=oca=ganso, puestos=puestos del mercado, carro, barca, cielo=cielo estrellado, luna",
+ 3: "Gloria=Gloria in excelsis Deo=cartel de gloria, ángel anunciador, Anunciación, anunciación a los pastores, "
+    "aguador, alfarero, mujer con cántaro=cántaro, oasis, noria, muralla, puerta de la ciudad, centurión, legionarios, "
+    "pastor dormido, zambomba, pandereta, gaita, pescadería, carnicero, posadero, matanza, ruinas, acueducto, "
+    "tendedero, ropa tendida, leña, cesta=cestas, cántaros, ánforas, tinajas, huevos, quesos, pan, "
+    "pescado, frutas, verduras, herrería, horno, taller de carpintero, faroles=farolillos, antorchas, "
+    "corral, gallinero, pocilga, granja, molino de agua, molino de viento, papel de estraza, "
+    "cartón piedra, purpurina, nieve, harina, figuritas=figuras, belenista, zagal, escriba, mercader, "
+    "mendigo, tejedora, costurera, cabrero, vaquero, porquero, cazador, ermitaño",
+ 4: "huida a Egipto, matanza de los inocentes, empadronamiento=censo, adoración de los pastores, adoración de los Reyes, "
+    "elefante, caballos, dromedarios, pavos reales, palomas, pájaros, ánades, peces, ranas, "
+    "noria de agua, acequia, puente romano, templo, sinagoga, palacio, torre, ermita, cabaña, chozas, tiendas=jaimas, "
+    "beduinos, lavadero, abrevadero, comedero, pila, pesebre de madera",
+ 5: "",
+},
+})
