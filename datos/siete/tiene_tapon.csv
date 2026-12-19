@@ -1,0 +1,174 @@
+respuesta;alias;nivel;orden_a_mano
+botella;botellas;1;1000000000
+bañera;;1;999999999
+lavabo;;1;999999998
+fregadero;;1;999999997
+bolígrafo;boli;1;999999996
+rotulador;rotuladores;1;999999995
+pegamento;;1;999999994
+garrafa;;1;999999993
+vino;botella de vino;1;999999992
+champán;cava|botella de cava;1;999999991
+oído;oídos;1;999999990
+tubo de pasta de dientes;pasta de dientes|dentífrico;1;999999989
+cantimplora;;2;1000000000
+termo;;2;999999999
+botella de agua;;2;999999998
+botella de plástico;;2;999999997
+lata;;2;999999996
+brick;tetrabrik|cartón de leche;2;999999995
+bote;;2;999999994
+tarro;;2;999999993
+frasco;;2;999999992
+perfume;colonia;2;999999991
+champú;;2;999999990
+gel;gel de ducha;2;999999989
+suavizante;;2;999999988
+detergente;;2;999999987
+lejía;;2;999999986
+ketchup;;2;999999985
+mayonesa;;2;999999984
+mostaza;;2;999999983
+aceite;botella de aceite|aceitera;2;999999982
+vinagre;vinagrera;2;999999981
+rueda;neumático|válvula;2;999999980
+depósito de gasolina;coche|depósito;2;999999979
+radiador;;2;999999978
+piscina;;2;999999977
+colchón hinchable;;2;999999976
+flotador;;2;999999975
+balón;pelota;2;999999974
+pila;pila de la cocina;2;999999973
+desagüe;;2;999999972
+ducha;plato de ducha;2;999999971
+barril;;2;999999970
+tonel;;2;999999969
+bidón;;2;999999968
+petaca;;2;999999967
+biberón;;2;999999966
+cerveza;botellín|litrona;2;999999965
+whisky;botella de whisky;2;999999964
+ron;;2;999999963
+ginebra;;2;999999962
+jarabe;;2;999999961
+gotas;;2;999999960
+colirio;;2;999999959
+pintauñas;esmalte de uñas;2;999999958
+corrector;Tipp-Ex;2;999999957
+tipex;;2;999999956
+subrayador;;2;999999955
+atasco;;2;999999953
+nariz;;2;999999952
+barrica;;3;1000000000
+damajuana;;3;999999999
+garrafón;;3;999999998
+cantarilla;;3;999999997
+porrón;;3;999999996
+bota de vino;;3;999999995
+botijo;;3;999999994
+jarra;;3;999999993
+decantador;;3;999999992
+alcuza;;3;999999991
+sifón;;3;999999990
+cartucho de tinta;;3;999999989
+tinta;;3;999999988
+pluma;pluma estilográfica;3;999999987
+lápiz labial;pintalabios;3;999999986
+rímel;;3;999999985
+tubo de crema;;3;999999984
+crema;;3;999999983
+protector solar;;3;999999982
+pegamento Imedio;;3;999999981
+silicona;;3;999999980
+pintura;bote de pintura;3;999999979
+aguarrás;;3;999999978
+disolvente;;3;999999977
+aceite del coche;cárter;3;999999976
+motor;;3;999999975
+bomba de agua;;3;999999974
+hidrante;;3;999999973
+boca de riego;;3;999999972
+extintor;;3;999999971
+bombona de butano;bombona;3;999999970
+probeta;;3;999999969
+tubo de ensayo;;3;999999968
+matraz;;3;999999967
+pipeta;;3;999999966
+tapón de oídos;tapones para los oídos;3;999999965
+batería;;3;999999964
+radiador del coche;;3;999999963
+vaso de expansión;;3;999999962
+líquido de frenos;;3;999999961
+anticongelante;;3;999999960
+embudo;;3;999999959
+termo de café;;3;999999958
+botella isotérmica;;3;999999957
+tupper;;3;999999956
+cubitera;;3;999999955
+bolsa de agua caliente;bolsa de agua;3;999999954
+colchón de agua;;3;999999953
+piscina hinchable;;3;999999952
+colchoneta;;3;999999951
+barca hinchable;;3;999999950
+kayak;;3;999999949
+balsa;;3;999999948
+salvavidas;;3;999999947
+botella de oxígeno;;3;999999946
+fregona;cubo;3;999999945
+regadera;;3;999999944
+pulverizador;;3;999999943
+spray;;3;999999942
+ambientador;;3;999999941
+gel hidroalcohólico;;3;999999940
+lentillas;líquido de lentillas;3;999999939
+suero;;3;999999938
+vial;;3;999999937
+ampolla;;3;999999936
+vacuna;;3;999999935
+salero;;3;999999934
+pimentero;;3;999999933
+molinillo;;3;999999932
+aceitera de cristal;;3;999999931
+tarro de miel;;3;999999930
+alambique;;4;1000000000
+sentina;;4;999999999
+embornal;;4;999999998
+imbornal;;4;999999997
+sumidero;;4;999999996
+arqueta;;4;999999995
+alcantarilla;;4;999999994
+aljibe;;4;999999993
+cisterna;;4;999999992
+inodoro;váter;4;999999991
+depósito de agua;;4;999999990
+termo eléctrico;;4;999999989
+caldera;;4;999999988
+purgador;;4;999999987
+radiador de calefacción;;4;999999986
+acuario;pecera;4;999999985
+matraz Erlenmeyer;;4;999999984
+bureta;;4;999999983
+cubeta;;4;999999982
+tubo de silicona;;4;999999981
+cartucho de silicona;;4;999999980
+tubo de pegamento;;4;999999979
+bota de cuero;;4;999999978
+odre;;4;999999977
+pellejo;;4;999999976
+calabaza;cantimplora de calabaza;4;999999975
+frasca;;4;999999974
+tubo de óleo;;4;999999973
+acuarela;;4;999999972
+tubo de crema de manos;;4;999999971
+roll-on;;4;999999970
+desodorante;;4;999999969
+licorera;;4;999999968
+botella de sidra;sidra;4;999999967
+barco;;4;999999966
+casco del barco;;4;999999965
+bote salvavidas;;4;999999964
+depósito del avión;;4;999999963
+volcán;;4;999999962
+trombo;;4;999999961
+cañería;;4;999999960
+tubería;;4;999999959

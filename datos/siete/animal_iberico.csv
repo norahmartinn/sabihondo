@@ -1,0 +1,483 @@
+respuesta;alias;nivel;orden_a_mano
+lince;lince ibérico;1;1000000000
+lobo;lobo ibérico;1;999999999
+oso;oso pardo;1;999999998
+águila;águila imperial|águila imperial ibérica;1;999999997
+toro;toro bravo;1;999999996
+jabalí;jabalíes;1;999999995
+ciervo;venado;1;999999994
+cabra montés;cabra montesa;1;999999993
+zorro;;1;999999992
+conejo;;1;999999991
+liebre;;1;999999990
+buitre;buitre leonado;1;999999989
+gato montés;;2;1000000000
+gineta;;2;999999999
+meloncillo;;2;999999998
+tejón;;2;999999997
+nutria;;2;999999996
+garduña;;2;999999995
+marta;;2;999999994
+comadreja;;2;999999993
+turón;;2;999999992
+visón europeo;visón;2;999999991
+armiño;;2;999999990
+corzo;;2;999999989
+gamo;;2;999999988
+rebeco;sarrio;2;999999987
+muflón;;2;999999986
+arrui;;2;999999985
+erizo;;2;999999984
+topo;;2;999999983
+musaraña;;2;999999982
+desmán;desmán ibérico|desmán de los Pirineos;2;999999981
+lirón;;2;999999980
+lirón careto;;2;999999979
+ardilla;ardilla roja;2;999999978
+rata de agua;;2;999999977
+ratón de campo;;2;999999976
+murciélago;;2;999999975
+quebrantahuesos;;2;999999974
+buitre negro;;2;999999973
+alimoche;;2;999999972
+águila real;;2;999999971
+águila perdicera;;2;999999970
+águila culebrera;;2;999999969
+águila calzada;;2;999999968
+milano real;milano;2;999999967
+milano negro;;2;999999966
+halcón peregrino;halcón;2;999999965
+cernícalo;;2;999999964
+búho real;;2;999999963
+lechuza;;2;999999962
+mochuelo;;2;999999961
+cárabo;;2;999999960
+autillo;;2;999999959
+cigüeña;cigüeña blanca;2;999999958
+cigüeña negra;;2;999999957
+grulla;;2;999999956
+flamenco;;2;999999955
+garza;;2;999999954
+avutarda;;2;999999953
+sisón;;2;999999952
+perdiz;perdiz roja;2;999999951
+codorniz;;2;999999950
+urogallo;;2;999999949
+faisán;;2;999999948
+abubilla;;2;999999947
+abejaruco;;2;999999946
+carraca;;2;999999945
+oropéndola;;2;999999944
+martín pescador;;2;999999943
+golondrina;;2;999999942
+vencejo;;2;999999941
+gorrión;;2;999999940
+jilguero;;2;999999939
+verdecillo;;2;999999938
+petirrojo;;2;999999937
+mirlo;;2;999999936
+urraca;;2;999999935
+cuervo;;2;999999934
+grajilla;;2;999999933
+chova;;2;999999932
+arrendajo;;2;999999931
+pito real;;2;999999930
+pájaro carpintero;;2;999999929
+pato;ánade real;2;999999928
+focha;;2;999999927
+somormujo;;2;999999926
+gaviota;;2;999999925
+cormorán;;2;999999924
+garcilla bueyera;;2;999999923
+calamón;;2;999999922
+malvasía;;2;999999921
+porrón;;2;999999920
+cerceta;;2;999999919
+pardela;;2;999999918
+frailecillo;;2;999999917
+víbora;;2;999999916
+culebra;;2;999999915
+culebra de escalera;;2;999999914
+culebra bastarda;;2;999999913
+lagarto ocelado;;2;999999912
+lagartija;;2;999999911
+salamanquesa;;2;999999910
+eslizón;;2;999999909
+camaleón común;camaleón;2;999999908
+galápago;;2;999999907
+tortuga mora;;2;999999906
+tortuga mediterránea;;2;999999905
+salamandra;;2;999999904
+tritón;;2;999999903
+sapo;;2;999999902
+rana;;2;999999901
+sapo partero;;2;999999900
+ranita de San Antonio;rana de San Antonio;2;999999899
+gallipato;;2;999999898
+trucha;;2;999999897
+barbo;;2;999999896
+carpa;;2;999999895
+tenca;;2;999999894
+anguila;;2;999999893
+lucio;;2;999999892
+black bass;;2;999999891
+siluro;;2;999999890
+cangrejo de río;;2;999999889
+esturión;;2;999999888
+boga;;2;999999887
+lince de Doñana;;2;999999886
+burro;asno|burro zamorano;2;999999885
+caballo;caballo andaluz|pura raza española;2;999999884
+poni asturcón;asturcón;2;999999883
+oveja merina;merina;2;999999882
+cerdo ibérico;cerdo;2;999999881
+vaca;;2;999999880
+toro de lidia;;2;999999879
+mastín;;2;999999878
+podenco;;2;999999877
+galgo;;2;999999876
+lobo de Sierra Morena;;3;1000000000
+oso cantábrico;;3;999999999
+oso de los Pirineos;;3;999999998
+cabra pirenaica;bucardo;3;999999997
+íbice;;3;999999996
+ciervo ibérico;;3;999999995
+rebeco cantábrico;;3;999999994
+cabra montés de Gredos;;3;999999993
+gato montés europeo;;3;999999992
+visón americano;;3;999999991
+mapache;;3;999999990
+lirón gris;;3;999999989
+topillo;;3;999999988
+topillo de Cabrera;;3;999999987
+topillo nival;;3;999999986
+ratón espiguero;;3;999999985
+musgaño;;3;999999984
+musarañita;;3;999999983
+rata negra;;3;999999982
+murciélago de herradura;;3;999999981
+murciélago ratonero;;3;999999980
+nóctulo;;3;999999979
+orejudo;;3;999999978
+murciélago de cueva;;3;999999977
+águila pescadora;;3;999999976
+águila de Bonelli;;3;999999975
+aguilucho cenizo;;3;999999974
+aguilucho lagunero;;3;999999973
+azor;;3;999999972
+gavilán;;3;999999971
+ratonero;busardo;3;999999970
+halcón de Eleonora;;3;999999969
+cernícalo primilla;;3;999999968
+alcotán;;3;999999967
+esmerejón;;3;999999966
+elanio azul;;3;999999965
+búho chico;;3;999999964
+búho campestre;;3;999999963
+lagópodo alpino;perdiz nival;3;999999962
+ganga;;3;999999961
+ortega;;3;999999960
+alcaraván;;3;999999959
+chorlito;;3;999999958
+avefría;;3;999999957
+cigüeñuela;;3;999999956
+avoceta;;3;999999955
+espátula;;3;999999954
+morito;;3;999999953
+garza imperial;;3;999999952
+martinete;;3;999999951
+avetoro;;3;999999950
+garcilla cangrejera;;3;999999949
+garceta;;3;999999948
+cerceta pardilla;;3;999999947
+focha moruna;;3;999999946
+porrón pardo;;3;999999945
+malvasía cabeciblanca;;3;999999944
+flamenco común;;3;999999943
+pato colorado;;3;999999942
+pardela balear;;3;999999941
+paíño;;3;999999940
+alca;;3;999999939
+arao;;3;999999938
+alcatraz;;3;999999937
+gaviota de Audouin;;3;999999936
+charrán;;3;999999935
+fumarel;;3;999999934
+treparriscos;;3;999999933
+chova piquirroja;;3;999999932
+chova piquigualda;;3;999999931
+acentor;;3;999999930
+pechiazul;;3;999999929
+ruiseñor;;3;999999928
+curruca;;3;999999927
+mosquitero;;3;999999926
+colirrojo;;3;999999925
+collalba;;3;999999924
+roquero;;3;999999923
+alcaudón;;3;999999922
+escribano;;3;999999921
+pinzón;;3;999999920
+verderón;;3;999999919
+piquituerto;;3;999999918
+camachuelo;;3;999999917
+carbonero;;3;999999916
+herrerillo;;3;999999915
+mito;;3;999999914
+agateador;;3;999999913
+trepador azul;;3;999999912
+picapinos;;3;999999911
+pico mediano;;3;999999910
+pito negro;;3;999999909
+torcecuello;;3;999999908
+cuco;;3;999999907
+críalo;;3;999999906
+chotacabras;;3;999999905
+alondra;;3;999999904
+cogujada;;3;999999903
+calandria;;3;999999902
+terrera;;3;999999901
+bisbita;;3;999999900
+lavandera;;3;999999899
+mirlo acuático;;3;999999898
+estornino;;3;999999897
+estornino negro;;3;999999896
+rabilargo;;3;999999895
+cuervo grande;;3;999999894
+víbora hocicuda;;3;999999893
+víbora áspid;;3;999999892
+víbora de Seoane;;3;999999891
+culebra de collar;;3;999999890
+culebra viperina;;3;999999889
+culebra lisa;;3;999999888
+culebra de herradura;;3;999999887
+lagarto verdinegro;;3;999999886
+lagarto verde;;3;999999885
+lagartija ibérica;;3;999999884
+lagartija colilarga;;3;999999883
+lagartija colirroja;;3;999999882
+salamanquesa rosada;;3;999999881
+eslizón tridáctilo;;3;999999880
+culebrilla ciega;;3;999999879
+galápago europeo;;3;999999878
+galápago leproso;;3;999999877
+tortuga boba;;3;999999876
+salamandra rabilarga;;3;999999875
+tritón jaspeado;;3;999999874
+tritón pigmeo;;3;999999873
+tritón ibérico;;3;999999872
+sapo corredor;;3;999999871
+sapo de espuelas;;3;999999870
+sapillo pintojo;;3;999999869
+rana patilarga;;3;999999868
+rana común;;3;999999867
+jarabugo;;3;999999866
+fartet;;3;999999865
+samaruc;;3;999999864
+salinete;;3;999999863
+colmilleja;;3;999999862
+cacho;;3;999999861
+bermejuela;;3;999999860
+calandino;;3;999999859
+pardilla;;3;999999858
+lamprea;;3;999999857
+sábalo;;3;999999856
+salmón;;3;999999855
+reo;;3;999999854
+mújol;;3;999999853
+escarabajo pelotero;;3;999999852
+ciervo volante;;3;999999851
+mantis;;3;999999850
+saltamontes;;3;999999849
+cigarra;;3;999999848
+luciérnaga;;3;999999847
+mariposa isabelina;;3;999999846
+mariposa macaón;;3;999999845
+apolo;;3;999999844
+abeja;;3;999999843
+avispa;;3;999999842
+alacrán;;3;999999841
+escolopendra;;3;999999840
+tarántula ibérica;;3;999999839
+gallo de pelea;;3;999999838
+pollino;;3;999999837
+mulo;;3;999999836
+caballo de Losino;;3;999999835
+pottoka;;3;999999834
+jaca navarra;;3;999999833
+garrano;;3;999999832
+vaca tudanca;;3;999999831
+vaca asturiana;;3;999999830
+vaca pirenaica;;3;999999829
+vaca avileña;;3;999999828
+vaca retinta;;3;999999827
+vaca rubia gallega;;3;999999826
+vaca morucha;;3;999999825
+oveja latxa;;3;999999824
+oveja churra;;3;999999823
+oveja manchega;;3;999999822
+cabra malagueña;;3;999999821
+cabra murciana;;3;999999820
+cabra florida;;3;999999819
+cerdo celta;;3;999999818
+perro de agua español;;3;999999817
+mastín español;;3;999999816
+mastín del Pirineo;;3;999999815
+perdiguero de Burgos;;3;999999814
+alano español;;3;999999813
+podenco ibicenco;;3;999999812
+galgo español;;3;999999811
+gos d'atura;;3;999999810
+ratonero bodeguero;;3;999999809
+musaraña de Cabrera;;4;1000000000
+musgaño de Cabrera;;4;999999999
+desmán pirenaico;;4;999999998
+topo ibérico;;4;999999997
+liebre ibérica;;4;999999996
+liebre de piornal;;4;999999995
+liebre europea;;4;999999994
+ardilla moruna;;4;999999993
+ratón casero;;4;999999992
+topillo mediterráneo;;4;999999991
+topillo lusitano;;4;999999990
+murciélago enano;;4;999999989
+murciélago de borde claro;;4;999999988
+murciélago montañero;;4;999999987
+murciélago rabudo;;4;999999986
+murciélago de bosque;;4;999999985
+nóctulo gigante;;4;999999984
+nóctulo mediano;;4;999999983
+nóctulo pequeño;;4;999999982
+murciélago de Geoffroy;;4;999999981
+murciélago bigotudo;;4;999999980
+murciélago ratonero grande;;4;999999979
+rata almizclera;;4;999999978
+coipú;;4;999999977
+ciervo sika;;4;999999976
+muflón de Córcega;;4;999999974
+cabra asilvestrada;;4;999999973
+burro catalán;;4;999999972
+zampullín;;4;999999971
+somormujo lavanco;;4;999999970
+cormorán moñudo;;4;999999969
+morito común;;4;999999968
+garza real;;4;999999967
+tarro blanco;;4;999999966
+tarro canelo;;4;999999965
+ánsar común;;4;999999964
+cisne;;4;999999963
+silbón;;4;999999962
+ánade friso;;4;999999961
+cuchara;;4;999999960
+rabudo;;4;999999959
+cerceta común;;4;999999958
+porrón europeo;;4;999999957
+porrón moñudo;;4;999999956
+serreta;;4;999999955
+eider;;4;999999954
+negrón;;4;999999953
+havelda;;4;999999952
+pato malvasía;;4;999999951
+gaviota patiamarilla;;4;999999950
+gaviota sombría;;4;999999949
+gaviota reidora;;4;999999948
+gaviota cabecinegra;;4;999999947
+págalo;;4;999999946
+correlimos;;4;999999945
+archibebe;;4;999999944
+agachadiza;;4;999999943
+chocha perdiz;becada;4;999999942
+zarapito;;4;999999941
+aguja colinegra;;4;999999940
+ostrero;;4;999999939
+vuelvepiedras;;4;999999938
+chorlitejo;;4;999999937
+canastera;;4;999999936
+torillo;;4;999999935
+guión de codornices;;4;999999934
+polluela;;4;999999933
+rascón;;4;999999932
+calamón común;;4;999999931
+focha común;;4;999999930
+gallineta;polla de agua;4;999999929
+paloma torcaz;;4;999999928
+paloma bravía;;4;999999927
+tórtola;;4;999999926
+tórtola turca;;4;999999925
+cotorra argentina;;4;999999924
+cotorra de Kramer;;4;999999923
+bulbul;;4;999999922
+pájaro moscón;;4;999999921
+bigotudo;;4;999999920
+buscarla;;4;999999919
+carricero;;4;999999918
+ruiseñor bastardo;;4;999999917
+cistícola;;4;999999916
+zarcero;;4;999999915
+curruca rabilarga;;4;999999914
+curruca cabecinegra;;4;999999913
+curruca capirotada;;4;999999912
+papamoscas;;4;999999911
+reyezuelo;;4;999999910
+chochín;;4;999999909
+acentor alpino;;4;999999908
+gorrión alpino;;4;999999907
+gorrión moruno;;4;999999906
+gorrión chillón;;4;999999905
+gorrión molinero;;4;999999904
+pinzón azul;;4;999999903
+pinzón real;;4;999999902
+pardillo;;4;999999901
+lúgano;;4;999999900
+verderón serrano;;4;999999899
+picogordo;;4;999999898
+escribano montesino;;4;999999897
+triguero;;4;999999896
+escribano palustre;;4;999999895
+escribano soteño;;4;999999894
+escribano hortelano;;4;999999893
+salamanquesa común;;4;999999891
+gecko;;4;999999890
+lagartija de Bocage;;4;999999889
+lagartija carpetana;;4;999999888
+lagartija serrana;;4;999999887
+lagartija pirenaica;;4;999999886
+lagarto atlántico;;4;999999885
+lagarto tizón;;4;999999884
+lisa;;4;999999883
+tortuga laúd;;4;999999882
+tortuga verde;;4;999999881
+sapo común;;4;999999880
+sapo partero ibérico;;4;999999879
+sapo partero bético;;4;999999878
+rana de San Antonio meridional;;4;999999877
+rana bermeja;;4;999999876
+rana pirenaica;;4;999999875
+salamandra común;;4;999999874
+tritón alpino;;4;999999873
+tritón palmeado;;4;999999872
+tritón pirenaico;;4;999999871
+tritón del Montseny;;4;999999870
+barbo comizo;;4;999999869
+barbo de Graells;;4;999999868
+barbo colirrojo;;4;999999867
+gobio;;4;999999866
+piscardo;;4;999999865
+madrilla;;4;999999864
+loina;;4;999999863
+bagre;;4;999999862
+lamprehuela;;4;999999861
+trucha común;;4;999999860
+trucha arcoíris;;4;999999859
+perca sol;;4;999999858
+alburno;;4;999999857
+gambusia;;4;999999856
+carpín;;4;999999855
+pez gato;;4;999999854
+lucioperca;;4;999999853
+náyade;;4;999999852
+mejillón cebra;;4;999999851
+almeja de río;;4;999999850
+cangrejo señal;;4;999999849
+cangrejo rojo americano;;4;999999848
+caracol;;4;999999847
+babosa;;4;999999846

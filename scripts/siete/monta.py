@@ -536,6 +536,20 @@ PREGUNTAS = [
     ("Nombra una ciudad de Argentina", "ciudad_argentina"),
     ("Nombra un animal herbívoro", "animal_herbivoro"),
     ("Nombra algo que hay en un belén", "en_belen"),
+    ("Nombra una forma de decir «coche»", "forma_coche"),
+    ("Nombra algo que tenga tapón", "tiene_tapon"),
+    ("Nombra una canción de Mariah Carey", "cancion_mariah"),
+    ("Nombra un personaje de Scooby-Doo", "personaje_scooby"),
+    ("Nombra una ciudad de China", "ciudad_china"),
+    ("Nombra un animal carnívoro", "animal_carnivoro"),
+    ("Nombra algo que hay en un castillo", "en_castillo"),
+    ("Nombra una forma de decir «casa»", "forma_casa"),
+    ("Nombra algo que tenga púas", "tiene_puas"),
+    ("Nombra una canción de Amaral", "cancion_amaral"),
+    ("Nombra un personaje de Malcolm in the Middle", "personaje_malcolm"),
+    ("Nombra una ciudad de Marruecos", "ciudad_marruecos"),
+    ("Nombra un animal de la península ibérica", "animal_iberico"),
+    ("Nombra algo que hay en una cabalgata de Reyes", "en_cabalgata"),
 ]
 
 # Desde el 31 de octubre de 2026 los niveles son más generosos: la gente veía casi imposible llegar a Muy raro y Sabihondo.

@@ -6607,3 +6607,436 @@ MANO.update({
  5: "",
 },
 })
+MANO.update({
+"forma_coche": {
+ 1: "coche=coches=cochecito, carro=carros, buga=bugas, auto=autos, automóvil=automóviles, vehículo=vehículos, "
+    "cacharro, máquina, turismo, bólido",
+ 2: "carraca, tartana, cafetera=cafetera rusa, trasto, nave, haiga, carromato, chatarra, cuatro latas, utilitario, "
+    "buga tuneado, carricoche, coche patada, coche de San Fernando, burra, cochazo=cochaco, vehículo a motor, "
+    "carrito, cascajo, lata, lata de sardinas, berlina, compacto, todoterreno=4x4, SUV, deportivo, "
+    "descapotable=cabrio, monovolumen, ranchera=familiar, sedán, furgo=furgoneta, cupé=coupé",
+ 3: "car, voiture, macchina, wagen, carruaje, coche de línea, autito, cochito, coche de choque, biplaza, roadster, "
+    "limusina, ranchera familiar, pick-up=pickup, todocamino, crossover, hatchback, diésel=diesel, eléctrico=coche "
+    "eléctrico, híbrido, caballo de acero, carroza, cuatro ruedas, el 600=seiscientos, ataúd con ruedas, "
+    "chocolatera, tanque, maquinón, carreta",
+ 4: "automotor, autocarro, automóvil de turismo, vehículo de motor, cochecillo, coche de alquiler, vehículo "
+    "particular, coche de empresa, bólido de carreras, trastillo, cacharrito",
+ 5: "",
+},
+"tiene_tapon": {
+ 1: "botella=botellas, bañera, lavabo, fregadero, bolígrafo=boli, rotulador=rotuladores, pegamento, garrafa, "
+    "vino=botella de vino, champán=cava=botella de cava, oído=oídos, tubo de pasta de dientes=pasta de "
+    "dientes=dentífrico",
+ 2: "cantimplora, termo, botella de agua, botella de plástico, lata, brick=tetrabrik=cartón de leche, bote, tarro, "
+    "frasco, perfume=colonia, champú, gel=gel de ducha, suavizante, detergente, lejía, ketchup, mayonesa, mostaza, "
+    "aceite=botella de aceite=aceitera, vinagre=vinagrera, rueda=neumático=válvula, depósito de "
+    "gasolina=coche=depósito, radiador, piscina, colchón hinchable, flotador, balón=pelota, pila=pila de la cocina, "
+    "desagüe, ducha=plato de ducha, barril, tonel, bidón, petaca, biberón, cerveza=botellín=litrona, whisky=botella "
+    "de whisky, ron, ginebra, jarabe, gotas, colirio, pintauñas=esmalte de uñas, corrector=Tipp-Ex, tipex, "
+    "subrayador, típex, atasco, nariz",
+ 3: "barrica, damajuana, garrafón, cantarilla, porrón, bota de vino, botijo, jarra, decantador, alcuza, sifón, "
+    "cartucho de tinta, tinta, pluma=pluma estilográfica, lápiz labial=pintalabios, rímel, tubo de crema, crema, "
+    "protector solar, pegamento Imedio, silicona, pintura=bote de pintura, aguarrás, disolvente, aceite del "
+    "coche=cárter, motor, bomba de agua, hidrante, boca de riego, extintor, bombona de butano=bombona, probeta, "
+    "tubo de ensayo, matraz, pipeta, tapón de oídos=tapones para los oídos, batería, radiador del coche, vaso de "
+    "expansión, líquido de frenos, anticongelante, embudo, termo de café, botella isotérmica, tupper, cubitera, "
+    "bolsa de agua caliente=bolsa de agua, colchón de agua, piscina hinchable, colchoneta, barca hinchable, kayak, "
+    "balsa, salvavidas, botella de oxígeno, fregona=cubo, regadera, pulverizador, spray, ambientador, gel "
+    "hidroalcohólico, lentillas=líquido de lentillas, suero, vial, ampolla, vacuna, salero, pimentero, molinillo, "
+    "aceitera de cristal, tarro de miel",
+ 4: "alambique, sentina, embornal, imbornal, sumidero, arqueta, alcantarilla, aljibe, cisterna, inodoro=váter, "
+    "depósito de agua, termo eléctrico, caldera, purgador, radiador de calefacción, acuario=pecera, matraz "
+    "Erlenmeyer, bureta, cubeta, tubo de silicona, cartucho de silicona, tubo de pegamento, bota de cuero, odre, "
+    "pellejo, calabaza=cantimplora de calabaza, frasca, tubo de óleo, acuarela, tubo de crema de manos, roll-on, "
+    "desodorante, licorera, botella de sidra=sidra, barco, casco del barco, bote salvavidas, depósito del avión, volcán, "
+    "trombo, cañería, tubería",
+ 5: "",
+},
+"cancion_mariah": {
+ 1: "All I Want for Christmas Is You=All I Want for Christmas, Hero, We Belong Together, Without You, Fantasy, "
+    "Always Be My Baby, Touch My Body, Obsessed, Emotions, Vision of Love",
+ 2: "Heartbreaker, Honey, Dreamlover, Someday, Love Takes Time, I'll Be There, Endless Love, One Sweet Day, My All, "
+    "Butterfly, Shake It Off, Don't Forget About Us, Thank God I Found You, Breakdown, When You Believe, Through "
+    "the Rain, Loverboy, Can't Let Go, Make It Happen, Anytime You Need a Friend, Never Too Far, I Still Believe, "
+    "Joy to the World, Silent Night=Noche de paz, O Holy Night, Santa Claus Is Comin' to Town=Santa Claus Is Coming to Town, Christmas (Baby "
+    "Please Come Home)=Baby Please Come Home, Oh Santa!=Oh Santa, Mistletoe, Infinity, Beautiful, #Beautiful, It's "
+    "a Wrap, I Want to Know What Love Is, Bye Bye, I'll Be Lovin' U Long Time, Up Out My Face, Love Story, Migrate, "
+    "Get Your Number, Boy (I Need You), Say Somethin', You're Mine (Eternal)=You're Mine, Triumphant, GTFO, With "
+    "You, A No No, Fly Like a Bird, Sweetheart, Crybaby, The Roof, Petals, Thirsty, Cry, Dedicated, Portrait, Hark! "
+    "The Herald Angels Sing=Hark the Herald Angels Sing, Jesus Born on This Day, Miss You Most (At Christmas "
+    "Time)=Miss You Most, Here Comes Santa Claus, Jingle Bells, Auld Lang Syne, Little Drummer Boy, Christmas Time "
+    "Is in the Air Again",
+ 3: "There's Got to Be a Way, Prisoner, I Don't Wanna Cry, You Need Me, Vanishing, All in Your Mind, Alone in Love, "
+    "The Wind, Sent from Up Above, If It's Over, You're So Cold, So Blessed, To Be Around You, The Distance, "
+    "Underneath the Stars, Melt Away, Long Ago, Forever, Daydream Interlude, Fourth of July, Close My Eyes, "
+    "Whenever You Call, Babydoll, Outside, The Beautiful Ones, Bliss, Can't Take That Away (Mariah's Theme)=Can't "
+    "Take That Away, Rainbow, After Tonight, Love Hangover, Reflections (Care Enough), Lead the Way, Didn't Mean to "
+    "Turn You On, Last Night a DJ Saved My Life, Want You, If We, Clown, Lullaby, Bringin' On the Heartbreak, My "
+    "Saving Grace, Subtle Invitation, Irresistible (Westside Connection), Mine Again, Circles, Stay the Night, One "
+    "and Only, Your Girl, I Wish You Knew, I Stay in Love, For the Record, Side Effects, Cruise Control, "
+    "H.A.T.E.U., Candy Bling, Standing O, Inseparable, Ribbon, More Than Just Friends, Betcha Gon' Know, Angels "
+    "Cry, The Impossible, Auld Lang Syne (The New Year's Anthem), O Come All Ye Faithful, When Christmas Comes, Lil "
+    "Snowman, Here Comes Santa Claus (Right Down Santa Claus Lane), Fall in Love at Christmas, Caution, 8th Grade, "
+    "Giving Me Life, Stay Long Love You, Meteorite, You Don't Know What to Do, Cry., Supernatural, Camouflage, "
+    "Money",
+ 4: "Don't Play That Song, I Am Free, When I Saw You, Looking In, Open Arms, Til the End of Time, Slipping Away, "
+    "Everything Fades Away, Do You Think of Me, Here We Go Around Again, Do You Know Where You're Going To, Theme "
+    "from Mahogany, The Roof (Back in Time), Did I Do That, Can You Hear Me, Jesus What a Wonderful Child, God Rest "
+    "Ye Merry Gentlemen, The First Noel, Born Is the King, Gloria (In Excelsis Deo), MC2, Music Box",
+ 5: "",
+},
+"personaje_scooby": {
+ 1: "Scooby-Doo=Scooby Doo=Scooby, Shaggy=Norville Rogers=Norville, Vilma=Velma=Velma Dinkley, Daphne=Daphne Blake, "
+    "Fred=Fred Jones, Scrappy-Doo=Scrappy Doo=Scrappy",
+ 2: "Máquina del Misterio=furgoneta=Mystery Machine, fantasma=fantasmas, monstruo=monstruos, Scooby Dum=Scooby-Dum, "
+    "Yabba-Doo=Yabba Doo, el Caballero Negro=Caballero Negro, el Creeper=Creeper, el Hombre de Nieve=Yeti, Fantasma "
+    "de Redbeard=Barbarroja, Capitán Cutler=fantasma del capitán Cutler, Charlie el robot=Charlie, el Lobo=hombre "
+    "lobo, Momia=momia, Miner Forty-Niner=minero, Zombi=zombie, vampiro, Drácula, Frankenstein, bruja, Vincent Van "
+    "Ghoul=Vincent Van Gool, Flim-Flam=Flim Flam, Red Herring=Arenque Rojo, galletas Scooby, Hex Girls=las Hex "
+    "Girls",
+ 3: "Daphne Blake, Fred Jones, Velma Dinkley, Norville Shaggy Rogers, Scooby-Dee, Ruby-Doo, Skippy-Doo, Dixie-Doo, "
+    "Howdy-Doo, Mumsy-Doo, Dada-Doo, Scooby-Dum, Weerd, Bogel, Space Kook=el kook espacial, Ghost Clown=payaso "
+    "fantasma, Phantom Shadow, Tar Monster=monstruo de alquitrán, Ghost of Elias Kingston, Black Knight, Spooky "
+    "Space Kook, Phantom Racer, Witch Doctor=brujo, Ten Thousand Volt Ghost=fantasma de diez mil voltios, Gator "
+    "Ghoul, Snow Ghost, Mamba Zombie, Miner 49er, Creeper, Indian Witch Doctor, Professor Pericles=Pericles=Profesor Pericles, Mr. "
+    "E=señor E, Angie Dinkley, Skip Jones, Dale Dinkley, Brad Chiles, Judy Reeves, Cyrus Borg, Nan Blake, Barty Blake, Maggie "
+    "Rogers, alcalde Jones, Sheriff Stone, Hot Dog Water, Harlan Ellison, Marcie Fleach, Mystery Inc.=Misterios SA=Misterios "
+    "S.A.=Mystery Incorporated",
+ 4: "Mamba Wamba, Emile Mondavaarious=Emile Mondavarious, Mondavarious, isla Spooky, Luna Ghost, Ghost of Captain Cutler, Batman, "
+    "Robin, Los Globetrotters de Harlem=Harlem Globetrotters=Globetrotters, Don Knotts, Sonny y Cher, Los Tres Chiflados, Speed Buggy, Josie y las "
+    "Melodías, Dynomutt, Blue Falcon, Kiss",
+ 5: "",
+},
+"ciudad_china": {
+ 1: "Pekín=Beijing, Shanghái=Shanghai, Hong Kong, Wuhan, Macao=Macau, Cantón=Guangzhou, Shenzhen",
+ 2: "Chongqing, Tianjin, Chengdu, Xi'an=Xian, Nankín=Nanjing=Nanking, Hangzhou, Harbin, Shenyang, Lhasa, Suzhou, Qingdao, "
+    "Dalian, Xiamen, Kunming, Guilin, Wenzhou, Yiwu, Changsha, Zhengzhou, Jinan, Hefei, Fuzhou, Nanning, Urumqi, "
+    "Lanzhou, Taiyuan, Shijiazhuang, Changchun, Hohhot, Ningbo, Dongguan, Foshan, Zhuhai, Sanya, Kashgar, Luoyang, "
+    "Datong, Pingyao, Lijiang, Dali, Kaifeng, Wuxi, Guiyang, Nanchang, Xining, Yinchuan, Haikou, Taipei",
+ 3: "Shantou, Zhongshan, Huizhou, Jiangmen, Zhaoqing, Changzhou, Nantong, Yangzhou, Xuzhou, Lianyungang, Yantai, "
+    "Weifang, Zibo, Linyi, Weihai, Tangshan, Baoding, Qinhuangdao, Handan, Anshan, Fushun, Jilin, Daqing, Qiqihar, "
+    "Baotou, Ordos, Xianyang, Baoji, Yan'an, Tianshui, Dunhuang, Jiayuguan, Turpan, Hami, Korla, Yining, Shigatse, "
+    "Zhangjiajie, Yueyang, Hengyang, Zhuzhou, Xiangtan, Yichang, Xiangyang, Jingzhou, Shiyan, Jiujiang, Ganzhou, "
+    "Jingdezhen, Quanzhou, Zhangzhou, Putian, Wuyishan, Huangshan, Wuhu, Anqing, Bengbu, Mianyang, Leshan, "
+    "Emeishan, Zigong, Yibin, Luzhou, Zunyi, Liuzhou, Beihai, Yangshuo, Shaoxing, Jiaxing, Huzhou, Taizhou, Jinhua, "
+    "Zhoushan, Shaoguan, Zhanjiang, Maoming, Shangrao, Pingxiang, Anyang, Xinxiang, Nanyang, Shangqiu, Qufu, "
+    "Tai'an, Chengde, Zhangjiakou, Shanhaiguan, Dandong, Yanji, Mudanjiang, Manzhouli, Hulunbuir, Jiuzhaigou, "
+    "Shangri-La=Zhongdian, Xishuangbanna=Jinghong, Kowloon",
+ 4: "Cangzhou, Langfang, Xingtai, Hengshui, Chenzhou, Loudi, Changde, Yiyang, Shaoyang, Huaihua, Xiaogan, "
+    "Huanggang, Xianning, Ezhou, Huangshi, Jingmen, Suizhou, Enshi, Ji'an, Yichun, Fuzhou de Jiangxi, Xinyu, "
+    "Yingtan, Sanming, Nanping, Longyan, Ningde, Chuzhou, Lu'an, Fuyang, Huainan, Huaibei, Ma'anshan, Tongling, "
+    "Chizhou, Xuancheng, Bozhou, Suzhou de Anhui, Suqian, Huai'an, Yancheng, Zhenjiang, Taizhou de Jiangsu, Dezhou, "
+    "Liaocheng, Binzhou, Dongying, Rizhao, Zaozhuang, Jining, Heze, Pingdingshan, Jiaozuo, Hebi, Puyang, Xuchang, "
+    "Luohe, Sanmenxia, Xinyang, Zhoukou, Zhumadian, Jiyuan, Changzhi, Jincheng, Shuozhou, Jinzhong, Yuncheng, "
+    "Xinzhou, Linfen, Lüliang, Yangquan, Chifeng, Tongliao, Wuhai, Ulanqab, Bayannur, Benxi, Jinzhou, Yingkou, "
+    "Fuxin, Liaoyang, Panjin, Tieling, Chaoyang, Huludao, Siping, Liaoyuan, Tonghua, Baishan, Songyuan, Baicheng, "
+    "Jixi, Hegang, Shuangyashan, Yichun de Heilongjiang, Jiamusi, Qitaihe, Heihe, Suihua, Karamay, Aksu, Hotan, "
+    "Altay, Golmud, Delingha, Nyingchi, Qamdo, Gyantse, Panzhihua, Deyang, Guangyuan, Suining, Neijiang, Nanchong, "
+    "Meishan, Guang'an, Dazhou, Ya'an, Bazhong, Ziyang, Xichang, Kangding, Anshun, Liupanshui, Tongren, Bijie, "
+    "Kaili, Duyun, Qujing, Yuxi, Baoshan, Zhaotong, Pu'er, Lincang, Chuxiong, Mengzi, Wenshan, Ruili, Tengchong, "
+    "Guigang, Yulin, Baise, Hezhou, Hechi, Wuzhou, Qinzhou, Fangchenggang, Chongzuo, Laibin, Sanshui, Shunde, "
+    "Jieyang, Chaozhou, Meizhou, Heyuan, Shanwei, Yangjiang, Qingyuan, Yunfu, Danzhou, Qionghai, Wenchang, Wanning, "
+    "Wuwei, Zhangye, Jiuquan, Pingliang, Qingyang, Dingxi, Longnan, Baiyin, Jinchang, Shizuishan, Wuzhong, Guyuan, "
+    "Zhongwei, Hanzhong, Ankang, Shangluo, Weinan, Tongchuan, Yulin de Shaanxi, Lishui, Quzhou, Kunshan, Jiangyin, "
+    "Zhangjiagang",
+ 5: "",
+},
+"animal_carnivoro": {
+ 1: "león=leones, tigre=tigres, lobo=lobos, tiburón=tiburones, cocodrilo=cocodrilos, oso=osos, leopardo, guepardo, "
+    "águila=águilas, perro=perros, gato=gatos, hiena=hienas, jaguar, zorro=zorros, serpiente=serpientes",
+ 2: "pantera, puma, lince=lince ibérico, orca=orcas, foca, león marino, morsa, oso polar, oso pardo, caimán, "
+    "aligátor, tiburón blanco, tiburón martillo, piraña, barracuda, buitre, halcón, búho, lechuza, gavilán, cóndor, "
+    "comadreja, hurón, nutria, visón, marta, garduña, tejón, mapache, coyote, chacal, licaón, dingo, suricata, "
+    "mangosta, demonio de Tasmania, gato montés, ocelote, serval, caracal, leopardo de las nieves, pantera negra, "
+    "gineta, araña=arañas, escorpión=alacrán, mantis=mantis religiosa, libélula, ciempiés, rana, sapo, camaleón, "
+    "dragón de Komodo, varano, anaconda, pitón, boa, cobra, víbora, pulpo, calamar, medusa, estrella de mar, "
+    "pingüino, pelícano, gaviota, garza, cigüeña, martín pescador, delfín, cachalote, murciélago, erizo, topo, "
+    "musaraña, oso hormiguero, tarántula, pulga, garrapata, ser humano=hombre, T-Rex=tiranosaurio=Tyrannosaurus "
+    "rex, velociraptor, carcharodon, megalodón",
+ 3: "glotón, armiño, turón, rata almizclera, fosa, civeta, zorro ártico, zorro del desierto=fénec, lobo ibérico, "
+    "lobo gris, lobo marino, elefante marino, leopardo marino, oso negro, oso malayo, oso de anteojos, gato de "
+    "Pallas=manul, gato salvaje, lince boreal, lince rojo, jaguarundí, margay, gato pescador, nutria gigante, "
+    "nutria marina, tejón de la miel=ratel, zorrillo=mofeta, coatí, cocodrilo del Nilo, gavial, cocodrilo marino, "
+    "tortuga caimán, tortuga mordedora, salamandra, tritón, ajolote, mamba negra, taipán, serpiente de cascabel, "
+    "culebra, lagarto, iguana marina, monstruo de Gila, águila real, águila imperial, águila calva, "
+    "quebrantahuesos, milano, ratonero, azor, cernícalo, alcotán, halcón peregrino, búho real, cárabo, mochuelo, "
+    "autillo, alcaudón, cormorán, frailecillo, alcatraz, petrel, albatros, skúa=págalo, garcilla, avetoro, marabú, "
+    "secretario=pájaro secretario, kookaburra, correcaminos, anguila, morena, congrio, rape, pez espada, atún, "
+    "bonito, merluza, lucio, perca, siluro, pez tigre, pez león, pez escorpión, raya, manta, tiburón toro, tiburón "
+    "tigre, tiburón ballena, pez payaso, sepia, nautilo, caracola, cono, anémona, coral, hidra, sanguijuela, "
+    "planaria, escolopendra, solífugo, viuda negra, mantis orquídea, escarabajo tigre, mariquita, avispa, avispón, "
+    "hormiga legionaria, atrapamoscas=planta carnívora=Venus atrapamoscas, drosera, nepenthes, sarracenia, ballena "
+    "asesina, narval, beluga, foca leopardo, tilacino=lobo de Tasmania, quoll, dunnart, allosaurio, espinosaurio, "
+    "giganotosaurio, carnotauro, baryonyx, dilofosaurio, troodon, mosasaurio, plesiosaurio",
+ 4: "tigre de Bengala, tigre siberiano, tigre de Sumatra, león asiático, león blanco, pantera nebulosa, gato "
+    "dorado, gato de Geoffroy, gato andino, gato de las arenas, gato patinegro, gato rubiginoso, zorro gris, zorro "
+    "rojo, zorro de Darwin, zorro orejudo, perro mapache, perro de monte, lobo de crin, dhole=cuón, lobo etíope, "
+    "chacal dorado, hiena parda, hiena rayada, proteles=lobo de tierra, nutria europea, nutria de río, comadreja de "
+    "Siberia, marta cibelina, marta pescadora, hurón de patas negras, mangosta egipcia, meloncillo, suricato, "
+    "lingsang, falanger, garra, dasiuro, numbat, equidna, ornitorrinco, pingüino emperador, pingüino rey, págalo "
+    "grande, gaviota patiamarilla, fumarel, charrán, pigargo, águila pescadora, águila arpía, águila marcial, "
+    "águila coronada, buitre leonado, buitre negro, alimoche, caracara, gavilán colirrojo, elanio, aguilucho, "
+    "halcón de Eleonora, esmerejón, lechuza común, búho nival, pez gato, pez tigre goliat, pez lobo, pez sapo, pez "
+    "linterna, pez víbora, rape abisal, barracuda gigante, pejesapo, rodaballo, lenguado, mero, dorada, lubina, pez "
+    "aguja, aguja, marlín, pez vela, wahoo, calamar gigante, calamar de Humboldt, pulpo de anillos azules, avispa "
+    "de mar, carabela portuguesa, estrella corona de espinas, cangrejo, langosta, bogavante, gamba mantis=galera, "
+    "escorpión emperador, araña lobo, araña saltarina, araña reclusa, araña de jardín, tejedora, carábido, ditisco, "
+    "chinche asesina, hormiga bala, hormiga león, crisopa, sírfido, asílido, efímera, Smilodon=tigre dientes de "
+    "sable=dientes de sable, oso cavernario, lobo terrible, león cavernario, hyaenodon, andrewsarchus, ave del "
+    "terror, Utahraptor, Deinonychus, Megaraptor, Ceratosaurus, Albertosaurus",
+ 5: "",
+},
+"en_castillo": {
+ 1: "torre=torres, muralla=murallas, foso, puente levadizo, rey, reina, princesa, príncipe, caballero=caballeros, "
+    "armadura=armaduras, trono, dragón, mazmorra=mazmorras, almenas, soldados=guardias, espadas=espada",
+ 2: "torreón, torre del homenaje, patio de armas, rastrillo, portón=puerta, puerta principal, almena, aspilleras, "
+    "saeteras, atalaya, adarve, barbacana, matacán, garita, escudo=escudos, lanza, arco=arcos, flechas, ballesta, "
+    "catapulta, cañón=cañones, ariete, bandera=banderas=estandarte, escudo de armas, tapices, chimenea, antorchas, "
+    "velas, candelabros, lámparas de araña, gran salón=salón del trono=salón, banquete, comedor, cocina, bodega, "
+    "capilla, biblioteca, dormitorios=habitaciones, cama con dosel, escaleras de caracol=escalera de caracol, "
+    "pasadizos secretos=pasadizo secreto=túnel, calabozo, celdas, prisioneros, cadenas, grilletes, potro=potro de "
+    "tortura, verdugo, bufón, juglar, trovador, mago, brujo, bruja, fantasma=fantasmas, nobles, duque, conde, "
+    "marqués, señor feudal, dama, doncella, criados=sirvientes, mayordomo, cocinero, escudero, paje, arquero, "
+    "centinela, caballos=caballo, establos=cuadras, herrero, herrería, armería, pozo, aljibe, jardín, huerto, "
+    "almacén, granero, cripta, tumba, panteón, campanario, reloj, vidrieras, ventanas, balcón, terraza, corona, "
+    "cetro, tesoro, joyas, cofre, monedas, oro, cuadros=retratos, alfombras, cortinas, piedra=piedras, murciélagos, "
+    "ratas, arañas",
+ 3: "alcázar, alcazaba, ciudadela, fortaleza, baluarte, bastión, revellín, cubo, merlones, troneras, buhedera, "
+    "poterna, postigo, puerta falsa, rampa, contrafuerte, liza, palenque, camino de ronda, cortina=lienzo de "
+    "muralla, foso seco, foso con agua, empalizada, plaza de armas, cuerpo de guardia, sala de armas, sala "
+    "capitular, salón de los espejos, galería, claustro, oratorio, sacristía, despensa, horno, lagar, molino, "
+    "cisterna, letrina=letrinas, orinal, bacinilla, tapiz, cota de malla, yelmo, casco, guantelete, peto, "
+    "escarcela, gola, maza, mangual, hacha, alabarda, pica, mandoble, daga, puñal, trabuquete=trebuchet=fundíbulo, "
+    "mangonel, balista, torre de asedio, aceite hirviendo, brea, pez hirviendo, heraldo, heraldista, alférez, "
+    "condestable, alcaide, castellano, gobernador, mayordomo mayor, chambelán, dama de compañía, aya, nodriza, ama "
+    "de llaves, lavandera, costurera, mozo de cuadra, palafrenero, halconero, cetrero, halcones, perros de "
+    "caza=lebreles, montero, ballestero, monje, capellán, obispo, alquimista, astrólogo, sótano, buhardilla, "
+    "desván, trastero, armario ropero, baúl, arcón, reclinatorio, cruz, crucifijo, espejo, tocador, chimenea de "
+    "piedra, leña, fogón, caldero, olla, jarras, copas, cálices, vino, hidromiel, pan, carne asada, jabalí, faisán, "
+    "cisne, pavo real, ciervo=cabezas de ciervo=trofeos de caza, estatuas, bustos, columnas, arcos de herradura, "
+    "bóvedas, artesonado, azulejos, mosaicos, fuente, laberinto, puente, almenara, heráldica, sello, lacre, "
+    "pergamino, pluma, tintero, torre de vigilancia, picota, horca, cepo, doncella de hierro, rueda de tortura, telarañas, turistas, visitas guiadas, tienda de recuerdos",
+ 4: "torre albarrana, torre pentagonal, coracha, falsabraga, glacis, escarpa, contraescarpa, camisa, alambor, "
+    "ladronera, tambor, hornabeque, cortadura, rastrillo de hierro, puerta acodada, puerta en recodo, torre de "
+    "flanqueo, cadahalso, cadalso, pozo de nieve, nevero, bodega de vino, despensa de grano, palomar, colmenas, "
+    "pajar, abrevadero, caballeriza, picadero, lizas de torneo, justa, torneo, dosel, tálamo, estrado, guadamecí, "
+    "cordobán, tapiz flamenco, arquibanco, bargueño, sitial, faldistorio, candil, velón, tea, hachón, lucerna, "
+    "brasero, morillos, atizador, fuelle, salero, aguamanil, jofaina, lavamanos, cántaro, odre, barril, tonel, "
+    "peón, villano, siervo, vasallo, mesnada, hueste, caballero templario=templarios, caballero de Santiago, "
+    "cruzado, sarraceno, moro, almogávar, condesa, baronesa, infanta, infante, regente, valido, consejero, "
+    "escribano, notario, tesorero, juez, recaudador, carcelero, torturador, espía, embajador, mensajero",
+ 5: "",
+},
+"forma_casa": {
+ 1: "casa=casas, hogar, vivienda, piso, keli=queli, choza, chabola, mansión, chalet=chalé, domicilio, morada, "
+    "residencia, apartamento, cabaña, nido, techo",
+ 2: "casita, casoplón=casoplon, casona, caserío, caserón, palacio, castillo, cuchitril, zulo, cueva, guarida, "
+    "refugio, madriguera, cobijo, albergue, alojamiento, inmueble, propiedad, finca, chozo, barraca, cortijo, "
+    "masía, pazo, alquería, villa, adosado, unifamiliar, dúplex=duplex, ático, estudio, loft, bajo, buhardilla, "
+    "habitáculo, aposento, estancia, hábitat, cuatro paredes, mi casa, la casa, home, house, maison, casa de campo, "
+    "segunda residencia, apartamento de playa, choza de madera, barracón, iglú, tienda de campaña, caravana, "
+    "autocaravana, bungaló=bungalow, cabaña de madera, palacete, quinta, hacienda, rancho, chabolo, pisito, piso "
+    "patera, cubil, antro, tugurio, pocilga, nidito de amor, picadero",
+ 3: "lar, solar, fogar, techumbre, abrigo, asilo, posada, mesón, fonda, hospedaje, pensión, hostal, mi palacio, mi "
+    "castillo, mi reino, el nido, nidito, búnker, cuartel general, keo, kely, queo, quely, chamizo, covacha, "
+    "tabuco, zahúrda, kelo, barraca valenciana, palloza, hórreo, borda, cabaña de pastor, refugio de montaña, casa "
+    "cueva, casa rural, casa de pueblo, casa solariega, casa señorial, casa de vecinos, corrala, apartotel, "
+    "residencia de estudiantes, colegio mayor, piso compartido, piso de estudiantes, domus, insula, villa romana, "
+    "tipi, yurta, jaima, palafito, ruca, bohío, maloca, techo propio, nido familiar, casa de mis padres, keli de "
+    "mis viejos, dacha, chalet adosado, pareado, cortijada, granja",
+ 4: "mansión señorial, morada eterna, chiribitil, zaquizamí, cubículo, hogar dulce hogar, home sweet home, casal, "
+    "casalicio, casería, casucha, casuca, casilla, domicilio fiscal, domicilio habitual, residencia habitual, "
+    "vivienda habitual, primera vivienda, vivienda de protección oficial=VPO, piso de protección oficial, "
+    "infravivienda, okupa=casa okupa, covachuela, choza de paja, hogar familiar, solar familiar, techo familiar, "
+    "lares, penates, lares y penates, nidal, domicilio conyugal, residencia oficial",
+ 5: "",
+},
+"tiene_puas": {
+ 1: "erizo=erizos, puercoespín=puercoespines, cactus=cactos, peine=peines, rosa=rosal=rosas, tenedor, "
+    "cepillo=cepillo de pelo, erizo de mar, castaña=erizo de castaña=castaño, rastrillo, alambre de "
+    "espino=alambrada=alambre de púas",
+ 2: "zarza=zarzamora, chumbera=higo chumbo, cardo, pez globo, pez erizo, equidna, tenrec, guitarra=púa de guitarra, "
+    "pincho=pinchos, collar de pinchos=collar de perro, muñequera de pinchos, chupa de cuero con pinchos, bota de "
+    "fútbol=tacos, zapatillas de clavos=clavos, neumáticos de clavos, tachuelas, puercoespín de mar, estrella de "
+    "mar, espinas, piña, pino=piña de pino, acebo, ortiga, aloe vera, agave, pita, maza=maza medieval, lucero del "
+    "alba, mangual, escudo de pinchos, cinturón de pinchos, pulsera de pinchos, "
+    "dinosaurio=estegosaurio=anquilosaurio, Sonic, Bowser, cepillo de dientes, cepillo de barrer=escoba, peine de "
+    "púas, cepillo de púas, carda, grada, rastra, tenedor de barbacoa, corona de espinas, almohadilla de "
+    "alfileres=acerico, tacos de escalada=crampones, rodillo de masaje, pelota de masaje=pelota de pinchos, "
+    "esterilla de pinchos=esterilla de acupresión, durián, castaño de Indias, kiwano=melón cornudo",
+ 3: "espino, endrino, majuelo, acacia, aliaga, tojo, aulaga, retama espinosa, agracejo, escaramujo=rosal silvestre, "
+    "zarzaparrilla, cambrón, azufaifo, limonero, naranjo, ciruelo silvestre, olivo silvestre=acebuche, enebro, "
+    "cardo borriquero, cardo mariano, cardo corredor, alcachofa, cardo de huerta=cardo, acanto, eringio, cardencha, "
+    "abrojo, bardana, lampazo, cadillo, pez escorpión, pez león, pez sapo, cabracho, rascacio, araña de mar=pez "
+    "araña, raya=pez raya, pastinaca, tiburón espinoso, galludo, pez gato, erizo de mar violeta, cangrejo real, "
+    "centolla, langosta, oruga urticante=procesionaria, puercoespín africano, erizo europeo, erizo pigmeo, "
+    "moloch=diablo espinoso, lagarto cornudo, iguana, camaleón de Jackson, anquilosaurio, estegosaurio, "
+    "kentrosaurio, Pinhead, Sandslash=Jolteon=Cacnea, Sonic the Hedgehog, Knuckles, Shadow, Espinete, valla de "
+    "pinchos, verja, puerta con pinchos, pinchos antipalomas, cepillo metálico, cepillo de alambre, cardador, peine "
+    "de cardar, peineta, horquilla, tenedor de postre, trinchador, tridente, horca, bieldo, espuela=espuelas, "
+    "cilicio, erizo checo, abrojo militar, tachuela, chincheta, ropa punk, cresta punk, pulsera punk, chaleco con "
+    "tachas, cinturón de tachas, bota de tachas, rulo=rulos, cepillo redondo, peine afro",
+ 4: "ocotillo, nopal, opuntia, saguaro, biznaga, cactus barril, cactus erizo, euforbia, ágave azul, yuca, sisal, "
+    "aloe, mammillaria, echinocactus, ferocactus, cereus, pino piñonero, abeto, pinsapo, araucaria, acebo "
+    "silvestre, espino albar, espino negro, espino amarillo, acacia de tres espinas=gleditsia, robinia=falsa "
+    "acacia, bugambilia=buganvilla, zarza mora, frambueso, grosellero espinoso, cardo estrellado, cardo santo, "
+    "onopordo, centaurea, galactites, alcaucil, erizo de tierra, tenrec erizo, tenrec rayado, ratón espinoso, rata "
+    "espinosa, puercoespín crestado, coendú, ursón, equidna de hocico largo, lagarto espinoso, iguana del desierto, "
+    "varano cola espinosa, pez ballesta, pez cirujano, pez unicornio, pez piedra, pez erizo de manchas, pez globo "
+    "tigre=fugu, rascasa, escorpina, cabracho rojo, pez araña, erizo de mar negro, erizo de mar flor, diadema, "
+    "cidaris, estrella de mar espinosa, oruga de pavón, oruga de la procesionaria, langosta espinosa, chinche "
+    "espinosa, membrácido, saltamontes espinoso",
+ 5: "",
+},
+"cancion_amaral": {
+ 1: "Sin ti no soy nada, Como hablar=Cómo hablar, Marta Sebas Guille y los demás, El universo sobre mí, Días de verano, "
+    "Salir corriendo, Toda la noche en la calle, Te necesito",
+ 2: "Moriría por vos, Revolución, Hacia lo salvaje, Kamikaze, Estrella de mar, Rosa de la paz, Resurrección, Big Bang, "
+    "Esta madrugada, Tarde para cambiar, Biarritz, En sólo un segundo=En solo un segundo, Ya no quiero verte, Llévame muy lejos, "
+    "Una pequeña parte del mundo, Gato negro dragón rojo=Gato negro",
+ 3: "Mi alma perdida, Rara, Ratonera, Lo que nos mantiene unidos, Cuando suba la marea, Un día más, Bien alto, Subidón, "
+    "Nocturnal, Santa Lucía, Unas veces se gana y otras se pierde, No sé qué hacer con mi vida, Ondas en el lago, "
+    "El blues de la generación perdida",
+ 4: "",
+ 5: "",
+},
+"personaje_malcolm": {
+ 1: "Malcolm, Reese, Dewey, Francis, Lois, Hal, Jamie=bebé Jamie",
+ 2: "Stevie=Stevie Kenarban, Craig=Craig Feldspar, Piama=Piama Tananahaakna, Otto, Gretchen, Ida=abuela Ida=la abuela=abuela, "
+    "Victor=abuelo Victor=el abuelo=abuelo, Spangler=comandante Spangler=Edwin Spangler, Lavernia=Herkabe=Lavernia Herkabe=señora Herkabe",
+ 3: "Kitty=Kitty Kenarban, Abe=Abe Kenarban, Cynthia, Eric, Caroline=Caroline Miller=señorita Miller, Dabney, Lloyd, "
+    "Krelboynes=Krelboyne=los Krelboynes, Jessica, Julie, Walter, Susan",
+ 4: "",
+ 5: "",
+},
+"ciudad_marruecos": {
+ 1: "Marrakech=Marrakesh=Marraquech, Casablanca, Rabat, Fez=Fes, Tánger=Tanger, Tetuán=Tetuan, Agadir, "
+    "Chefchaouen=Xauen=Chaouen",
+ 2: "Mequinez=Meknes=Mequínez, Esauira=Essaouira=Mogador, Uarzazate=Ouarzazate, Nador, Alhucemas=Al Hoceima, "
+    "Larache, Arcila=Asilah, Oujda=Uchda, Kenitra, Salé, Mohammedia, El Jadida=Mazagán, Safi, Tiznit, Taroudant, "
+    "Erfoud, Merzouga, Errachidia, Zagora, Ifrán=Ifrane, Beni Mellal, Khouribga, Settat, Taza, Guelmim, Tan-Tan, "
+    "Laayoune, Dakhla, Sidi Ifni=Ifni, Tarfaya, Rincón=M'diq, Fnideq=Castillejos, Martil=Río Martín, "
+    "Alcazarquivir=Ksar el-Kebir, Khenifra, Azrou, Midelt, Tinerhir=Tinghir, Ait Ben Haddou",
+ 3: "Berkane, Saidia, Taourirt, Guercif, Jerada, Figuig, Bouarfa, Rissani, Tinejdad, Goulmima, Boumalne Dades, "
+    "Kalaat M'Gouna, Skoura, Agdz, Tata, Akka, Foum Zguid, Tafraout, Inezgane, Ait Melloul, Biougra, Oulad Teima, "
+    "Taliouine, Ouarzazate, Amizmiz, Asni, Imlil, Ourika, Tahanaout, Chichaoua, Imintanoute, El Kelaa des Sraghna, "
+    "Ben Guerir, Youssoufia, Essaouira, Sidi Kaouki, Oualidia, Azemmour, Berrechid, Benslimane, Skhirat, Temara, "
+    "Tiflet, Khemisset, Sidi Kacem, Sidi Slimane, Souk El Arbaa, Moulay Bousselham, Ouezzane, Bab Taza, Oued Laou, "
+    "Targuist, Imzouren, Driouch, Zaio, Selouane, Al Aroui, Midar, Sefrou, Bhalil, Imouzzer, Moulay Idriss, El "
+    "Hajeb, Boulemane, Missour, Guigou, Esmara, Assa, Zag",
+ 4: "Had Kourt, Mechra Bel Ksiri, Arbaoua, Jemaat Shaim, Sebt Gzoula, Sidi Bennour, Zemamra, Khemis Zemamra, Oulad "
+    "Frej, El Brouj, Ben Ahmed, Kasba Tadla, Fquih Ben Salah, Souk Sebt, Ouled Ayad, Azilal, Demnate, Ouaouizeght, "
+    "Bin el Ouidane, Zaouiat Cheikh, Mrirt, Aguelmous, Itzer, Rich, Tounfite, Imilchil, Aghbala, Tamegroute, "
+    "Mhamid, Tagounite, Alnif, Tazzarine, N'Kob, Ouled Berhil, Igherm, Anza, Taghazout, Tamraght, Aourir, Imsouane, "
+    "Tamanar, Smimou, Had Draa, Talmest, Sidi Mokhtar, Mzouda, Sidi Rahal, Tamelelt, Attaouia, Laattaouia, Sidi "
+    "Yahya El Gharb, Dar Gueddari, Jorf El Melha, Karia Ba Mohamed, Tissa, Taounate, Ghafsai, Aknoul, Tahla, Oued "
+    "Amlil, Matmata, Ain Leuh, Timahdite, Ain Taoujdate, Sebaa Aioun, Agourai, Moulay Yacoub",
+ 5: "",
+},
+"animal_iberico": {
+ 1: "lince=lince ibérico, lobo=lobo ibérico, oso=oso pardo, águila=águila imperial=águila imperial ibérica, "
+    "toro=toro bravo, jabalí=jabalíes, ciervo=venado, cabra montés=cabra montesa, zorro, conejo, liebre, "
+    "buitre=buitre leonado",
+ 2: "gato montés, gineta, meloncillo, tejón, nutria, garduña, marta, comadreja, turón, visón europeo=visón, armiño, "
+    "corzo, gamo, rebeco=sarrio, muflón, arrui, erizo, topo, musaraña, desmán=desmán ibérico=desmán de los "
+    "Pirineos, lirón, lirón careto, ardilla=ardilla roja, rata de agua, ratón de campo, murciélago, "
+    "quebrantahuesos, buitre negro, alimoche, águila real, águila perdicera, águila culebrera, águila calzada, "
+    "milano real=milano, milano negro, halcón peregrino=halcón, cernícalo, búho real, lechuza, mochuelo, cárabo, autillo, "
+    "cigüeña=cigüeña blanca, cigüeña negra, grulla, flamenco, garza, avutarda, sisón, perdiz=perdiz roja, codorniz, "
+    "urogallo, faisán, abubilla, abejaruco, carraca, oropéndola, martín pescador, golondrina, vencejo, gorrión, "
+    "jilguero, verdecillo, petirrojo, mirlo, urraca, cuervo, grajilla, chova, arrendajo, pito real, pájaro "
+    "carpintero, pato=ánade real, focha, somormujo, gaviota, cormorán, garcilla bueyera, calamón, malvasía, porrón, "
+    "cerceta, pardela, frailecillo, víbora, culebra, culebra de escalera, culebra bastarda, lagarto ocelado, "
+    "lagartija, salamanquesa, eslizón, camaleón común=camaleón, galápago, tortuga mora, tortuga mediterránea, "
+    "salamandra, tritón, sapo, rana, sapo partero, ranita de San Antonio=rana de San Antonio, gallipato, trucha, barbo, carpa, tenca, "
+    "anguila, lucio, black bass, siluro, cangrejo de río, esturión, boga, lince de Doñana, burro=asno=burro "
+    "zamorano, caballo=caballo andaluz=pura raza española, poni asturcón=asturcón, oveja merina=merina, cerdo "
+    "ibérico=cerdo, vaca, toro de lidia, mastín, podenco, galgo",
+ 3: "lobo de Sierra Morena, oso cantábrico, oso de los Pirineos, cabra pirenaica=bucardo, íbice, ciervo ibérico, "
+    "rebeco cantábrico, cabra montés de Gredos, gato montés europeo, visón americano, mapache, lirón gris, topillo, "
+    "topillo de Cabrera, topillo nival, ratón espiguero, musgaño, musarañita, rata negra, murciélago de herradura, "
+    "murciélago ratonero, nóctulo, orejudo, murciélago de cueva, águila pescadora, águila de Bonelli, aguilucho "
+    "cenizo, aguilucho lagunero, azor, gavilán, ratonero=busardo, halcón de Eleonora, cernícalo primilla, alcotán, "
+    "esmerejón, elanio azul, búho chico, búho campestre, lagópodo alpino=perdiz nival, ganga, ortega, alcaraván, "
+    "chorlito, avefría, cigüeñuela, avoceta, espátula, morito, garza imperial, martinete, avetoro, garcilla "
+    "cangrejera, garceta, cerceta pardilla, focha moruna, porrón pardo, malvasía cabeciblanca, flamenco común, pato "
+    "colorado, pardela balear, paíño, alca, arao, alcatraz, gaviota de Audouin, charrán, fumarel, treparriscos, "
+    "chova piquirroja, chova piquigualda, acentor, pechiazul, ruiseñor, curruca, mosquitero, colirrojo, collalba, "
+    "roquero, alcaudón, escribano, pinzón, verderón, piquituerto, camachuelo, carbonero, herrerillo, mito, "
+    "agateador, trepador azul, picapinos, pico mediano, pito negro, torcecuello, cuco, críalo, chotacabras, "
+    "alondra, cogujada, calandria, terrera, bisbita, lavandera, mirlo acuático, estornino, estornino negro, "
+    "rabilargo, cuervo grande, víbora hocicuda, víbora áspid, víbora de Seoane, culebra de collar, culebra "
+    "viperina, culebra lisa, culebra de herradura, lagarto verdinegro, lagarto verde, lagartija ibérica, lagartija "
+    "colilarga, lagartija colirroja, salamanquesa rosada, eslizón tridáctilo, culebrilla ciega, galápago europeo, "
+    "galápago leproso, tortuga boba, salamandra rabilarga, tritón jaspeado, tritón pigmeo, tritón ibérico, sapo "
+    "corredor, sapo de espuelas, sapillo pintojo, rana patilarga, rana común, jarabugo, fartet, samaruc, salinete, "
+    "colmilleja, cacho, bermejuela, calandino, pardilla, lamprea, sábalo, salmón, reo, mújol, escarabajo pelotero, "
+    "ciervo volante, mantis, saltamontes, cigarra, luciérnaga, mariposa isabelina, mariposa macaón, apolo, abeja, "
+    "avispa, alacrán, escolopendra, tarántula ibérica, gallo de pelea, pollino, mulo, caballo de Losino, pottoka, "
+    "jaca navarra, garrano, vaca tudanca, vaca asturiana, vaca pirenaica, vaca avileña, vaca retinta, vaca rubia "
+    "gallega, vaca morucha, oveja latxa, oveja churra, oveja manchega, cabra malagueña, cabra murciana, cabra "
+    "florida, cerdo celta, perro de agua español, mastín español, mastín del Pirineo, perdiguero de Burgos, alano "
+    "español, podenco ibicenco, galgo español, gos d'atura, ratonero bodeguero",
+ 4: "musaraña de Cabrera, musgaño de Cabrera, desmán pirenaico, topo ibérico, liebre ibérica, liebre de piornal, "
+    "liebre europea, ardilla moruna, ratón casero, topillo mediterráneo, topillo lusitano, murciélago enano, "
+    "murciélago de borde claro, murciélago montañero, murciélago rabudo, murciélago de bosque, nóctulo gigante, "
+    "nóctulo mediano, nóctulo pequeño, murciélago de Geoffroy, murciélago bigotudo, murciélago ratonero grande, "
+    "rata almizclera, coipú, ciervo sika, arruí, muflón de Córcega, cabra asilvestrada, burro catalán, zampullín, "
+    "somormujo lavanco, cormorán moñudo, morito común, garza real, tarro blanco, tarro canelo, ánsar común, cisne, "
+    "silbón, ánade friso, cuchara, rabudo, cerceta común, porrón europeo, porrón moñudo, serreta, eider, negrón, "
+    "havelda, pato malvasía, gaviota patiamarilla, gaviota sombría, gaviota reidora, gaviota cabecinegra, págalo, "
+    "correlimos, archibebe, agachadiza, chocha perdiz=becada, zarapito, aguja colinegra, ostrero, vuelvepiedras, "
+    "chorlitejo, canastera, torillo, guión de codornices, polluela, rascón, calamón común, focha común, "
+    "gallineta=polla de agua, paloma torcaz, paloma bravía, tórtola, tórtola turca, cotorra argentina, cotorra de "
+    "Kramer, bulbul, pájaro moscón, bigotudo, buscarla, carricero, ruiseñor bastardo, cistícola, zarcero, curruca "
+    "rabilarga, curruca cabecinegra, curruca capirotada, papamoscas, reyezuelo, chochín, acentor alpino, gorrión "
+    "alpino, gorrión moruno, gorrión chillón, gorrión molinero, pinzón azul, pinzón real, pardillo, lúgano, "
+    "verderón serrano, picogordo, escribano montesino, triguero, escribano palustre, escribano soteño, escribano "
+    "hortelano, camaleón, salamanquesa común, gecko, lagartija de Bocage, lagartija carpetana, lagartija serrana, "
+    "lagartija pirenaica, lagarto atlántico, lagarto tizón, lisa, tortuga laúd, tortuga verde, sapo común, sapo "
+    "partero ibérico, sapo partero bético, rana de San Antonio meridional, rana bermeja, rana pirenaica, salamandra "
+    "común, tritón alpino, tritón palmeado, tritón pirenaico, tritón del Montseny, barbo comizo, barbo de Graells, "
+    "barbo colirrojo, gobio, piscardo, madrilla, loina, bagre, lamprehuela, trucha común, trucha arcoíris, perca "
+    "sol, alburno, gambusia, carpín, pez gato, lucioperca, náyade, mejillón cebra, almeja de río, cangrejo señal, "
+    "cangrejo rojo americano, caracol, babosa",
+ 5: "",
+},
+"en_cabalgata": {
+ 1: "Reyes Magos=Reyes, Melchor, Gaspar, Baltasar, caramelos, carrozas=carroza, camellos=camello, niños, "
+    "pajes=paje, regalos, música=banda de música, gente=público, caballos",
+ 2: "cartero real, estrella=estrella de Oriente, luces, farolillos, antorchas, bengalas, confeti, serpentinas, "
+    "globos, burbujas, pompas de jabón, nieve artificial=nieve, fuegos artificiales, petardos, cohetes, tambores, "
+    "trompetas, banda, charanga, batucada, bailarines, bailarinas, majorettes, malabaristas, zancudos, acróbatas, "
+    "payasos, saltimbanquis, gigantes y cabezudos=gigantes=cabezudos, dragones, dinosaurios, muñecos, peluches, "
+    "personajes de Disney, personajes de dibujos, superhéroes, princesas, Mickey, Minnie, pastores, ángeles, belén "
+    "viviente, Virgen, San José, niño Jesús, ovejas, burro, buey, mula, elefante, dromedario, carbón=carbón dulce, "
+    "cartas=cartas a los Reyes, buzón real, sacos, cofres, oro, incienso, mirra, coronas, capas, túnicas, barbas, "
+    "pelucas, turbante, padres, abuelos, carritos de bebé, hombros=niños a hombros, escaleras, sillas, vallas, "
+    "policía, guardia urbana, Protección Civil, ambulancia, voluntarios, alcalde, ayuntamiento, pancartas, "
+    "paraguas=paraguas al revés, bolsas para caramelos=bolsas, golosinas, piruletas, chuches, chocolatinas, frío, abrigos, "
+    "bufandas, gorros, roscón=roscón de Reyes, chocolate caliente, churros, castañas, vendedores ambulantes=vendedores, globos "
+    "de helio, trompetillas, matasuegras, carros, tractores, camiones, plataformas, altavoces, focos",
+ 3: "heraldo, heraldos, embajador real, emisario, séquito, cortejo, comitiva, guardia real, soldados romanos, "
+    "legionarios, beduinos, tuaregs, odaliscas, bailarinas árabes, danza del vientre, faquires, encantador de "
+    "serpientes, magos, ilusionistas, lanzallamas, tragafuegos, escupefuegos, mazas de fuego, monociclo, "
+    "patinadores, ciclistas, zancos, títeres, marionetas, pasacalles, comparsa, bastoneras, tamborileros, "
+    "dulzaineros, gaiteros, txistularis, grallers, castellers, bandas de cornetas y tambores, coros, villancicos, "
+    "hadas, estrella fugaz, cometa, luna, sol, nubes, planetas, globo aerostático, barco, nave espacial, castillo, "
+    "palacio, pirámide, oasis, palmeras, desierto, tienda árabe, alfombra mágica, lámpara mágica, genio, Aladdín, "
+    "jeque, sultán, pavo real, leones, tigres, osos, ponis, burros, llamas, ocas, caramelos de goma, caramelos sin "
+    "azúcar, caramelos de café, caramelos de fresa, gominolas, balones, juguetes, pelotas, bolas de nieve, nieve de "
+    "espuma, espuma, purpurina, pétalos, papelitos, baile, coreografía, desfile, recorrido, itinerario, plaza "
+    "mayor, balcón del ayuntamiento, discurso, pregón, llaves de la ciudad, entrega de llaves, llegada en barco, "
+    "llegada en helicóptero, puerto, carroza de Melchor, carroza de Gaspar, carroza de Baltasar, carroza de la "
+    "estrella, carroza del cartero real, pancarta de bienvenida, cámara de televisión, retransmisión, fotógrafos, "
+    "móviles, selfis, lluvia, viento, empujones, codazos, llantos, gritos, aplausos, ilusión, emoción, nervios",
+ 4: "palio, palanquín, sillas de manos, porteadores, abanicos de plumas, plumeros, estandartes, banderolas, "
+    "gonfalones, pendones, heraldistas, timbaleros, añafiles, clarines, chirimías, cornamusas, bueyes, carretas, "
+    "diligencia, coche de caballos, calesa, landó, berlina, carruaje, dromedarios, jirafas de cartón, elefantes de "
+    "cartón, camellos de cartón piedra, cartón piedra, tracas, pirotecnia, humo de colores, láser, proyecciones, "
+    "mapping, drones, pantalla gigante, escenario, megafonía, presentador, locutor, speaker, DJ, carbón de azúcar, "
+    "mazapanes, turrón, polvorones, peladillas, almendras garrapiñadas, palomitas, algodón de azúcar, zanfona, "
+    "pandereta, zambomba, castañuelas, chinchín, cascabeles, campanas, campanillas",
+ 5: "",
+},
+})

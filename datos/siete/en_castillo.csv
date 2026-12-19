@@ -1,0 +1,356 @@
+respuesta;alias;nivel;orden_a_mano
+torre;torres;1;1000000000
+muralla;murallas;1;999999999
+foso;;1;999999998
+puente levadizo;;1;999999997
+rey;;1;999999996
+reina;;1;999999995
+princesa;;1;999999994
+príncipe;;1;999999993
+caballero;caballeros;1;999999992
+armadura;armaduras;1;999999991
+trono;;1;999999990
+dragón;;1;999999989
+mazmorra;mazmorras;1;999999988
+almenas;;1;999999987
+soldados;guardias;1;999999986
+espadas;espada;1;999999985
+torreón;;2;1000000000
+torre del homenaje;;2;999999999
+patio de armas;;2;999999998
+rastrillo;;2;999999997
+portón;puerta;2;999999996
+puerta principal;;2;999999995
+almena;;2;999999994
+aspilleras;;2;999999993
+saeteras;;2;999999992
+atalaya;;2;999999991
+adarve;;2;999999990
+barbacana;;2;999999989
+matacán;;2;999999988
+garita;;2;999999987
+escudo;escudos;2;999999986
+lanza;;2;999999985
+arco;arcos;2;999999984
+flechas;;2;999999983
+ballesta;;2;999999982
+catapulta;;2;999999981
+cañón;cañones;2;999999980
+ariete;;2;999999979
+bandera;banderas|estandarte;2;999999978
+escudo de armas;;2;999999977
+tapices;;2;999999976
+chimenea;;2;999999975
+antorchas;;2;999999974
+velas;;2;999999973
+candelabros;;2;999999972
+lámparas de araña;;2;999999971
+gran salón;salón del trono|salón;2;999999970
+banquete;;2;999999969
+comedor;;2;999999968
+cocina;;2;999999967
+bodega;;2;999999966
+capilla;;2;999999965
+biblioteca;;2;999999964
+dormitorios;habitaciones;2;999999963
+cama con dosel;;2;999999962
+escaleras de caracol;escalera de caracol;2;999999961
+pasadizos secretos;pasadizo secreto|túnel;2;999999960
+calabozo;;2;999999959
+celdas;;2;999999958
+prisioneros;;2;999999957
+cadenas;;2;999999956
+grilletes;;2;999999955
+potro;potro de tortura;2;999999954
+verdugo;;2;999999953
+bufón;;2;999999952
+juglar;;2;999999951
+trovador;;2;999999950
+mago;;2;999999949
+brujo;;2;999999948
+bruja;;2;999999947
+fantasma;fantasmas;2;999999946
+nobles;;2;999999945
+duque;;2;999999944
+conde;;2;999999943
+marqués;;2;999999942
+señor feudal;;2;999999941
+dama;;2;999999940
+doncella;;2;999999939
+criados;sirvientes;2;999999938
+mayordomo;;2;999999937
+cocinero;;2;999999936
+escudero;;2;999999935
+paje;;2;999999934
+arquero;;2;999999933
+centinela;;2;999999932
+caballos;caballo;2;999999931
+establos;cuadras;2;999999930
+herrero;;2;999999929
+herrería;;2;999999928
+armería;;2;999999927
+pozo;;2;999999926
+aljibe;;2;999999925
+jardín;;2;999999924
+huerto;;2;999999923
+almacén;;2;999999922
+granero;;2;999999921
+cripta;;2;999999920
+tumba;;2;999999919
+panteón;;2;999999918
+campanario;;2;999999917
+reloj;;2;999999916
+vidrieras;;2;999999915
+ventanas;;2;999999914
+balcón;;2;999999913
+terraza;;2;999999912
+corona;;2;999999911
+cetro;;2;999999910
+tesoro;;2;999999909
+joyas;;2;999999908
+cofre;;2;999999907
+monedas;;2;999999906
+oro;;2;999999905
+cuadros;retratos;2;999999904
+alfombras;;2;999999903
+cortinas;;2;999999902
+piedra;piedras;2;999999901
+murciélagos;;2;999999900
+ratas;;2;999999899
+arañas;;2;999999898
+alcázar;;3;1000000000
+alcazaba;;3;999999999
+ciudadela;;3;999999998
+fortaleza;;3;999999997
+baluarte;;3;999999996
+bastión;;3;999999995
+revellín;;3;999999994
+cubo;;3;999999993
+merlones;;3;999999992
+troneras;;3;999999991
+buhedera;;3;999999990
+poterna;;3;999999989
+postigo;;3;999999988
+puerta falsa;;3;999999987
+rampa;;3;999999986
+contrafuerte;;3;999999985
+liza;;3;999999984
+palenque;;3;999999983
+camino de ronda;;3;999999982
+cortina;lienzo de muralla;3;999999981
+foso seco;;3;999999980
+foso con agua;;3;999999979
+empalizada;;3;999999978
+plaza de armas;;3;999999977
+cuerpo de guardia;;3;999999976
+sala de armas;;3;999999975
+sala capitular;;3;999999974
+salón de los espejos;;3;999999973
+galería;;3;999999972
+claustro;;3;999999971
+oratorio;;3;999999970
+sacristía;;3;999999969
+despensa;;3;999999968
+horno;;3;999999967
+lagar;;3;999999966
+molino;;3;999999965
+cisterna;;3;999999964
+letrina;letrinas;3;999999963
+orinal;;3;999999962
+bacinilla;;3;999999961
+tapiz;;3;999999960
+cota de malla;;3;999999959
+yelmo;;3;999999958
+casco;;3;999999957
+guantelete;;3;999999956
+peto;;3;999999955
+escarcela;;3;999999954
+gola;;3;999999953
+maza;;3;999999952
+mangual;;3;999999951
+hacha;;3;999999950
+alabarda;;3;999999949
+pica;;3;999999948
+mandoble;;3;999999947
+daga;;3;999999946
+puñal;;3;999999945
+trabuquete;trebuchet|fundíbulo;3;999999944
+mangonel;;3;999999943
+balista;;3;999999942
+torre de asedio;;3;999999941
+aceite hirviendo;;3;999999940
+brea;;3;999999939
+pez hirviendo;;3;999999938
+heraldo;;3;999999937
+heraldista;;3;999999936
+alférez;;3;999999935
+condestable;;3;999999934
+alcaide;;3;999999933
+castellano;;3;999999932
+gobernador;;3;999999931
+mayordomo mayor;;3;999999930
+chambelán;;3;999999929
+dama de compañía;;3;999999928
+aya;;3;999999927
+nodriza;;3;999999926
+ama de llaves;;3;999999925
+lavandera;;3;999999924
+costurera;;3;999999923
+mozo de cuadra;;3;999999922
+palafrenero;;3;999999921
+halconero;;3;999999920
+cetrero;;3;999999919
+halcones;;3;999999918
+perros de caza;lebreles;3;999999917
+montero;;3;999999916
+ballestero;;3;999999915
+monje;;3;999999914
+capellán;;3;999999913
+obispo;;3;999999912
+alquimista;;3;999999911
+astrólogo;;3;999999910
+sótano;;3;999999909
+buhardilla;;3;999999908
+desván;;3;999999907
+trastero;;3;999999906
+armario ropero;;3;999999905
+baúl;;3;999999904
+arcón;;3;999999903
+reclinatorio;;3;999999902
+cruz;;3;999999901
+crucifijo;;3;999999900
+espejo;;3;999999899
+tocador;;3;999999898
+chimenea de piedra;;3;999999897
+leña;;3;999999896
+fogón;;3;999999895
+caldero;;3;999999894
+olla;;3;999999893
+jarras;;3;999999892
+copas;;3;999999891
+cálices;;3;999999890
+vino;;3;999999889
+hidromiel;;3;999999888
+pan;;3;999999887
+carne asada;;3;999999886
+jabalí;;3;999999885
+faisán;;3;999999884
+cisne;;3;999999883
+pavo real;;3;999999882
+ciervo;cabezas de ciervo|trofeos de caza;3;999999881
+estatuas;;3;999999880
+bustos;;3;999999879
+columnas;;3;999999878
+arcos de herradura;;3;999999877
+bóvedas;;3;999999876
+artesonado;;3;999999875
+azulejos;;3;999999874
+mosaicos;;3;999999873
+fuente;;3;999999872
+laberinto;;3;999999871
+puente;;3;999999870
+almenara;;3;999999869
+heráldica;;3;999999868
+sello;;3;999999867
+lacre;;3;999999866
+pergamino;;3;999999865
+pluma;;3;999999864
+tintero;;3;999999863
+torre de vigilancia;;3;999999862
+picota;;3;999999861
+horca;;3;999999860
+cepo;;3;999999859
+doncella de hierro;;3;999999858
+rueda de tortura;;3;999999857
+telarañas;;3;999999856
+turistas;;3;999999855
+visitas guiadas;;3;999999854
+tienda de recuerdos;;3;999999853
+torre albarrana;;4;1000000000
+torre pentagonal;;4;999999999
+coracha;;4;999999998
+falsabraga;;4;999999997
+glacis;;4;999999996
+escarpa;;4;999999995
+contraescarpa;;4;999999994
+camisa;;4;999999993
+alambor;;4;999999992
+ladronera;;4;999999991
+tambor;;4;999999990
+hornabeque;;4;999999989
+cortadura;;4;999999988
+rastrillo de hierro;;4;999999987
+puerta acodada;;4;999999986
+puerta en recodo;;4;999999985
+torre de flanqueo;;4;999999984
+cadahalso;;4;999999983
+cadalso;;4;999999982
+pozo de nieve;;4;999999981
+nevero;;4;999999980
+bodega de vino;;4;999999979
+despensa de grano;;4;999999978
+palomar;;4;999999977
+colmenas;;4;999999976
+pajar;;4;999999975
+abrevadero;;4;999999974
+caballeriza;;4;999999973
+picadero;;4;999999972
+lizas de torneo;;4;999999971
+justa;;4;999999970
+torneo;;4;999999969
+dosel;;4;999999968
+tálamo;;4;999999967
+estrado;;4;999999966
+guadamecí;;4;999999965
+cordobán;;4;999999964
+tapiz flamenco;;4;999999963
+arquibanco;;4;999999962
+bargueño;;4;999999961
+sitial;;4;999999960
+faldistorio;;4;999999959
+candil;;4;999999958
+velón;;4;999999957
+tea;;4;999999956
+hachón;;4;999999955
+lucerna;;4;999999954
+brasero;;4;999999953
+morillos;;4;999999952
+atizador;;4;999999951
+fuelle;;4;999999950
+salero;;4;999999949
+aguamanil;;4;999999948
+jofaina;;4;999999947
+lavamanos;;4;999999946
+cántaro;;4;999999945
+odre;;4;999999944
+barril;;4;999999943
+tonel;;4;999999942
+peón;;4;999999941
+villano;;4;999999940
+siervo;;4;999999939
+vasallo;;4;999999938
+mesnada;;4;999999937
+hueste;;4;999999936
+caballero templario;templarios;4;999999935
+caballero de Santiago;;4;999999934
+cruzado;;4;999999933
+sarraceno;;4;999999932
+moro;;4;999999931
+almogávar;;4;999999930
+condesa;;4;999999929
+baronesa;;4;999999928
+infanta;;4;999999927
+infante;;4;999999926
+regente;;4;999999925
+valido;;4;999999924
+consejero;;4;999999923
+escribano;;4;999999922
+notario;;4;999999921
+tesorero;;4;999999920
+juez;;4;999999919
+recaudador;;4;999999918
+carcelero;;4;999999917
+torturador;;4;999999916
+espía;;4;999999915
+embajador;;4;999999914
+mensajero;;4;999999913
