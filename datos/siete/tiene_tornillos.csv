@@ -1,0 +1,346 @@
+respuesta;alias;nivel;orden_a_mano
+mueble;muebles;1;1000000000
+silla;sillas;1;999999999
+mesa;mesas;1;999999998
+gafas;;1;999999997
+coche;;1;999999996
+bicicleta;bici;1;999999995
+ordenador;;1;999999994
+móvil;;1;999999993
+armario;;1;999999992
+estantería;estanterías;1;999999991
+cama;;1;999999990
+puerta;;1;999999989
+Frankenstein;;1;999999988
+mueble de Ikea;Ikea;2;1000000000
+mesa de Ikea;;2;999999999
+estante;;2;999999998
+balda;;2;999999997
+cajonera;;2;999999996
+cajón;cajones;2;999999995
+escritorio;;2;999999994
+sofá;;2;999999993
+litera;;2;999999992
+cuna;;2;999999991
+trona;;2;999999990
+carrito de bebé;;2;999999989
+patinete;;2;999999988
+patinete eléctrico;;2;999999987
+moto;;2;999999986
+motocicleta;;2;999999985
+avión;;2;999999984
+tren;;2;999999983
+barco;;2;999999982
+camión;;2;999999981
+autobús;;2;999999980
+tractor;;2;999999979
+rueda;ruedas;2;999999978
+motor;;2;999999977
+bisagra;bisagras;2;999999976
+pomo;;2;999999975
+manilla;;2;999999974
+picaporte;;2;999999973
+cerradura;;2;999999972
+enchufe;;2;999999971
+interruptor;;2;999999970
+lámpara;;2;999999969
+flexo;;2;999999968
+foco;;2;999999967
+ventilador;;2;999999966
+aire acondicionado;;2;999999965
+radiador;;2;999999964
+calefacción;;2;999999963
+lavadora;;2;999999962
+lavavajillas;;2;999999961
+nevera;frigorífico;2;999999960
+microondas;;2;999999959
+horno;;2;999999958
+vitrocerámica;;2;999999957
+campana extractora;;2;999999956
+televisión;tele;2;999999955
+portátil;;2;999999954
+tablet;;2;999999953
+consola;;2;999999952
+mando;;2;999999951
+teclado;;2;999999950
+ratón;;2;999999949
+impresora;;2;999999948
+altavoz;;2;999999947
+reloj;;2;999999946
+gafas de sol;;2;999999945
+juguetes;;2;999999944
+Meccano;;2;999999943
+robot;;2;999999942
+cuadro;;2;999999941
+espejo;;2;999999940
+perchero;;2;999999939
+colgador;;2;999999938
+soporte de tele;;2;999999937
+ventana;;2;999999936
+persiana;;2;999999935
+mampara;;2;999999934
+inodoro;váter;2;999999933
+cisterna;;2;999999932
+grifo;;2;999999931
+ducha;;2;999999930
+barandilla;;2;999999929
+escalera;;2;999999928
+andamio;;2;999999927
+prótesis;;2;999999926
+implante dental;implantes|implante;2;999999925
+placa de titanio;;2;999999924
+ortodoncia;;2;999999923
+monopatín;skate;2;999999922
+patines;;2;999999921
+guitarra;;2;999999920
+piano;;2;999999919
+batería;;2;999999918
+lámpara de techo;;2;999999917
+tabla de planchar;;2;999999916
+buzón;;2;999999915
+valla;;2;999999914
+columpio;;2;999999913
+tobogán;;2;999999912
+máquina;;2;999999911
+alicates;;2;999999910
+tijeras;;2;999999909
+olla exprés;olla a presión;2;999999908
+cafetera;;2;999999907
+cafetera italiana;;2;999999906
+batidora;;2;999999905
+tostadora;;2;999999904
+secador;;2;999999903
+plancha;;2;999999902
+maquinilla;;2;999999901
+robots;;2;999999900
+Robocop;;2;999999899
+Iron Man;;2;999999898
+caja de luz;;3;1000000000
+cuadro eléctrico;;3;999999999
+regleta;;3;999999998
+lámpara de pie;;3;999999997
+aplique;;3;999999996
+plafón;;3;999999995
+tapa del váter;;3;999999994
+bidé;;3;999999993
+lavabo;;3;999999992
+mueble de baño;;3;999999991
+toallero;;3;999999990
+portarrollos;;3;999999989
+barra de cortina;;3;999999988
+riel;;3;999999987
+estor;;3;999999986
+barra de armario;;3;999999985
+tirador;tiradores;3;999999984
+guía de cajón;correderas;3;999999983
+somier;;3;999999982
+cabecero;;3;999999981
+mesilla;;3;999999980
+cómoda;;3;999999979
+zapatero;;3;999999978
+vitrina;;3;999999977
+aparador;;3;999999976
+mueble de salón;;3;999999975
+mueble de tele;;3;999999974
+banco;;3;999999973
+taburete;;3;999999972
+silla de oficina;;3;999999971
+silla gaming;;3;999999970
+sillón;;3;999999969
+mecedora;;3;999999968
+tumbona;;3;999999967
+sombrilla;;3;999999966
+toldo;;3;999999965
+pérgola;;3;999999964
+caseta de jardín;;3;999999963
+cortacésped;;3;999999962
+motosierra;;3;999999961
+sierra de calar;;3;999999960
+radial;;3;999999959
+lijadora;;3;999999958
+atornillador;;3;999999957
+llave inglesa;;3;999999956
+gato hidráulico;;3;999999955
+banco de trabajo;;3;999999954
+tornillo de banco;;3;999999953
+sargento;;3;999999952
+torno;;3;999999951
+fresadora;;3;999999950
+maquinaria;;3;999999949
+culata;;3;999999948
+cárter;;3;999999947
+carburador;;3;999999946
+llanta;;3;999999945
+matrícula;;3;999999944
+parachoques;;3;999999943
+retrovisor;;3;999999942
+asiento del coche;;3;999999941
+silla de coche para niños;;3;999999940
+baca;;3;999999939
+portabicis;;3;999999938
+sillín;;3;999999937
+manillar;;3;999999936
+pedales;;3;999999935
+frenos;;3;999999934
+guardabarros;;3;999999933
+cesta de bici;;3;999999932
+timbre de bici;;3;999999931
+cuadro de bici;;3;999999930
+maqueta;;3;999999929
+muñeco articulado;;3;999999928
+mando a distancia;;3;999999927
+tapa de las pilas;;3;999999926
+smartphone;;3;999999925
+iPhone;;3;999999924
+disco duro;;3;999999923
+placa base;;3;999999922
+torre del ordenador;;3;999999921
+servidor;;3;999999920
+antena parabólica;;3;999999919
+antena;;3;999999918
+soporte de monitor;;3;999999917
+monitor;;3;999999916
+proyector;;3;999999915
+pizarra;;3;999999914
+pupitre;;3;999999913
+canasta;;3;999999912
+portería;;3;999999911
+farola;;3;999999910
+semáforo;;3;999999909
+señal de tráfico;;3;999999908
+marquesina;;3;999999907
+banco del parque;;3;999999906
+papelera;;3;999999905
+reja;;3;999999904
+verja;;3;999999903
+portón;;3;999999902
+puerta de garaje;;3;999999901
+cancela;;3;999999900
+aldaba;;3;999999899
+mirilla;;3;999999898
+cerrojo;;3;999999897
+caja fuerte;;3;999999896
+taquilla;;3;999999895
+máquina de café;;3;999999894
+máquina expendedora;;3;999999893
+cajero automático;;3;999999892
+ascensor;;3;999999891
+escalera mecánica;;3;999999890
+puente;;3;999999889
+torre Eiffel;;3;999999888
+noria;;3;999999887
+montaña rusa;;3;999999886
+atracción de feria;;3;999999885
+aerogenerador;;3;999999884
+placa solar;;3;999999883
+grúa;;3;999999882
+excavadora;;3;999999881
+hormigonera;;3;999999880
+satélite;;3;999999879
+cohete;;3;999999878
+submarino;;3;999999877
+hélice;;3;999999876
+mástil;;3;999999875
+timón;;3;999999874
+prótesis de cadera;;4;1000000000
+prótesis de rodilla;;4;999999999
+clavo intramedular;;4;999999998
+fijador externo;;4;999999997
+tornillo pedicular;;4;999999996
+artrodesis;;4;999999995
+osteosíntesis;;4;999999994
+implante de titanio;;4;999999993
+montura;;4;999999992
+patillas de gafas;;4;999999991
+bisagra de gafas;;4;999999990
+microscopio;;4;999999989
+telescopio;;4;999999988
+prismáticos;;4;999999987
+trípode;;4;999999986
+cámara de fotos;;4;999999985
+objetivo;;4;999999984
+reloj de pulsera;;4;999999983
+reloj de pared;;4;999999982
+reloj de cuco;;4;999999981
+caja de música;;4;999999980
+gramófono;;4;999999979
+tocadiscos;;4;999999978
+radio;;4;999999977
+walkie-talkie;;4;999999976
+máquina de coser;;4;999999975
+máquina de escribir;;4;999999974
+calculadora;;4;999999973
+sacapuntas de manivela;;4;999999972
+molinillo de café;;4;999999971
+picadora;;4;999999970
+robot de cocina;;4;999999969
+Thermomix;;4;999999968
+licuadora;;4;999999967
+exprimidor;;4;999999966
+freidora;;4;999999965
+freidora de aire;;4;999999964
+sandwichera;;4;999999963
+gofrera;;4;999999962
+barbacoa;;4;999999961
+estufa;;4;999999960
+caldera;;4;999999959
+termo;;4;999999958
+calentador;;4;999999957
+bomba de agua;;4;999999956
+depuradora;;4;999999955
+aspiradora;;4;999999954
+robot aspirador;Roomba;4;999999953
+tendedero;;4;999999952
+secadora;;4;999999951
+cortapelos;;4;999999950
+plancha del pelo;;4;999999949
+báscula;;4;999999948
+silla de ruedas;;4;999999947
+andador;;4;999999946
+muletas;muleta;4;999999945
+camilla;;4;999999944
+cama de hospital;;4;999999943
+sillón de dentista;;4;999999942
+carro de la compra;;4;999999941
+carro del súper;;4;999999940
+maleta;;4;999999939
+trolley;;4;999999938
+silla de paseo;;4;999999937
+cambiador;;4;999999936
+puerta de seguridad;;4;999999935
+bombín;;4;999999934
+escopeta;;4;999999933
+rifle;;4;999999932
+pistola;;4;999999931
+mira telescópica;;4;999999930
+ballesta;;4;999999929
+guitarra eléctrica;;4;999999928
+clavijero;;4;999999927
+puente de guitarra;;4;999999926
+platillos;;4;999999925
+pie de micro;;4;999999924
+atril;;4;999999923
+amplificador;;4;999999922
+mesa de mezclas;;4;999999921
+mosquitera;;4;999999920
+contraventana;;4;999999919
+puerta corredera;;4;999999918
+puerta blindada;;4;999999917
+marco de puerta;;4;999999916
+rodapié;;4;999999915
+encimera;;4;999999914
+fregadero;;4;999999913
+raíl;carril;4;999999912
+vía del tren;;4;999999911
+estructura metálica;;4;999999910
+viga;;4;999999909
+torre eléctrica;;4;999999908
+poste de luz;;4;999999907
+Scalextric;;4;999999906
+coche teledirigido;;4;999999905
+dron;;4;999999904
+patín;;4;999999903
+tabla de snowboard;;4;999999902
+fijaciones de esquí;;4;999999901
+esquís;;4;999999900
+casco de moto;;4;999999899

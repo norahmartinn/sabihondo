@@ -550,6 +550,13 @@ PREGUNTAS = [
     ("Nombra una ciudad de Marruecos", "ciudad_marruecos"),
     ("Nombra un animal de la península ibérica", "animal_iberico"),
     ("Nombra algo que hay en una cabalgata de Reyes", "en_cabalgata"),
+    ("Nombra una forma de decir «cabeza»", "forma_cabeza"),
+    ("Nombra algo que tenga tornillos", "tiene_tornillos"),
+    ("Nombra una canción de Julio Iglesias", "cancion_julio"),
+    ("Nombra un personaje de Los Picapiedra", "personaje_picapiedra"),
+    ("Nombra una ciudad de Grecia", "ciudad_grecia"),
+    ("Nombra un animal de Sudamérica", "animal_sudamerica"),
+    ("Nombra algo que hay en una fiesta de Nochevieja", "en_nochevieja"),
 ]
 
 # Desde el 31 de octubre de 2026 los niveles son más generosos: la gente veía casi imposible llegar a Muy raro y Sabihondo.

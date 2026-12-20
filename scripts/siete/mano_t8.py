@@ -7040,3 +7040,198 @@ MANO.update({
  5: "",
 },
 })
+
+MANO.update({
+"forma_cabeza": {
+ 1: "cabeza, coco, tarro, chola, melón, azotea, cráneo, mollera, sesera, cholla, testa, cocorota, calabaza",
+ 2: "cabezota, cabezón, cabecita, cholita, coquito, olla, cebolla, mente, seso=sesos, cerebro, pelota, bola, "
+    "chirimoya, casco, materia gris, coronilla, nuca, cogote, chaveta, caletre, magín, entendederas, chirumen, "
+    "meninges, buhardilla, testera, testuz, la cabeza, el coco, el tarro, la chola, el melón, la azotea, "
+    "la sesera, la mollera, la cholla, el cráneo, la testa",
+ 3: "cacumen, morra, coca, chinostra, sabiola, cachola, calavera, cabeza de chorlito, cabeza hueca, "
+    "cabeza loca, cabeza dura, cabeza cuadrada, bóveda craneal",
+ 4: "bocho, marote, zapallo, mate, bocha, tatema, totuma=tutuma, occipucio, sincipucio, calota",
+ 5: "",
+},
+"tiene_tornillos": {
+ 1: "mueble=muebles, silla=sillas, mesa=mesas, gafas, coche, bicicleta=bici, ordenador, móvil, armario, "
+    "estantería=estanterías, cama, puerta, Frankenstein",
+ 2: "mueble de Ikea=Ikea, mesa de Ikea, estante, balda, cajonera, cajón=cajones, escritorio, sofá, litera, "
+    "cuna, trona, carrito de bebé, patinete, patinete eléctrico, moto, motocicleta, avión, tren, barco, "
+    "camión, autobús, tractor, rueda=ruedas, motor, bisagra=bisagras, pomo, manilla, picaporte, cerradura, "
+    "enchufe, interruptor, lámpara, flexo, foco, ventilador, aire acondicionado, radiador, calefacción, "
+    "lavadora, lavavajillas, nevera=frigorífico, microondas, horno, vitrocerámica, campana extractora, "
+    "televisión=tele, portátil, tablet, consola, mando, teclado, ratón, impresora, altavoz, reloj, "
+    "gafas de sol, juguetes, Meccano, robot, cuadro, espejo, perchero, colgador, soporte de tele, "
+    "ventana, persiana, mampara, inodoro=váter, cisterna, grifo, ducha, "
+    "barandilla, escalera, andamio, prótesis, implante dental=implantes=implante, placa de titanio, ortodoncia, "
+    "monopatín=skate, patines, guitarra, piano, batería, lámpara de techo, tabla de planchar, buzón, valla, "
+    "columpio, tobogán, máquina, alicates, tijeras, olla exprés=olla a presión, cafetera, cafetera italiana, "
+    "batidora, tostadora, secador, plancha, maquinilla, robots, Robocop, Iron Man",
+ 3: "caja de luz, cuadro eléctrico, regleta, lámpara de pie, aplique, plafón, tapa del váter, bidé, lavabo, "
+    "mueble de baño, toallero, portarrollos, barra de cortina, riel, estor, barra de armario, tirador=tiradores, "
+    "guía de cajón=correderas, somier, cabecero, mesilla, cómoda, zapatero, vitrina, aparador, mueble de salón, "
+    "mueble de tele, banco, taburete, silla de oficina, silla gaming, sillón, mecedora, tumbona, sombrilla, "
+    "toldo, pérgola, caseta de jardín, cortacésped, motosierra, sierra de calar, radial, lijadora, "
+    "atornillador, llave inglesa, gato hidráulico, banco de trabajo, tornillo de banco, sargento, torno, "
+    "fresadora, maquinaria, culata, cárter, carburador, llanta, matrícula, parachoques, retrovisor, "
+    "asiento del coche, silla de coche para niños, baca, portabicis, sillín, manillar, pedales, frenos, "
+    "guardabarros, cesta de bici, timbre de bici, cuadro de bici, maqueta, muñeco articulado, mando a distancia, "
+    "tapa de las pilas, smartphone, iPhone, disco duro, placa base, torre del ordenador, servidor, "
+    "antena parabólica, antena, soporte de monitor, monitor, proyector, pizarra, pupitre, canasta, portería, "
+    "farola, semáforo, señal de tráfico, marquesina, banco del parque, papelera, reja, verja, portón, "
+    "puerta de garaje, cancela, aldaba, mirilla, cerrojo, caja fuerte, taquilla, máquina de café, "
+    "máquina expendedora, cajero automático, ascensor, escalera mecánica, puente, torre Eiffel, noria, "
+    "montaña rusa, atracción de feria, aerogenerador, placa solar, grúa, excavadora, hormigonera, "
+    "satélite, cohete, submarino, hélice, mástil, timón",
+ 4: "prótesis de cadera, prótesis de rodilla, clavo intramedular, fijador externo, tornillo pedicular, "
+    "artrodesis, osteosíntesis, implante de titanio, montura, patillas de gafas, bisagra de gafas, "
+    "microscopio, telescopio, prismáticos, trípode, cámara de fotos, objetivo, reloj de pulsera, reloj de "
+    "pared, reloj de cuco, caja de música, gramófono, tocadiscos, radio, walkie-talkie, máquina de coser, "
+    "máquina de escribir, calculadora, sacapuntas de manivela, molinillo de café, picadora, robot de cocina, "
+    "Thermomix, licuadora, exprimidor, freidora, freidora de aire, sandwichera, gofrera, barbacoa, estufa, "
+    "caldera, termo, calentador, bomba de agua, depuradora, aspiradora, robot aspirador=Roomba, tendedero, "
+    "secadora, cortapelos, plancha del pelo, báscula, silla de ruedas, andador, muletas=muleta, camilla, "
+    "cama de hospital, sillón de dentista, carro de la compra, carro del súper, maleta, trolley, silla de paseo, "
+    "cambiador, puerta de seguridad, bombín, escopeta, rifle, pistola, mira telescópica, ballesta, "
+    "guitarra eléctrica, clavijero, puente de guitarra, platillos, pie de micro, atril, amplificador, mesa de "
+    "mezclas, mosquitera, contraventana, puerta corredera, puerta blindada, marco de puerta, rodapié, "
+    "encimera, fregadero, raíl=carril, vía del tren, estructura metálica, viga, torre eléctrica, poste de luz, "
+    "Scalextric, coche teledirigido, dron, patín, tabla de snowboard, fijaciones de esquí, esquís, casco de moto",
+ 5: "",
+},
+"cancion_julio": {
+ 1: "Me olvidé de vivir, Soy un truhán soy un señor=Soy un truhán=Un truhán, La vida sigue igual, Hey=Hey!, "
+    "Abrázame, Gwendolyne=Gwendoline, Manuela, Lo mejor de tu vida, Por el amor de una mujer, De niña a mujer, "
+    "Bamboleo=Bambolea, Volver a empezar=Begin the Beguine, Pobre diablo, 33 años=Treinta y tres años",
+ 2: "Un canto a Galicia, Quijote, Momentos, Vous les femmes, Hombre solitario, Candilejas, "
+    "Caruso, La gota fría, Agua dulce agua sal, Nathalie=Natalie, Isla en el sol, Esa mujer, Amantes, "
+    "Me va me va=Me va, Quiero, Lía, Júrame, To All the Girls I've Loved Before=To all the girls, My Love, "
+    "Ae Ao, Crazy, Derroche, El amor, Cuando vuelva a amanecer, Ni te tengo ni te olvido, La paloma, "
+    "Si el amor llama a tu puerta, Mamy Blue, Pensami, Cucurrucucú paloma, Bésame mucho, Guantanamera, "
+    "La carretera, Yo canto, Río rebelde, Pájaro chogüí, Fallaste corazón, Solamente una vez, La mer, "
+    "All of You, Moonlight Lady, Todo el amor que te hace falta, Así nacemos, A veces tú a veces yo, "
+    "Un día tú un día yo, La nave del olvido, Quizás quizás quizás, Morriñas, Abril en Portugal, Minueto",
+ 3: "El día que me quieras, A media luz, Caminito, Volver, La cumparsita, Mi Buenos Aires querido, "
+    "Adiós pampa mía, Je n'ai pas changé, Il faut toujours un perdant, Viens m'embrasser, Que nadie sepa mi "
+    "sufrir, Como el álamo al camino, Cantándole al mar, Alma llanera, Se mi lasci non vale, Starry Night, "
+    "Can't Help Falling in Love, Let It Be Me, I Know It's Over, "
+    "Sono un pirata sono un signore",
+ 4: "",
+ 5: "",
+},
+"personaje_picapiedra": {
+ 1: "Pedro Picapiedra=Pedro=Fred=Fred Flintstone, Vilma Picapiedra=Vilma=Wilma=Wilma Flintstone, "
+    "Pablo Mármol=Pablo=Barney=Barney Rubble, Betty Mármol=Betty=Betty Rubble, "
+    "Pebbles=Pebbles Picapiedra=Pebbles Flintstone, Bam-Bam=Bam Bam=Bambam=Bamm-Bamm=Bam-Bam Mármol, Dino",
+ 2: "Señor Rajuela=Sr. Rajuela=Rajuela=Mr. Slate, Gazú=Gazoo=el Gran Gazú=Gazu=The Great Gazoo, Hoppy, "
+    "Baby Puss=el gato=el gato dientes de sable=gato dientes de sable, Pearl Slaghoople=la suegra de Pedro=suegra, "
+    "los Picapiedra=Picapiedra=familia Picapiedra, los Mármol=Mármol=familia Mármol, Joe Rockhead, "
+    "Arnold=Arnold el repartidor, Tex Hardrock, Ann-Margrock, Stony Curtis, Gran Búfalo",
+ 3: "Ed Flintstone, Edna Flintstone, Schleprock, Moonrock, Penny Pillsbury, Chip Rubble=Chip, Roxy Rubble=Roxy, "
+    "Cavey Jr., Capitán Cavernícola=Captain Caveman, Frankenstone=los Frankenstone, Búfalos Mojados=Logia del Búfalo",
+ 4: "",
+ 5: "",
+},
+"ciudad_grecia": {
+ 1: "Atenas, Tesalónica=Salónica=Thessaloniki, Esparta=Sparti, Corinto, Olimpia, Delfos, Rodas, Heraclión=Heraklion",
+ 2: "Patras, Larisa=Larissa, Volos, Ioánina=Ioannina, La Canea=Chania=Janiá, Corfú=Kerkyra=Corfu, Kavala, "
+    "Kalamata, Micenas, Nauplia=Nafplio, Argos, Trípoli=Tripolis, El Pireo=Pireo=Piraeus, Mykonos=Míkonos=Miconos, "
+    "Santorini=Santorín=Fira=Thira, Naxos, Paros, Rétino=Rethymno=Réthimno, Mitilene=Mytilene, Kos=Cos, "
+    "Zante=Zakynthos=Zacinto, Argostoli, Cefalonia, Lefkada=Léucade, Ítaca, Hidra, Egina, Tebas=Thiva, "
+    "Maratón=Marathonas, Eleusis=Elefsina, Lamia, Calcis=Chalkida, Alejandrópolis=Alexandroupoli, Kalambaka, "
+    "Meteora, Esciatos=Skiathos, Agios Nikolaos, Ermúpoli=Hermúpolis=Ermoupoli, Siros, Samos, Quíos=Chios",
+ 3: "Kozani, Serres, Drama, Xanthi=Janti, Komotini, Veria=Berea, Edessa, Florina, Kastoria, Katerini, Trikala, "
+    "Karditsa, Préveza, Arta, Igumenitsa=Igoumenitsa, Agrinio, Mesolongi=Missolonghi, Pirgos, Egio=Aigio, "
+    "Livadia, Sitia, Ierapetra, Glyfada, Marusi=Amarousio, Peristeri, Kalithea, Nea Smirni, Megara, Spetses, "
+    "Monemvasia, Mistrás=Mistra, Naupacto=Lepanto=Nafpaktos, Pela, Vergina, Dion, Filipos, Estagira, "
+    "Kilkís, Polígiros, Grevená, Amfisa, Karpenisi, Kiato, Loutraki, Gythio, Areópolis, Pilos, "
+    "Metoni, Koroni, Kyparissia, Tolo, Epidauro, Hersonissos, Malia, Elounda, Anógia, Gortina, Festos, "
+    "Cnosos=Knossos, Lindos, Faliraki, Patmos, Leros, Kalymnos, Symi, Karpathos, Milos, Sifnos, Folegandros, "
+    "Tinos, Andros, Kea, Skopelos, Alonissos, Skyros, Limnos, Thasos, Samotracia, Lesbos, Ikaria, Kithira, "
+    "Parga, Sivota, Metsovo, Kastraki, Oia, Parikia",
+ 4: "Acarnas, Ilio, Egaleo, Zografos, Vyronas, Nea Ionia, Halandri, Kifisia, Vouliagmeni, Varkiza, Lavrio, "
+    "Rafina, Salamina, Perama, Keratsini, Nikaia, Korydallos, Kalamaria, Evosmos, Neapoli, "
+    "Pylaia, Sindos, Giannitsa, Naousa, Ptolemaida, Siatista, Elassona, Farsala, Almyros, Domokos, Atalanti, "
+    "Karystos, Istiea, Edipsos, Amaliada, Filiatra, Megalopoli, Kranidi, "
+    "Ermioni, Porto Heli, Leonidio, Molaoi, Orestiada, Didymoteicho, Soufli, Sapes, "
+    "Nea Moudania, Arnea, Ierissos, Ouranoupoli, Kassandra, Sithonia, Tirnavos, Mouzaki, Konitsa, "
+    "Filiates, Paramythia, Astakos, Vonitsa, Amfilochia, Thermo, Lixouri, Vathy, Poros, "
+    "Adamas, Kamari, Perissa, Imerovigli, Mirina, Plomari, Karlovasi, Pythagorio, Archangelos, Xilokastro, Nemea",
+ 5: "",
+},
+"animal_sudamerica": {
+ 1: "llama=llamas, alpaca=alpacas, jaguar, cóndor=cóndor de los Andes=cóndor andino, tucán, perezoso=oso perezoso, "
+    "piraña=pirañas, anaconda, capibara=carpincho=chigüiro, armadillo=tatú, oso hormiguero, guacamayo=guacamayos, loro=loros, mono=monos",
+ 2: "guanaco, vicuña, ñandú, tapir=danta, coatí, mono aullador, tití, mono araña, mono capuchino, caimán, yacaré, "
+    "delfín rosado=boto=delfín del Amazonas, pecarí, puma, ocelote, margay, oso de anteojos=oso andino, chinchilla, "
+    "cobaya=cuy=conejillo de Indias, vizcacha, mara, agutí, paca, tortuga gigante=tortuga de Galápagos, iguana, "
+    "iguana marina, pingüino de Magallanes, pingüino de Humboldt, lobo marino, león marino, elefante marino, "
+    "colibrí=picaflor, flamenco, flamenco andino, rana venenosa=rana dardo, boa, boa constrictora, serpiente coral, "
+    "tarántula, mariposa morfo, lobo de crin=aguará guazú, zorro andino=zorro culpeo, huemul, pudú, "
+    "manatí, nutria gigante=lobo de río, arpía=águila arpía, hoatzín, piquero de patas azules, ibis escarlata, "
+    "espátula rosada, pirarucú=paiche, anguila eléctrica, jabirú, caracara=carancho, gallito de las rocas=gallito de roca, "
+    "cotorra argentina=cotorra monje=cotorra, hornero, cocodrilo del Orinoco, cocodrilo=cocodrilo americano, zorro, tortuga matamata=matamata",
+ 3: "tamarino león dorado=tití león dorado, tamarino, mono ardilla=saimirí, mono lanudo, uacarí, saki, mono nocturno, "
+    "kinkajú=kinkajou, olingo, hurón menor, grisón, tayra, yaguarundí, gato andino, gato de Geoffroy, huiña=kodkod, "
+    "ciervo de los pantanos, venado de las pampas, corzuela, pecarí de collar, pecarí labiado, tapir amazónico, "
+    "tapir andino, coipo, tuco-tuco, mara patagónica, degú, cuis, zarigüeya, comadreja overa, yapok, "
+    "monito del monte, murciélago vampiro=vampiro, tamandúa, armadillo gigante, pichiciego, mulita, peludo, "
+    "quirquincho, tatú carreta, perezoso de dos dedos, perezoso de tres dedos, tonina, ballena franca austral, "
+    "pingüino de Galápagos, cormorán de Galápagos, pinzones de Darwin, charapa, galápago, caimán negro, "
+    "caimán de anteojos, anaconda verde, anaconda amarilla, boa esmeralda, serpiente de cascabel=cascabel, "
+    "yarará, surucucú, mapanare, lagarto overo=tegú, basilisco, rana de cristal, sapo de caña, sapo de Surinam, "
+    "rana del Titicaca, tetra neón, pez disco, escalar, oscar, arawana, dorado, surubí, pacú, tambaquí, "
+    "raya de agua dulce, candirú, hormiga bala, hormiga cortadora, escarabajo Hércules, tarántula Goliat, "
+    "araña errante, guacamayo azul=guacamayo jacinto, guacamayo rojo=guacamayo escarlata, guacamayo militar, "
+    "loro amazónico=amazona, aratinga, tucán toco, tucancillo, arasarí, buitre rey, zopilote, águila coronada, "
+    "lechucita vizcachera, guácharo, trogón, flamenco chileno, flamenco de James, ñandú petiso=choique, "
+    "tinamú, pava de monte, paujil, chajá, cisne de cuello negro, coscoroba, cauquén, benteveo, tero, "
+    "pato de torrente, cardenal",
+ 4: "taruca, zorro gris, zorro de Darwin, zorro chilla, zorro cangrejero, zorro de Sechura, perro de monte=perro "
+    "vinagre, lobo de las Malvinas, gato de las pampas=gato colocolo, yaguareté, oso frontino, coatí andino, "
+    "mapache cangrejero, hurón mayor, huillín, chungungo, lobo fino, foca leopardo, delfín austral, "
+    "franciscana=delfín del Plata, tucuxi, manatí del Amazonas, sachavaca, coendú, chinchilla de cola corta, "
+    "chinchilla de cola larga, ratón chinchilla, cururo, cuica, vampiro de alas blancas, mono aullador rojo, "
+    "mono aullador negro, muriqui, mono choro, mono tocón, tití pigmeo, mono de Goeldi, maquisapa, "
+    "pingüino de penacho amarillo, petrel, fragata, pelícano peruano, guanay, parina grande, parina chica, "
+    "pájaro campana, saltarín, tangara, chalchalero, ñacurutú, urutaú, picaflor gigante, colibrí de Juan "
+    "Fernández, loro tricahue, choroy, cachaña, ñanday, tucán andino, motmot=momoto, jacamar, hocó, tuyuyú, "
+    "macá tobiano, pato vapor, rana de Darwin, sapo partero",
+ 5: "",
+},
+"en_nochevieja": {
+ 1: "uvas=las doce uvas=12 uvas=doce uvas, campanadas=las campanadas=doce campanadas, cava=champán=champagne, "
+    "Puerta del Sol=Sol=reloj de la Puerta del Sol, reloj, fiesta, cena, fuegos artificiales, cotillón, confeti, "
+    "brindis, matasuegras, ropa interior roja=bragas rojas=calzoncillos rojos",
+ 2: "Cristina Pedroche=Pedroche, Anne Igartiburu=Igartiburu, Ramón García=Ramontxu, Chicote=Alberto Chicote, "
+    "vestido de Pedroche, televisión=la tele=tele, La 1, Antena 3, gala de Nochevieja, cuartos=los cuartos, "
+    "carillón, la bola, Año Nuevo=año nuevo, propósitos=propósitos de año nuevo, deseos, besos, abrazos, "
+    "familia, amigos, gorros=gorritos=gorros de fiesta, serpentinas, globos, trompetillas, pitos, collares hawaianos, "
+    "gafas con el año, purpurina, lentejuelas, vestido de fiesta=vestido, alcohol, bebida=bebidas, traje, pajarita, tacones, maquillaje, copas, "
+    "copas de cava, anillo en la copa=anillo dentro de la copa, oro en la copa, langostinos, gambas, marisco, "
+    "cordero, pavo, jamón, canapés, turrón, polvorones, mazapán, bombones, bolsa de cotillón, "
+    "uvas peladas=uvas sin pepitas, uvas en lata=uvas de la suerte, baile, música, DJ, discoteca, karaoke, "
+    "resaca, calle, petardos, frío, abrigo, taxi, colas, entradas, barra libre, chocolate con churros=churros, "
+    "borrachos, botellón, cuenta atrás, año viejo, 31 de diciembre, medianoche=doce de la noche, "
+    "mensajes=felicitaciones=WhatsApp, videollamadas, llamadas, fotos, selfis, stories",
+ 3: "Casa de Correos, bola dorada, preúvas=pre-uvas=ensayo de las campanadas, Mecano, Un año más, Martes y Trece=Martes y 13, "
+    "José Mota=especial de José Mota, Cruz y Raya, discurso del Rey=mensaje del Rey, Encarna de Noche, Telecinco, "
+    "Cuatro, laSexta, TV3, Canal Sur, Telemadrid, capa de Ramón García, Lalachus, David Broncano=Broncano, "
+    "Marisa Naranjo, Mama Chicho, lentejas, vino, sidra, cerveza, gin-tonic, cubata, chupitos, licor, Moët, "
+    "Freixenet, Codorníu, anuncio de Freixenet, burbujas, corcho, descorchar el cava, mantel, decoración, "
+    "guirnaldas, luces, velas, bengalas, cohetes, tracas, perros con miedo, ruido, Nueva York, Times Square, "
+    "bola de Times Square, Londres, Big Ben, Río de Janeiro, Copacabana, Sídney=Sydney, Ópera de Sídney, "
+    "Kiribati, Nueva Zelanda, juegos de mesa, cartas, bingo, zapatos en la mano, ventanas abiertas, "
+    "dar una vuelta con la maleta=maleta, entrar con el pie derecho=pie derecho, billete en el zapato=dinero en el zapato, "
+    "comer las uvas debajo de la mesa, lista de propósitos, gimnasio, dieta, dejar de fumar, aprender inglés, "
+    "calendario nuevo, agenda nueva, atragantarse con las uvas=atragantarse, pepitas, pelar uvas, "
+    "uvas de gominola, primer beso del año, fiesta en casa, fiesta en un hotel, bares, metro toda la noche, "
+    "San Silvestre=San Silvestre Vallecana, disfraces, esmoquin, roscón",
+ 4: "carillón de Losada=reloj de Losada, Losada, confundirse con los cuartos, Hogmanay, Auld Lang Syne, "
+    "Réveillon, Silvester, Saint-Sylvestre, Ōmisoka, año viejo quemado=muñeco del año viejo=quemar el año viejo, "
+    "saltar las olas=siete olas, ropa blanca, monedas, espigas de trigo, barrer la casa, tirar agua por la ventana, "
+    "romper platos, cava brut nature, champán rosado, pendiente de oro",
+ 5: "",
+},
+})
