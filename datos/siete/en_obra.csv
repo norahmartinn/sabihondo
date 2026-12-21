@@ -1,0 +1,348 @@
+respuesta;alias;nivel;orden_a_mano
+casco;cascos;1;1000000000
+grúa;;1;999999999
+ladrillo;ladrillos;1;999999998
+cemento;;1;999999997
+hormigonera;;1;999999996
+obrero;obreros|albañil|albañiles;1;999999995
+pala;;1;999999994
+carretilla;;1;999999993
+andamio;andamios;1;999999992
+arena;;1;999999991
+martillo;;1;999999990
+taladro;;1;999999989
+excavadora;excavadoras;1;999999988
+polvo;;1;999999987
+ruido;;1;999999986
+valla;vallas;1;999999985
+hormigón;;2;1000000000
+yeso;;2;999999999
+escayola;;2;999999998
+mortero;;2;999999997
+arena de río;;2;999999996
+grava;;2;999999995
+gravilla;;2;999999994
+piedras;;2;999999993
+tierra;;2;999999992
+agua;;2;999999991
+cubo;cubos;2;999999990
+paleta;paletas|llana;2;999999989
+nivel;;2;999999988
+metro;cinta métrica;2;999999987
+plomada;;2;999999986
+regla;;2;999999985
+escalera;;2;999999984
+martillo neumático;;2;999999983
+radial;amoladora;2;999999982
+sierra;;2;999999981
+serrucho;;2;999999980
+destornillador;;2;999999979
+alicates;;2;999999978
+tenazas;;2;999999977
+llave inglesa;;2;999999976
+maza;;2;999999975
+mazo;;2;999999974
+pico;;2;999999973
+rastrillo;;2;999999972
+azada;;2;999999971
+picos y palas;;2;999999970
+chaleco reflectante;chaleco;2;999999969
+botas de seguridad;botas;2;999999968
+guantes;;2;999999967
+gafas de protección;gafas;2;999999966
+arnés;;2;999999965
+mascarilla;;2;999999964
+tapones;;2;999999963
+cinta de balizamiento;cinta;2;999999962
+cono;conos;2;999999961
+señales;señal de obra|señales de obra;2;999999960
+cartel de obra;cartel;2;999999959
+vallas amarillas;;2;999999958
+contenedor;contenedores|contenedor de escombros;2;999999957
+escombros;;2;999999956
+sacos;sacos de cemento;2;999999955
+palé;palets|palés;2;999999954
+bloques;;2;999999953
+tochos;;2;999999952
+tejas;;2;999999951
+baldosas;;2;999999950
+azulejos;;2;999999949
+vigas;;2;999999948
+hierro;ferralla;2;999999947
+varillas;;2;999999946
+mallazo;;2;999999945
+tablones;tablas;2;999999944
+madera;;2;999999943
+encofrado;;2;999999942
+puntales;;2;999999941
+tubos;tuberías;2;999999940
+cables;;2;999999939
+cableado;;2;999999938
+enchufes;;2;999999937
+pintura;;2;999999936
+rodillo;;2;999999935
+brocha;;2;999999934
+camión;;2;999999933
+camión hormigonera;;2;999999932
+volquete;;2;999999931
+retroexcavadora;;2;999999930
+bulldozer;buldócer;2;999999929
+apisonadora;;2;999999928
+dumper;;2;999999927
+toro;carretilla elevadora;2;999999926
+montacargas;;2;999999925
+minicargadora;;2;999999924
+grúa torre;;2;999999923
+grúa móvil;;2;999999922
+polea;;2;999999921
+cuerda;;2;999999920
+caseta de obra;caseta;2;999999919
+baño químico;váter portátil|WC químico;2;999999918
+encargado;;2;999999917
+jefe de obra;;2;999999916
+arquitecto;;2;999999915
+aparejador;;2;999999914
+ingeniero;;2;999999913
+peón;;2;999999912
+oficial;;2;999999911
+capataz;;2;999999910
+electricista;;2;999999909
+fontanero;;2;999999908
+pintor;;2;999999907
+carpintero;;2;999999906
+soldador;;2;999999905
+gruista;;2;999999904
+planos;;2;999999903
+proyecto;;2;999999902
+licencia de obra;licencia;2;999999901
+permiso;;2;999999900
+bocadillo;bocata;2;999999899
+almuerzo;;2;999999898
+radio;;2;999999897
+transistor;;2;999999896
+jubilados mirando;jubilados|abuelos mirando|señores mirando;2;999999895
+piropos;;2;999999894
+silbidos;;2;999999893
+barro;;2;999999892
+charcos;;2;999999891
+zanja;zanjas;2;999999890
+agujero;;2;999999889
+hoyo;;2;999999888
+cimientos;;2;999999887
+pilares;;2;999999886
+columnas;;2;999999885
+forjado;;2;999999884
+losa;;2;999999883
+muro;muros;2;999999882
+pared;paredes;2;999999881
+tabique;;2;999999880
+techo;;2;999999879
+suelo;;2;999999878
+ventanas;;2;999999877
+puertas;;2;999999876
+escalera de mano;;2;999999875
+andamio tubular;;2;999999874
+red;red de seguridad|redes;2;999999873
+lona;;2;999999872
+plásticos;;2;999999871
+obra;obras;2;999999870
+reforma;;2;999999869
+edificio;;2;999999868
+solar;;2;999999867
+pistola de silicona;silicona;3;1000000000
+masilla;;3;999999999
+aguaplast;;3;999999998
+pladur;;3;999999997
+placas de yeso;;3;999999996
+aislante;;3;999999995
+lana de roca;;3;999999994
+poliestireno;;3;999999993
+porexpán;;3;999999992
+impermeabilizante;;3;999999991
+tela asfáltica;;3;999999990
+alquitrán;;3;999999989
+asfalto;;3;999999988
+adoquines;;3;999999987
+bordillos;;3;999999986
+arqueta;;3;999999985
+taladro percutor;;3;999999984
+rotomartillo;;3;999999983
+martillo demoledor;;3;999999982
+compresor;;3;999999981
+generador;;3;999999980
+grupo electrógeno;;3;999999979
+alargador;;3;999999978
+foco;;3;999999977
+linterna;;3;999999976
+nivel láser;;3;999999975
+láser;;3;999999974
+teodolito;;3;999999973
+estación total;;3;999999972
+topógrafo;;3;999999971
+medidor láser;;3;999999970
+escuadra;;3;999999969
+cincel;;3;999999968
+cortafríos;;3;999999967
+escoplo;;3;999999966
+gubia;;3;999999965
+lima;;3;999999964
+sargento;;3;999999963
+mordaza;;3;999999962
+gato;;3;999999961
+tornillos;;3;999999960
+clavos;;3;999999959
+tacos;;3;999999958
+tuercas;;3;999999957
+arandelas;;3;999999956
+bridas;;3;999999955
+alambre;;3;999999954
+alambre de atar;;3;999999953
+tenaza de ferrallista;;3;999999952
+ferrallista;;3;999999951
+encofrador;;3;999999950
+soldadura;;3;999999948
+chispas;;3;999999947
+sierra circular;;3;999999946
+sierra de calar;;3;999999945
+ingletadora;;3;999999944
+cortadora de azulejos;;3;999999943
+lijadora;;3;999999942
+lija;;3;999999941
+pulidora;;3;999999940
+vibrador;;3;999999939
+regla vibrante;;3;999999938
+fratás;;3;999999937
+talocha;;3;999999936
+paleta de albañil;;3;999999934
+cuezo;;3;999999933
+capazo;;3;999999932
+espuerta;;3;999999931
+gaveta;;3;999999930
+artesa;;3;999999929
+criba;;3;999999928
+tamiz;;3;999999927
+cal;;3;999999926
+arcilla;;3;999999925
+piedra;;3;999999924
+mármol;;3;999999923
+granito;;3;999999922
+terrazo;;3;999999921
+plancha de acero;;3;999999920
+perfiles;;3;999999919
+IPN;;3;999999918
+cerchas;;3;999999917
+viguetas;;3;999999916
+bovedillas;;3;999999915
+zuncho;;3;999999914
+zapata;;3;999999913
+muro de carga;;3;999999912
+cubeta;;3;999999911
+manguera;;3;999999910
+bomba de hormigón;;3;999999909
+pluma;;3;999999908
+gancho;;3;999999907
+eslinga;;3;999999906
+cadena;;3;999999905
+cabestrante;;3;999999904
+maquinaria;;3;999999903
+maquinista;;3;999999902
+operario;;3;999999901
+prevencionista;;3;999999900
+técnico de prevención;;3;999999899
+coordinador de seguridad;;3;999999898
+PRL;;3;999999897
+botiquín;;3;999999896
+extintor;;3;999999895
+señales de peligro;prohibido el paso;3;999999894
+uso obligatorio del casco;;3;999999893
+cinta roja y blanca;;3;999999892
+tablón de anuncios;;3;999999891
+libro de órdenes;;3;999999890
+acta;;3;999999889
+presupuesto;;3;999999888
+promotor;;3;999999887
+constructora;;3;999999886
+subcontrata;;3;999999885
+autónomo;;3;999999884
+chapuza;chapuzas;3;999999883
+retraso;retrasos;3;999999882
+accidente;;3;999999881
+polvo de yeso;;3;999999880
+fango;;3;999999879
+lodo;;3;999999878
+pozo;;3;999999877
+perforadora;;3;999999876
+pilotadora;;3;999999875
+tuneladora;;3;999999874
+martinete;;3;999999873
+grúa autopropulsada;;3;999999872
+camión grúa;;3;999999871
+plataforma elevadora;;3;999999870
+tijera elevadora;;3;999999869
+cesta elevadora;;3;999999868
+pala cargadora;;3;999999867
+motoniveladora;;3;999999866
+rodillo compactador;;3;999999865
+pisón;;3;999999864
+rana compactadora;;3;999999863
+radio a todo volumen;;3;999999862
+lata de cerveza;;3;999999861
+botijo;;3;999999860
+nevera portátil;;3;999999859
+fiambrera;tupper;3;999999858
+mono de trabajo;mono;3;999999857
+buzo;;3;999999856
+ropa de trabajo;;3;999999855
+rodilleras;;3;999999854
+faja;;3;999999853
+cinturón portaherramientas;;3;999999852
+lápiz de carpintero;;3;999999851
+metro plegable;;3;999999850
+flexómetro;;3;999999849
+escuadra de albañil;;3;999999848
+plantilla;;3;999999847
+hormigón armado;;4;1000000000
+hormigón pretensado;;4;999999999
+puntal telescópico;;4;999999998
+sopanda;;4;999999997
+tablero fenólico;;4;999999996
+berenjeno;;4;999999995
+latiguillo;;4;999999994
+separador;;4;999999993
+calzo;;4;999999992
+cimbra;;4;999999991
+castillete;;4;999999990
+entibación;;4;999999989
+tablestaca;;4;999999988
+pilote;;4;999999987
+micropilote;;4;999999986
+carretilla de mano;carretillo;4;999999985
+cubilote;;4;999999984
+maceta;;4;999999983
+macetilla;;4;999999982
+bota de goma;;4;999999981
+hilo de albañil;cordel;4;999999980
+bota de vino;;4;999999979
+Uralita;;4;999999978
+fibrocemento;;4;999999977
+amianto;;4;999999976
+ladrillo hueco;;4;999999975
+ladrillo macizo;;4;999999974
+ladrillo perforado;;4;999999973
+bloque de hormigón;;4;999999972
+termoarcilla;;4;999999971
+gero;;4;999999970
+rasilla;;4;999999969
+tabicón;;4;999999968
+perpiaño;;4;999999967
+mampostería;;4;999999966
+sillería;;4;999999965
+baranda;;4;999999964
+barandilla provisional;;4;999999963
+quitamiedos;;4;999999962
+rodapié;;4;999999961
+pasarela;;4;999999960
+pórtico;;4;999999959
+montante;;4;999999958
+larguero;;4;999999957
+travesaño;;4;999999956

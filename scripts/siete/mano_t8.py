@@ -7235,3 +7235,214 @@ MANO.update({
  5: "",
 },
 })
+
+MANO.update({
+"forma_vago": {
+ 1: "vago=vaga, gandul=gandula, perezoso=perezosa, holgazán=holgazana, flojo=floja, zángano, tirado, haragán=haragana, "
+    "vaguete, vagazo, perro=perrete, ni-ni=nini",
+ 2: "remolón=remolona, poltrón=poltrona, apático, dejado=dejada, comodón=comodona, sinsustancia, "
+    "calientasillas, vividor=vividora, parásito, sanguijuela, mantenido, chupóptero, "
+    "escaqueado=escaqueador=escaqueas, pachorra=pachorrudo=con pachorra, cachazudo=cachazas, "
+    "galbana=tener galbana, pereza=perezas, vagancia=vaguería=holgazanería, flojera, desidia, apalancado, "
+    "tumbado, rascarse la barriga=rascándose la barriga, tocarse las narices, no dar palo al agua=no pegar palo al agua=no dar un palo al agua=no pegar un palo al agua, "
+    "no dar golpe=no pegar golpe=no pegar ni golpe, mano sobre mano=estar mano sobre mano, "
+    "tumbarse a la bartola=a la bartola, caradura=cara=jeta=jetas, escaqueo, "
+    "más vago que la chaqueta de un guardia=vago de siete suelas=más vago que la chaqueta de un peón",
+ 3: "maula, zangón, zangandungo, gandulitis, vagoneta, harón=harona, roncero, tumbón=tumbona, "
+    "pasota, indolente, abúlico, desganado, negligente, inactivo, ocioso, desocupado, molondro, "
+    "mandria, panarra, tocarse los huevos=tocarse los cojones, rascarse los huevos, "
+    "hacer el vago=hacer el zángano=hacer el gandul=hacer el perro, "
+    "vivir del cuento, vivir de las rentas, calentar la silla, calentar el banquillo, sacar el cuerpo, escurrir el bulto, "
+    "lirón, oso perezoso, marmota",
+ 4: "gallofo=gallofero, bigardo, briba, pigre, "
+    "galbanoso, haronía, poltronería, acidia, cachaza, "
+    "vagancia supina",
+ 5: "",
+},
+"tiene_luces": {
+ 1: "coche=coches, árbol de Navidad=árbol=abeto, semáforo, ambulancia, casa, lámpara, linterna, móvil=teléfono, "
+    "faro, farola, discoteca, ciudad, calle, bicicleta=bici, moto, tren, avión, ordenador, tele=televisión=televisor",
+ 2: "luces de Navidad=Navidad=calles en Navidad, coche de policía=policía, camión de bomberos=bomberos, camión, autobús, "
+    "furgoneta, taxi, tractor, barco, metro, tranvía, helicóptero, dron, cohete, nave espacial=OVNI, "
+    "nevera=frigorífico, horno, microondas, lavadora, lavavajillas, campana extractora, flexo, lámpara de techo, "
+    "lámpara de pie, aplique, foco=focos, bombilla, vela, candelabro, escenario, teatro, concierto, estadio, "
+    "plató, cine, feria=atracciones, noria, tiovivo=carrusel, casino, tragaperras=máquina tragaperras, máquina recreativa, "
+    "pinball, Las Vegas, Nueva York, Times Square, Torre Eiffel, Gran Vía, Broadway, aeropuerto, pista de aterrizaje, "
+    "puerto, faro de coche=faros, intermitente, salpicadero, coche fantástico=KITT, "
+    "zapatillas con luces=zapatillas de luces, juguete, peluche, varita mágica, espada láser, sable láser, "
+    "teclado gaming=teclado, ratón, PC gaming, router, consola, mando, PlayStation, auriculares, altavoz, "
+    "árbol de Navidad de la Puerta del Sol, belén, Vigo, Abel Caballero, portal de Belén, Papá Noel, Reyes Magos, cabalgata, "
+    "guirnalda=guirnaldas, tira LED=tiras LED=LED, bola de discoteca, cuarto=habitación, salón, cocina, baño, oficina, "
+    "edificio, rascacielos, puente, carretera, autopista, túnel, gasolinera, tienda, escaparate, centro comercial, "
+    "letrero luminoso=cartel luminoso=neón, hospital, quirófano, avión de pasajeros, satélite, estrella, cielo, "
+    "luciérnaga=luciérnagas, pez linterna, medusa, Tierra=planeta Tierra, Luna, Sol, frontal=linterna frontal, "
+    "casco de minero, mesa de mezclas, ambulancia del SAMUR, grúa, ascensor, pantalla, cámara de fotos=cámara, flash, "
+    "patinete eléctrico=patinete, monopatín, pulsera de actividad, reloj inteligente=smartwatch, despertador, reloj digital=reloj, "
+    "decoración, fiesta, boda, Nochevieja, Halloween, calabaza de Halloween, feria de abril, Feria de Málaga, Fallas, "
+    "Vigo en Navidad, Madrid, Londres, Tokio, Hong Kong, Dubái, coche de Fórmula 1, F1, karaoke",
+ 3: "faro de Alejandría, faro de Hércules=Torre de Hércules, aurora boreal, bioluminiscencia, fuegos artificiales, "
+    "bengala, sirena=sirenas, puente de mando, cabina=cabina de avión, torre de control, quitamiedos=luz quitamiedos, "
+    "luz nocturna, proyector, lámpara de lava, lámpara de sal, lámpara de araña, quinqué, farolillo=farolillos, "
+    "linterna de papel=farolillos chinos, cirio, antorcha, hoguera, fuego, chimenea, rayo, tormenta, "
+    "gusano de luz, rape abisal, calamar, plancton, pez abisal, señal de tráfico luminosa=panel luminoso, "
+    "paso de peatones, paso a nivel, barrera, señal de emergencia=salida de emergencia, "
+    "luces de emergencia, rotativo=rotativos=puente de luces, triángulo de emergencia, chaleco reflectante, "
+    "máquina expendedora, cajero automático=cajero, caja registradora, datáfono, módem, ordenador portátil=portátil, "
+    "tablet=tableta, e-book=libro electrónico=Kindle, impresora, regleta, cargador, enchufe con luz, interruptor, "
+    "mesa de billar, futbolín, bolera, láser tag=laser tag, sala de juegos, plaza de toros, sala de conciertos, "
+    "Festival de Eurovisión=Eurovisión, Benidorm Fest, Operación Triunfo, plató de televisión, "
+    "Starlite, Ibiza, Pachá, Fabrik, Kapital, Razzmatazz, Christmas Garden, Naturaleza Encendida, "
+    "Iluminación de Vigo, Callao, Plaza Mayor, Paseo de Gracia=Passeig de Gràcia, "
+    "calle Larios, Gran Vía de Madrid, avenida, rotonda, estación, aeronave, globo aerostático, submarino, "
+    "trineo de Papá Noel, Rudolph=reno Rudolph, árbol de Navidad de Rockefeller, árbol de Navidad de Vigo, "
+    "bolardo, poste, torre de alta tensión, antena, radar, coche de choque=coches de choque, montaña rusa, "
+    "E.T., Tron, Iron Man, Buzz Lightyear, Wall-E, R2-D2, robot=robots, Roomba, "
+    "Alexa=Echo, Google Home, mando a distancia, termostato, vitrocerámica, placa de inducción, cafetera, "
+    "tostadora, freidora de aire=freidora, secadora, aire acondicionado, calefactor, deshumidificador, purificador, "
+    "acuario=pecera, terrario, incubadora, árbol de Navidad de El Corte Inglés, El Corte Inglés, Cortylandia",
+ 4: "luz de posición, luz antiniebla=antiniebla, luces de cruce=luz de cruce, luces largas=largas, luces cortas=cortas, "
+    "luz de freno=luces de freno, luz de marcha atrás, luz de matrícula, warning=luces de emergencia del coche=warnings, "
+    "luz de gálibo=gálibo, luz de cortesía, plafón, luminaria, ojo de buey, downlight, foco empotrado, "
+    "luz de balizamiento=balizas, baliza V16=V16, faro de navegación, boya luminosa, luz de navegación, "
+    "luciérnaga gigante, cocuyo, hongo bioluminiscente, dinoflagelados, noctiluca, pirosoma, "
+    "Diwali, Hanukkah=Janucá, Loy Krathong, Festival de los Faroles, Fiesta de las Luces de Lyon, Vivid Sydney, "
+    "Blackpool Illuminations, Las Vegas Strip, Fremont Street, Piccadilly Circus, Shibuya, Dotonbori, Seúl, "
+    "linterna mágica, estroboscopio, láser, luz negra, luz ultravioleta, cañón de luz, cabeza móvil, "
+    "mesa de luz, panel LED, pantalla gigante, videomarcador, marcador",
+ 5: "",
+},
+"cancion_heroes": {
+ 1: "Entre dos tierras=Entre 2 tierras, Maldito duende, La chispa adecuada=La chispa=La chispa adecuada (Bendecida 3)=Bendecida 3, Héroe de leyenda, "
+    "Avalancha, Mar adentro, Iberia sumergida",
+ 2: "Con nombre de guerra, Sangre hirviendo, Flor venenosa, Despertar, Agosto, El estanque, Malas intenciones, Oración, "
+    "Nuestros nombres, Tesoro, La herida, Hechizo, Fuente esperanza, Decadencia, Olvidado, Opio, Bendecida, "
+    "La sirena varada=Sirena varada, Morir todavía, Parasiempre=Para siempre, Senda, Deshacer el mundo, "
+    "Días de borrasca=Días de borrasca (Plegaria)=Plegaria, En los brazos de la fiebre=En brazos de la fiebre, "
+    "El mar no cesa, La carta, Culpable",
+ 3: "El camino del exceso, El refugio interior, Los placeres de la pobreza, Flor de loto, La espuma de Venus, "
+    "Bendecida 2, Sal, Song for Hans",
+ 4: "",
+ 5: "",
+},
+"personaje_winnie": {
+ 1: "Winnie the Pooh=Winnie=Pooh=Winnie Pooh=Winnie de Pooh=el oso Winnie=Winnie-the-Pooh, Piglet=Pigglet=Piglet el cerdito=cerdito, "
+    "Tigger=Tiger=Tigre, Igor=Ígor=Eeyore=el burro=burro, Christopher Robin=Cristóbal Robin=Christopher",
+ 2: "Conejo=Rabbit, Búho=Owl, Cangu=Kanga=Canga, Rito=Roo=Ru, Topo=Gopher=Tuza, "
+    "Lumpy=Efelante=Efelantes=Heffalump=Heffalumps=Elefantes, Woozle=Woozles=Comadrejas, Darby",
+ 3: "Kessie, Buster, Abuelo Tigger, Lotty=Lotty Karoo, Mamá de Christopher Robin, Evelyn Robin, Madeline Robin",
+ 4: "Alexander Beetle, Small, Jagulars",
+ 5: "",
+},
+"ciudad_colombia": {
+ 1: "Bogotá=Santa Fe de Bogotá, Medellín, Cali=Santiago de Cali, Cartagena=Cartagena de Indias, Barranquilla, Santa Marta",
+ 2: "Bucaramanga, Cúcuta, Pereira, Manizales, Ibagué, Pasto=San Juan de Pasto, Villavicencio, Armenia, Montería, Neiva, "
+    "Valledupar, Popayán, Sincelejo, Tunja, Riohacha, Leticia, Quibdó, San Andrés, Buenaventura, Bello, Itagüí, "
+    "Envigado, Soacha, Soledad, Palmira, Barrancabermeja=Barranca, Zipaquirá, Villa de Leyva=Villa de Leiva, "
+    "Guatapé, Salento, Mompox=Mompós=Santa Cruz de Mompox, Girardot, Florencia, Yopal, Rionegro",
+ 3: "Arauca, Mocoa, Tumaco, Floridablanca, Tuluá, Sogamoso, Duitama, Facatativá, Chía, Barichara, Jardín, Turbo, "
+    "Apartadó, Magangué, Ciénaga, Maicao, Ocaña, Pamplona, Fusagasugá, Cartago, Buga=Guadalajara de Buga, Jamundí, "
+    "Yumbo, Sabaneta, Mosquera, Madrid, Funza, Malambo, Lorica, Sahagún, Aracataca, Honda, Mitú, Inírida=Puerto Inírida, "
+    "Puerto Carreño, San José del Guaviare, Ipiales, El Peñol, Santa Fe de Antioquia, Caldas, Dosquebradas, Calarcá, "
+    "Espinal, Chiquinquirá, Puerto Boyacá, Puerto Asís, La Dorada, Aguachica, Providencia, Cajicá, Girón, Piedecuesta, "
+    "Zipaquirá, Tolú=Santiago de Tolú, Coveñas, Palomino, Minca, Capurganá, Nuquí, Bahía Solano, Puerto Nariño, "
+    "Filandia, Santa Rosa de Cabal, San Gil, Raquira=Ráquira, Guaduas, Melgar, Anapoima, Villeta, Garzón, Pitalito, "
+    "San Agustín, Silvia, Barbosa, Copacabana, Marinilla, La Ceja, Retiro=El Retiro, Santuario, "
+    "Valparaíso, Necoclí, Arjona, Turbaco, Corozal, Cereté, Planeta Rica, Montelíbano, Caucasia, Yarumal, "
+    "Sabanalarga, Puerto Colombia, Galapa, Baranoa, Fundación, El Banco, Plato, Aguazul, Tauramena, Granada, Acacías, "
+    "Puerto López, Puerto Gaitán, Tame, Saravena, Orito, Sibundoy, Túquerres, Barbacoas, Guapi, "
+    "Santander de Quilichao, Puerto Tejada, Candelaria, Florida, Pradera, Sevilla, Zarzal, Roldanillo, La Unión, "
+    "Tocancipá, Sopó, Guatavita, Nemocón, Suesca, Ubaté, Zipacón, Tabio, Tenjo, Cota, Sibaté, Chocontá, Paipa, "
+    "Monguí, Nobsa, Tibasosa, Moniquirá, Garagoa, Socorro, Charalá, Málaga, Vélez, Puerto Berrío, Puerto Triunfo, "
+    "Doradal, Andes, Jericó, Fredonia, Amagá, Titiribí, Sopetrán, San Jerónimo, Urrao, Frontino, Dabeiba, Segovia, "
+    "Remedios, Zaragoza, El Bagre, Nechí, Cáceres, Tarazá, Valdivia, Ituango, Sonsón, Abejorral, Aguadas, Salamina, "
+    "Riosucio, Anserma, Chinchiná, Villamaría, Neira, Manzanares, Pensilvania, Marquetalia, Victoria, Ortega, "
+    "Chaparral, Líbano, Mariquita, Fresno, Lérida, Armero, Ambalema, Purificación, Natagaima, Coyaima, Planadas, "
+    "Rioblanco, Ataco, Ciudad Bolívar",
+ 4: "",
+ 5: "",
+},
+"animal_arbol": {
+ 1: "mono=monos, ardilla=ardillas, koala, pájaro=pájaros=aves, perezoso=oso perezoso, búho, lechuza, loro, pájaro carpintero=pico, orangután, gorila, chimpancé, lémur",
+ 2: "serpiente, camaleón, iguana, rana arborícola=rana de árbol=ranita de San Antonio, rana, gecko=geco, lagartija, "
+    "lirón=lirón careto=lirón gris, marta, gineta, gato montés, leopardo, jaguar, puma, pantera, ocelote, margay, "
+    "panda rojo, mapache, zarigüeya=oposum=opossum, petauro=petauro del azúcar=ardilla voladora, colugo, "
+    "gibón, mono araña, mono aullador, capuchino=mono capuchino, tití, tamarino, macaco, bonobo, tarsero, loris, "
+    "gálago, aye-aye, sifaca, babuino, mandril, nasique=mono narigudo, "
+    "tucán, guacamayo, cacatúa, cotorra, periquito, hoatzín, quetzal, colibrí, picamaderos, trepador, agateador, "
+    "herrerillo, carbonero, petirrojo, mirlo, jilguero, gorrión, paloma, tórtola, urraca, cuervo, arrendajo, "
+    "águila, halcón, cárabo, autillo, mochuelo, cigüeña, garza, búho real, ruiseñor, abubilla, oropéndola, "
+    "canguro arborícola, hormiga=hormigas, termita=termitas, abeja=abejas, avispa=avispas, araña, "
+    "mariposa=orugas=oruga, escarabajo, cigarra=chicharra, saltamontes, mantis=mantis religiosa, insecto palo, "
+    "procesionaria, carcoma, pulgón, mariquita, murciélago, zorro volador, "
+    "pitón arborícola=pitón verde=pitón, boa, mamba verde, mamba, serpiente arborícola, dragón volador, basilisco, anolis",
+ 3: "kinkajú, coatí, binturong=oso binturong, civeta, fosa, olingo, marsupial, cuscús, falangero, "
+    "canguro arborícola de Goodfellow, dendrolago, petauro de Leadbeater, ardilla roja, ardilla gris, "
+    "ardilla listada=ardilla de Corea, tupaya, lagarto, varano arborícola, eslizón, "
+    "rana de ojos rojos, rana dardo=rana venenosa, rana voladora, salamandra arborícola, "
+    "perezoso de dos dedos, perezoso de tres dedos, mono ardilla, mono saki, uakari, titi, mono lanudo, colobo, "
+    "langur, mono dorado, mono de nariz chata, orangután de Borneo, orangután de Sumatra, gorila de montaña, "
+    "pinzón, verderón, verdecillo, carbonero común, pico picapinos=picapinos, pito real, pico menor, torcecuello, "
+    "trogón, cálao, turaco, cuco, críalo, carraca, abejaruco, martín pescador, chotacabras, "
+    "paloma torcaz, cernícalo, milano, azor, gavilán, águila arpía, "
+    "zorzal, estornino, alcaudón, mosquitero, curruca, reyezuelo, mito, pinzón vulgar, piquituerto, "
+    "camachuelo, picogordo, oropéndola europea, grajo, chova, pájaro tejedor, tejedor, "
+    "araña tejedora, tarántula arborícola, escarabajo ciervo=ciervo volante, longicornio, saturnia, "
+    "avispón, abejorro, hormiga tejedora, ",
+ 4: "pangolín arborícola, oso hormiguero arborícola=tamandúa=serafín del platanar, oso malayo, gato jaspeado, "
+    "pantera nebulosa, gato de Borneo, marta cibelina, marta pescadora, garduña, "
+    "lirón enano=muscardino, rata negra, puercoespín arborícola=coendú, "
+    "kinkajou, potto, angwantibo, indri, avahi, lepilemur, microcebo=lémur ratón, "
+    "draco, gecko cola de hoja=uroplatus, camaleón pantera, camaleón de Jackson, "
+    "boa esmeralda, víbora de las pestañas, bejuquillo, culebra de escalera, "
+    "ave del paraíso, cacatúa negra, kea, kakapo, guan, chachalaca, hocofaisán, oso negro, ",
+ 5: "",
+},
+"en_obra": {
+ 1: "casco=cascos, grúa, ladrillo=ladrillos, cemento, hormigonera, obrero=obreros=albañil=albañiles, pala, carretilla, "
+    "andamio=andamios, arena, martillo, taladro, excavadora=excavadoras, polvo, ruido, valla=vallas",
+ 2: "hormigón, yeso, escayola, mortero, arena de río, grava, gravilla, piedras, tierra, agua, cubo=cubos, "
+    "paleta=paletas=llana, nivel, metro=cinta métrica, plomada, regla, escalera, martillo neumático, "
+    "radial=amoladora, sierra, serrucho, destornillador, alicates, tenazas, llave inglesa, maza, mazo, pico, "
+    "rastrillo, azada, picos y palas, chaleco reflectante=chaleco, botas de seguridad=botas, guantes, gafas de protección=gafas, "
+    "arnés, mascarilla, tapones, cinta de balizamiento=cinta, cono=conos, señales=señal de obra=señales de obra, "
+    "cartel de obra=cartel, vallas amarillas, contenedor=contenedores=contenedor de escombros, escombros, sacos=sacos de cemento, "
+    "palé=palets=palés, bloques, tochos, tejas, baldosas, azulejos, vigas, hierro=ferralla, varillas, mallazo, "
+    "tablones=tablas, madera, encofrado, puntales, tubos=tuberías, cables, cableado, enchufes, pintura, rodillo, brocha, "
+    "camión, camión hormigonera, volquete, retroexcavadora, bulldozer=buldócer, apisonadora, dumper, "
+    "toro=carretilla elevadora, montacargas, minicargadora, grúa torre, grúa móvil, polea, cuerda, "
+    "caseta de obra=caseta, baño químico=váter portátil=WC químico, encargado, jefe de obra, arquitecto, aparejador, "
+    "ingeniero, peón, oficial, capataz, electricista, fontanero, pintor, carpintero, soldador, gruista, "
+    "planos, proyecto, licencia de obra=licencia, permiso, bocadillo=bocata, almuerzo, radio, transistor, "
+    "jubilados mirando=jubilados=abuelos mirando=señores mirando, piropos, silbidos, barro, charcos, zanja=zanjas, "
+    "agujero, hoyo, cimientos, pilares, columnas, forjado, losa, muro=muros, pared=paredes, tabique, techo, suelo, "
+    "ventanas, puertas, escalera de mano, andamio tubular, red=red de seguridad=redes, lona, plásticos, "
+    "obra=obras, reforma, edificio, solar",
+ 3: "pistola de silicona=silicona, masilla, aguaplast, pladur, placas de yeso, aislante, lana de roca, poliestireno, "
+    "porexpán, impermeabilizante, tela asfáltica, alquitrán, asfalto, adoquines, bordillos, arqueta, "
+    "taladro percutor, rotomartillo, martillo demoledor, compresor, generador, grupo electrógeno, alargador, "
+    "foco, linterna, nivel láser, láser, teodolito, estación total, topógrafo, medidor láser, escuadra, "
+    "cincel, cortafríos, escoplo, gubia, lima, sargento, mordaza, gato, tornillos, clavos, tacos, "
+    "tuercas, arandelas, bridas, alambre, alambre de atar, tenaza de ferrallista, ferrallista, encofrador, "
+    "soldador, soldadura, chispas, sierra circular, sierra de calar, ingletadora, cortadora de azulejos, "
+    "lijadora, lija, pulidora, vibrador, regla vibrante, fratás, talocha, llana, paleta de albañil, cuezo, "
+    "capazo, espuerta, gaveta, artesa, criba, tamiz, cal, arcilla, piedra, mármol, granito, terrazo, "
+    "plancha de acero, perfiles, IPN, cerchas, viguetas, bovedillas, zuncho, zapata, muro de carga, "
+    "cubeta, manguera, bomba de hormigón, pluma, gancho, eslinga, cadena, cabestrante, "
+    "maquinaria, maquinista, operario, prevencionista, técnico de prevención, coordinador de seguridad, "
+    "PRL, botiquín, extintor, señales de peligro=prohibido el paso, uso obligatorio del casco, "
+    "cinta roja y blanca, tablón de anuncios, libro de órdenes, acta, presupuesto, promotor, constructora, "
+    "subcontrata, autónomo, chapuza=chapuzas, retraso=retrasos, accidente, polvo de yeso, fango, lodo, "
+    "pozo, perforadora, pilotadora, tuneladora, martinete, grúa autopropulsada, camión grúa, plataforma elevadora, "
+    "tijera elevadora, cesta elevadora, pala cargadora, motoniveladora, rodillo compactador, pisón, rana compactadora, "
+    "radio a todo volumen, lata de cerveza, botijo, nevera portátil, fiambrera=tupper, "
+    "mono de trabajo=mono, buzo, ropa de trabajo, rodilleras, faja, cinturón portaherramientas, lápiz de carpintero, "
+    "metro plegable, flexómetro, escuadra de albañil, plantilla",
+ 4: "hormigón armado, hormigón pretensado, puntal telescópico, sopanda, tablero fenólico, berenjeno, "
+    "latiguillo, separador, calzo, cimbra, castillete, entibación, tablestaca, pilote, micropilote, "
+    "carretilla de mano=carretillo, cubilote, maceta, macetilla, bota de goma, hilo de albañil=cordel, "
+    "bota de vino, Uralita, fibrocemento, amianto, ladrillo hueco, ladrillo macizo, ladrillo perforado, "
+    "bloque de hormigón, termoarcilla, gero, rasilla, tabicón, perpiaño, mampostería, sillería, "
+    "baranda, barandilla provisional, quitamiedos, rodapié, pasarela, pórtico, montante, larguero, travesaño",
+ 5: "",
+},
+})
