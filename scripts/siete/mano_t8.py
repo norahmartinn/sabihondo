@@ -7446,3 +7446,277 @@ MANO.update({
  5: "",
 },
 })
+
+MANO.update({
+"forma_irse": {
+ 1: "irse, marcharse, largarse, pirarse=pirarse vampiro=me piro=me piro vampiro, abrirse=me abro, salir, huir, "
+    "escaparse=escapar, pirárselas, desaparecer, ahuecar el ala, salir por patas, salir pitando, "
+    "darse el piro=dar el piro",
+ 2: "partir, esfumarse, fugarse, largar, pirar, poner pies en polvorosa, tomar las de Villadiego=las de Villadiego, "
+    "salir corriendo, salir zumbando, salir disparado, salir escopetado, salir por piernas, salir por pies, "
+    "irse a la francesa=despedirse a la francesa=a la francesa, "
+    "hacer mutis=hacer mutis por el foro=mutis por el foro, coger la puerta=tomar la puerta, pillar puerta, "
+    "coger el portante=tomar el portante=pillar el portante, darse el bote=me doy el bote, "
+    "salir de naja=darse de naja, retirarse, abandonar, despedirse, decir adiós, evaporarse, volatilizarse, "
+    "hacerse humo, quitarse de en medio, desfilar, ausentarse, emigrar, mudarse, "
+    "salir cagando leches=cagando leches, salir echando leches=echando leches, "
+    "salir echando hostias=echando hostias, salir de estampida, salir como alma que lleva el diablo, "
+    "salir como un cohete, salir como una bala, hacer las maletas, "
+    "liar el petate=liar los bártulos=recoger los bártulos, levantar el vuelo=alzar el vuelo, "
+    "levantar el campamento, poner tierra de por medio, irse con viento fresco=largarse con viento fresco, "
+    "irse con la música a otra parte, carretera y manta=coger carretera y manta, escabullirse, escaquearse, "
+    "dar esquinazo, tirar=tiramos=venga tiramos, arrear=arreando, ir saliendo, ir yendo, volar=volando, marchar, "
+    "abrirse en banda, desaparecer del mapa, salir de escena, dar la espantada, batirse en retirada, "
+    "abandonar el barco, evadirse",
+ 3: "najarse, salir volando, perderse=piérdete, guillárselas, tomar soleta, picar espuelas, zarpar, despegar, levar anclas, ponerse en camino, "
+    "emprender la marcha, echar a andar, echar a correr, hacer un simpa=simpa, exiliarse, desertar, desalojar, "
+    "evacuar, hacer el petate, salir de casa, coger el tole=tomar el tole, salir en desbandada, desbandarse, "
+    "salir follado=salir follando, salir a toda leche, salir a toda pastilla, salir a toda mecha, "
+    "salir a toda hostia, ir pirando, me voy=nos vamos=vámonos, me largo=nos largamos, me marcho, salir huyendo, "
+    "darse a la fuga, coger las de Villadiego, salir a escape, a escape, mandarse mudar",
+ 4: "huir del mundanal ruido, tomar el olivo, irse por la puerta de atrás, irse por donde se ha venido, "
+    "irse por donde has venido, salir por la puerta grande, salir por la puerta de atrás, hacer la maleta, ahuecar, "
+    "tomar viento=vete a tomar viento, apretar a correr",
+ 5: "salir de najas, desvanecerse, tocar retirada, guillarse, afufarse, afufárselas, apeldar, apeldarlas",
+},
+"tiene_plumas": {
+ 1: "pájaro=pájaros=ave=aves, gallina, almohada, edredón=edredón nórdico=nórdico, "
+    "abrigo de plumas=chaqueta=plumífero=plumas=chaqueta de plumas=anorak, pavo real, avestruz, loro, paloma, pato, flecha, "
+    "volante de bádminton=volante=bádminton, plumero, pluma estilográfica=pluma, indio=tocado indio=penacho indio, "
+    "cojín, boa de plumas=boa",
+ 2: "pollo, pavo, gallo, cisne, ganso=oca, águila, halcón, búho, lechuza, pingüino, gaviota, cuervo, urraca, gorrión, "
+    "canario, periquito, cacatúa, guacamayo, flamenco, colibrí, emú, ñandú, kiwi, faisán, perdiz, codorniz, cigüeña, "
+    "garza, buitre, cóndor, tucán, pelícano, golondrina, petirrojo, mirlo, jilguero, ruiseñor, pájaro carpintero, "
+    "sombrero de plumas=sombrero, penacho, tocado=tocado de plumas, abanico de plumas=abanico, "
+    "disfraz de carnaval=disfraz, carnaval de Río=carnaval, vedette=vedettes, cabaret, saco de dormir, "
+    "colchón de plumas, plumón, dardo=dardos, atrapasueños, pendientes de plumas=pendientes, ángel=ángeles, "
+    "alas de ángel=alas, Ícaro, Pegaso, fénix=ave fénix, grifo, arpía=harpía, dinosaurio=dinosaurios, velociraptor, "
+    "archaeopteryx=arqueoptérix, pluma de escribir=pluma de ave, mosca de pesca=moscas de pesca=señuelo, cama, sofá, "
+    "almohadón, piñata, máscara de carnaval=antifaz, nido, polluelo=pollito=pollo de pájaro",
+ 3: "quetzal, Quetzalcóatl=serpiente emplumada, chorlito, avutarda, urogallo, abubilla, martín pescador, "
+    "frailecillo, albatros, cormorán, somormujo, ánade, ánsar, porrón, lavanco, pato mandarín, ave del paraíso, "
+    "casuario, kakapo, lori, agapornis=inseparable, ninfa, diamante mandarín, pinzón, verderón, verdecillo, "
+    "carbonero, herrerillo, oropéndola, abejaruco, carraca, alcaudón, cernícalo, gavilán, azor, milano, "
+    "quebrantahuesos, buitre leonado, alimoche, águila real, águila imperial, búho real, mochuelo, autillo, cárabo, "
+    "chotacabras, vencejo, avión común, grulla, ibis, espátula, morito, avefría, cigüeñuela, gallineta, focha, "
+    "calamón, rascón, gorro de mosquetero=sombrero de mosqueteromosquetero, sombrero tirolés, "
+    "casco de bersagliere=bersaglieri, morrión, vestido de plumas, capa de plumas, corona de plumas, "
+    "collar de plumas, llavero de plumas, bolígrafo de pluma, pluma de oca, cálamo, tintero con pluma, "
+    "plumas de cola de pavo real, cola de pavo real, plumero del polvo, cometa con plumas, plumas de avestruz, "
+    "Big Bird=Paco Pico, gallo de pelea, gallina clueca, pollo de corral, pato Donald, Piolín, Pájaro Loco, "
+    "Correcaminos, Zazu, Iago, Hedwig, Fawkes, Buckbeak",
+ 4: "ave fénix de Harry Potter, chaleco de plumas, almohada de plumas de oca, plumón de pato, edredón de plumón, "
+    "tocado de novia, tocado de carreras de caballos, sombrero de Ascot, gorro de guardia escocés, morrión de gala, "
+    "penacho de caballería, plumas de cacique, jefe indio=jefe sioux, cacique, chamán, trajes de Carnaval de Cádiz, "
+    "samba, escuela de samba, flechas de tiro con arco=tiro con arco, ballesta, dardos de cerbatana=cerbatana, "
+    "plumas de pesca, carrete de mosca, aleta de dardo, mosca seca, mosca ahogada, pájaro disecado, ave disecada, "
+    "taxidermia, sombrero de Robin Hood, Peter Pan, Papageno, La flauta mágica, El patito feo, Maléfica",
+ 5: "troodon, microraptor, yutyrannus, anchiornis, sinosauropteryx, oviraptor, gallimimus, "
+    "abanico de plumas de marabú, marabú, boa de marabú, estola de plumas, capelina, fascinator, "
+    "quetzal de Guatemala, ave lira, pájaro lira, pavo ocelado, faisán dorado, faisán venerado, gallo lira, "
+    "pava real, guajolote, chachalaca, hoatzín, tinamú, rea, moa, dodo, ave elefante, alca gigante",
+},
+"cancion_elvis": {
+ 1: "Jailhouse Rock=El rock de la cárcel, Love Me Tender, Suspicious Minds, Can't Help Falling in Love, Hound Dog, "
+    "Blue Suede Shoes, Always on My Mind, A Little Less Conversation, Heartbreak Hotel, It's Now or Never, "
+    "In the Ghetto, Burning Love, Don't Be Cruel, Return to Sender, Viva Las Vegas, All Shook Up",
+ 2: "Are You Lonesome Tonight, Blue Christmas, Teddy Bear=Let Me Be Your Teddy Bear, Unchained Melody, My Way, "
+    "That's All Right=That's All Right Mama, Tutti Frutti=Tutti Fruti, Love Me, Trouble, King Creole, "
+    "Devil in Disguise=You're the Devil in Disguise, Good Luck Charm, Rock-a-Hula Baby, Surrender, Wooden Heart, "
+    "Treat Me Nice, Stuck on You, Little Sister, His Latest Flame=Marie's the Name His Latest Flame, She's Not You, "
+    "Crying in the Chapel, An American Trilogy, Way Down, Moody Blue, Kentucky Rain, If I Can Dream, "
+    "Polk Salad Annie, Fever, Johnny B. Goode, Long Tall Sally, Shake Rattle and Roll, Mystery Train, "
+    "Blue Moon of Kentucky, Blue Moon, Money Honey, I Want You I Need You I Love You, Too Much, Loving You, "
+    "Hard Headed Woman, A Big Hunk o' Love, One Night, I Got Stung, Bossa Nova Baby, Kissin' Cousins, "
+    "Follow That Dream, Separate Ways, Promised Land, Guitar Man, Big Boss Man, Memories, The Wonder of You, "
+    "You Don't Have to Say You Love Me, Bridge Over Troubled Water, Santa Claus Is Back in Town, "
+    "Here Comes Santa Claus, Silent Night=Noche de paz, White Christmas, Merry Christmas Baby, How Great Thou Art, "
+    "Peace in the Valley, Such a Night, Wear My Ring Around Your Neck, Don't Cry Daddy, Suspicion, Rip It Up, "
+    "Ready Teddy, Spinout, Frankie and Johnny, Puppet on a String, Hurt, Rubberneckin', Good Rockin' Tonight, "
+    "Baby Let's Play House, I Forgot to Remember to Forget, Lawdy Miss Clawdy, Mean Woman Blues, Patch It Up, "
+    "I Just Can't Help Believin', Steamroller Blues, T-R-O-U-B-L-E, U.S. Male, Clean Up Your Own Backyard, "
+    "Edge of Reality, Pledging My Love, Love Letters, Playing for Keeps, Don't, Party, Got a Lot o' Livin' to Do, "
+    "Hawaiian Wedding Song, Blue Hawaii, Can't Help Falling in Love with You, Old Shep, Steadfast Loyal and True, "
+    "I Was the One",
+ 3: "My Baby Left Me, I'm Left You're Right She's Gone, Milkcow Blues Boogie, Just Because, Trying to Get to You, "
+    "I Love You Because, I'll Never Let You Go, When It Rains It Really Pours, I'm Counting on You, I Got a Woman, "
+    "Paralyzed, When My Blue Moon Turns to Gold Again, Anyway You Want Me, Is It So Strange, "
+    "(There'll Be) Peace in the Valley, Lonesome Cowboy, Hot Dog, Don't Leave Me Now, Baby I Don't Care, "
+    "I Want to Be Free, Young and Beautiful, (You're So Square) Baby I Don't Care, Santa Bring My Baby Back, "
+    "I'll Be Home for Christmas, If Every Day Was Like Christmas, Winter Wonderland, Oh Come All Ye Faithful, "
+    "The First Noel, Silver Bells, Holly Leaves and Christmas Trees, On a Snowy Christmas Night, "
+    "I'll Be Home on Christmas Day, O Little Town of Bethlehem, Crawfish, Dixieland Rock, New Orleans, Lover Doll, "
+    "As Long as I Have You, Don't Ask Me Why, Young Dreams, Danny, Fame and Fortune, It Feels So Right, "
+    "A Mess of Blues, The Girl of My Best Friend, Like a Baby, Reconsider Baby, Dirty Dirty Feeling, I Gotta Know, "
+    "Doncha' Think It's Time, I Need Your Love Tonight, A Fool Such as I, I Beg of You, My Wish Came True, "
+    "G.I. Blues, Shoppin' Around, Tonight Is So Right for Love, Pocketful of Rainbows, Flaming Star, "
+    "Wild in the Country, I Slipped I Stumbled I Fell, I Feel So Bad, Marie's the Name, Beach Boy Blues, "
+    "Moonlight Swim, No More, Aloha Oe, Ku-u-i-po, Slicin' Sand, Ito Eats, Almost Always True, "
+    "Where Do You Come From, One Broken Heart for Sale, Fun in Acapulco, Mexico, El Toro, Guadalajara, Marguerita, "
+    "Please Don't Drag That String Around, It Hurts Me, What'd I Say, The Lady Loves Me, "
+    "If You Think I Don't Need You, Such an Easy Question, Ain't That Loving You Baby, Ask Me, Do the Clam, "
+    "Tell Me Why, All That I Am, Indescribably Blue, Long Legged Girl, You Don't Know Me, Let Yourself Go, "
+    "Long Black Limousine, Wearin' That Loved On Look, Only the Strong Survive, Any Day Now, Gentle on My Mind, "
+    "After Loving You, True Love Travels on a Gravel Road",
+ 4: "Power of My Love, I'll Hold You in My Heart, Stranger in My Own Home Town, Without Love, Hey Jude, "
+    "Mama Liked the Roses, I've Lost You, I Really Don't Want to Know, There Goes My Everything, "
+    "Where Did They Go Lord, Rags to Riches, Life, I'm Leavin', It's Only Love, Until It's Time for You to Go, Fool, "
+    "Raised on Rock, For Ol' Times Sake, I've Got a Thing About You Baby, Take Good Care of Her, "
+    "If You Talk in Your Sleep, Help Me, It's Midnight, My Boy, Thinking About You, Mr. Songman, Bringing It Back, "
+    "Pieces of My Life, For the Heart, She Thinks I Still Care, Softly As I Leave You, I Got a Feelin' in My Body, "
+    "Proud Mary, Sweet Caroline, The Impossible Dream, Twenty Days and Twenty Nights, The Sound of Your Cry, "
+    "How the Web Was Woven, Funny How Time Slips Away, Make the World Go Away, I'm So Lonesome I Could Cry, "
+    "Release Me, Never Been to Spain, You Gave Me a Mountain, What Now My Love, Welcome to My World, "
+    "See See Rider=C.C. Rider, Tiger Man, Baby What You Want Me to Do, Tomorrow Is a Long Time, Bosom of Abraham, "
+    "Amazing Grace, Where No One Stands Alone, If the Lord Wasn't Walking by My Side, He Touched Me, I John, "
+    "Swing Down Sweet Chariot, Joshua Fit the Battle, His Hand in Mine, Milky White Way, Tryin' to Get to You",
+ 5: "",
+},
+"personaje_cuento": {
+ 1: "Caperucita Roja=Caperucita, Lobo feroz=lobo, Blancanieves, Cenicienta, Bella Durmiente=Aurora, Pinocho, "
+    "Pulgarcito, Hansel=Hansel y Gretel, Gretel, tres cerditos=cerditos=cerdito, Ricitos de Oro, Patito feo, Gato con Botas, "
+    "Rapunzel, Sirenita, Peter Pan, Garbancito, Ratoncito Pérez=Ratón Pérez",
+ 2: "bruja=bruja malvada, hada madrina=hada, príncipe azul=príncipe, rey, reina, princesa, madrastra, hermanastras, "
+    "Bella, Bestia=La Bella y la Bestia, Aladino=Aladdín, genio de la lámpara=genio, Alí Babá, cuarenta ladrones, "
+    "Simbad=Simbad el marino, Alicia=Alicia en el país de las maravillas, Conejo Blanco, Sombrerero Loco=Sombrerero, "
+    "Reina de Corazones, Gato de Cheshire=Gato de Chesire, Campanilla, Capitán Garfio=Garfio, Wendy, Niños perdidos, "
+    "Geppetto=Gepeto, Pepito Grillo, hada azul, siete enanitos=enanitos=enanos, espejo mágico=espejo, cazador, "
+    "abuelita=abuela de Caperucita=abuela, leñador, tres ositos=osos, Mamá Osa, Papá Oso, Bebé Oso, Rumpelstiltskin, "
+    "flautista de Hamelín, Reina de las Nieves, Pulgarcita, soldadito de plomo, "
+    "rey desnudo=el traje nuevo del emperador=emperador, "
+    "Juan y las habichuelas mágicas=Juan=Jack=Jack y las habichuelas mágicas, gigante, ogro, dragón, Mago de Oz, "
+    "Dorothy, Espantapájaros, Hombre de Hojalata, León cobarde, Bruja del Oeste, Totó, Ratita presumida, hormiga, "
+    "liebre, tortuga, zorro, cuervo, lechera, ratón de campo, ratón de ciudad, Mowgli, Baloo, Bagheera, Shere Khan, "
+    "príncipe rana=rana=el rey rana, rey Midas, Barba Azul, Piel de Asno, Principito, Winnie the Pooh=Winnie, "
+    "Pedro y el lobo, pastorcillo mentiroso=pastor mentiroso, "
+    "lobo y los siete cabritillos=siete cabritillos=cabritillos, Mamá Cabra=cabra, Juan sin miedo, "
+    "músicos de Bremen, niña de los fósforos=la vendedora de fósforos=la pequeña cerillera, Cascanueces, "
+    "gallina de los huevos de oro, Hombre del saco, el Coco=Coco",
+ 3: "cigarra, Gallinita roja, zorra=la zorra y las uvas, cigüeña, león, ratón=el león y el ratón, burro flautista, "
+    "Juan el bobo, Pájaro de fuego, Baba Yaga, Vasilisa=Vasilisa la bella, Koschéi=Koschéi el inmortal, asno, perro, "
+    "gallo, zapatero, duendes=los duendes del zapatero=elfos, gnomos, troll=trol, sirena, bruja del mar, Úrsula, "
+    "Ariel, Eric, Tritón, Kay, Gerda, Hada de los dientes, Peter Rabbit=Peter Conejo=Pedrito Conejo, "
+    "Benjamín Conejo, Señora Tiggy-Winkle, Jemima Pata-Pocha, Mecha=Lampwick, Comefuego=Tragafuego=Stromboli, "
+    "el Gato y el Zorro, ballena=Monstruo, tiburón, Clara, Rey de los ratones, Drosselmeyer, Hada de azúcar, "
+    "bailarina, sapo, topo, golondrina, Nils Holgersson=Nils, Akka, Gastón, Lumière, Din Don, Señora Potts, Chip, "
+    "Madre Gothel=Gothel, Flynn Rider, arpa mágica, Morgiana, Sherezade=Scheherezade, Shahriar=sultán, Jafar, "
+    "Yasmín=Jasmine, Abú, Ondina=Undine, Kaa, Akela, Rikki-tikki-tavi, Tigger, Ígor=Eeyore, Piglet, "
+    "Christopher Robin, Cristóbal Robin, Kanga, Rito, Búho, Conejo, liebre de marzo, Lirón, oruga azul, Tweedledum, "
+    "Tweedledee, Humpty Dumpty, Reina Roja, Reina Blanca, Jabberwocky, Glinda, Bruja del Este, Munchkins, gallina, "
+    "sastrecillo valiente, Hans el afortunado, Blancanieves y Rosarroja=Rosarroja, "
+    "doce princesas bailarinas=princesas bailarinas, seis cisnes, Elisa, once cisnes, Thumbelina, Mamá Pata, "
+    "Hada Malvada=Maléfica, tres hadas=hadas buenas, Flora, Fauna, Primavera",
+ 4: "príncipe Felipe, príncipe encantado, la zorra y el cuervo, cuervo y la zorra, tortuga y la liebre, "
+    "rana y el buey, lobo con piel de cordero, pescador y su mujer, pez dorado=pececillo de oro, el ruiseñor, "
+    "emperador de China, Juan Soldado, Medio Pollito, Pedro Urdemalas, Ratón Pérez y Buby=Buby, El enano saltarín, "
+    "pastora, deshollinador, Abeja Maya, Oso Paddington=Paddington, Heidi, Matilda, Willy Wonka, Charlie, Bambi, "
+    "Mary Poppins, Pippi Calzaslargas=Pippi, Momo, Bastian, Atreyu, Fújur, Emperatriz Infantil",
+ 5: "",
+},
+"ciudad_paisesbajos": {
+ 1: "Ámsterdam=Amsterdan, Róterdam=Rotterdam, La Haya=Den Haag=The Hague, Utrecht=Utrech, Eindhoven=Eindoven, "
+    "Groninga=Groningen, Maastricht=Maastrich=Mastrique=Maastrique, Leiden=Leyden, Delft, Haarlem=Harlem, Breda",
+ 2: "Tilburg, Nimega=Nijmegen, Arnhem, Almere, Zwolle, Enschede, Apeldoorn, "
+    "Den Bosch=Bolduque='s-Hertogenbosch=Hertogenbosch, Alkmaar, Gouda, Edam, Volendam, Zaandam, Zandvoort, "
+    "Dordrecht, Leeuwarden, Amersfoort, Hilversum, Venlo, Giethoorn, Kinderdijk, Lisse, Marken, Scheveningen, "
+    "Amstelveen, Hoorn, Middelburg, Flesinga=Vlissingen, Lelystad, Heerlen, Assen, Emmen, Zaanstad, Zaanse Schans, "
+    "Valkenburg, Roermond, Bergen op Zoom",
+ 3: "Enkhuizen, Kampen, Deventer, Zutphen, Hengelo, Oss, Helmond, Roosendaal, Schiedam, Vlaardingen, Zoetermeer, "
+    "Alphen aan den Rijn, Hoofddorp, Haarlemmermeer, Purmerend, Den Helder, Harlingen, Sneek, Monnickendam, Sittard, "
+    "Geleen, Sittard-Geleen, Kerkrade, Veldhoven, Wageningen, Ede, Veenendaal, Harderwijk, Zeist, Nieuwegein, "
+    "Houten, Gorinchem, Schoonhoven, Woerden, Katwijk, Noordwijk, Wassenaar, Rijswijk, Delfzijl, Weert, Tiel, "
+    "Culemborg, Doetinchem, Winterswijk, Almelo, Oldenzaal, Meppel, Hoogeveen, Steenwijk, Heerenveen, Drachten, "
+    "Franeker, Dokkum, Bolsward, Workum, Hindeloopen, Stavoren, Beverwijk, IJmuiden, Velsen, Heemstede, Bussum, "
+    "Naarden, Huizen, Weesp, Muiden, Medemblik, Kralendijk, Hoek van Holland, Spijkenisse, Capelle aan den IJssel, "
+    "Maassluis, Barendrecht, Ridderkerk, Papendrecht, Zwijndrecht, Sliedrecht, Leerdam, Vianen, Bunschoten, "
+    "Spakenburg, Elburg, Ermelo, Nunspeet, Putten, Barneveld, Wijchen, Cuijk, Boxmeer, Uden, Veghel, Boxtel, "
+    "Waalwijk, Oosterhout, Etten-Leur, Zundert, Goes, Zierikzee, Veere, Domburg",
+ 4: "Terneuzen, Sluis, Hulst, Texel, Den Burg, Vlieland, Terschelling, Ameland, Schiermonnikoog, Urk, Elst, Nijkerk, "
+    "Soest, Baarn, Laren, Blaricum, Diemen, Wormerveer, Krommenie, Heerhugowaard, Schagen, Castricum, "
+    "Heiloo, Egmond aan Zee, Bergen, Uithoorn, Aalsmeer, Bodegraven, Oudewater, Montfoort, IJsselstein, Leusden, "
+    "Rhenen, Wijk bij Duurstede, Brielle=Den Briel, Hellevoetsluis, Gorkum, Haaksbergen, Borne, Losser, Rijssen, "
+    "Tubbergen, Ommen, Dalfsen, Hattem",
+ 5: "",
+},
+"animal_caparazon": {
+ 1: "tortuga=tortugas, caracol, cangrejo, langosta, bogavante, gamba, langostino, armadillo, galápago, "
+    "tortuga marina, cigala, centollo, nécora, buey de mar, escarabajo",
+ 2: "tortuga boba, tortuga laúd, tortuga mora, tortuga mediterránea, tortuga de tierra, tortuga de agua, "
+    "tortuga verde, carey, tortuga gigante=tortuga gigante de Galápagos, tortuga de orejas rojas, "
+    "tortuga mordedora=tortuga caimán, tortuga lagarto, tortuga rusa, cangrejo ermitaño, cangrejo de río, camarón, "
+    "quisquilla, krill, carabinero, gamba roja, gamba blanca, percebe, cangrejo violinista, cangrejo azul, "
+    "cangrejo real, cangrejo de los cocoteros, santiaguiño, cigarra de mar, galera, langosta espinosa, mariquita, "
+    "cucaracha, cochinilla=bicho bola=cochinilla de la humedad, escorpión=alacrán, erizo de mar=erizo, mejillón, "
+    "almeja, ostra, vieira, berberecho, navaja, chirla, coquina, zamburiña, lapa, bígaro, caracola, caracol marino, "
+    "caracol de mar, nautilus=nautilo, gliptodonte, anquilosaurio=ankylosaurus, tatú, quirquincho, "
+    "escarabajo pelotero, ciervo volante, escarabajo rinoceronte, gorgojo, chinche, "
+    "límulo=cangrejo herradura=cacerolita de mar, trilobites=trilobite, cangrejo araña, araña de mar, "
+    "cangrejo verde, cangrejo de mar, ostión, caguama, tortuga carey",
+ 3: "tortuga olivácea, tortuga plana, tortuga de Kemp, tortuga golfina, tortuga estrellada, tortuga leopardo, "
+    "tortuga sulcata, tortuga de espolones, tortuga de caja, tortuga china, tortuga de cuello de serpiente, "
+    "tortuga matamata=matamata, tortuga de caparazón blando, tortuga pintada, tortuga de florida, "
+    "tortuga de Hermann, tortuga griega, tortuga elefante, tortuga de Aldabra, galápago leproso, galápago europeo, "
+    "morrocoy, jicotea, terrapene, armadillo de nueve bandas, armadillo gigante, armadillo bola, pichiciego, peludo, "
+    "mulita, cangrejo fantasma, cangrejo moro, cangrejo rojo, cangrejo de Cocos, cangrejo decorador, cangrejo yeti, "
+    "cangrejo boxeador, cangrejo gigante japonés, cangrejo de las nieves, cangrejo rey, cangrejo de arena, "
+    "langosta americana, langosta europea, langosta mora, langosta rosada, gamba de Palamós, gamba de Huelva, "
+    "camarón tigre, langostino tigre, gamba mantis, camarón mantis, isópodo gigante, isópodo, copépodo, ostrácodo, "
+    "pulga de agua=dafnia, artemia, triops, bellota de mar, anatifa, picoroco, quitón, nautilo de papel=argonauta, "
+    "abulón=oreja de mar, caracol manzana, caracol de Borgoña, caracol africano gigante, burgaio, cañaílla, busano, "
+    "peregrina, ostra perlera, longueiron, almeja fina, almeja japonesa, coquina de Huelva, corruco, navajuela, "
+    "escarabajo hércules, escarabajo goliat, escarabajo tigre, escarabajo de la patata, escarabajo de la harina, "
+    "escarabajo sanjuanero, escarabajo bombardero, escarabajo estercolero, escarabajo de agua, luciérnaga, cetonia, "
+    "curculiónido, gorgojo del arroz, picudo rojo, escarabajo pelotero sagrado, "
+    "escarabajo sagrado=escarabajo egipcio, cangrejo ermitaño gigante, ermitaño, escorpión emperador, "
+    "alacrán amarillo, camarón de río, cangrejo de río americano",
+ 4: "cangrejo señal, cangrejo autóctono, acocil, yabby, dinosaurio acorazado, gliptodon, doedicurus, placodermo, "
+    "dunkleosteus, euriptérido, pez cofre, pez caja, tatú carreta, tatú bolita, tatú peludo, cangrejo nadador, "
+    "nécora gallega, buey gallego, centolla, pata de mula, mejillón cebra, mejillón tigre, cracas, molusco, "
+    "crustáceo=crustáceos, bivalvo, gasterópodo",
+ 5: "",
+},
+"en_nochebuena": {
+ 1: "turrón, polvorones, mantecados, belén, árbol de Navidad=árbol, villancicos=villancico, familia, cena, cordero, "
+    "pavo, marisco, langostinos=langostino, gambas, jamón, cava, champán, vino, regalos, Papá Noel",
+ 2: "discurso del Rey=mensaje del Rey=discurso de Navidad, pandereta, zambomba, misa del gallo, besugo, lombarda, "
+    "cochinillo, sopa de marisco, consomé, sopa de almendras, entremeses, queso, embutido, chorizo, lomo, "
+    "salchichón, paté, canapés, salmón, salmón ahumado, ensaladilla rusa, croquetas, cangrejo, buey de mar, "
+    "centollo, nécora, percebes, ostras, almejas, mejillones, cigalas, bogavante, langosta, caviar, angulas, gulas, "
+    "pulpo, pularda, capón, pollo relleno, pavo relleno, solomillo, redondo, cabrito, merluza, bacalao, lubina, "
+    "dorada, rodaballo, turrón de Jijona, turrón de Alicante, turrón de chocolate, turrón de yema, mazapán, "
+    "peladillas, figuritas de mazapán, roscón, panettone, frutos secos, nueces, piñones, almendras, dátiles, "
+    "higos secos, castañas, uvas, piña, sidra, anís, licor, orujo, pacharán, whisky, sobremesa, chupitos, brindis, "
+    "copas, mantel de Navidad=mantel, vajilla buena, cubertería, servilletas, velas, centro de mesa, "
+    "flor de Pascua=poinsettia, muérdago, acebo, espumillón, bolas de Navidad=bolas, luces, guirnaldas, estrella, "
+    "adornos, calcetín, chimenea, abuelos, abuela, abuelo, primos, tíos, cuñado=cuñados, suegros, suegra, niños, "
+    "bebé, jersey de Navidad=jersey navideño, gorro de Papá Noel, discusión=discusiones, política, música, cánticos, "
+    "guitarra, botella de anís, tele, especial de Nochebuena, niño Jesús, Olentzero, Tió de Nadal=Caga Tió=Tió, "
+    "aguinaldo, lotería, décimo, sorteo, felicitación=felicitaciones, videollamada, mensajes, wasaps, tupper, "
+    "sobras, resaca, empacho, digestión, sal de frutas",
+ 3: "cardo, cardo con almendras, sopa de galets, escudella, carn d'olla, galets, besugo al horno, cordero asado, "
+    "cochinillo asado, lechazo, pierna de cordero, paletilla, cabrito al horno, conejo, pato, foie, foie gras, "
+    "jamón ibérico, jamón de bellota, cortador de jamón, jamonero, queso manchego, queso de cabra, tabla de quesos, "
+    "pan, pan de pueblo, picos, regañás, colines, aceitunas, banderillas, pimientos del piquillo, "
+    "pimientos rellenos, alcachofas, puerros, cardo rojo, compota de manzana, compota, peras al vino, "
+    "arroz con leche, natillas, flan, tronco de Navidad, tarta, helado, sorbete de limón=sorbete, mandarinas, "
+    "granada, uvas pasas, ciruelas pasas, orejones, frutas confitadas, turrón blando, turrón duro, guirlache, "
+    "alfajores, hojaldrinas, roscos de vino, rosquillas, pestiños, mazapán de Toledo, yemas de Santa Teresa, "
+    "cabello de ángel, bombones, chocolate, chocolate caliente, Nochebuena, 24 de diciembre, Navidad, Nadal, Gabon, "
+    "víspera de Navidad, Missa del Gall, cantar villancicos, aguinaldos, pastorcillos, Reyes Magos, "
+    "buey y la mula=buey=mula, San José, Virgen María, portal, musgo, corcho, río de papel de plata, "
+    "castillo de Herodes, caganer, angelito, estrella de Belén, árbol artificial, abeto, árbol natural, piñas, "
+    "regalos debajo del árbol, papel de regalo, lazos, renos, Rudolph, trineo, carta a Papá Noel, galletas y leche, "
+    "niños nerviosos",
+ 4: "niños despiertos, pijama, zapatillas, manta, sofá, chimenea encendida, Mariah Carey, All I Want for Christmas, "
+    "Noche de paz, Los peces en el río, Campana sobre campana, Hacia Belén va una burra, Ya vienen los Reyes, "
+    "Burrito sabanero, Mi burrito sabanero, Feliz Navidad, Jingle Bells, Raphael, El tamborilero, "
+    "película de Navidad=películas navideñas, Solo en casa, Love Actually, Qué bello es vivir, Grinch, "
+    "Pesadilla antes de Navidad, juegos de mesa, cartas, bingo, Trivial, Pictionary, charadas, karaoke, Just Dance, "
+    "Singstar, hermanos, nietos, padrinos, ahijados, invitados, vecinos, amigos, novio, novia, pareja, mascota, "
+    "perro, mesa extensible, sillas plegables, silla de la cocina, mesa de los niños, cocina, horno, olla, bandeja, "
+    "fuente, cuchillo jamonero, pinzas de marisco, tenedor de marisco, cascanueces, platos, copas de cava, "
+    "copas de vino, vasos, abrebotellas, sacacorchos, cubitera, hielo, hielos, cerveza, refrescos, Coca-Cola, agua, "
+    "zumo, mosto",
+ 5: "",
+},
+})

@@ -564,6 +564,13 @@ PREGUNTAS = [
     ("Nombra una ciudad de Colombia", "ciudad_colombia"),
     ("Nombra un animal que viva en los árboles", "animal_arbol"),
     ("Nombra algo que hay en una obra", "en_obra"),
+    ("Nombra una forma de decir «irse»", "forma_irse"),
+    ("Nombra algo que tenga plumas", "tiene_plumas"),
+    ("Nombra una canción de Elvis Presley", "cancion_elvis"),
+    ("Nombra un personaje de un cuento infantil", "personaje_cuento"),
+    ("Nombra una ciudad de los Países Bajos", "ciudad_paisesbajos"),
+    ("Nombra un animal con caparazón", "animal_caparazon"),
+    ("Nombra algo que hay en una cena de Nochebuena", "en_nochebuena"),
 ]
 
 # Desde el 31 de octubre de 2026 los niveles son más generosos: la gente veía casi imposible llegar a Muy raro y Sabihondo.
