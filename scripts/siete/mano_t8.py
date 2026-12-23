@@ -7720,3 +7720,302 @@ MANO.update({
  5: "",
 },
 })
+
+MANO.update({
+"forma_hola": {
+ 1: "hola, buenas, buenos días, buenas tardes, buenas noches, qué tal, qué pasa, ey=eh, hey, hello, hi, holi, "
+    "saludos, qué hay, ola, holaa=holaaa",
+ 2: "buenas buenas, muy buenas, qué pasa tío=qué pasa tía, qué tal estás=cómo estás=qué tal todo, cómo va, "
+    "qué onda, qué cuentas, qué te cuentas, qué es de tu vida, qué hay de nuevo, cuánto tiempo, "
+    "bienvenido=bienvenida=bienvenidos, aupa, kaixo, bon dia, bona tarda, bona nit, bos días, boas tardes, "
+    "hola caracola, hola holita=holita, holiwi, ciao=chao, salut, bonjour, hallo, hola qué tal, hola buenas, "
+    "qué pasa contigo, qué hubo, quiubo, wenas=buenass, buenaas, ole, alo=aló, oye, oiga, diga, dígame, sí dígame, "
+    "mande, hey hola, hey there, good morning, buongiorno, olá, konnichiwa, namasté, salam, shalom, aloha, "
+    "qué pasa chaval, qué pasa máquina, qué pasa nano, ey tú, saludos cordiales, un saludo, muy buenos días, "
+    "buen día, qué tal andas, cómo andas, cómo te va, cómo vamos, qué tal va todo, qué pasa bro=bro, "
+    "quillo=quillo qué pasa, illo, ey qué pasa, qué tal el día, encantado=encantada, mucho gusto, un placer",
+ 3: "buenas noches tenga usted, tenga usted buenos días, ave María purísima, ave, salve, hola don Pepito, "
+    "hola don José, qué pasa neng=neng, qué pasa tronco=tronco, qué pasa colega, epa, épale, qué hay de lo mío, "
+    "qué pasa pisha, qué pasa primo, qué pasa chacho, qué pasa mi niño, qué pasa mi arma, hola mundo, "
+    "hello world, yo, sup, what's up=wassup, howdy, guten Tag, guten Morgen, hola mi amor, "
+    "hola guapo=hola guapa, hola cariño, buenas tardes señora, a sus pies, a la paz de Dios, Dios le guarde, "
+    "Dios te salve, ni hao, annyeong, privet, hej, hoi, moin, servus, ciao bella, bom dia, boa tarde, "
+    "boa noite, egun on, arratsalde on, gabon, kaixo zer moduz, bon día, bo día, qué tal vamos, "
+    "qué pasa familia, buenas a todos, hola a todos, hola chicos, hola chicas, hola equipo, qué pasa gente, "
+    "qué pasa peña, hola hola, buenas buenas buenas, wenas tardes, holis, holiii, jelou",
+ 4: "quiay, qué dise, qué dice la peña, ahoj, hallå, salve a todos, salutem, saludos terrícolas, "
+    "saludos camarada, hola qué ase, hola qué hace, qué pasa contigo tío, ola k ase, dígame usted, al habla, "
+    "hola buenas tardes, hola buenos días, buenas noches a todos, qué pasa hermano, hermano, mi hermano, "
+    "carnal, mi pana, qué pasó, qué más, qué hubo pues, qué onda güey, qué lo que, dimelo, dímelo, "
+    "qué es lo que hay",
+ 5: "salud, ave César, hail, morituri te salutant, Dios os guarde, la paz sea con vosotros, la paz sea contigo, "
+    "larga vida y prosperidad, que la fuerza te acompañe, aloha oe, kia ora, jambo, sawubona, hujambo, sannu, "
+    "merhaba, marhaba, ahlan, as-salamu alaikum, sat sri akal, vanakkam, sawasdee, xin chào, kamusta, "
+    "selamat pagi, salaam aleikum, moien, grüezi, grüß Gott, griaß di, tere, labas, sveiki, dzień dobry, "
+    "zdravo, bok, ćao, jó napot, hei, halló, god dag, goeiedag, goedemorgen, dobar dan, dobrý den, buna ziua, "
+    "kalimera, yassou, geia sou",
+},
+"tiene_burbujas": {
+ 1: "cava, champán=champagne, refresco=refrescos, Coca-Cola=coca cola=cocacola, gaseosa, agua con gas, cerveza, "
+    "jacuzzi, pompas de jabón=pompas=pompero, plástico de burbujas=papel de burbujas=plástico de embalar, "
+    "Fanta, Sprite, 7Up=seven up, tónica, bañera=baño de espuma, sidra",
+ 2: "espuma, jabón, gel, champú, lavavajillas, Fairy, detergente, burbujas de jabón, máquina de burbujas, "
+    "pecera=acuario, oxigenador de pecera=aireador, olla=agua hirviendo=agua al hervir, cazuela, hervidor, "
+    "nivel de burbuja=nivel=nivel de albañil, refresco de cola, Pepsi, Aquarius con gas, Schweppes, soda, "
+    "sifón, Casera, vermú con sifón, cubata, gin tonic, mojito, tinto de verano, clara, Kas, Trina, "
+    "Nestea con gas, Red Bull, Monster, bebida energética, lambrusco, prosecco, vino espumoso=espumoso, "
+    "spritz=Aperol spritz, kombucha, agua mineral con gas, Vichy Catalán, Font Vella con gas, San Pellegrino, "
+    "Perrier, Solán de Cabras con gas, refresco de naranja, refresco de limón, ginger ale, ginger beer, "
+    "bubble tea=té de burbujas, burbujeo=hidromasaje, bañera de hidromasaje, spa, piscina con chorros, "
+    "balneario, sales de baño, bomba de baño, pastilla efervescente=efervescente, aspirina efervescente=aspirina, "
+    "chicle, Alka-Seltzer, Couldina, vitamina C efervescente, Redoxon, buzo=submarinista, pez=peces, burbujas de pez, "
+    "Buscando a chicle=pompa de chicle, Boomer, Bubbaloo, Burbujas de Freixenet=Freixenet, Codorníu, Moët, "
+    "cristal de botella, vidrio soplado=cristal=vidrio, caldo, sopa, lava=volcán, géiser, fuente termal=aguas termales, "
+    "termas, pantano, ciénaga, panqueque=crepe=tortitas, masa de pan, levadura, masa madre, gaseosa La Casera, "
+    "cerveza sin alcohol, Mahou, Estrella Galicia, Estrella Damm, Cruzcampo, Heineken, Alhambra, San Miguel, "
+    "Amstel, Coronita, Ambar",
+ 3: "batido de proteínas, batido, capuchino, espuma de leche, leche batida, cerveza de barril, caña, "
+    "tirador de cerveza, grifo de cerveza, vaso de cerveza, jarra de cerveza, gel de ducha, espuma de afeitar, "
+    "mousse, mousse de chocolate, merengue, nata montada, claras a punto de nieve, aero=chocolate Aero, "
+    "chocolate aireado, bizcocho, miga de pan, esponja, piedra pómez, poliestireno=corcho blanco, porexpán, "
+    "espuma de poliuretano, colchón de espuma, plástico de bolitas, bolsas de aire, nivel láser, vela flotante, "
+    "lámpara de lava, botella de buceo, regulador de buceo, ventosa, cristal de mala calidad, cristal antiguo, "
+    "ventana antigua, vidrio de Murano, ámbar, resina, hielo, cubito de hielo, glaciar, iceberg, "
+    "agua de mar=mar, olas, espuma de mar, cascada, catarata, río, rápidos, champú anticaspa, "
+    "ballena=chorro de ballena, delfín, nutria, saliva=babas, bebé babeando, caracol=baba de caracol, sapo, "
+    "cangrejo, cafetera, cafetera italiana, Nespresso, máquina de café, olla exprés=olla express, fondue, "
+    "freidora=aceite hirviendo=aceite al freír, sartén, plancha, chocolatera, mermelada al cocer, "
+    "caramelo al hacerse, almíbar, Peta Zetas=peta zeta, Mentos con Coca-Cola=Mentos, vinagre con bicarbonato, "
+    "experimento de química=experimento, probeta, tubo de ensayo, burbujas de química, reacción química, "
+    "dispensador de agua=fuente de agua=garrafa de oficina, cubata de ron, Bacardi, ron cola, calimocho, "
+    "kalimotxo, rebujito, Martini con soda, vermut, Lillet tonic, sangría con gaseosa, zurracapote, "
+    "refresco de manzana, sidra natural escanciada, sidra achampanada, El Gaitero, Mirinda, Mountain Dew, "
+    "Dr Pepper, Orangina, Bitter Kas, Pepsi Max, Coca-Cola Zero",
+ 4: "burbuja inmobiliaria, burbuja financiera, burbuja puntocom, burbuja de las criptomonedas, "
+    "burbuja de filtro, burbuja social=grupo burbuja, grupo de convivencia, niño burbuja, gráfico de burbujas, "
+    "mapa de burbujas, Burbujas de Las Supernenas=Burbuja=Las Supernenas, burbujas de Bob Esponja=Bob Esponja, "
+    "Pokémon Burbuja=Squirtle, ataque burbuja, Puzzle Bobble=Bubble Bobble, Bubble Shooter, Bust-a-Move, "
+    "juego de burbujas, Bubblegum, chicle Bazooka, Cheiw, cámara de niebla, cámara de burbujas, "
+    "física de partículas, espuma cuántica, universo burbuja, cavitación, hélice de barco, torpedo, submarino, "
+    "sonar, motor fueraborda, acero espumado, aluminio espumado, hormigón celular, ladrillo aireado, "
+    "piedra volcánica, chapata",
+ 5: "espuma de mar del Egeo, vino de aguja, vino de aguja gallego, txakoli=chacolí, cava de paraje, crémant, "
+    "franciacorta, sekt, asti spumante, moscato d'Asti, petillant naturel=pet-nat, cerveza lambic, gueuze, "
+    "kriek, kéfir, kéfir de agua, kvas, tepache, agua de Seltz=seltz, magnesia efervescente, "
+    "sal de frutas=sal de frutas Eno, bicarbonato, Bromo-Seltzer, gaseosa de barril, sifón de cristal, "
+    "botella de sifón, cápsula de CO2, Sodastream, máquina de soda, manantial de agua con gas, Mondariz, "
+    "Cabreiroá, Malavella, Sant Aniol, Vilajuïga, Lanjarón con gas, Borsec, Badoit, Gerolsteiner, Apollinaris, "
+    "Ferrarelle, Topo Chico",
+},
+})
+
+MANO.update({
+"cancion_katy": {
+ 1: "Roar, Firework=Fireworks, I Kissed a Girl=Kissed a Girl=I Kissed a Girl and I Liked It=Kiss a Girl, Hot N Cold=Hot and Cold=Hot n Cold, Dark Horse, "
+    "California Gurls=California Girls, Last Friday Night=Last Friday Night TGIF=TGIF, Teenage Dream, E.T.=ET, "
+    "Wide Awake, Part of Me, The One That Got Away=One That Got Away, Chained to the Rhythm",
+ 2: "Unconditionally, This Is How We Do, Birthday, Bon Appétit=Bon Appetit, Swish Swish, Never Really Over, "
+    "Daisies, Smile, Harleys in Hawaii, Thinking of You, Waking Up in Vegas, Ur So Gay, Rise, "
+    "Woman's World=Womans World, Lifetimes, Feels=Feels con Calvin Harris, 365, Con Calma=Con Calma remix, "
+    "Starstrukk, If We Ever Meet Again, Electric, Never Worn White, Cozy Little Christmas, One of the Boys, "
+    "Walking on Air, Legendary Lovers, Hey Hey Hey, Witness, Peacock",
+ 3: "Resilient, Not the End of the World, Cry About It Later, Hummingbird Heartbeat, Circle the Drain, Pearl, "
+    "Not Like the Movies, Who Am I Living For, Spiritual, Ghost, Choose Your Battles, Roulette, Power, "
+    "Mind Maze, Miss You More, Save as Draft, Bigger Than Me, Tsunami, Teary Eyes, Mannequin, Fingerprints, "
+    "Hackensack, I'm Still Breathing=Im Still Breathing, Self Inflicted, Lost, Small Talk, Who You Love, "
+    "Gorgeous, Nirvana=Nirvana Katy Perry, Crush, Artificial, Gimme Gimme, I'm His He's Mine, All the Love, "
+    "Truth, Use Your Love, International Smile, Double Rainbow, Champagne Problems, Only Love, "
+    "What Makes a Woman, Tucked, Act My Age",
+ 4: "Simple, Dressin' Up=Dressin Up, By the Grace of God, Love Me, It Takes Two, Trust in Me, Growing Pains, "
+    "Faith Won't Fail",
+ 5: "",
+},
+})
+
+MANO.update({
+"personaje_tintin": {
+ 1: "Tintín=Tintin, Milú=Milu, capitán Haddock=Haddock=capitán Haddock=el capitán, profesor Tornasol=Tornasol, "
+    "Hernández y Fernández=Hernández=Fernández=Dupond y Dupont=Dupont=Dupond=Dupont y Dupond=Dupond y Dupont",
+ 2: "Bianca Castafiore=Castafiore=la Castafiore, Néstor=Nestor, Rastapopoulos, general Alcázar=Alcázar, "
+    "Chang=Tchang=Chang Chong-Chen, Serafín Latón=Serafín=Lampion=Lampión, Abdallah=emir Ben Kalish Ezab=emir=el emir=Ben Kalish Ezab, "
+    "Oliveira da Figueira=Oliveira, Allan=Allan Thompson, doctor Müller=Müller, Irma, Wagner, Yeti=el Yeti, "
+    "Hergé=Herge, Ottokar=rey Ottokar, Tapioca=general Tapioca, Muskar XII=Muskar",
+ 3: "Séraphin Lampion, Igor Wagner, Rascar Capac, Zorrino, Huascar, Hippolyte Calys=Calys, "
+    "Bergamotte=profesor Bergamotte, Szut=Piotr Szut, Laszlo Carreidas=Carreidas, Kurvi-Tasch=Kurvi Tasch, "
+    "Plekszy-Gladz=Plekszy Gladz, Jolyon Wagg, Sponsz=coronel Sponsz, Mitsuhirato, Wang Chen-Yi=Wang, Didi, "
+    "Bobby Smiles=Smiles, Al Capone, Pablo, Ridgewell, "
+    "Francisco de Hadoque=Francisco de Hadoque caballero=caballero de Hadoque, Rackham el Rojo=Rackham, "
+    "Bab El Ehr, marqués di Gorgonzola=Gorgonzola, Omar Ben Salaad",
+ 4: "Ramón Bada, Alonso Pérez, Tharkey, Jorgen=coronel Jorgen, Boris=coronel Boris, Frank Wolff=Wolff, "
+    "Baxter=señor Baxter, Calculus, Thomson y Thompson=Thomson=Thompson, Snowy, Bianca, Peggy Alcázar=Peggy, "
+    "Spalding, Archibald Haddock, Cuthbert Calculus, Tryphon Tournesol, Milou, Senhor Oliveira, "
+    "Cutts el carnicero=Cutts=carnicero Cutts=Sanzot=carnicero Sanzot",
+ 5: "Sakharine=Ivan Ivanovitch Sakharine=Sakharine, Aristides Silk=Silk, Paul Cantonneau=Cantonneau, Philemon Siclone, "
+    "Ezdanitoff, Basil Bazarov=Bazarov, Mik Ezdanitoff, Krollspell",
+},
+"ciudad_polonia": {
+ 1: "Varsovia=Warszawa, Cracovia=Kraków=Krakow, Gdansk=Gdańsk=Danzig, Breslavia=Wrocław=Wroclaw, "
+    "Poznan=Poznań=Posnania, Lodz=Łódź=Lódz",
+ 2: "Katowice, Lublin, Szczecin=Estetino, Torun=Toruń, Bydgoszcz, Zakopane, Sopot, Gdynia, "
+    "Auschwitz=Oświęcim=Oswiecim, Bialystok=Białystok, Rzeszow=Rzeszów, Czestochowa=Częstochowa, Kielce, "
+    "Olsztyn, Opole, Gliwice, Zabrze, Bytom, Radom, Sosnowiec, Bielsko-Biała=Bielsko Biala, Plock=Płock, "
+    "Elblag=Elbląg, Wieliczka, Malbork, Zielona Góra=Zielona Gora, Gorzow=Gorzów Wielkopolski, Tarnow=Tarnów, "
+    "Legnica, Walbrzych=Wałbrzych, Kalisz, Koszalin, Slupsk=Słupsk, Chorzow=Chorzów, Tychy, Rybnik",
+ 3: "Swinoujscie=Świnoujście, Kolobrzeg=Kołobrzeg, Leba=Łeba, Hel, Jastarnia, Wladyslawowo=Władysławowo, "
+    "Zamosc=Zamość, Sandomierz, Kazimierz Dolny, Przemysl=Przemyśl, Krosno, Nowy Sacz=Nowy Sącz, Gniezno, "
+    "Wloclawek=Włocławek, Grudziadz=Grudziądz, Inowroclaw=Inowrocław, Konin, Pila=Piła, Leszno, "
+    "Ostrow Wielkopolski=Ostrów Wielkopolski, Jelenia Gora=Jelenia Góra, Karpacz, "
+    "Szklarska Poreba=Szklarska Poręba, Swidnica=Świdnica, Klodzko=Kłodzko, Nysa, Raciborz=Racibórz, Jaworzno, "
+    "Dabrowa Gornicza=Dąbrowa Górnicza, Ruda Slaska=Ruda Śląska, Piekary Slaskie, Siemianowice Slaskie, "
+    "Mikolow=Mikołów, Pszczyna, Cieszyn, Ustron=Ustroń, Wisla=Wisła, Szczyrk, Chrzanow=Chrzanów, Tarnobrzeg, "
+    "Stalowa Wola, Mielec, Jaslo=Jasło, Sanok, Lancut=Łańcut, Chelm=Chełm, Biala Podlaska=Biała Podlaska, "
+    "Pulawy=Puławy, Siedlce, Ostroleka=Ostrołęka, Lomza=Łomża, Suwalki=Suwałki, Augustow=Augustów, Elk=Ełk, "
+    "Gizycko=Giżycko, Mragowo=Mrągowo, Pultusk=Pułtusk, Skierniewice, "
+    "Piotrkow Trybunalski=Piotrków Trybunalski, Tomaszow Mazowiecki=Tomaszów Mazowiecki, Pabianice, Zgierz, "
+    "Sieradz, Belchatow=Bełchatów, Ostrowiec Swietokrzyski=Ostrowiec Świętokrzyski, Starachowice, "
+    "Skarzysko-Kamienna=Skarżysko-Kamienna, Pruszkow=Pruszków, Legionowo, Otwock, Zyrardow=Żyrardów, "
+    "Ciechanow=Ciechanów, Mlawa=Mława, Tczew, Starogard Gdanski=Starogard Gdański, Wejherowo, Rumia, Reda, "
+    "Kartuzy, Chojnice, Lebork=Lębork, Ustka, Darlowo=Darłowo, Miedzyzdroje=Międzyzdroje, "
+    "Kamien Pomorski=Kamień Pomorski, Stargard, Police, Goleniow=Goleniów, Glogow=Głogów, Lubin, "
+    "Boleslawiec=Bolesławiec, Zgorzelec, Zary=Żary, Zagan=Żagań",
+ 4: "Frombork, Kwidzyn, Ilawa=Iława, Ostroda=Ostróda, Bartoszyce, Braniewo, Ketrzyn=Kętrzyn, Gierloz=Gierłoż, "
+    "Treblinka, Rogoźnica=Rogoznica, Sztutowo, Sobibor=Sobibór, Belzec=Bełżec, Chelmno=Chełmno, Niepokalanow=Niepokalanów, Lichen=Licheń, "
+    "Kalwaria Zebrzydowska, Wadowice, Bochnia, Niepolomice=Niepołomice, Ojcow=Ojców, "
+    "Zelazowa Wola=Żelazowa Wola, Nieborow=Nieborów, Lowicz=Łowicz, Kozienice, Kutno, Leczyca=Łęczyca, Gorlice, "
+    "Biecz, Bobowa, Krynica-Zdroj=Krynica-Zdrój=Krynica, Muszyna, Szczawnica, Rabka-Zdroj=Rabka, Nowy Targ, "
+    "Bukowina Tatrzanska=Bukowina Tatrzańska, Bialka Tatrzanska=Białka Tatrzańska, Ustrzyki Dolne, Lesko, "
+    "Wetlina",
+ 5: "Hajnowka=Hajnówka, Bialowieza=Białowieża, Sejny, Tykocin, Kruszyniany, Bohoniki, Sokolka=Sokółka, Grajewo, "
+    "Kolno, Wysokie Mazowieckie, Zambrow=Zambrów, Siemiatycze, Drohiczyn, Bielsk Podlaski, Kleszczele, "
+    "Wlodawa=Włodawa, Hrubieszow=Hrubieszów, Tomaszow Lubelski=Tomaszów Lubelski, Bilgoraj=Biłgoraj, "
+    "Janow Lubelski, Krasnystaw, Leczna=Łęczna, Lubartow=Lubartów, Radzyn Podlaski=Radzyń Podlaski, Parczew, "
+    "Kock, Kraśnik=Krasnik, Opatow=Opatów, Staszow=Staszów, Busko-Zdroj=Busko-Zdrój, Pinczow=Pińczów, "
+    "Jedrzejow=Jędrzejów, Wloszczowa=Włoszczowa, Miechow=Miechów, Olkusz, Bedzin=Będzin, Czeladz=Czeladź, "
+    "Myslowice=Mysłowice, Wodzislaw Slaski=Wodzisław Śląski, Zory=Żory, Jastrzebie-Zdroj=Jastrzębie-Zdrój, "
+    "Knurow=Knurów, Tarnowskie Gory=Tarnowskie Góry, Lubliniec, Kluczbork, Brzeg, Strzelce Opolskie, "
+    "Kedzierzyn-Kozle=Kędzierzyn-Koźle, Glubczyce=Głubczyce, Prudnik, Paczkow=Paczków",
+},
+})
+
+MANO.update({
+"animal_norteamerica": {
+ 1: "bisonte=búfalo=búfalo americano, mapache, oso grizzly=grizzly=oso pardo, puma, coyote, alce, castor, "
+    "mofeta=zorrillo, águila calva=águila americana, caimán=aligátor=caimán americano, oso negro, lobo, "
+    "ciervo=venado, oso polar, zarigüeya=zarigüeya norteamericana=oposum",
+ 2: "lince rojo=lince, armadillo, perrito de las praderas, ardilla listada=ardilla rayada=chipmunk, ardilla, "
+    "glotón, puercoespín=puerco espín, caribú=reno, buey almizclero, "
+    "cabra de las Rocosas=cabra blanca, carnero de las Rocosas=borrego cimarrón=muflón americano, "
+    "berrendo=antílope americano, ciervo de cola blanca, ciervo mulo, wapití=uapití, lobo gris, "
+    "zorro rojo=zorro, zorro ártico, zorro gris, nutria, nutria marina, visón, marta, comadreja, armiño, "
+    "tejón americano=tejón, liebre, conejo de cola de algodón=conejo, liebre ártica, lemming, marmota, "
+    "rata almizclera, pavo salvaje=pavo, cóndor de California=cóndor, colibrí, correcaminos, cardenal, "
+    "arrendajo azul, petirrojo americano, búho nival=búho, búho cornudo, halcón, gavilán, zopilote=buitre, "
+    "pelícano, garza azulada, flamenco, cocodrilo americano=cocodrilo, serpiente de cascabel=cascabel=crótalo, "
+    "monstruo de Gila, tortuga, tortuga mordedora, rana toro, salamandra, ajolote, manatí, orca, "
+    "ballena=ballena jorobada, ballena gris, foca, león marino, morsa, salmón, trucha, tiburón, murciélago, jaguar, "
+    "ocelote, pecarí, coatí, tarántula, viuda negra, escorpión, mariposa monarca",
+ 3: "jaguarundi, kinkajú, cacomixtle, gato montés, lince canadiense, tlacuache, hurón de patas negras, pecán, "
+    "marta pescadora, mofeta manchada, zorro veloz, zorro kit, lobo rojo, lobo ártico, oso Kodiak=Kodiak, "
+    "oso kermode=oso espíritu, oso cinamomo, bisonte de los bosques, caribú de Peary, cabra de montaña, "
+    "liebre americana, liebre de cola negra=liebre antílope, jackrabbit, ardilla voladora, ardilla gris, "
+    "ardilla roja americana, perro de la pradera, tuza=gofer=topo de bolsillo, topo de nariz estrellada, "
+    "musaraña, rata canguro, ratón ciervo, castor de montaña, nutria de río, foca de Groenlandia, foca común, "
+    "elefante marino del norte=elefante marino, león marino de California, león marino de Steller, beluga, "
+    "narval, ballena boreal, ballena azul, cachalote, marsopa, delfín mular, vaquita marina=vaquita, "
+    "manatí del Caribe, águila=águila real, cóndor californiano, carancho, guajolote, urogallo, gallo de las praderas, "
+    "codorniz de California, colimbo, somorgujo, frailecillo, alca, pato joyuyo, pato arcoíris, "
+    "ganso canadiense=barnacla canadiense, grulla canadiense, grulla trompetera, cisne trompetero, "
+    "pelícano pardo, pelícano blanco americano, espátula rosada, ibis blanco, garcilla, carpintero, "
+    "pájaro carpintero, zorzal, sinsonte, cuervo, chara, oriol, tángara, azulejo=azulejo oriental, "
+    "colibrí garganta rubí, lagarto cornudo=lagarto de cuernos, iguana del desierto, chuckwalla, serpiente rey, "
+    "serpiente coral, mocasín de agua, cabeza de cobre, serpiente toro, tortuga de caja, tortuga del desierto, "
+    "tortuga de orejas rojas, tortuga caimán, ajolote mexicano, salamandra tigre, sapo de Sonora, "
+    "rana leopardo, pez gato=bagre, lucio, esturión, pez espátula, pez sol, perca americana, gar=pejelagarto, "
+    "lamprea, cangrejo de río, langosta americana, cangrejo azul, cangrejo herradura=límulo, luciérnaga, "
+    "cigarra periódica, abejorro, tarántula de Arizona, araña reclusa parda, escorpión de corteza",
+ 4: "glotón norteamericano, carcayú, tejón norteamericano, coatí de nariz blanca, hurón americano, "
+    "visón americano, pekan, marta americana, mofeta rayada, mofeta de nariz de cerdo, "
+    "puma de Florida=pantera de Florida, bisonte americano de las llanuras, alce de Alaska, "
+    "caribú de los bosques, oveja de Dall=carnero de Dall, borrego de Stone, cabra blanca de las Rocosas, "
+    "pika americana=pika, marmota canadiense=marmota americana, marmota de vientre amarillo, ardilla de Abert, "
+    "ardilla zorro, ardilla de tierra, ardilla de trece rayas, rata de madera, rata cambalachera, "
+    "ratón saltador, conejo de los pantanos, conejo pigmeo, liebre de raquetas=liebre ártica americana, "
+    "pecarí de collar=jabalí de collar, armadillo de nueve bandas, zarigüeya de Virginia, "
+    "murciélago de cola libre, murciélago vampiro, murciélago canoso, lobo mexicano, coyote del este, "
+    "zorro de Isla, foca monje del Caribe, foca anillada, nutria marina de California, "
+    "lobo marino de Guadalupe, ballena franca, rorcual, águila pescadora, águila calva americana, "
+    "halcón peregrino, cernícalo americano, búho barrado, búho manchado, tecolote, lechuza de madriguera, "
+    "chotacabras, pavo ocelado, correcaminos norteño, cuitlacoche, chipe, junco, carpintero de cabeza roja, "
+    "carpintero imperial, cotorra de Carolina, paloma migratoria, pato de Labrador, gran alca, "
+    "monstruo de Gila mexicano, lagarto enchaquirado=escorpión mexicano, eslizón, anolis verde, "
+    "cascabel diamantina, crótalo cornudo, serpiente de cascabel de bosque, serpiente índigo, "
+    "salamandra gigante=hellbender, necturo, sirena, anfiuma, rana de árbol, rana arborícola gris",
+ 5: "",
+},
+"en_trastero": {
+ 1: "cajas=caja, bicicleta=bici, maletas=maleta, muebles viejos=muebles, trastos=trastos viejos=cosas viejas, ropa vieja=ropa, "
+    "juguetes viejos=juguetes, adornos de Navidad=árbol de Navidad=adornos navideños=decoración de Navidad, "
+    "polvo, telarañas=arañas, herramientas, estanterías=estantería, sillas viejas=sillas, colchón, lámpara",
+ 2: "cajas de cartón, cajas de mudanza, cajas de plástico, cajas apiladas, libros viejos=libros, revistas, "
+    "apuntes, carpetas, papeles, documentos, álbumes de fotos=fotos, discos, vinilos, cintas de casete=casetes, "
+    "VHS, ropa de invierno, ropa de verano, edredones, mantas, cortinas, alfombras, cuadros, espejo, sombrilla, "
+    "sillas de playa, nevera portátil, tienda de campaña, sacos de dormir=saco de dormir, colchoneta, esquís, tabla de snow, "
+    "raquetas=raqueta, balón=balones, patines, patinete, carrito de bebé, cuna, trona, silla de coche, mesa plegable=mesa, "
+    "sillas plegables, tendedero, escalera, caja de herramientas, taladro, pintura=botes de pintura, brochas, "
+    "rodillos, cubos, fregona, aspiradora vieja=aspiradora, ventilador, estufa, radiador, aire acondicionado portátil, "
+    "televisor viejo=tele vieja=televisión vieja=televisión=tele, ordenador viejo, impresora, cables, consola vieja, ruedas de coche=neumáticos=ruedas, "
+    "cadenas de nieve, bombonas, garrafas, botellas, vino, latas de conserva, comida, bolsas, ratones, "
+    "cucarachas, humedad, moho, oscuridad, bombilla, candado, llave, puerta metálica, belén, figuras del belén, "
+    "disfraces, recuerdos, cartas, diarios, trofeos, medallas, maquetas, puzles, juegos de mesa, peluches, "
+    "muñecas, coches de juguete, máquina de coser, máquina de escribir, cuadros viejos, marco de fotos, "
+    "jarrones, vajilla, cacerolas",
+ 3: "baúl, arcón, cofre, armario viejo=armario, cómoda, mesilla, cabecero, somier, sofá viejo=sofá, butaca, mecedora, "
+    "piano viejo, guitarra, batería, teclado, atril, bicicleta estática, cinta de correr, pesas, mancuernas, "
+    "banco de pesas, saco de boxeo, kayak, piragua, tabla de surf, tabla de paddle surf, neopreno, aletas, "
+    "caña de pescar=cañas de pescar, escopeta, botas de montaña, mochilas, bastones de trekking, piolet, "
+    "casco de moto=casco, moto, ciclomotor, remolque, portabicis, baca, cofre de techo, gato hidráulico, "
+    "compresor, cortacésped, desbrozadora, manguera, regadera, macetas, tierra, abono, sacos de cemento, "
+    "azulejos sobrantes, baldosas, tablones, listones, tornillos, clavos, cajas de tornillos, alargaderas, "
+    "regletas, lámparas viejas, apliques, puertas viejas, ventana vieja, persianas, mosquiteras, "
+    "radiador de aceite, calefactor, brasero, deshumidificador, humidificador, purificador, microondas viejo, "
+    "horno viejo, nevera vieja=nevera, lavadora vieja=lavadora, frigorífico viejo, congelador, arcón congelador, batidora, "
+    "Thermomix vieja, olla exprés, paellera, barbacoa, sartenes, cubiertos, mantelerías, sábanas, toallas, "
+    "almohadas, cojines, edredón nórdico, manta eléctrica, abrigos, trajes, vestido de novia, "
+    "zapatos viejos=zapatos, botas, uniformes, ropa de bebé, ropa de los niños, libros de texto, cuadernos, "
+    "enciclopedia, diccionario, cómics, tebeos, colección de cromos=cromos, álbum de cromos, sellos, monedas, "
+    "postales, mapas, guías de viaje, facturas, recibos, declaraciones de la renta, escrituras, nóminas, "
+    "Game Boy, Nintendo vieja, PlayStation vieja=PlayStation, Super Nintendo, Mega Drive, cartuchos, "
+    "móviles viejos, cargadores, mandos, walkman, discman, radiocasete, tocadiscos, proyector, diapositivas, "
+    "cámara de fotos vieja, cámara de vídeo, teléfono fijo viejo, flexo, reloj de pared, despertador",
+ 4: "silla de ruedas, muletas, andador, cama plegable, colchón hinchable, cama de invitados, biombo, perchero, "
+    "burro para ropa, maniquí, caballete, lienzos, pinturas, acuarelas, arcilla, torno, herramientas de jardín, "
+    "rastrillo, azada, pala, carretilla, escalera de mano, andamio, tablero, borriquetas, banco de trabajo, "
+    "sierra, sierra de calar, radial, lijadora, soldador, nivel, metro, cinta métrica, martillo, "
+    "destornillador, llave inglesa, alicates, cúter, silicona, masilla, cola, aguarrás, disolvente, barniz, "
+    "lejía, productos de limpieza, insecticida, matarratas, trampa para ratones=ratoneras, cebos, veneno, "
+    "aceite de motor, anticongelante, líquido de frenos, batería de coche, faros, retrovisor, cubrecoches, "
+    "funda de coche, motor viejo, piezas de moto, bicis de los niños, ruedines, triciclo, correpasillos, "
+    "andador de bebé, parque infantil, bañera de bebé, hamaca de bebé, mochila portabebés, cochecito, "
+    "casita de muñecas, tren eléctrico, Scalextric, Lego=piezas de Lego, Playmobil, Barbie, Nenuco, Action Man, "
+    "Tamagotchi, peonzas, canicas, yoyó, cometa, futbolín, mesa de ping-pong, diana, "
+    "árbol de Navidad artificial, luces de Navidad, guirnaldas, bolas de Navidad, espumillón, estrella, "
+    "Papá Noel de plástico, calabazas de Halloween, disfraz de Halloween, decoración de cumpleaños, globos, "
+    "piñata, banderines, sombreros, pelucas, máscaras, caretas, recuerdos de la boda, flores secas, "
+    "ramo de novia, vestido de comunión, traje de comunión, orla, títulos, diplomas, fotos de la mili, "
+    "cartas de amor, diarios de la infancia, cuadernos del colegio, dibujos de los niños",
+ 5: "gramola, pianola, máquina de discos, máquina recreativa, pinball, Spectrum, Amstrad, Commodore, MSX, "
+    "ordenador de los 90, monitor de tubo, televisor de tubo, cintas Betamax=Betamax, "
+    "vídeo VHS=reproductor VHS, LaserDisc, tocadiscos de maleta, radio de válvulas, gramófono, magnetófono, "
+    "cámara Super 8=Super 8, proyector de diapositivas, tomavistas, Polaroid, carretes, negativos, linterna, "
+    "quinqué, candil, lámpara de aceite, farol, palangana, orinal, bacinilla, aguamanil, plancha de carbón, "
+    "plancha antigua, máquina de coser Singer=Singer, rueca, telar, lebrillo, botijo, tinaja, damajuana, "
+    "garrafa de vino, barril, bota de vino, alforjas, aperos de labranza, hoz, guadaña, horca, yugo, arado, "
+    "albarda, trillo, criba, cántaro, morteros, almirez, molinillo de café, báscula antigua, romana, "
+    "pesas antiguas, brasero de picón, calientacamas, escalfeta, baúl de la abuela, arcón de madera, "
+    "maleta de cartón, sombrerera, máquina de escribir Olivetti=Olivetti, sumadora, teléfono de rueda, "
+    "enciclopedia Larousse, Espasa, colección de Salvat, fascículos, tebeos de Mortadelo, colección de Tintín, "
+    "discos de pizarra, casetes de la mili, uniforme de la mili, sable, espada, bayoneta, casco militar, "
+    "cantimplora, plumier, pizarra, tiza, cartera de cuero, compás, cartabón, regla, ábaco, globo terráqueo, "
+    "bola del mundo",
+},
+})

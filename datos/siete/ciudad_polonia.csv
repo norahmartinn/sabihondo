@@ -1,0 +1,228 @@
+respuesta;alias;nivel;orden_a_mano
+Varsovia;Warszawa;1;1000000000
+Cracovia;Kraków;1;999999999
+Gdansk;Danzig;1;999999998
+Breslavia;Wrocław|Wroclaw;1;999999997
+Poznan;Posnania;1;999999996
+Lodz;Łódź;1;999999995
+Katowice;;2;1000000000
+Lublin;;2;999999999
+Szczecin;Estetino;2;999999998
+Torun;;2;999999997
+Bydgoszcz;;2;999999996
+Zakopane;;2;999999995
+Sopot;;2;999999994
+Gdynia;;2;999999993
+Auschwitz;Oświęcim;2;999999992
+Bialystok;Białystok;2;999999991
+Rzeszow;;2;999999990
+Czestochowa;;2;999999989
+Kielce;;2;999999988
+Olsztyn;;2;999999987
+Opole;;2;999999986
+Gliwice;;2;999999985
+Zabrze;;2;999999984
+Bytom;;2;999999983
+Radom;;2;999999982
+Sosnowiec;;2;999999981
+Bielsko-Biała;Bielsko Biala;2;999999980
+Plock;Płock;2;999999979
+Elblag;;2;999999978
+Wieliczka;;2;999999977
+Malbork;;2;999999976
+Zielona Góra;;2;999999975
+Gorzow;Gorzów Wielkopolski;2;999999974
+Tarnow;;2;999999973
+Legnica;;2;999999972
+Walbrzych;Wałbrzych;2;999999971
+Kalisz;;2;999999970
+Koszalin;;2;999999969
+Slupsk;Słupsk;2;999999968
+Chorzow;;2;999999967
+Tychy;;2;999999966
+Rybnik;;2;999999965
+Swinoujscie;;3;1000000000
+Kolobrzeg;Kołobrzeg;3;999999999
+Leba;Łeba;3;999999998
+Hel;;3;999999997
+Jastarnia;;3;999999996
+Wladyslawowo;Władysławowo;3;999999995
+Zamosc;;3;999999994
+Sandomierz;;3;999999993
+Kazimierz Dolny;;3;999999992
+Przemysl;;3;999999991
+Krosno;;3;999999990
+Nowy Sacz;;3;999999989
+Gniezno;;3;999999988
+Wloclawek;Włocławek;3;999999987
+Grudziadz;;3;999999986
+Inowroclaw;Inowrocław;3;999999985
+Konin;;3;999999984
+Pila;Piła;3;999999983
+Leszno;;3;999999982
+Ostrow Wielkopolski;;3;999999981
+Jelenia Gora;;3;999999980
+Karpacz;;3;999999979
+Szklarska Poreba;;3;999999978
+Swidnica;;3;999999977
+Klodzko;Kłodzko;3;999999976
+Nysa;;3;999999975
+Raciborz;;3;999999974
+Jaworzno;;3;999999973
+Dabrowa Gornicza;;3;999999972
+Ruda Slaska;;3;999999971
+Piekary Slaskie;;3;999999970
+Siemianowice Slaskie;;3;999999969
+Mikolow;Mikołów;3;999999968
+Pszczyna;;3;999999967
+Cieszyn;;3;999999966
+Ustron;;3;999999965
+Wisla;Wisła;3;999999964
+Szczyrk;;3;999999963
+Chrzanow;;3;999999962
+Tarnobrzeg;;3;999999961
+Stalowa Wola;;3;999999960
+Mielec;;3;999999959
+Jaslo;Jasło;3;999999958
+Sanok;;3;999999957
+Lancut;Łańcut;3;999999956
+Chelm;Chełm;3;999999955
+Biala Podlaska;Biała Podlaska;3;999999954
+Pulawy;Puławy;3;999999953
+Siedlce;;3;999999952
+Ostroleka;Ostrołęka;3;999999951
+Lomza;Łomża;3;999999950
+Suwalki;Suwałki;3;999999949
+Augustow;;3;999999948
+Elk;Ełk;3;999999947
+Gizycko;;3;999999946
+Mragowo;;3;999999945
+Pultusk;Pułtusk;3;999999944
+Skierniewice;;3;999999943
+Piotrkow Trybunalski;;3;999999942
+Tomaszow Mazowiecki;;3;999999941
+Pabianice;;3;999999940
+Zgierz;;3;999999939
+Sieradz;;3;999999938
+Belchatow;Bełchatów;3;999999937
+Ostrowiec Swietokrzyski;;3;999999936
+Starachowice;;3;999999935
+Skarzysko-Kamienna;;3;999999934
+Pruszkow;;3;999999933
+Legionowo;;3;999999932
+Otwock;;3;999999931
+Zyrardow;;3;999999930
+Ciechanow;;3;999999929
+Mlawa;Mława;3;999999928
+Tczew;;3;999999927
+Starogard Gdanski;;3;999999926
+Wejherowo;;3;999999925
+Rumia;;3;999999924
+Reda;;3;999999923
+Kartuzy;;3;999999922
+Chojnice;;3;999999921
+Lebork;;3;999999920
+Ustka;;3;999999919
+Darlowo;Darłowo;3;999999918
+Miedzyzdroje;;3;999999917
+Kamien Pomorski;;3;999999916
+Stargard;;3;999999915
+Police;;3;999999914
+Goleniow;;3;999999913
+Glogow;Głogów;3;999999912
+Lubin;;3;999999911
+Boleslawiec;Bolesławiec;3;999999910
+Zgorzelec;;3;999999909
+Zary;;3;999999908
+Zagan;;3;999999907
+Frombork;;4;1000000000
+Kwidzyn;;4;999999999
+Ilawa;Iława;4;999999998
+Ostroda;;4;999999997
+Bartoszyce;;4;999999996
+Braniewo;;4;999999995
+Ketrzyn;;4;999999994
+Gierloz;Gierłoż;4;999999993
+Treblinka;;4;999999992
+Rogoźnica;;4;999999991
+Sztutowo;;4;999999990
+Sobibor;;4;999999989
+Belzec;Bełżec;4;999999988
+Chelmno;Chełmno;4;999999987
+Niepokalanow;;4;999999986
+Lichen;;4;999999985
+Kalwaria Zebrzydowska;;4;999999984
+Wadowice;;4;999999983
+Bochnia;;4;999999982
+Niepolomice;Niepołomice;4;999999981
+Ojcow;;4;999999980
+Zelazowa Wola;;4;999999979
+Nieborow;;4;999999978
+Lowicz;Łowicz;4;999999977
+Kozienice;;4;999999976
+Kutno;;4;999999975
+Leczyca;Łęczyca;4;999999974
+Gorlice;;4;999999973
+Biecz;;4;999999972
+Bobowa;;4;999999971
+Krynica-Zdroj;Krynica;4;999999970
+Muszyna;;4;999999969
+Szczawnica;;4;999999968
+Rabka-Zdroj;Rabka;4;999999967
+Nowy Targ;;4;999999966
+Bukowina Tatrzanska;;4;999999965
+Bialka Tatrzanska;Białka Tatrzańska;4;999999964
+Ustrzyki Dolne;;4;999999963
+Lesko;;4;999999962
+Wetlina;;4;999999961
+Hajnowka;;5;1000000000
+Bialowieza;Białowieża;5;999999999
+Sejny;;5;999999998
+Tykocin;;5;999999997
+Kruszyniany;;5;999999996
+Bohoniki;;5;999999995
+Sokolka;Sokółka;5;999999994
+Grajewo;;5;999999993
+Kolno;;5;999999992
+Wysokie Mazowieckie;;5;999999991
+Zambrow;;5;999999990
+Siemiatycze;;5;999999989
+Drohiczyn;;5;999999988
+Bielsk Podlaski;;5;999999987
+Kleszczele;;5;999999986
+Wlodawa;Włodawa;5;999999985
+Hrubieszow;;5;999999984
+Tomaszow Lubelski;;5;999999983
+Bilgoraj;Biłgoraj;5;999999982
+Janow Lubelski;;5;999999981
+Krasnystaw;;5;999999980
+Leczna;Łęczna;5;999999979
+Lubartow;;5;999999978
+Radzyn Podlaski;;5;999999977
+Parczew;;5;999999976
+Kock;;5;999999975
+Kraśnik;;5;999999974
+Opatow;;5;999999973
+Staszow;;5;999999972
+Busko-Zdroj;;5;999999971
+Pinczow;;5;999999970
+Jedrzejow;;5;999999969
+Wloszczowa;Włoszczowa;5;999999968
+Miechow;;5;999999967
+Olkusz;;5;999999966
+Bedzin;;5;999999965
+Czeladz;;5;999999964
+Myslowice;Mysłowice;5;999999963
+Wodzislaw Slaski;Wodzisław Śląski;5;999999962
+Zory;;5;999999961
+Jastrzebie-Zdroj;;5;999999960
+Knurow;;5;999999959
+Tarnowskie Gory;;5;999999958
+Lubliniec;;5;999999957
+Kluczbork;;5;999999956
+Brzeg;;5;999999955
+Strzelce Opolskie;;5;999999954
+Kedzierzyn-Kozle;;5;999999953
+Glubczyce;Głubczyce;5;999999952
+Prudnik;;5;999999951
+Paczkow;;5;999999950

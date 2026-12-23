@@ -1,0 +1,470 @@
+respuesta;alias;nivel;orden_a_mano
+cajas;caja;1;1000000000
+bicicleta;bici;1;999999999
+maletas;maleta;1;999999998
+muebles viejos;muebles;1;999999997
+trastos;trastos viejos|cosas viejas;1;999999996
+ropa vieja;ropa;1;999999995
+juguetes viejos;juguetes;1;999999994
+adornos de Navidad;árbol de Navidad|adornos navideños|decoración de Navidad;1;999999993
+polvo;;1;999999992
+telarañas;arañas;1;999999991
+herramientas;;1;999999990
+estanterías;estantería;1;999999989
+sillas viejas;sillas;1;999999988
+colchón;;1;999999987
+lámpara;;1;999999986
+cajas de cartón;;2;1000000000
+cajas de mudanza;;2;999999999
+cajas de plástico;;2;999999998
+cajas apiladas;;2;999999997
+libros viejos;libros;2;999999996
+revistas;;2;999999995
+apuntes;;2;999999994
+carpetas;;2;999999993
+papeles;;2;999999992
+documentos;;2;999999991
+álbumes de fotos;fotos;2;999999990
+discos;;2;999999989
+vinilos;;2;999999988
+cintas de casete;casetes;2;999999987
+VHS;;2;999999986
+ropa de invierno;;2;999999985
+ropa de verano;;2;999999984
+edredones;;2;999999983
+mantas;;2;999999982
+cortinas;;2;999999981
+alfombras;;2;999999980
+cuadros;;2;999999979
+espejo;;2;999999978
+sombrilla;;2;999999977
+sillas de playa;;2;999999976
+nevera portátil;;2;999999975
+tienda de campaña;;2;999999974
+sacos de dormir;saco de dormir;2;999999973
+colchoneta;;2;999999972
+esquís;;2;999999971
+tabla de snow;;2;999999970
+raquetas;raqueta;2;999999969
+balón;balones;2;999999968
+patines;;2;999999967
+patinete;;2;999999966
+carrito de bebé;;2;999999965
+cuna;;2;999999964
+trona;;2;999999963
+silla de coche;;2;999999962
+mesa plegable;mesa;2;999999961
+sillas plegables;;2;999999960
+tendedero;;2;999999959
+escalera;;2;999999958
+caja de herramientas;;2;999999957
+taladro;;2;999999956
+pintura;botes de pintura;2;999999955
+brochas;;2;999999954
+rodillos;;2;999999953
+cubos;;2;999999952
+fregona;;2;999999951
+aspiradora vieja;aspiradora;2;999999950
+ventilador;;2;999999949
+estufa;;2;999999948
+radiador;;2;999999947
+aire acondicionado portátil;;2;999999946
+televisor viejo;tele vieja|televisión vieja|televisión|tele;2;999999945
+ordenador viejo;;2;999999944
+impresora;;2;999999943
+cables;;2;999999942
+consola vieja;;2;999999941
+ruedas de coche;neumáticos|ruedas;2;999999940
+cadenas de nieve;;2;999999939
+bombonas;;2;999999938
+garrafas;;2;999999937
+botellas;;2;999999936
+vino;;2;999999935
+latas de conserva;;2;999999934
+comida;;2;999999933
+bolsas;;2;999999932
+ratones;;2;999999931
+cucarachas;;2;999999930
+humedad;;2;999999929
+moho;;2;999999928
+oscuridad;;2;999999927
+bombilla;;2;999999926
+candado;;2;999999925
+llave;;2;999999924
+puerta metálica;;2;999999923
+belén;;2;999999922
+figuras del belén;;2;999999921
+disfraces;;2;999999920
+recuerdos;;2;999999919
+cartas;;2;999999918
+diarios;;2;999999917
+trofeos;;2;999999916
+medallas;;2;999999915
+maquetas;;2;999999914
+puzles;;2;999999913
+juegos de mesa;;2;999999912
+peluches;;2;999999911
+muñecas;;2;999999910
+coches de juguete;;2;999999909
+máquina de coser;;2;999999908
+máquina de escribir;;2;999999907
+cuadros viejos;;2;999999906
+marco de fotos;;2;999999905
+jarrones;;2;999999904
+vajilla;;2;999999903
+cacerolas;;2;999999902
+baúl;;3;1000000000
+arcón;;3;999999999
+cofre;;3;999999998
+armario viejo;armario;3;999999997
+cómoda;;3;999999996
+mesilla;;3;999999995
+cabecero;;3;999999994
+somier;;3;999999993
+sofá viejo;sofá;3;999999992
+butaca;;3;999999991
+mecedora;;3;999999990
+piano viejo;;3;999999989
+guitarra;;3;999999988
+batería;;3;999999987
+teclado;;3;999999986
+atril;;3;999999985
+bicicleta estática;;3;999999984
+cinta de correr;;3;999999983
+pesas;;3;999999982
+mancuernas;;3;999999981
+banco de pesas;;3;999999980
+saco de boxeo;;3;999999979
+kayak;;3;999999978
+piragua;;3;999999977
+tabla de surf;;3;999999976
+tabla de paddle surf;;3;999999975
+neopreno;;3;999999974
+aletas;;3;999999973
+caña de pescar;cañas de pescar;3;999999972
+escopeta;;3;999999971
+botas de montaña;;3;999999970
+mochilas;;3;999999969
+bastones de trekking;;3;999999968
+piolet;;3;999999967
+casco de moto;casco;3;999999966
+moto;;3;999999965
+ciclomotor;;3;999999964
+remolque;;3;999999963
+portabicis;;3;999999962
+baca;;3;999999961
+cofre de techo;;3;999999960
+gato hidráulico;;3;999999959
+compresor;;3;999999958
+cortacésped;;3;999999957
+desbrozadora;;3;999999956
+manguera;;3;999999955
+regadera;;3;999999954
+macetas;;3;999999953
+tierra;;3;999999952
+abono;;3;999999951
+sacos de cemento;;3;999999950
+azulejos sobrantes;;3;999999949
+baldosas;;3;999999948
+tablones;;3;999999947
+listones;;3;999999946
+tornillos;;3;999999945
+clavos;;3;999999944
+cajas de tornillos;;3;999999943
+alargaderas;;3;999999942
+regletas;;3;999999941
+lámparas viejas;;3;999999940
+apliques;;3;999999939
+puertas viejas;;3;999999938
+ventana vieja;;3;999999937
+persianas;;3;999999936
+mosquiteras;;3;999999935
+radiador de aceite;;3;999999934
+calefactor;;3;999999933
+brasero;;3;999999932
+deshumidificador;;3;999999931
+humidificador;;3;999999930
+purificador;;3;999999929
+microondas viejo;;3;999999928
+horno viejo;;3;999999927
+nevera vieja;nevera;3;999999926
+lavadora vieja;lavadora;3;999999925
+frigorífico viejo;;3;999999924
+congelador;;3;999999923
+arcón congelador;;3;999999922
+batidora;;3;999999921
+Thermomix vieja;;3;999999920
+olla exprés;;3;999999919
+paellera;;3;999999918
+barbacoa;;3;999999917
+sartenes;;3;999999916
+cubiertos;;3;999999915
+mantelerías;;3;999999914
+sábanas;;3;999999913
+toallas;;3;999999912
+almohadas;;3;999999911
+cojines;;3;999999910
+edredón nórdico;;3;999999909
+manta eléctrica;;3;999999908
+abrigos;;3;999999907
+trajes;;3;999999906
+vestido de novia;;3;999999905
+zapatos viejos;zapatos;3;999999904
+botas;;3;999999903
+uniformes;;3;999999902
+ropa de bebé;;3;999999901
+ropa de los niños;;3;999999900
+libros de texto;;3;999999899
+cuadernos;;3;999999898
+enciclopedia;;3;999999897
+diccionario;;3;999999896
+cómics;;3;999999895
+tebeos;;3;999999894
+colección de cromos;cromos;3;999999893
+álbum de cromos;;3;999999892
+sellos;;3;999999891
+monedas;;3;999999890
+postales;;3;999999889
+mapas;;3;999999888
+guías de viaje;;3;999999887
+facturas;;3;999999886
+recibos;;3;999999885
+declaraciones de la renta;;3;999999884
+escrituras;;3;999999883
+nóminas;;3;999999882
+Game Boy;;3;999999881
+Nintendo vieja;;3;999999880
+PlayStation vieja;PlayStation;3;999999879
+Super Nintendo;;3;999999878
+Mega Drive;;3;999999877
+cartuchos;;3;999999876
+móviles viejos;;3;999999875
+cargadores;;3;999999874
+mandos;;3;999999873
+walkman;;3;999999872
+discman;;3;999999871
+radiocasete;;3;999999870
+tocadiscos;;3;999999869
+proyector;;3;999999868
+diapositivas;;3;999999867
+cámara de fotos vieja;;3;999999866
+cámara de vídeo;;3;999999865
+teléfono fijo viejo;;3;999999864
+flexo;;3;999999863
+reloj de pared;;3;999999862
+despertador;;3;999999861
+silla de ruedas;;4;1000000000
+muletas;;4;999999999
+andador;;4;999999998
+cama plegable;;4;999999997
+colchón hinchable;;4;999999996
+cama de invitados;;4;999999995
+biombo;;4;999999994
+perchero;;4;999999993
+burro para ropa;;4;999999992
+maniquí;;4;999999991
+caballete;;4;999999990
+lienzos;;4;999999989
+pinturas;;4;999999988
+acuarelas;;4;999999987
+arcilla;;4;999999986
+torno;;4;999999985
+herramientas de jardín;;4;999999984
+rastrillo;;4;999999983
+azada;;4;999999982
+pala;;4;999999981
+carretilla;;4;999999980
+escalera de mano;;4;999999979
+andamio;;4;999999978
+tablero;;4;999999977
+borriquetas;;4;999999976
+banco de trabajo;;4;999999975
+sierra;;4;999999974
+sierra de calar;;4;999999973
+radial;;4;999999972
+lijadora;;4;999999971
+soldador;;4;999999970
+nivel;;4;999999969
+metro;;4;999999968
+cinta métrica;;4;999999967
+martillo;;4;999999966
+destornillador;;4;999999965
+llave inglesa;;4;999999964
+alicates;;4;999999963
+cúter;;4;999999962
+silicona;;4;999999961
+masilla;;4;999999960
+cola;;4;999999959
+aguarrás;;4;999999958
+disolvente;;4;999999957
+barniz;;4;999999956
+lejía;;4;999999955
+productos de limpieza;;4;999999954
+insecticida;;4;999999953
+matarratas;;4;999999952
+trampa para ratones;ratoneras;4;999999951
+cebos;;4;999999950
+veneno;;4;999999949
+aceite de motor;;4;999999948
+anticongelante;;4;999999947
+líquido de frenos;;4;999999946
+batería de coche;;4;999999945
+faros;;4;999999944
+retrovisor;;4;999999943
+cubrecoches;;4;999999942
+funda de coche;;4;999999941
+motor viejo;;4;999999940
+piezas de moto;;4;999999939
+bicis de los niños;;4;999999938
+ruedines;;4;999999937
+triciclo;;4;999999936
+correpasillos;;4;999999935
+andador de bebé;;4;999999934
+parque infantil;;4;999999933
+bañera de bebé;;4;999999932
+hamaca de bebé;;4;999999931
+mochila portabebés;;4;999999930
+cochecito;;4;999999929
+casita de muñecas;;4;999999928
+tren eléctrico;;4;999999927
+Scalextric;;4;999999926
+Lego;piezas de Lego;4;999999925
+Playmobil;;4;999999924
+Barbie;;4;999999923
+Nenuco;;4;999999922
+Action Man;;4;999999921
+Tamagotchi;;4;999999920
+peonzas;;4;999999919
+canicas;;4;999999918
+yoyó;;4;999999917
+cometa;;4;999999916
+futbolín;;4;999999915
+mesa de ping-pong;;4;999999914
+diana;;4;999999913
+árbol de Navidad artificial;;4;999999912
+luces de Navidad;;4;999999911
+guirnaldas;;4;999999910
+bolas de Navidad;;4;999999909
+espumillón;;4;999999908
+estrella;;4;999999907
+Papá Noel de plástico;;4;999999906
+calabazas de Halloween;;4;999999905
+disfraz de Halloween;;4;999999904
+decoración de cumpleaños;;4;999999903
+globos;;4;999999902
+piñata;;4;999999901
+banderines;;4;999999900
+sombreros;;4;999999899
+pelucas;;4;999999898
+máscaras;;4;999999897
+caretas;;4;999999896
+recuerdos de la boda;;4;999999895
+flores secas;;4;999999894
+ramo de novia;;4;999999893
+vestido de comunión;;4;999999892
+traje de comunión;;4;999999891
+orla;;4;999999890
+títulos;;4;999999889
+diplomas;;4;999999888
+fotos de la mili;;4;999999887
+cartas de amor;;4;999999886
+diarios de la infancia;;4;999999885
+cuadernos del colegio;;4;999999884
+dibujos de los niños;;4;999999883
+gramola;;5;1000000000
+pianola;;5;999999999
+máquina de discos;;5;999999998
+máquina recreativa;;5;999999997
+pinball;;5;999999996
+Spectrum;;5;999999995
+Amstrad;;5;999999994
+Commodore;;5;999999993
+MSX;;5;999999992
+ordenador de los 90;;5;999999991
+monitor de tubo;;5;999999990
+televisor de tubo;;5;999999989
+cintas Betamax;Betamax;5;999999988
+vídeo VHS;reproductor VHS;5;999999987
+LaserDisc;;5;999999986
+tocadiscos de maleta;;5;999999985
+radio de válvulas;;5;999999984
+gramófono;;5;999999983
+magnetófono;;5;999999982
+cámara Super 8;Super 8;5;999999981
+proyector de diapositivas;;5;999999980
+tomavistas;;5;999999979
+Polaroid;;5;999999978
+carretes;;5;999999977
+negativos;;5;999999976
+linterna;;5;999999975
+quinqué;;5;999999974
+candil;;5;999999973
+lámpara de aceite;;5;999999972
+farol;;5;999999971
+palangana;;5;999999970
+orinal;;5;999999969
+bacinilla;;5;999999968
+aguamanil;;5;999999967
+plancha de carbón;;5;999999966
+plancha antigua;;5;999999965
+máquina de coser Singer;Singer;5;999999964
+rueca;;5;999999963
+telar;;5;999999962
+lebrillo;;5;999999961
+botijo;;5;999999960
+tinaja;;5;999999959
+damajuana;;5;999999958
+garrafa de vino;;5;999999957
+barril;;5;999999956
+bota de vino;;5;999999955
+alforjas;;5;999999954
+aperos de labranza;;5;999999953
+hoz;;5;999999952
+guadaña;;5;999999951
+horca;;5;999999950
+yugo;;5;999999949
+arado;;5;999999948
+albarda;;5;999999947
+trillo;;5;999999946
+criba;;5;999999945
+cántaro;;5;999999944
+morteros;;5;999999943
+almirez;;5;999999942
+molinillo de café;;5;999999941
+báscula antigua;;5;999999940
+romana;;5;999999939
+pesas antiguas;;5;999999938
+brasero de picón;;5;999999937
+calientacamas;;5;999999936
+escalfeta;;5;999999935
+baúl de la abuela;;5;999999934
+arcón de madera;;5;999999933
+maleta de cartón;;5;999999932
+sombrerera;;5;999999931
+máquina de escribir Olivetti;Olivetti;5;999999930
+sumadora;;5;999999929
+teléfono de rueda;;5;999999928
+enciclopedia Larousse;;5;999999927
+Espasa;;5;999999926
+colección de Salvat;;5;999999925
+fascículos;;5;999999924
+tebeos de Mortadelo;;5;999999923
+colección de Tintín;;5;999999922
+discos de pizarra;;5;999999921
+casetes de la mili;;5;999999920
+uniforme de la mili;;5;999999919
+sable;;5;999999918
+espada;;5;999999917
+bayoneta;;5;999999916
+casco militar;;5;999999915
+cantimplora;;5;999999914
+plumier;;5;999999913
+pizarra;;5;999999912
+tiza;;5;999999911
+cartera de cuero;;5;999999910
+compás;;5;999999909
+cartabón;;5;999999908
+regla;;5;999999907
+ábaco;;5;999999906
+globo terráqueo;;5;999999905
+bola del mundo;;5;999999904
