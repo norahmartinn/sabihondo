@@ -1,0 +1,662 @@
+respuesta;alias;nivel;orden_a_mano
+turrón;turrones;1;1000000000
+jamón;jamón serrano|jamón ibérico;1;999999999
+vino;botella de vino;1;999999998
+cava;champán|champagne;1;999999997
+polvorones;polvorón;1;999999996
+mazapán;mazapanes;1;999999995
+chorizo;;1;999999994
+lomo;lomo embuchado;1;999999993
+queso;;1;999999992
+aceite;aceite de oliva;1;999999991
+bombones;caja de bombones;1;999999990
+chocolate;;1;999999989
+mantecados;mantecado;1;999999988
+embutido;embutidos;1;999999987
+salchichón;;1;999999986
+conservas;latas;1;999999985
+turrón de Jijona;turrón blando;2;1000000000
+turrón de Alicante;turrón duro;2;999999999
+turrón de chocolate;;2;999999998
+turrón de yema;;2;999999997
+turrón de coco;;2;999999996
+turrón de nata y nueces;;2;999999995
+turrón de guirlache;guirlache;2;999999994
+turrón Suchard;;2;999999993
+turrón de praliné;;2;999999992
+peladillas;;2;999999991
+frutas escarchadas;fruta confitada;2;999999990
+piñones;;2;999999989
+almendras;;2;999999988
+almendras garrapiñadas;;2;999999987
+nueces;;2;999999986
+avellanas;;2;999999985
+frutos secos;;2;999999984
+higos secos;;2;999999983
+dátiles;;2;999999982
+pasas;;2;999999981
+ciruelas pasas;;2;999999980
+orejones;;2;999999979
+castañas;;2;999999978
+marron glacé;;2;999999977
+roscos de vino;;2;999999976
+alfajores;;2;999999975
+hojaldrinas;;2;999999974
+yemas;yemas de Santa Teresa;2;999999973
+bombones Ferrero;Ferrero Rocher;2;999999972
+Mon Chéri;;2;999999971
+Lindt;;2;999999970
+After Eight;;2;999999969
+galletas;caja de galletas|lata de galletas danesas|galletas danesas;2;999999968
+barquillos;;2;999999967
+neulas;;2;999999966
+panettone;;2;999999965
+roscón;;2;999999964
+mermelada;;2;999999963
+miel;;2;999999962
+paté;;2;999999961
+foie;foie gras|micuit;2;999999960
+sobrasada;;2;999999959
+fuet;;2;999999958
+cecina;;2;999999957
+morcón;;2;999999956
+butifarra;;2;999999955
+salami;;2;999999954
+lacón;;2;999999953
+paleta;paletilla;2;999999952
+jamón de bellota;;2;999999951
+queso manchego;;2;999999950
+queso curado;;2;999999949
+queso de oveja;;2;999999948
+queso de cabra;;2;999999947
+torta del Casar;;2;999999946
+idiazábal;;2;999999945
+cabrales;;2;999999944
+anchoas;;2;999999943
+bonito;bonito del norte;2;999999942
+atún;atún en aceite;2;999999941
+mejillones;mejillones en escabeche;2;999999940
+berberechos;;2;999999939
+almejas;;2;999999938
+navajas;;2;999999937
+sardinillas;;2;999999936
+zamburiñas;;2;999999935
+pulpo en lata;;2;999999934
+calamares en su tinta;;2;999999933
+ventresca;;2;999999932
+caviar;;2;999999931
+sucedáneo de caviar;huevas;2;999999930
+salmón ahumado;;2;999999929
+espárragos;espárragos de Navarra;2;999999928
+pimientos del piquillo;;2;999999927
+alcachofas;;2;999999926
+aceitunas;olivas;2;999999925
+pepinillos;;2;999999924
+legumbres;;2;999999923
+vino tinto;;2;999999922
+vino blanco;;2;999999921
+rioja;;2;999999920
+ribera del Duero;;2;999999919
+rosado;;2;999999918
+champán francés;;2;999999917
+sidra;;2;999999916
+sidra El Gaitero;;2;999999915
+licor;;2;999999914
+licor de hierbas;;2;999999913
+pacharán;;2;999999912
+orujo;;2;999999911
+whisky;;2;999999910
+brandy;coñac;2;999999909
+anís;;2;999999908
+ron;;2;999999907
+ginebra;;2;999999906
+vermú;vermut;2;999999905
+moscatel;;2;999999904
+oporto;;2;999999903
+jerez;;2;999999902
+Pedro Ximénez;;2;999999901
+Baileys;;2;999999900
+crema de orujo;;2;999999899
+Ponche Caballero;ponche;2;999999898
+copas;;2;999999897
+sacacorchos;;2;999999896
+abridor;;2;999999895
+tabla de quesos;;2;999999894
+cesta de mimbre;cesta;2;999999893
+celofán;;2;999999892
+lazo;;2;999999891
+tarjeta de felicitación;tarjeta;2;999999890
+crema de cacao;;2;999999889
+marisco;;2;999999888
+Nocilla;;2;999999887
+café;;2;999999886
+té;;2;999999885
+infusiones;;2;999999884
+chocolate a la taza;;2;999999883
+galletas de mantequilla;;2;999999882
+mantecados de Estepa;;2;999999881
+polvorones de Estepa;;2;999999880
+turrón de Agramunt;;2;999999879
+Torrons Vicens;;2;999999878
+El Almendro;;2;999999877
+Delaviuda;;2;999999876
+1880;;2;999999875
+Doña Jimena;;2;999999874
+La Fama;;2;999999873
+El Lobo;;2;999999872
+lengua de gato;;3;1000000000
+cigarrillos de chocolate;;3;999999999
+bombón de licor;;3;999999998
+bombones de licor;;3;999999997
+piñonate;;3;999999996
+pestiños;;3;999999995
+polvorones de almendra;;3;999999994
+polvorones de canela;;3;999999993
+mantecados de limón;;3;999999992
+mantecados de chocolate;;3;999999991
+mantecados de aceite;;3;999999990
+roscos de anís;;3;999999989
+roscos de Loja;;3;999999988
+figuritas de mazapán;;3;999999987
+anguila de mazapán;;3;999999986
+pan de Cádiz;;3;999999985
+mazapán de Toledo;;3;999999984
+mazapán de Soto;;3;999999983
+turrón de mazapán;;3;999999982
+turrón de mazapán con frutas;;3;999999981
+turrón de crema catalana;;3;999999980
+turrón de trufa;;3;999999979
+turrón de whisky;;3;999999978
+turrón de café;;3;999999977
+turrón de fresa;;3;999999976
+turrón de cava;;3;999999975
+turrón de Cointreau;;3;999999974
+turrón de Baileys;;3;999999973
+turrón de chocolate crujiente;;3;999999972
+turrón de Xixona;;3;999999971
+turrón de Jijona Indicación Geográfica;;3;999999970
+torta imperial;;3;999999969
+almendras rellenas;;3;999999968
+coco rallado;;3;999999967
+cocadas;;3;999999966
+alfajores de Medina Sidonia;;3;999999965
+tortas de aceite;tortas de Inés Rosales;3;999999964
+carquiñoles;;3;999999963
+panellets;;3;999999962
+bolas de coco;;3;999999961
+trufas;;3;999999960
+mantecados de Estepa La Estepeña;;3;999999959
+Virginias;;3;999999958
+chocolatinas;;3;999999957
+tabletas de chocolate;;3;999999956
+bombones Valor;;3;999999955
+bombones Nestlé;;3;999999954
+Caja Roja;bombones Caja Roja;3;999999953
+Toblerone;;3;999999952
+Milka;;3;999999951
+Raffaello;;3;999999950
+Kinder;;3;999999949
+Lacasa;;3;999999948
+Conguitos;;3;999999947
+mazapanes Santo Tomé;;3;999999946
+sobaos;;3;999999945
+quesada;;3;999999944
+carbayones;;3;999999943
+cabeza de jabalí;;3;999999942
+chistorra;;3;999999941
+longaniza;;3;999999940
+morcilla;;3;999999939
+morcilla de Burgos;;3;999999938
+botillo;;3;999999937
+androlla;;3;999999936
+lomo ibérico de bellota;;3;999999935
+presa ibérica;;3;999999934
+cecina de León;;3;999999933
+cecina de vaca;;3;999999932
+mojama;;3;999999931
+huevas de mújol;;3;999999930
+huevas de merluza;;3;999999929
+bacalao;;3;999999928
+anchoas de Santoña;;3;999999927
+boquerones;;3;999999926
+sardinas;;3;999999925
+caballa;;3;999999924
+melva;;3;999999923
+melva canutera;;3;999999922
+ventresca de bonito;;3;999999921
+bonito del norte Ortiz;;3;999999920
+atún claro;;3;999999919
+pulpo;;3;999999918
+chipirones;;3;999999917
+chipirones en su tinta;;3;999999916
+calamares rellenos;;3;999999915
+sepia;;3;999999914
+almejas al natural;;3;999999913
+berberechos de Galicia;;3;999999912
+zamburiñas en salsa de vieira;;3;999999911
+vieiras;;3;999999910
+ostras;;3;999999909
+percebes;;3;999999908
+angulas;;3;999999907
+gulas;;3;999999906
+surimi;;3;999999905
+paté de pato;;3;999999904
+paté de oca;;3;999999903
+paté ibérico;;3;999999902
+rillettes;;3;999999901
+magret de pato;;3;999999900
+confit de pato;;3;999999899
+foie de pato;;3;999999898
+foie de oca;;3;999999897
+terrina;;3;999999896
+queso Roncal;;3;999999895
+queso Mahón;;3;999999894
+queso tetilla;;3;999999893
+San Simón;;3;999999892
+Zamorano;;3;999999891
+queso de Tronchón;;3;999999890
+queso azul;;3;999999889
+Roquefort;;3;999999888
+Gorgonzola;;3;999999887
+Brie;;3;999999886
+Camembert;;3;999999885
+Comté;;3;999999884
+queso en aceite;;3;999999883
+membrillo;;3;999999882
+carne de membrillo;;3;999999881
+dulce de membrillo;;3;999999880
+mermelada de tomate;;3;999999879
+mermelada de higos;;3;999999878
+mermelada de pimiento;;3;999999877
+confitura;;3;999999876
+aceite de oliva virgen extra;;3;999999875
+AOVE;;3;999999874
+vinagre de Módena;vinagre balsámico;3;999999873
+vinagre de Jerez;;3;999999872
+sal en escamas;sal Maldon;3;999999871
+especias;;3;999999870
+azafrán;;3;999999869
+pimentón de la Vera;;3;999999868
+trufa;trufa negra;3;999999867
+setas;;3;999999866
+boletus;;3;999999865
+espárragos blancos;;3;999999864
+espárragos trigueros;;3;999999863
+cardo;;3;999999862
+corazones de alcachofa;;3;999999861
+pimientos asados;;3;999999860
+tomate seco;;3;999999859
+aceitunas rellenas;;3;999999858
+aceitunas negras;;3;999999857
+banderillas;;3;999999856
+encurtidos;;3;999999855
+piparras;;3;999999854
+guindillas;;3;999999853
+cebolletas;;3;999999852
+alcaparras;;3;999999851
+alcaparrones;;3;999999850
+pastel de cabracho;;3;999999849
+txangurro;;3;999999848
+crema de marisco;;3;999999847
+sopa de marisco;;3;999999846
+consomé;;3;999999845
+fabada en lata;;3;999999844
+fabada Litoral;;3;999999843
+callos en lata;;3;999999842
+garbanzos;;3;999999841
+lentejas;;3;999999840
+champán Moët;Moët & Chandon;3;999999839
+Veuve Clicquot;;3;999999838
+Freixenet;;3;999999837
+Codorníu;;3;999999836
+cava brut;;3;999999835
+cava rosado;;3;999999834
+vino espumoso;;3;999999833
+Lambrusco;;3;999999832
+albariño;;3;999999831
+verdejo;;3;999999830
+godello;;3;999999829
+txakoli;;3;999999828
+priorato;;3;999999827
+toro;;3;999999826
+bierzo;;3;999999825
+jumilla;;3;999999824
+cariñena;;3;999999823
+somontano;;3;999999822
+vino dulce;;3;999999821
+Málaga;;3;999999820
+Tokaji;;3;999999819
+whisky escocés;;3;999999818
+ginebra Larios;;3;999999817
+Licor 43;;3;999999816
+Ponche Soto;;3;999999815
+Calisay;;3;999999814
+Frangelico;;3;999999813
+Cointreau;;3;999999812
+Grand Marnier;;3;999999811
+Amaretto;;3;999999810
+limoncello;;3;999999809
+crema catalana licor;;3;999999808
+Ratafía;;3;999999807
+herbero;;3;999999806
+cazalla;;3;999999805
+aguardiente;;3;999999804
+mistela;;3;999999803
+hidromiel;;3;999999802
+lote de Navidad;;4;1000000000
+lote;;4;999999999
+cesta de empresa;;4;999999998
+aguinaldo;;4;999999997
+cesta de Corte Inglés;El Corte Inglés;4;999999996
+cesta de Mercadona;;4;999999995
+cesta Hacendado;;4;999999994
+caja de cartón;;4;999999993
+paja;;4;999999992
+viruta;;4;999999991
+papel de seda;;4;999999990
+cinta roja;;4;999999989
+estrella de adorno;;4;999999988
+piña decorativa;;4;999999987
+figura de belén;;4;999999986
+adornos de Navidad;;4;999999985
+vela;;4;999999984
+postal navideña;christmas;4;999999983
+calendario;;4;999999982
+agenda;;4;999999981
+mantel;;4;999999980
+servilletas;;4;999999979
+posavasos;;4;999999978
+delantal;;4;999999977
+cuchillo jamonero;;4;999999976
+jamonero;soporte jamonero;4;999999975
+tabla de cortar;;4;999999974
+cuchillo de queso;;4;999999973
+cubitera;;4;999999972
+decantador;;4;999999971
+copas de cava;;4;999999970
+vaso de whisky;;4;999999969
+termo;;4;999999968
+taza;;4;999999967
+cuencos;;4;999999966
+bandeja;;4;999999965
+lata de Cola Cao;;4;999999964
+galletas Cuétara;;4;999999963
+galletas Birba;;4;999999962
+galletas Fontaneda;;4;999999961
+galletas Royal Dansk;;4;999999960
+lata azul de galletas;;4;999999959
+Surtido Cuétara;;4;999999958
+Surtido Gullón;;4;999999957
+turrón Antiu Xixona;;4;999999956
+turrón Monerris;;4;999999955
+turrón Sanchis Mira;;4;999999954
+turrón El Artesano;;4;999999953
+Turrones Picó;;4;999999952
+turrón Coloma García;;4;999999951
+Polvorones La Estepeña;;4;999999950
+El Santo;;4;999999949
+San Enrique;;4;999999948
+Mantecados Gamito;;4;999999947
+Felipe II;;4;999999946
+Dulces Gerardo;;4;999999945
+mazapán Delaviuda;;4;999999944
+mazapán de Santo Tomé;;4;999999943
+Hermanos Garrido;;4;999999942
+El Lobo turrón;;4;999999941
+Valor;;4;999999940
+Chocolates Amatller;;4;999999939
+Simón Coll;;4;999999938
+Blanxart;;4;999999937
+Cinco Jotas;5J;4;999999936
+Joselito;;4;999999935
+Sánchez Romero Carvajal;;4;999999934
+Navidul;;4;999999933
+El Pozo;;4;999999932
+Campofrío;;4;999999931
+Revilla;;4;999999930
+Palacios;;4;999999929
+Espuña;;4;999999928
+Casa Tarradellas;;4;999999927
+Montesano;;4;999999926
+Ortiz;;4;999999925
+Conservas Ortiz;;4;999999924
+Cuca;;4;999999923
+Isabel;;4;999999922
+Calvo;;4;999999921
+Albo;;4;999999920
+Rianxeira;;4;999999919
+Cabo de Peñas;;4;999999918
+Real Conservera;;4;999999917
+Los Peperetes;;4;999999916
+Ramón Peña;;4;999999915
+Paco Lafuente;;4;999999914
+Ramón Bilbao;;4;999999913
+Marqués de Riscal;;4;999999912
+Marqués de Cáceres;;4;999999911
+Faustino;;4;999999910
+Viña Pomal;;4;999999909
+Protos;;4;999999908
+Vega Sicilia;;4;999999907
+Pago de Carraovejas;;4;999999906
+Juve & Camps;;4;999999905
+Gramona;;4;999999904
+Raventós;;4;999999903
+Anna de Codorníu;;4;999999902
+Freixenet Cordón Negro;;4;999999901
+Mumm;;4;999999900
+Dom Pérignon;;4;999999899
+Taittinger;;4;999999898
+Bollinger;;4;999999897
+Laurent-Perrier;;4;999999896
+Ruinart;;4;999999895
+Krug;;4;999999894
+Pommery;;4;999999893
+Rioja Alta;;4;999999892
+CVNE;;4;999999891
+Muga;;4;999999890
+López de Heredia;;4;999999889
+Martín Códax;;4;999999888
+Terras Gauda;;4;999999887
+José Pariente;;4;999999886
+Marqués de Murrieta;;4;999999885
+Torres;;4;999999884
+Sangre de Toro;;4;999999883
+Viña Sol;;4;999999882
+Gran Coronas;;4;999999881
+Carlos I;;4;999999880
+Veterano;;4;999999879
+Soberano;;4;999999878
+Magno;;4;999999877
+Fundador;;4;999999876
+Terry;;4;999999875
+Osborne;;4;999999874
+Tío Pepe;;4;999999873
+González Byass;;4;999999872
+Lustau;;4;999999871
+Harveys;;4;999999870
+Bristol Cream;;4;999999869
+Johnnie Walker;;4;999999868
+J&B;;4;999999867
+Ballantine's;;4;999999866
+Chivas;;4;999999865
+Cardhu;;4;999999864
+Jameson;;4;999999863
+Jack Daniel's;;4;999999862
+Beefeater;;4;999999861
+Tanqueray;;4;999999860
+Bombay Sapphire;;4;999999859
+Hendrick's;;4;999999858
+Brugal;;4;999999857
+Barceló;;4;999999856
+Bacardí;;4;999999855
+Havana Club;;4;999999854
+Anís del Mono;;4;999999853
+Anís Castellana;;4;999999852
+Chinchón;;4;999999851
+Ruavieja;;4;999999850
+Pacharán Zoco;;4;999999849
+Martini;;4;999999848
+Cinzano;;4;999999847
+Yzaguirre;;4;999999846
+Lillet;;4;999999845
+Campari;;4;999999844
+Aperol;;4;999999843
+Jägermeister;;4;999999842
+Patxaran Baines;;4;999999841
+carne de membrillo de Puente Genil;;5;1000000000
+sal rosa del Himalaya;;5;999999999
+sal negra;;5;999999998
+flor de sal;;5;999999997
+miel de romero;;5;999999996
+miel de azahar;;5;999999995
+miel de brezo;;5;999999994
+miel de la Alcarria;;5;999999993
+polen;;5;999999992
+jalea real;;5;999999991
+aceite picual;;5;999999990
+aceite arbequina;;5;999999989
+aceite hojiblanca;;5;999999988
+aceite cornicabra;;5;999999987
+aceite empeltre;;5;999999986
+aceite de Jaén;;5;999999985
+Priego de Córdoba;;5;999999984
+Baena;;5;999999983
+Siurana;;5;999999982
+Les Garrigues;;5;999999981
+Sierra Mágina;;5;999999980
+Montes de Toledo;;5;999999979
+vinagre de Montilla-Moriles;;5;999999978
+vinagre de Condado de Huelva;;5;999999977
+pimentón de Murcia;;5;999999976
+ñoras;;5;999999975
+hebras de azafrán de La Mancha;;5;999999974
+trufa de Teruel;;5;999999973
+Sarrión;;5;999999972
+angulas de Aguinaga;;5;999999971
+caviar de Riofrío;;5;999999970
+caviar Nacarii;;5;999999969
+huevas de erizo;;5;999999968
+erizos de mar;;5;999999967
+carabineros;;5;999999966
+cigalas;;5;999999965
+langostinos de Sanlúcar;;5;999999964
+gambas de Huelva;;5;999999963
+gamba roja de Dénia;;5;999999962
+gamba de Palamós;;5;999999961
+centollo;;5;999999960
+buey de mar;;5;999999959
+nécoras;;5;999999958
+bogavante;;5;999999957
+langosta;;5;999999956
+cochinillo;;5;999999955
+cordero lechal;;5;999999954
+capón;;5;999999953
+pularda;;5;999999952
+pavo;;5;999999951
+pato;;5;999999950
+besugo;;5;999999949
+lubina;;5;999999948
+dorada;;5;999999947
+rodaballo;;5;999999946
+salmón;;5;999999945
+lomo de orza;;5;999999944
+chorizo de Cantimpalos;;5;999999943
+chorizo riojano;;5;999999942
+chorizo de León;;5;999999941
+sobrasada de Mallorca;;5;999999940
+botifarra blanca;;5;999999939
+butifarra negra;;5;999999938
+llonganissa de Vic;;5;999999937
+fuet de Vic;;5;999999936
+sumaia;;5;999999935
+morcilla de Aragón;;5;999999934
+morcilla de cebolla;;5;999999933
+morcilla de arroz;;5;999999932
+farinato;;5;999999931
+patatera;;5;999999930
+chosco;;5;999999929
+chorizo de Teruel;;5;999999928
+jamón de Teruel;;5;999999927
+jamón de Trevélez;;5;999999926
+jamón de Guijuelo;;5;999999925
+jamón de Jabugo;;5;999999924
+Dehesa de Extremadura;;5;999999923
+Los Pedroches;;5;999999922
+jamón de Huelva;;5;999999921
+cecina de Chivo;;5;999999920
+cecina de caballo;;5;999999919
+queso Payoyo;;5;999999918
+queso de Flor de Guía;;5;999999917
+queso majorero;;5;999999916
+queso palmero;;5;999999915
+queso de Valdeón;;5;999999914
+queso de La Serena;;5;999999913
+queso Casín;;5;999999912
+queso Afuega'l Pitu;;5;999999911
+queso Gamonéu;;5;999999910
+queso Picón Bejes-Tresviso;;5;999999909
+queso de Cantabria;;5;999999908
+queso del Montsec;;5;999999907
+queso de Mahón-Menorca;;5;999999906
+queso Arzúa-Ulloa;;5;999999905
+queso Cebreiro;;5;999999904
+queso de Murcia al vino;;5;999999903
+queso Ibores;;5;999999902
+queso de Acehúche;;5;999999901
+queso de los Beyos;;5;999999900
+turrón de Castuera;;5;999999899
+turrón de Agramunt IGP;;5;999999898
+turrón de nieve;;5;999999897
+turrón de Cádiz;;5;999999896
+turrón de Alcoy;;5;999999895
+turrón de Alicante IGP;;5;999999894
+turrón negro;;5;999999893
+turrón de Xixona con huevo;;5;999999892
+mazapán de Toledo IGP;;5;999999891
+alfajor de Medina;;5;999999890
+almendrados;;5;999999889
+almendrados de Allariz;;5;999999888
+melindres;;5;999999887
+rosquillas;;5;999999886
+rosquillas de Santa Clara;;5;999999885
+perrunillas;;5;999999884
+mantecadas de Astorga;;5;999999883
+bizcocho de Calatayud;;5;999999882
+yemas de Ávila;;5;999999881
+suspiros;;5;999999880
+glorias de Arcos;;5;999999879
+piñonates de Jerez;;5;999999878
+tortas de Alcázar;;5;999999877
+roscón de Reyes;;5;999999876
+panettone Loison;;5;999999875
+stollen;;5;999999874
+pan de jengibre;;5;999999873
+lebkuchen;;5;999999872
+pandoro;;5;999999871
+turrón italiano;torrone;5;999999870
+nougat;;5;999999869
+nougat de Montélimar;;5;999999868
+cava Gran Reserva;;5;999999867
+cava Paraje Calificado;;5;999999866
+Corpinnat;;5;999999865
+Clàssic Penedès;;5;999999864
+ancestral;;5;999999863
+espumoso de Castilla y León;;5;999999862
+champán rosé;;5;999999861
+crémant;;5;999999860
+prosecco;;5;999999859
+franciacorta;;5;999999858
+oloroso;;5;999999857
+amontillado;;5;999999856
+palo cortado;;5;999999855
+fino;;5;999999854
+manzanilla;;5;999999853
+Fondillón;;5;999999852
+Malvasía de Lanzarote;;5;999999851
+vino de Toro;;5;999999850
+vino de hielo;;5;999999849
+sauternes;;5;999999848
+Pedro Ximénez de Montilla;;5;999999847
+Madeira;;5;999999846
+Marsala;;5;999999845
+Moscatel de Setúbal;;5;999999844
