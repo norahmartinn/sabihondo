@@ -1,0 +1,676 @@
+respuesta;alias;nivel;orden_a_mano
+canguro;;1;1000000000
+rana;ranas;1;999999999
+saltamontes;;1;999999998
+conejo;;1;999999997
+pulga;;1;999999996
+grillo;;1;999999995
+liebre;;1;999999994
+delfín;delfines;1;999999993
+cabra;;1;999999992
+gato;;1;999999991
+mono;;1;999999990
+ardilla;;1;999999989
+sapo;;1;999999988
+ualabi;wallaby;1;999999987
+langosta;;1;999999986
+caballo;;1;999999985
+ciervo;;1;999999984
+perro;;1;999999983
+gacela;;2;1000000000
+impala;;2;999999999
+antílope;;2;999999998
+springbok;gacela saltarina;2;999999997
+rebeco;gamuza;2;999999996
+íbice;cabra montés|cabra montesa;2;999999995
+rana arbórea;;2;999999994
+ranita;;2;999999993
+renacuajo;;2;999999992
+salmón;;2;999999991
+trucha;;2;999999990
+ballena;;2;999999989
+ballena jorobada;yubarta;2;999999988
+orca;;2;999999987
+marsopa;;2;999999986
+pez volador;;2;999999985
+atún;;2;999999984
+delfín mular;;2;999999983
+lémur;;2;999999982
+sifaka;;2;999999981
+gibón;;2;999999980
+tití;;2;999999979
+mono araña;;2;999999978
+chimpancé;;2;999999977
+macaco;;2;999999976
+chinchilla;;2;999999975
+hámster;;2;999999974
+jerbo;;2;999999973
+jerboa;;2;999999972
+ratón;;2;999999971
+rata;;2;999999970
+ardilla voladora;;2;999999969
+petauro del azúcar;petauro;2;999999968
+ardilla listada;;2;999999967
+puma;;2;999999966
+leopardo;;2;999999965
+guepardo;;2;999999964
+lince;;2;999999963
+tigre;;2;999999962
+león;;2;999999961
+jaguar;;2;999999960
+pantera;;2;999999959
+gato montés;;2;999999958
+serval;;2;999999957
+caracal;;2;999999956
+zorro;;2;999999955
+zorro ártico;;2;999999954
+lobo;;2;999999953
+coyote;;2;999999952
+lebrel;;2;999999951
+galgo;;2;999999950
+podenco;;2;999999949
+border collie;;2;999999948
+jack russell;jack russell terrier;2;999999947
+cervatillo;;2;999999946
+corzo;;2;999999945
+gamo;;2;999999944
+venado;;2;999999943
+reno;;2;999999942
+alce;;2;999999941
+cebra;;2;999999940
+burro;;2;999999939
+potro;;2;999999938
+poni;;2;999999937
+oveja;;2;999999936
+cordero;;2;999999935
+cabrito;;2;999999934
+ternero;;2;999999933
+saltarín;;2;999999932
+cigarra;;2;999999931
+chicharra;;2;999999930
+langosta del desierto;;2;999999929
+mantis;;2;999999928
+araña saltadora;araña saltarina;2;999999927
+pulgón;;2;999999926
+colémbolo;;2;999999925
+escarabajo saltarín;;2;999999924
+rana toro;;2;999999923
+rana de San Antonio;;2;999999922
+pingüino;;2;999999921
+gorrión;;2;999999920
+mirlo;;2;999999919
+urraca;;2;999999918
+pájaro;;2;999999917
+tiburón;;2;999999916
+tiburón blanco;;2;999999915
+mantarraya;manta raya|manta;2;999999914
+raya;;2;999999913
+pez espada;;2;999999912
+pez vela;;2;999999911
+marlín;;2;999999910
+mújol;;2;999999909
+carpa;;2;999999908
+calamar volador;;2;999999907
+gamba;;2;999999906
+camarón;;2;999999905
+quisquilla;;2;999999904
+saltamontes verde;;2;999999903
+grillo topo;;2;999999902
+chapulín;;2;999999901
+ualarú;;3;1000000000
+canguro rojo;;3;999999999
+canguro gris;;3;999999998
+canguro arborícola;;3;999999997
+quokka;;3;999999996
+pademelón;;3;999999995
+potoroo;;3;999999994
+rata canguro;;3;999999993
+ratón canguro;;3;999999992
+liebre saltadora;;3;999999991
+liebre de la Patagonia;mara;3;999999990
+liebre ártica;;3;999999989
+liebre europea;;3;999999988
+conejo de monte;;3;999999987
+gazapo;;3;999999986
+pika;;3;999999985
+jerbo de cola larga;;3;999999984
+jerbillo;;3;999999983
+ratón saltador;;3;999999982
+ratón de campo;;3;999999981
+lirón;;3;999999980
+lirón careto;;3;999999979
+musaraña elefante;;3;999999978
+tarsero;;3;999999977
+gálago;;3;999999976
+indri;;3;999999975
+lémur de cola anillada;;3;999999974
+colobo;;3;999999973
+langur;;3;999999972
+mangabey;;3;999999971
+mono capuchino;;3;999999970
+saimirí;mono ardilla;3;999999969
+mono aullador;;3;999999968
+bonobo;;3;999999967
+babuino;;3;999999966
+mandril;;3;999999965
+gelada;;3;999999964
+klipspringer;saltarrocas;3;999999963
+dik-dik;;3;999999962
+duiker;;3;999999961
+gerenuk;;3;999999960
+kudú;;3;999999959
+nyala;;3;999999958
+ñu;;3;999999957
+oryx;órice;3;999999956
+eland;;3;999999955
+cobo;;3;999999954
+cobo de agua;;3;999999953
+lechwe;;3;999999952
+steenbok;;3;999999951
+oribi;;3;999999950
+gacela de Thomson;;3;999999949
+gacela de Grant;;3;999999948
+gacela dorcas;;3;999999947
+saiga;;3;999999946
+cabra montesa ibérica;;3;999999945
+cabra de las Rocosas;cabra blanca;3;999999944
+muflón;;3;999999943
+arruí;;3;999999942
+carnero de Dall;;3;999999941
+borrego cimarrón;;3;999999940
+tahr;;3;999999939
+markhor;;3;999999938
+rebeco cantábrico;sarrio;3;999999937
+rebeco pirenaico;;3;999999936
+gamuza alpina;;3;999999935
+ciervo rojo;;3;999999934
+ciervo de cola blanca;;3;999999933
+venado cola blanca;;3;999999932
+berrendo;antílope americano;3;999999931
+liebre americana;;3;999999930
+conejo de Florida;;3;999999929
+lince ibérico;;3;999999928
+lince boreal;;3;999999927
+lince rojo;;3;999999926
+ocelote;;3;999999925
+leopardo de las nieves;irbis;3;999999924
+pantera de las nebulosas;;3;999999923
+puma americano;;3;999999922
+gato doméstico;;3;999999921
+gato persa;;3;999999920
+gato siamés;;3;999999919
+perro pastor;;3;999999918
+galgo español;;3;999999917
+podenco ibicenco;;3;999999916
+podenco canario;;3;999999915
+pastor belga;;3;999999914
+malinois;;3;999999913
+pastor alemán;;3;999999912
+husky;;3;999999911
+beagle;;3;999999910
+salmón atlántico;;3;999999909
+salmón real;;3;999999908
+trucha arcoíris;;3;999999907
+reo;;3;999999906
+mújol saltador;lisa;3;999999905
+pez saltarín del fango;saltafango|periophthalmus;3;999999904
+pez arquero;;3;999999903
+pez hacha;;3;999999902
+pez volador del Atlántico;;3;999999901
+marlín azul;;3;999999900
+atún rojo;;3;999999899
+bonito;;3;999999898
+caballa;;3;999999897
+ballena franca;;3;999999896
+cachalote;;3;999999895
+rorcual;;3;999999894
+delfín común;;3;999999893
+delfín listado;;3;999999892
+delfín moteado;;3;999999891
+delfín girador;;3;999999890
+tiburón mako;;3;999999889
+tiburón zorro;;3;999999888
+mobula;;3;999999887
+manta gigante;;3;999999886
+carpa plateada;;3;999999885
+carpa asiática;;3;999999884
+rana común;;3;999999883
+rana verde;;3;999999882
+rana bermeja;;3;999999881
+rana patilarga;;3;999999880
+rana dardo;;3;999999879
+rana flecha;;3;999999878
+rana de cristal;;3;999999877
+rana voladora;;3;999999876
+rana arborícola;;3;999999875
+ranita de San Antonio;;3;999999874
+sapo común;;3;999999873
+sapo partero;;3;999999872
+sapillo;;3;999999871
+sapo corredor;;3;999999870
+basilisco;lagarto Jesucristo;3;999999869
+dragón volador;;3;999999868
+serpiente voladora;;3;999999867
+víbora saltadora;;3;999999866
+saltamontes gigante;;3;999999865
+langosta migratoria;;3;999999864
+cigarrón;;3;999999863
+grillo campestre;;3;999999862
+grillo doméstico;;3;999999861
+chicharrita;;3;999999860
+cicadela;;3;999999859
+cercópido;salivazo;3;999999858
+mosca saltadora;;3;999999857
+pulga de agua;;3;999999856
+pulga del gato;;3;999999855
+pulga del perro;;3;999999854
+pulga de mar;;3;999999853
+pulga de la arena;;3;999999852
+talitro;;3;999999851
+escarabajo clic;escarabajo resorte;3;999999850
+mantis religiosa;;3;999999849
+colémbolo acuático;;3;999999848
+chinche de agua;;3;999999847
+zapatero;;3;999999846
+canguro antilopino;;4;1000000000
+ualabí de las rocas;;4;999999999
+ualabí de cuello rojo;;4;999999998
+ualabí de Bennett;;4;999999997
+ualabí ágil;;4;999999996
+wallaroo;;4;999999995
+bettong;;4;999999994
+rata canguro del desierto;;4;999999993
+ratón saltarín;;4;999999992
+ratón canguro de Ord;;4;999999991
+jerbo egipcio;;4;999999990
+jerbo de Mongolia;;4;999999989
+jerbo de orejas largas;;4;999999988
+jerboa pigmeo;;4;999999987
+jerboa de cinco dedos;;4;999999986
+liebre saltadora de El Cabo;pedetes|liebre saltarina;4;999999985
+springhaas;;4;999999984
+musaraña elefante rufa;;4;999999983
+sengi;;4;999999982
+tarsero filipino;;4;999999981
+gálago de Senegal;;4;999999980
+gálago enano;;4;999999979
+potto;;4;999999978
+loris;;4;999999977
+aye-aye;;4;999999976
+sifaka de Verreaux;;4;999999975
+lémur ratón;;4;999999974
+indri indri;;4;999999973
+mono narigudo;;4;999999972
+mono dorado;;4;999999971
+mono de nariz chata;;4;999999970
+langur dorado;;4;999999969
+macaco japonés;;4;999999968
+macaco de Berbería;;4;999999967
+mona de Gibraltar;;4;999999966
+gibón de manos blancas;;4;999999965
+siamang;;4;999999964
+hylobates;;4;999999963
+titi pigmeo;;4;999999962
+tití emperador;;4;999999961
+tití león dorado;;4;999999960
+mono araña de Geoffroy;;4;999999959
+uakarí;;4;999999958
+saki;;4;999999957
+mono nocturno;;4;999999956
+ardilla roja;;4;999999955
+ardilla gris;;4;999999954
+ardilla voladora japonesa;;4;999999953
+petauro de Krefft;;4;999999952
+petauro grande;;4;999999951
+colugo;lémur volador;4;999999950
+ardilla de tierra;;4;999999949
+perrito de la pradera;;4;999999948
+marmota;;4;999999947
+gacela de Speke;;4;999999946
+gacela de Mongolia;;4;999999945
+gacela persa;;4;999999944
+gacela de Arabia;;4;999999943
+gacela de Cuvier;;4;999999942
+gacela dama;;4;999999941
+impala de cara negra;;4;999999940
+antílope saltarín;;4;999999939
+antílope negro;;4;999999938
+blackbuck;;4;999999937
+nilgó;;4;999999936
+chinkara;;4;999999935
+puku;;4;999999934
+topi;;4;999999933
+sassaby;;4;999999932
+bontebok;;4;999999931
+blesbok;;4;999999930
+hartebeest;alcelafo;4;999999929
+bongo;;4;999999928
+sitatunga;;4;999999927
+cabra de Angora;;4;999999926
+cabra enana;;4;999999925
+cabra de Nubia;;4;999999924
+cabra murciano-granadina;;4;999999923
+cabra malagueña;;4;999999922
+chamois;;4;999999921
+bharal;;4;999999920
+goral;;4;999999919
+serow;;4;999999918
+takín;;4;999999917
+cabra de las nieves;;4;999999916
+íbice de los Alpes;;4;999999915
+íbice nubio;;4;999999914
+íbice siberiano;;4;999999913
+cabra montés de Gredos;;4;999999912
+macho montés;;4;999999911
+rebeco de los Alpes;;4;999999910
+muflón de Córcega;;4;999999909
+uriales;;4;999999908
+argalí;;4;999999907
+ciervo almizclero;;4;999999906
+muntíaco;;4;999999905
+ciervo ratón;chevrotain;4;999999904
+pudú;;4;999999903
+huemul;;4;999999902
+ciervo de los pantanos;;4;999999901
+axis;;4;999999900
+ciervo sika;;4;999999899
+wapití;;4;999999898
+caballo árabe;;4;999999897
+caballo andaluz;pura raza española;4;999999896
+caballo de salto;;4;999999895
+hannoveriano;;4;999999894
+holsteiner;;4;999999893
+KWPN;;4;999999892
+selle français;;4;999999891
+lipizzano;caballo lipizano;4;999999890
+poni Shetland;;4;999999889
+potro salvaje;;4;999999888
+mustang;;4;999999887
+cebra de Grévy;;4;999999886
+onagro;;4;999999885
+asno salvaje;;4;999999884
+pez saltarín;;4;999999883
+tarpón;;4;999999882
+róbalo;;4;999999881
+lubina;;4;999999880
+mújol de cabeza plana;;4;999999879
+pez aguja;;4;999999878
+aguja;;4;999999877
+agujón;;4;999999876
+paparda;;4;999999875
+pez volador de alas largas;;4;999999874
+exocoetus;;4;999999873
+pez hachuela;;4;999999872
+blenio saltarín;;4;999999871
+black bass;;4;999999870
+salmón coho;;4;999999869
+salmón rojo;;4;999999868
+salmón keta;;4;999999867
+salmón rosado;;4;999999866
+trucha marrón;;4;999999865
+trucha común;;4;999999864
+trucha de arroyo;;4;999999863
+reo del Cantábrico;;4;999999862
+delfín de Risso;;4;999999861
+delfín de flancos blancos;;4;999999860
+delfín de hocico blanco;;4;999999859
+delfín oscuro;;4;999999858
+delfín de Commerson;;4;999999857
+delfín rosado;;4;999999856
+boto;;4;999999855
+tonina;;4;999999854
+cachalote enano;;4;999999853
+calderón;;4;999999852
+falsa orca;;4;999999851
+orca pigmea;;4;999999850
+rorcual común;;4;999999849
+ballena gris;;4;999999848
+ballena de Groenlandia;;4;999999847
+tiburón de puntas negras;;4;999999846
+mantarraya gigante;;4;999999845
+raya diablo;;4;999999844
+rana de árbol de ojos rojos;;4;999999843
+rana arborícola verde;;4;999999842
+rana toro africana;;4;999999841
+rana cornuda;;4;999999840
+rana leopardo;;4;999999839
+rana de bosque;;4;999999838
+rana de Darwin;;4;999999837
+rana de uñas africana;;4;999999836
+rana de Wallace;;4;999999835
+rana voladora de Wallace;;4;999999834
+rana Goliat;;4;999999833
+coquí;;4;999999832
+lagarto basilisco;;4;999999831
+dragón de agua;;4;999999830
+lagarto de collar;;4;999999829
+anolis;;4;999999828
+serpiente de árbol del paraíso;;4;999999827
+víbora saltadora mexicana;;4;999999826
+araña saltadora pavo real;;4;999999825
+salticidae;saltícido;4;999999824
+araña lince;;4;999999823
+pulga del hombre;;4;999999822
+pulga de la rata;;4;999999821
+nigua;;4;999999820
+pulga de la nieve;;4;999999819
+colémbolo de la nieve;;4;999999818
+langosta del Mediterráneo;;4;999999817
+langosta marroquí;;4;999999816
+saltamontes de las tres rayas;;4;999999815
+saltamontes de alas rojas;;4;999999814
+saltamontes de cuernos largos;;4;999999813
+grillo de las cavernas;;4;999999812
+grillo de matorral;;4;999999811
+chicharra común;;4;999999810
+cigarra periódica;;4;999999809
+salta hojas;;4;999999808
+membrácido;;4;999999807
+fulgórido;;4;999999806
+psílido;;4;999999805
+mosca de las frutas;;4;999999804
+escarabajo pulga;;4;999999803
+altisa;;4;999999802
+escarabajo saltador;;4;999999801
+larva de mosca del queso;;4;999999800
+mosca del queso;;4;999999799
+gamba saltarina;;4;999999798
+pulga marina;;4;999999797
+anfípodo;;4;999999796
+krill;;4;999999795
+canguro arborícola de Lumholtz;;5;1000000000
+canguro arborícola de Goodfellow;;5;999999999
+canguro de cola de látigo;;5;999999998
+canguro rata almizclero;;5;999999997
+ualabí de cola de clavo;;5;999999996
+ualabí liebre;;5;999999995
+ualabí de los pantanos;;5;999999994
+quokka de la isla Rottnest;;5;999999993
+pademelón de Tasmania;;5;999999992
+dorcopsis;;5;999999991
+potorú de pies largos;;5;999999990
+bettong de cola de cepillo;;5;999999989
+rata canguro rufa;;5;999999988
+ratón saltador australiano;notomys;5;999999987
+ratón saltarín de bosque;;5;999999986
+ratón saltarín de prado;;5;999999985
+jerbo del desierto;;5;999999984
+jerbo de cola gruesa;;5;999999983
+gundí;;5;999999982
+liebre del Cabo;;5;999999981
+liebre de piornal;;5;999999980
+liebre de montaña;;5;999999979
+liebre ibérica;;5;999999978
+liebre de California;;5;999999977
+conejo de cola de algodón;;5;999999976
+conejo de los volcanes;;5;999999975
+conejo de Amami;;5;999999974
+pika americana;;5;999999973
+viscacha;;5;999999972
+mara patagónica;;5;999999971
+sengi de orejas cortas;;5;999999970
+musaraña elefante de cuatro dedos;;5;999999969
+tarsero espectral;;5;999999968
+tarsero de Horsfield;;5;999999967
+gálago de Allen;;5;999999966
+gálago de Demidoff;;5;999999965
+gálago de cola gruesa;;5;999999964
+lémur de collar;;5;999999963
+lémur de frente roja;;5;999999962
+lémur rufo;;5;999999961
+sifaka coronado;;5;999999960
+sifaka de Coquerel;;5;999999959
+sifaka sedoso;;5;999999958
+sifaka diademado;;5;999999957
+lémur de cola anillada de Madagascar;;5;999999956
+gibón de cresta negra;;5;999999955
+gibón lar;;5;999999954
+gibón hoolock;;5;999999953
+gibón plateado;;5;999999952
+mono narigudo de Borneo;;5;999999951
+kipunji;;5;999999950
+titi de Goeldi;;5;999999949
+tamarino;;5;999999948
+tamarino emperador;;5;999999947
+tamarino bicolor;;5;999999946
+uakarí calvo;;5;999999945
+saki de cara blanca;;5;999999944
+ardilla voladora del norte;;5;999999943
+ardilla voladora del sur;;5;999999942
+ardilla voladora gigante;;5;999999941
+petaurista;;5;999999940
+anomaluro;;5;999999939
+springbok del Kalahari;;5;999999938
+gerenuk de Somalia;;5;999999937
+dibatag;;5;999999936
+beira;;5;999999935
+saiga mongola;;5;999999934
+chiru;;5;999999933
+gacela de Thomson del Serengueti;;5;999999932
+cabra salvaje de Creta;kri-kri;5;999999931
+egagro;;5;999999930
+tur del Cáucaso;;5;999999929
+cabra montés de los Pirineos;bucardo;5;999999928
+cabra montés portuguesa;;5;999999927
+íbice de Walia;;5;999999926
+markhor de Bujará;;5;999999925
+tahr del Himalaya;;5;999999924
+tahr del Nilgiri;;5;999999923
+gamuza de Tatra;;5;999999922
+sarrio pirenaico;;5;999999921
+rebeco de los Apeninos;;5;999999920
+muflón de Chipre;;5;999999919
+borrego de Dall;;5;999999918
+borrego de Stone;;5;999999917
+cervatillo de cola blanca;;5;999999916
+corzo europeo;;5;999999915
+ciervo del padre David;;5;999999914
+ciervo de Eld;;5;999999913
+ciervo porcino;;5;999999912
+kanchil;;5;999999911
+caballo de salto de obstáculos;;5;999999910
+caballo de doma;;5;999999909
+caballo hispano-árabe;;5;999999908
+caballo de Przewalski;;5;999999907
+caballo frisón;;5;999999906
+caballo cartujano;;5;999999905
+asno de las Encartaciones;;5;999999904
+asno zamorano-leonés;;5;999999903
+poni de Connemara;;5;999999902
+poni galés;;5;999999901
+pez saltador del fango;mudskipper;5;999999900
+pez saltarín del Indo-Pacífico;;5;999999899
+blenio de roca;;5;999999898
+pez volador de cuatro alas;;5;999999897
+pez vela del Indo-Pacífico;;5;999999896
+marlín negro;;5;999999895
+marlín rayado;;5;999999894
+carpa cabezona;;5;999999893
+carpa herbívora;;5;999999892
+sábalo;;5;999999891
+alosa;;5;999999890
+mújol dorado;;5;999999889
+lisa negra;;5;999999888
+salmón sockeye;;5;999999887
+salmón chinook;;5;999999886
+salmón del Danubio;hucho;5;999999885
+trucha alpina;;5;999999884
+salvelino;;5;999999883
+tímalo;;5;999999882
+delfín de Héctor;;5;999999881
+delfín de Fraser;;5;999999880
+delfín del Ganges;;5;999999879
+delfín del Irrawaddy;;5;999999878
+delfín de dientes rugosos;;5;999999877
+delfín jorobado;;5;999999876
+vaquita marina;;5;999999875
+marsopa de Dall;;5;999999874
+marsopa común;;5;999999873
+rorcual aliblanco;;5;999999872
+rorcual tropical;;5;999999871
+ballena de Bryde;;5;999999870
+ballena minke;;5;999999869
+tiburón mako de aleta corta;;5;999999868
+tiburón zorro pelágico;;5;999999867
+tiburón giboso;;5;999999866
+mobula munkiana;;5;999999865
+manta de arrecife;;5;999999864
+rana de Wallace voladora;;5;999999863
+rana voladora de Borneo;;5;999999862
+rana arborícola de Cuba;;5;999999861
+rana de cristal de Fleischmann;;5;999999860
+rana dardo dorada;;5;999999859
+rana dardo azul;;5;999999858
+rana mono;;5;999999857
+rana de Surinam;;5;999999856
+rana pigmea;;5;999999855
+rana Paedophryne;;5;999999854
+rana del Titicaca;;5;999999853
+rana arborícola europea;;5;999999852
+rana meridional;;5;999999851
+sapillo pintojo;;5;999999850
+sapillo moteado;;5;999999849
+sapo de espuelas;;5;999999848
+sapo partero bético;;5;999999847
+dragón volador de Indonesia;Draco;5;999999846
+gecko volador;;5;999999845
+serpiente voladora del paraíso;;5;999999844
+crisopelea;;5;999999843
+víbora saltadora de Centroamérica;;5;999999842
+araña saltadora de Hasarius;;5;999999841
+Phidippus;;5;999999840
+Portia;;5;999999839
+Maratus;;5;999999838
+araña pavo real;;5;999999837
+Evarcha;;5;999999836
+Salticus;;5;999999835
+Myrmarachne;;5;999999834
+pulga penetrante;;5;999999833
+Tunga penetrans;;5;999999832
+Xenopsylla;;5;999999831
+Pulex irritans;;5;999999830
+Ctenocephalides;;5;999999829
+colémbolo Isotoma;;5;999999828
+Podura;;5;999999827
+saltamontes Tettigonia;;5;999999826
+chicharra verde;;5;999999825
+efipigera;;5;999999824
+langosta Locusta migratoria;;5;999999823
+Schistocerca;;5;999999822
+Dociostaurus;;5;999999821
+grillo cebollero;;5;999999820
+grillo Gryllus;;5;999999819
+cigarra Cicada orni;;5;999999818
+cercópido Philaenus;;5;999999817
+saltahojas Cicadella;;5;999999816
+altisa de la vid;;5;999999815
+pulga de la col;;5;999999814
+escarabajo elatérido;;5;999999813
+elatérido;;5;999999812
+Piophila casei;;5;999999811
+gamba de roca;;5;999999810
+pulga de playa;;5;999999809
+Talitrus saltator;;5;999999808
+Orchestia;;5;999999807
+krill antártico;;5;999999806
+copépodo;;5;999999805

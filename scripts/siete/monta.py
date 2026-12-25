@@ -585,6 +585,13 @@ PREGUNTAS = [
     ("Nombra una ciudad de Turquía", "ciudad_turquia"),
     ("Nombra un animal de color blanco", "animal_blanco"),
     ("Nombra algo que hay en una cesta de Navidad", "en_cesta_navidad"),
+    ("Nombra una forma de decir «adiós»", "forma_adios"),
+    ("Nombra algo que tenga reloj", "tiene_reloj"),
+    ("Nombra una canción de Beyoncé", "cancion_beyonce"),
+    ("Nombra un personaje de videojuego", "personaje_videojuego"),
+    ("Nombra una ciudad de Suiza", "ciudad_suiza"),
+    ("Nombra un animal que salte", "animal_salta"),
+    ("Nombra algo que hay en una ferretería", "en_ferreteria"),
 ]
 
 # Desde el 31 de octubre de 2026 los niveles son más generosos: la gente veía casi imposible llegar a Muy raro y Sabihondo.

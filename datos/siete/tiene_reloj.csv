@@ -1,0 +1,392 @@
+respuesta;alias;nivel;orden_a_mano
+móvil;teléfono móvil|smartphone|teléfono;1;1000000000
+ordenador;portátil|PC;1;999999999
+microondas;;1;999999998
+horno;;1;999999997
+iglesia;campanario;1;999999996
+ayuntamiento;;1;999999995
+coche;;1;999999994
+despertador;;1;999999993
+reloj de pared;pared;1;999999992
+muñeca;pulsera;1;999999991
+torre;torre del reloj;1;999999990
+estación;estación de tren;1;999999989
+televisión;tele;1;999999988
+tablet;tableta;1;999999987
+Puerta del Sol;Sol;1;999999986
+Big Ben;;1;999999985
+aeropuerto;;1;999999984
+smartwatch;reloj inteligente|Apple Watch;2;1000000000
+pulsera de actividad;;2;999999999
+cocina;;2;999999998
+vitrocerámica;placa de inducción;2;999999997
+lavadora;;2;999999996
+lavavajillas;lavaplatos;2;999999995
+secadora;;2;999999994
+cafetera;;2;999999993
+freidora de aire;freidora;2;999999992
+Thermomix;;2;999999991
+robot de cocina;;2;999999990
+radio despertador;radio;2;999999989
+equipo de música;;2;999999988
+minicadena;;2;999999987
+vídeo;VHS;2;999999986
+reproductor de DVD;DVD;2;999999985
+decodificador;;2;999999984
+consola;;2;999999983
+PlayStation;;2;999999982
+Nintendo Switch;;2;999999981
+Xbox;;2;999999980
+televisor;;2;999999979
+monitor;;2;999999978
+salpicadero;;2;999999977
+tablero del coche;;2;999999976
+autobús;;2;999999975
+metro;;2;999999974
+tren;;2;999999973
+avión;;2;999999972
+cabina del avión;;2;999999971
+barco;;2;999999970
+moto;;2;999999969
+colegio;aula|clase;2;999999968
+oficina;;2;999999967
+gimnasio;;2;999999966
+hospital;;2;999999965
+banco;;2;999999964
+farmacia;;2;999999963
+plaza;;2;999999962
+catedral;;2;999999961
+plaza mayor;;2;999999960
+polideportivo;;2;999999959
+estadio;marcador;2;999999958
+pabellón;;2;999999957
+campo de fútbol;;2;999999956
+cancha de baloncesto;baloncesto;2;999999955
+videomarcador;;2;999999954
+crono;cronómetro;2;999999953
+temporizador;;2;999999952
+reloj de arena;;2;999999951
+reloj de sol;;2;999999950
+reloj de cuco;cuco;2;999999949
+cocina de gas;;2;999999948
+nevera inteligente;;2;999999947
+termostato;;2;999999946
+calefacción;;2;999999945
+caldera;;2;999999944
+aire acondicionado;;2;999999943
+parquímetro;;2;999999942
+semáforo;semáforo con cuenta atrás;2;999999941
+farmacia con letrero;;2;999999940
+letrero luminoso;;2;999999939
+abuelo;reloj de abuelo|reloj de pie;2;999999938
+salón;;2;999999937
+mesilla;mesita de noche;2;999999936
+cuarto;;2;999999935
+dormitorio;;2;999999934
+cámara;cámara de fotos;2;999999933
+GPS;;2;999999932
+navegador;;2;999999931
+calculadora;;2;999999930
+agenda electrónica;;2;999999929
+ordenador de a bordo;;2;999999928
+conejo blanco;Conejo Blanco de Alicia;2;999999927
+cocodrilo de Peter Pan;Tic-Tac;2;999999926
+Big Ben de Londres;;2;999999925
+Din Don;Cogsworth;2;999999924
+Din Don de La Bella y la Bestia;;2;999999923
+Casa de Correos;;3;1000000000
+Real Casa de Correos;;3;999999999
+Torre del Reloj de Praga;reloj astronómico de Praga|Praga;3;999999998
+Torre del Reloj de Venecia;;3;999999997
+Grand Central;Grand Central Terminal;3;999999996
+Musée d'Orsay;Orsay;3;999999995
+Elizabeth Tower;;3;999999994
+Zytglogge;;3;999999993
+Berna;;3;999999992
+Mecca Clock Tower;Abraj Al Bait|La Meca;3;999999991
+Estación de Atocha;Atocha;3;999999990
+Estación de Francia;;3;999999989
+Estación de Abando;;3;999999988
+Plaza de Cibeles;Cibeles;3;999999987
+Palacio de Comunicaciones;;3;999999986
+Ayuntamiento de Madrid;;3;999999985
+Ayuntamiento de Barcelona;;3;999999984
+Ayuntamiento de Valencia;;3;999999983
+reloj de la plaza;;3;999999982
+reloj del pueblo;;3;999999981
+reloj del campanario;;3;999999980
+reloj de la iglesia;;3;999999979
+reloj de la catedral;;3;999999978
+reloj del ayuntamiento;;3;999999977
+Giralda;;3;999999976
+Catedral de Sevilla;;3;999999975
+Puerta del Sol de Madrid;;3;999999974
+campanadas;;3;999999973
+Nochevieja;;3;999999972
+programa de Nochevieja;;3;999999971
+Telediario;;3;999999970
+Antena 3;;3;999999969
+pantalla del cine;;3;999999968
+sala de espera;;3;999999967
+consultorio;;3;999999966
+quirófano;;3;999999965
+UCI;;3;999999964
+ambulancia;;3;999999963
+paritorio;;3;999999962
+control de seguridad;;3;999999961
+puerta de embarque;;3;999999960
+panel de salidas;panel de llegadas;3;999999959
+andén;;3;999999958
+taquilla;;3;999999957
+metro de Madrid;;3;999999956
+cercanías;;3;999999955
+AVE;;3;999999954
+autobús urbano;;3;999999953
+taxi;taxímetro;3;999999952
+camión;tacógrafo;3;999999951
+tractor;;3;999999950
+cuadro de mandos;cuadro de instrumentos;3;999999949
+cabina;;3;999999948
+cabina del piloto;;3;999999947
+puente de mando;;3;999999946
+submarino;;3;999999945
+nave espacial;;3;999999944
+Estación Espacial Internacional;;3;999999943
+cohete;;3;999999942
+bomba;bomba de relojería;3;999999941
+bomba de tiempo;;3;999999940
+detonador;;3;999999939
+examen;sala de exámenes;3;999999938
+aula de examen;;3;999999937
+biblioteca;;3;999999936
+comedor;;3;999999935
+cafetería;;3;999999934
+bar;;3;999999933
+restaurante;;3;999999932
+cocina de restaurante;;3;999999931
+casino;;3;999999930
+plató;;3;999999929
+estudio de radio;;3;999999928
+estudio de televisión;;3;999999927
+redacción;;3;999999926
+Bolsa de Madrid;;3;999999925
+fábrica;;3;999999924
+fichaje;máquina de fichar|fichador;3;999999923
+reloj de fichar;;3;999999922
+oficina de correos;;3;999999921
+juzgado;;3;999999920
+tribunal;;3;999999919
+ajedrez;partida de ajedrez|reloj de ajedrez;3;999999918
+partida rápida;;3;999999917
+waterpolo;;3;999999916
+hockey;;3;999999915
+balonmano;;3;999999914
+fútbol americano;;3;999999913
+Fórmula 1;;3;999999912
+carrera;meta;3;999999911
+maratón;línea de meta;3;999999910
+pantalla gigante;;3;999999909
+pantalla del estadio;;3;999999908
+tablero de pasajeros;;3;999999907
+autobús con pantalla;;3;999999906
+barra de tareas;;3;999999905
+Windows;;3;999999904
+escritorio del ordenador;;3;999999903
+pantalla de bloqueo;;3;999999902
+iPhone;;3;999999901
+Android;;3;999999900
+Alexa;Echo Dot;3;999999899
+Google Home;;3;999999898
+altavoz inteligente;;3;999999897
+mando de la calefacción;;3;999999896
+programador de riego;;3;999999895
+horno microondas;;3;999999894
+placa vitrocerámica;;3;999999893
+horno de leña digital;;3;999999892
+olla programable;;3;999999891
+panificadora;;3;999999890
+yogurtera;;3;999999889
+robot aspirador;Roomba;3;999999888
+aspirador robot;;3;999999887
+cámara de vigilancia;;3;999999886
+alarma;;3;999999885
+videoportero;;3;999999884
+enchufe programable;;3;999999883
+temporizador de enchufe;;3;999999882
+pulsómetro;;3;999999881
+reloj GPS;;3;999999880
+Garmin;;3;999999879
+Fitbit;;3;999999878
+Xiaomi Mi Band;Mi Band;3;999999877
+bolsillo;reloj de bolsillo;3;999999876
+chaleco;chaleco con leontina;3;999999875
+leontina;;3;999999874
+cadena de reloj;;3;999999873
+cronógrafo;;3;999999872
+alarma del móvil;;3;999999871
+cocina económica;;3;999999870
+timbre del colegio;;3;999999869
+Torre Nueva;;4;1000000000
+Torre del Reloj de Cuenca;Torre de Mangana;4;999999999
+Torre del Reloj de Esmirna;;4;999999998
+Torre del Reloj de Estambul;;4;999999997
+Torre del Reloj de Dubrovnik;;4;999999996
+Torre del Reloj de Berna;;4;999999995
+Torre del Reloj de Graz;Graz;4;999999994
+Reloj de Flores de Viña del Mar;;4;999999993
+Reloj Floral de Ginebra;Ginebra;4;999999992
+Torre de los Ingleses;Torre Monumental de Buenos Aires;4;999999991
+Reloj de Rouen;Gros-Horloge;4;999999990
+Reloj de Estrasburgo;;4;999999989
+Reloj astronómico de Estrasburgo;;4;999999988
+Reloj de Wells;;4;999999987
+Peace Tower;;4;999999986
+Torre Spasskaya;Kremlin;4;999999985
+Rajabai Tower;;4;999999984
+Clock Tower de Hong Kong;;4;999999983
+Torre del reloj de Tsim Sha Tsui;;4;999999982
+Ghanta Ghar;;4;999999981
+Union Station;;4;999999980
+St Pancras;;4;999999979
+Waterloo;;4;999999978
+Estación de Lyon;Gare de Lyon;4;999999977
+Selfridges;;4;999999976
+Galeries Lafayette;;4;999999975
+Torre del Reloj de Santiago;Berenguela;4;999999974
+Catedral de Santiago;;4;999999973
+Catedral de Toledo;;4;999999972
+Catedral de León;;4;999999971
+Catedral de Burgos;Papamoscas;4;999999970
+Martinillo;;4;999999969
+Colasa y Juan Zancuda;maragatos de Astorga;4;999999968
+autómatas;;4;999999967
+jacquemart;;4;999999966
+reloj de autómatas;;4;999999965
+reloj con figuras;;4;999999964
+reloj de carrillón;carillón;4;999999963
+campanario de Brujas;Belfort;4;999999962
+Belfort de Gante;;4;999999961
+Zytglogge de Berna;;4;999999960
+reloj de agua;clepsidra;4;999999959
+reloj de vela;;4;999999958
+reloj de incienso;;4;999999957
+reloj atómico;;4;999999956
+reloj de cuarzo;;4;999999955
+horno de convección;;4;999999954
+campana extractora;;4;999999953
+cafetera programable;;4;999999952
+cafetera Nespresso;;4;999999951
+máquina de vending;;4;999999950
+cajero automático;cajero;4;999999949
+datáfono;;4;999999948
+máquina tragaperras;tragaperras;4;999999947
+caja registradora;;4;999999946
+billete de tren;;4;999999945
+tique de aparcamiento;;4;999999944
+ticket;;4;999999943
+cámara de fotos analógica;;4;999999942
+cámara de vídeo;videocámara;4;999999941
+televisión de tubo;;4;999999940
+teletexto;;4;999999939
+Canal 24 Horas;;4;999999938
+La 1;;4;999999937
+Telecinco;;4;999999936
+mosca de la tele;;4;999999935
+router;;4;999999934
+servidor;;4;999999933
+placa base;pila del BIOS;4;999999932
+BIOS;;4;999999931
+salpicadero de avión;;4;999999930
+altímetro;;4;999999929
+cuadro de abordo;;4;999999928
+DeLorean;;4;999999927
+despertador de Mickey;;4;999999926
+despertador de campanas;;4;999999925
+reloj de cuco suizo;;4;999999924
+reloj de mesa;;4;999999923
+reloj de chimenea;;4;999999922
+reloj de cocina;;4;999999921
+reloj de baño;;4;999999920
+reloj de pulsera;;4;999999919
+reloj digital;;4;999999918
+reloj analógico;;4;999999917
+reloj de buceo;;4;999999916
+ordenador de buceo;;4;999999915
+reloj de enfermera;;4;999999914
+bata de enfermera;;4;999999913
+chaleco de mayordomo;;4;999999912
+Willy Fog;La vuelta al mundo en 80 días;4;999999911
+Sombrerero Loco;;4;999999910
+Sombrerero;;4;999999909
+Gepetto;taller de Gepetto;4;999999908
+relojero;relojería;4;999999907
+joyería;;4;999999906
+examen de oposición;;4;999999905
+sala de juntas;;4;999999904
+aula magna;;4;999999903
+quiz;Pasapalabra|rosco;4;999999902
+Saber y ganar;;4;999999901
+Atrapa un millón;;4;999999900
+El cazador;;4;999999899
+Boom;;4;999999898
+Cifras y letras;;4;999999897
+concurso de la tele;;4;999999896
+partido de baloncesto;;4;999999895
+Elizabeth Tower de Westminster;;5;1000000000
+Palacio de Westminster;;5;999999999
+Parlamento británico;;5;999999998
+Estación de Valencia Norte;;5;999999997
+Estación de Toledo;;5;999999996
+Estación de Almería;;5;999999995
+Orloj;;5;999999994
+reloj astronómico de Lund;;5;999999993
+reloj astronómico de Lyon;;5;999999992
+reloj astronómico de Olomouc;;5;999999991
+reloj de Besanzón;;5;999999990
+reloj de bolsillo de Alicia;;5;999999989
+Doctor Strange;;5;999999988
+Hill Valley;torre del reloj de Hill Valley;5;999999987
+Regreso al futuro;;5;999999986
+Harold Lloyd;El hombre mosca;5;999999985
+Hugo;La invención de Hugo;5;999999984
+Gare Montparnasse;;5;999999983
+Phileas Fogg;;5;999999982
+Picaporte;;5;999999981
+Samsung Galaxy Watch;Galaxy Watch;5;999999980
+Huawei Watch;;5;999999979
+tacógrafo digital;;5;999999978
+contador de la luz;;5;999999977
+contador inteligente;;5;999999976
+programador de la lavadora;;5;999999975
+horno pirolítico;;5;999999974
+horno de vapor;;5;999999973
+olla GM;;5;999999972
+Cecotec;;5;999999971
+Mambo;;5;999999970
+Monsieur Cuisine;;5;999999969
+Crock-Pot;;5;999999968
+consola de mezclas;;5;999999967
+caja de ritmos;;5;999999966
+secuenciador;;5;999999965
+metrónomo;;5;999999964
+sintetizador;;5;999999963
+mesa de DJ;;5;999999962
+pantalla de quirófano;;5;999999961
+monitor de constantes;;5;999999960
+desfibrilador;;5;999999959
+incubadora;;5;999999958
+ecógrafo;;5;999999957
+simulador de vuelo;;5;999999956
+caja negra;;5;999999955
+ordenador de vuelo;;5;999999954
+panel de vuelo;;5;999999953
+GPS del coche;;5;999999952
+TomTom;;5;999999951
+placa solar inteligente;;5;999999950
+Nest;;5;999999949
+Tado;;5;999999948
+Netatmo;;5;999999947
+Kindle;;5;999999946
+Fire TV;;5;999999945
+Chromecast;;5;999999944
+Apple TV;;5;999999943
