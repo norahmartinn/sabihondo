@@ -1,0 +1,723 @@
+respuesta;alias;nivel;orden_a_mano
+zapatos;zapato;1;1000000000
+zapatillas;zapatilla|deportivas|bambas|tenis;1;999999999
+botas;bota;1;999999998
+sudadera;sudaderas;1;999999997
+capucha;;1;999999996
+corsé;corset;1;999999995
+botas de fútbol;;1;999999994
+patines;patín;1;999999993
+bañador;;1;999999992
+pantalón de chándal;chándal;1;999999991
+pantalón;pantalones;1;999999990
+mochila;;1;999999989
+botas de montaña;;2;1000000000
+botines;botín;2;999999999
+botas militares;;2;999999998
+Dr. Martens;Doc Martens|Martens;2;999999997
+Converse;;2;999999996
+Vans;;2;999999995
+náuticos;;2;999999994
+zapatos de vestir;oxford|zapatos oxford;2;999999993
+bluchers;;2;999999992
+alpargatas;;2;999999991
+sandalias romanas;sandalias;2;999999990
+patines de hielo;;2;999999989
+patines en línea;;2;999999988
+patines de cuatro ruedas;;2;999999987
+botas de esquí;;2;999999986
+botas de snowboard;;2;999999985
+zapatillas de correr;zapatillas de running;2;999999984
+zapatillas de baloncesto;;2;999999983
+zapatillas de ballet;puntas|zapatillas de punta;2;999999982
+guantes de boxeo;;2;999999981
+balón de fútbol americano;;2;999999980
+balón de rugby;;2;999999979
+balón antiguo;balón de cuero|balón de reglamento antiguo;2;999999978
+sudadera con capucha;hoodie;2;999999977
+anorak;;2;999999976
+parka;;2;999999975
+chubasquero;;2;999999974
+cortavientos;;2;999999973
+chaqueta;;2;999999972
+abrigo;;2;999999971
+chaleco;;2;999999970
+corpiño;;2;999999969
+bikini;biquini;2;999999968
+braguita de bikini;;2;999999967
+top;;2;999999966
+blusa;;2;999999965
+camisa;;2;999999964
+vestido;;2;999999963
+pantalón de pijama;pijama;2;999999962
+pantalón de lino;;2;999999961
+bermudas;;2;999999960
+bañador de surf;;2;999999959
+mallas;;2;999999958
+leggins;;2;999999957
+bata;;2;999999956
+albornoz;;2;999999955
+kimono;;2;999999954
+mochila saco;mochila de cuerdas|gymsack;2;999999953
+bolsa de deporte;;2;999999952
+saco de dormir;;2;999999951
+tienda de campaña;;2;999999950
+saco;;2;999999949
+bolsa de tela;;2;999999948
+bolsa de basura;;2;999999947
+monedero;;2;999999946
+bolsita de regalo;;2;999999945
+petate;;2;999999944
+macuto;;2;999999943
+gorro;;2;999999942
+sombrero;;2;999999941
+gorro de lana;;2;999999940
+gorra;;2;999999939
+persiana;;2;999999938
+estor;;2;999999937
+cortina;cortinas;2;999999936
+persiana veneciana;;2;999999935
+acreditación;credencial|lanyard|pase;2;999999934
+gafas;cordón de gafas;2;999999933
+silbato;;2;999999932
+llavero;;2;999999931
+chupete;chupetero;2;999999930
+ombligo;cordón umbilical;2;999999929
+bebé;recién nacido;2;999999928
+cofrade;nazareno|capirote;2;999999927
+cinturón;;2;999999926
+collar;;2;999999925
+pulsera;;2;999999924
+cuaderno;;2;999999923
+carpeta;;2;999999922
+globo;;2;999999921
+cometa;;2;999999920
+peonza;trompo;2;999999919
+yoyó;;2;999999918
+marioneta;;2;999999917
+títere;;2;999999916
+zapatillas de skate;;2;999999915
+zapatillas Nike;Nike;2;999999914
+Adidas;;2;999999913
+Jordan;Air Jordan;2;999999912
+New Balance;;2;999999911
+Timberland;;2;999999910
+botas de agua;;2;999999909
+botas de trekking;;2;999999908
+botas de nieve;;2;999999907
+botas camperas;;2;999999906
+playeras;;2;999999905
+chirucas;;2;999999904
+katiuskas;;2;999999903
+mocasines;;2;999999902
+botas de motorista;;2;999999901
+botas de alpinismo;;3;1000000000
+botas de escalada;pies de gato;3;999999999
+zapatillas de trail;;3;999999998
+zapatillas de pádel;;3;999999997
+zapatillas de tenis;;3;999999996
+zapatillas de fútbol sala;;3;999999995
+botas de rugby;;3;999999994
+botas de béisbol;;3;999999993
+zapatillas de ciclismo;;3;999999992
+zapatillas de spinning;;3;999999991
+zapatillas de atletismo;clavos;3;999999990
+zapatillas de baile;;3;999999989
+zapatos de claqué;;3;999999988
+zapatos de flamenco;;3;999999987
+zapatos de golf;;3;999999986
+zapatos de bolos;;3;999999985
+zapatillas de boxeo;;3;999999984
+botas de boxeo;;3;999999983
+botas de lucha;;3;999999982
+botas de patinaje;;3;999999981
+botas de hockey;;3;999999980
+zapatos de cuero;;3;999999979
+zapatos de piel;;3;999999978
+zapatos de charol;;3;999999977
+derby;zapatos derby;3;999999976
+brogues;;3;999999975
+botines Chelsea;;3;999999974
+botas de cowboy;;3;999999973
+sandalias de gladiador;;3;999999972
+esparteñas;;3;999999971
+espardeñas;;3;999999970
+zapatillas de lona;;3;999999969
+Victoria;zapatillas Victoria;3;999999968
+John Smith;;3;999999967
+Munich;;3;999999966
+Joma;;3;999999965
+Kelme;;3;999999964
+Puma;;3;999999963
+Reebok;;3;999999962
+Asics;;3;999999961
+Fila;;3;999999960
+Skechers;;3;999999959
+Salomon;;3;999999958
+Merrell;;3;999999957
+Panama Jack;;3;999999956
+Camper;;3;999999955
+Clarks;;3;999999954
+Geox;;3;999999953
+Pikolinos;;3;999999952
+Mustang;;3;999999951
+Kickers;;3;999999950
+Pablosky;;3;999999949
+Gorila;;3;999999948
+polaina;polainas;3;999999947
+guantes;;3;999999946
+manoplas;;3;999999945
+rodilleras;;3;999999944
+coderas;;3;999999943
+espinilleras;;3;999999942
+protecciones;;3;999999941
+casco;;3;999999940
+corpiño de traje regional;;3;999999939
+traje regional;;3;999999938
+traje de flamenca;;3;999999937
+traje de fallera;;3;999999936
+traje de chulapa;;3;999999935
+jubón;;3;999999934
+camisola;;3;999999933
+camisa de pirata;;3;999999932
+pirata;;3;999999931
+camisa medieval;;3;999999930
+blusa campesina;;3;999999929
+blusa ibicenca;;3;999999928
+ropa ibicenca;;3;999999927
+vestido de novia;;3;999999926
+vestido de época;;3;999999925
+corsé de novia;;3;999999924
+lencería;;3;999999923
+liguero;;3;999999922
+body;;3;999999921
+picardías;;3;999999920
+sujetador;;3;999999919
+tanga;;3;999999918
+bikini de lazo;;3;999999917
+bañador de natación;;3;999999916
+bañador de hombre;;3;999999915
+pantalón de surf;;3;999999914
+pantalón de yoga;;3;999999913
+pantalón cargo;;3;999999912
+pantalón de montaña;;3;999999911
+pantalón de esquí;;3;999999910
+joggers;;3;999999909
+pantalón de deporte;;3;999999908
+falda pantalón;;3;999999907
+falda;;3;999999906
+chaqueta de esquí;;3;999999905
+chaqueta de montaña;;3;999999904
+chubasquero de capucha;;3;999999903
+plumas;plumífero;3;999999902
+gabardina;;3;999999901
+trenca;;3;999999900
+poncho;;3;999999899
+capa;;3;999999898
+capa de lluvia;;3;999999897
+kimono de judo;judogi;3;999999896
+kimono de kárate;karategi;3;999999895
+dobok;;3;999999894
+quimono;;3;999999893
+bata de boatiné;;3;999999892
+batín;;3;999999891
+delantal;mandil;3;999999890
+babero;;3;999999889
+gorro de cocinero;;3;999999888
+gorro de dormir;;3;999999887
+pasamontañas;;3;999999886
+braga de cuello;;3;999999885
+gorro de pompón;;3;999999884
+gorro de Papá Noel;;3;999999883
+sombrero de paja;;3;999999882
+sombrero de cowboy;;3;999999881
+sombrero mexicano;sombrero charro;3;999999880
+sombrero de explorador;;3;999999879
+gorra de pescador;;3;999999878
+gorro de baño;;3;999999877
+capucha de abrigo;;3;999999876
+bolsa de la compra;;3;999999875
+bolsa de deporte de cuerdas;;3;999999874
+saquito;;3;999999873
+bolsa de canicas;;3;999999872
+bolsa de lavandería;;3;999999871
+saco de boxeo;;3;999999870
+saco de patatas;;3;999999869
+bolsa de pan;;3;999999868
+talega;;3;999999867
+hatillo;;3;999999866
+zurrón;;3;999999865
+bolsa de golosinas;;3;999999864
+bolsa de bisutería;;3;999999863
+joyero de tela;;3;999999862
+funda de almohada;;3;999999861
+saco de dormir de momia;;3;999999860
+saco de vivac;;3;999999859
+hamaca;;3;999999858
+tienda de indios;tipi;3;999999857
+toldo;;3;999999856
+persiana de cinta;persiana de cordón;3;999999855
+cortina de teatro;telón;3;999999854
+estor enrollable;;3;999999853
+estor plisado;;3;999999852
+cortina de baño;;3;999999851
+lámpara de cordón;;3;999999850
+lámpara;lámparas;3;999999849
+interruptor de cordón;;3;999999848
+ventilador de techo;;3;999999847
+cisterna antigua;;3;999999846
+campana;campanario;3;999999845
+bandera;mástil;3;999999844
+piñata;;3;999999843
+cometa de cuerda;;3;999999842
+globo de helio;;3;999999841
+peonza de cuerda;;3;999999840
+yoyó de cordón;;3;999999839
+silbato de árbitro;;3;999999838
+árbitro;;3;999999837
+socorrista;;3;999999836
+profesor de educación física;;3;999999835
+llave de casa;;3;999999834
+pendrive;;3;999999833
+móvil;funda de móvil con cordón;3;999999832
+cámara de fotos;correa de cámara;3;999999831
+prismáticos;;3;999999830
+mascarilla;;3;999999829
+auriculares;;3;999999828
+carnet;carné;3;999999827
+tarjeta identificativa;;3;999999826
+fraile;monje|hábito;3;999999825
+franciscano;hábito franciscano|cordón franciscano;3;999999824
+cordón de San Francisco;;3;999999823
+túnica de nazareno;;3;999999822
+penitente;;3;999999821
+costalero;;3;999999820
+capa de cofradía;;3;999999819
+sotana;;3;999999818
+cura;;3;999999817
+cordón policial;policía;3;999999816
+escena del crimen;;3;999999815
+cordón de seguridad;;3;999999814
+cordón sanitario;;3;999999813
+cinta de balizar;;3;999999812
+embarazada;;3;999999811
+parto;;3;999999810
+placenta;;3;999999809
+feto;;3;999999808
+médula espinal;médula;3;999999807
+cordón nervioso;;3;999999806
+cadena de oro;cordón de oro;3;999999805
+colgante;;3;999999804
+medalla;;3;999999803
+crucifijo;;3;999999802
+escapulario;;3;999999801
+amuleto;;3;999999800
+cuaderno con cordón;;3;999999799
+agenda de cordón;;3;999999798
+libro antiguo;;3;999999797
+diploma;;3;999999796
+pergamino;;3;999999795
+carta antigua;;3;999999794
+regalo;;3;999999793
+paquete;;3;999999792
+caja de regalo;;3;999999791
+ramo de flores;;3;999999790
+embutido;chorizo|salchichón;3;999999789
+jamón;;3;999999788
+morcilla;;3;999999787
+longaniza;;3;999999786
+fuet;;3;999999785
+lomo embuchado;;3;999999784
+redecilla;;3;999999783
+red;;3;999999782
+hamaca de cuerda;;3;999999781
+red de pesca;;3;999999780
+salvavidas;;3;999999779
+chaleco salvavidas;;3;999999778
+títere de hilo;;3;999999777
+marioneta de hilos;;3;999999776
+muñeco;;3;999999775
+muñeca de trapo;;3;999999774
+teléfono de vasos;;3;999999773
+telescopio;;3;999999772
+estuche;;3;999999771
+neceser;;3;999999770
+bolsa de aseo;;3;999999769
+bolsa de zapatos;;3;999999768
+guardapolvo;;3;999999767
+funda de traje;;3;999999766
+funda de guitarra;;3;999999765
+mochila de montaña;;3;999999764
+mochila de senderismo;;3;999999763
+bolsa estanca;;3;999999762
+macuto militar;;3;999999761
+petate militar;;3;999999760
+uniforme militar;charreteras|cordones de gala;3;999999759
+uniforme de gala;;3;999999758
+guardia real;;3;999999757
+desfile militar;;3;999999756
+botas de soldado;;4;1000000000
+botas de paracaidista;;4;999999999
+botas de combate;;4;999999998
+botas tácticas;;4;999999997
+botas de bombero;;4;999999996
+botas de seguridad;;4;999999995
+zapatos de seguridad;;4;999999994
+calzado de seguridad;;4;999999993
+botas de trabajo;;4;999999992
+botas de obra;;4;999999991
+botas de agricultor;;4;999999990
+botas de caza;;4;999999989
+botas de pesca;;4;999999988
+vadeadores;;4;999999987
+botas de equitación;;4;999999986
+botas de montar;;4;999999985
+polainas de montaña;;4;999999984
+botas de esquí de travesía;;4;999999983
+botas de patinaje artístico;;4;999999982
+patines de velocidad;;4;999999981
+patines de hockey;;4;999999980
+zapatillas de escalada;;4;999999979
+zapatillas minimalistas;;4;999999978
+zapatillas de crossfit;;4;999999977
+zapatillas de halterofilia;;4;999999976
+zapatillas de voleibol;;4;999999975
+zapatillas de balonmano;;4;999999974
+zapatillas de bádminton;;4;999999973
+zapatillas de squash;;4;999999972
+botas de fútbol de tacos;;4;999999971
+botas de tacos;;4;999999970
+botas de césped artificial;;4;999999969
+zapatillas de futbito;;4;999999968
+zapatos de baile latino;;4;999999967
+zapatos de tango;;4;999999966
+zapatos de salón de hombre;;4;999999965
+zapatos náuticos;;4;999999964
+zapatos de barco;;4;999999963
+zapato castellano;;4;999999962
+zapatos de cordones;;4;999999961
+botines de cordones;;4;999999960
+botas de cordones;;4;999999959
+botas de media caña;;4;999999958
+botas altas;;4;999999957
+botas por la rodilla;;4;999999956
+botas mosqueteras de cordones;;4;999999955
+botas victorianas;;4;999999954
+botines victorianos;;4;999999953
+zapatos ortopédicos;;4;999999952
+plantillas;;4;999999951
+calzado infantil;;4;999999950
+zapatos de bebé;;4;999999949
+patucos;;4;999999948
+peucos;;4;999999947
+botitas de bebé;;4;999999946
+sandalias de cordón;;4;999999945
+sandalias de esparto;;4;999999944
+alpargatas valencianas;;4;999999943
+alpargatas de cintas;;4;999999942
+zapatillas Converse All Star;All Star;4;999999941
+Chuck Taylor;;4;999999940
+Vans Old Skool;;4;999999939
+Nike Air Force 1;Air Force;4;999999938
+Adidas Superstar;;4;999999937
+Adidas Stan Smith;Stan Smith;4;999999936
+Adidas Samba;Samba;4;999999935
+Adidas Gazelle;;4;999999934
+Nike Cortez;;4;999999933
+Nike Air Max;Air Max;4;999999932
+New Balance 550;;4;999999931
+Yeezy;;4;999999930
+Onitsuka Tiger;;4;999999929
+Hoka;;4;999999928
+On Running;;4;999999927
+Brooks;;4;999999926
+Saucony;;4;999999925
+Mizuno;;4;999999924
+Diadora;;4;999999923
+Kappa;;4;999999922
+Le Coq Sportif;;4;999999921
+Veja;;4;999999920
+Lacoste;;4;999999919
+Ecoalf;;4;999999918
+Hispanitas;;4;999999917
+Callaghan;;4;999999916
+Martinelli;;4;999999915
+Mephisto;;4;999999914
+Lottusse;;4;999999913
+Castañer;;4;999999912
+Paez;;4;999999911
+Dr Martens 1460;;4;999999910
+botas Timberland;;4;999999909
+Caterpillar;;4;999999908
+Panama;;4;999999907
+Chiruca;;4;999999906
+Boreal;;4;999999905
+The North Face;;4;999999904
+Columbia;;4;999999903
+Quechua;;4;999999902
+Decathlon;;4;999999901
+corsé de cuero;;4;999999900
+corsé gótico;;4;999999899
+corsé victoriano;;4;999999898
+faja;;4;999999897
+ceñidor;;4;999999896
+fajín;;4;999999895
+chaleco corsé;;4;999999894
+top corsé;;4;999999893
+corpiño de bailarina;;4;999999892
+vestido de ballet;;4;999999891
+traje de luces;;4;999999890
+torero;;4;999999889
+traje de baturra;;4;999999888
+traje de lagarterana;;4;999999887
+traje de valenciana;;4;999999886
+traje de menorquina;;4;999999885
+traje de payés;;4;999999884
+traje de charro;;4;999999883
+traje de pastor;;4;999999882
+traje tradicional bávaro;lederhosen;4;999999881
+dirndl;;4;999999880
+traje tirolés;;4;999999879
+kilt;sporran;4;999999878
+túnica romana;;4;999999877
+túnica medieval;;4;999999876
+jubón medieval;;4;999999875
+calzas;;4;999999874
+gregüescos;;4;999999873
+camisa de lino;;4;999999872
+camisa hippie;;4;999999871
+camisa de manga larga con cordón;;4;999999870
+blusa con cordón;;4;999999869
+top con cordón;;4;999999868
+vestido de verano;;4;999999867
+vestido ibicenco;;4;999999866
+vestido de playa;;4;999999865
+kaftán;;4;999999864
+chilaba;;4;999999863
+túnica;;4;999999862
+pantalón de pescador;;4;999999861
+pantalón de karate;;4;999999860
+pantalón de boxeo;;4;999999859
+pantalón de kickboxing;;4;999999858
+pantalón de muay thai;;4;999999857
+short de baloncesto;;4;999999856
+pantalón corto;;4;999999855
+shorts;short;4;999999854
+bañador slip;;4;999999853
+bermuda de baño;;4;999999852
+traje de baño;;4;999999851
+chaqueta acolchada;;4;999999850
+chaleco acolchado;;4;999999849
+chaqueta vaquera con capucha;;4;999999848
+chaqueta de cuero con capucha;;4;999999847
+abrigo con capucha;;4;999999846
+trenca con capucha;;4;999999845
+poncho con capucha;;4;999999844
+capa con capucha;;4;999999843
+caperuza;;4;999999842
+sudadera universitaria;;4;999999841
+sudadera de equipo;;4;999999840
+sudadera de Nike;;4;999999839
+sudadera de Adidas;;4;999999838
+chándal de Adidas;;4;999999837
+pantalón de chándal de algodón;;4;999999836
+pantalón jogger;;4;999999835
+chaqueta de chándal;;4;999999834
+botas de agua de cordones;;4;999999833
+gorro de esquí;;5;1000000000
+gorro chullo;chullo;5;999999999
+gorro peruano;;5;999999998
+gorro de aviador;;5;999999997
+sombrero de ala ancha;;5;999999996
+sombrero cordobés;;5;999999995
+sombrero de gaucho;;5;999999994
+sombrero vaquero con barboquejo;;5;999999993
+barboquejo;;5;999999992
+gorra militar;;5;999999991
+casco de moto;;5;999999990
+casco de bici;;5;999999989
+casco de escalada;;5;999999988
+casco de obra;;5;999999987
+casco de equitación;;5;999999986
+casco de rugby;;5;999999985
+casco de fútbol americano;;5;999999984
+saco de marinero;;5;999999983
+bolsa de marinero;;5;999999982
+bolsa de playa;;5;999999981
+bolsa de pícnic;;5;999999980
+bolsa de pan de tela;;5;999999979
+bolsa reutilizable;;5;999999978
+tote bag;;5;999999977
+bolsa mercadillo;;5;999999976
+bolsa de té;;5;999999975
+bolsita de té;;5;999999974
+bolsa de especias;;5;999999973
+bolsa de lavanda;;5;999999972
+bolsita de lavanda;;5;999999971
+saquito de lavanda;;5;999999970
+saquito aromático;;5;999999969
+bolsita de olor;;5;999999968
+ambientador de armario;;5;999999967
+bolsa de fichas;;5;999999966
+bolsa de dados;;5;999999965
+bolsa de monedas;;5;999999964
+faltriquera;;5;999999963
+bolsa de cuero;;5;999999962
+escarcela;;5;999999961
+funda de gafas;;5;999999960
+funda de cámara;;5;999999959
+funda de ukelele;;5;999999958
+funda de violín;;5;999999957
+funda de flauta;;5;999999956
+tambor;redoblante;5;999999955
+bombo;caja|cajón flamenco;5;999999954
+tamboril;;5;999999953
+timbal;;5;999999952
+castañuelas;;5;999999951
+persiana alicantina;;5;999999950
+persiana de madera;;5;999999949
+cortina de cuentas;;5;999999948
+cortina de tiras;;5;999999947
+cortina de terciopelo;;5;999999946
+telón de teatro;;5;999999945
+bambalinas;;5;999999944
+toldo de terraza;;5;999999943
+vela de barco;;5;999999942
+barco de vela;;5;999999941
+velero;;5;999999940
+mástil de bandera;;5;999999939
+persiana de oficina;;5;999999938
+cortina enrollable;;5;999999937
+cortina japonesa;;5;999999936
+panel japonés;;5;999999935
+mosquitera;;5;999999934
+lámpara de techo de cordón;;5;999999933
+bombilla con cordón;;5;999999932
+luz del trastero;;5;999999931
+timbre de cordón;;5;999999930
+campanilla;;5;999999929
+campana de la iglesia;;5;999999928
+campanario de pueblo;;5;999999927
+árbol de Navidad;adornos de Navidad;5;999999926
+bola de Navidad;;5;999999925
+calcetín de Navidad;;5;999999924
+corona navideña;;5;999999923
+guirnalda;;5;999999922
+estrella de Navidad;;5;999999921
+belén;;5;999999920
+calendario de adviento;;5;999999919
+piñata de cumpleaños;;5;999999918
+globos de fiesta;;5;999999917
+trompo de madera;;5;999999916
+peonza de madera;;5;999999915
+diábolo;;5;999999914
+boomerang;;5;999999913
+honda;;5;999999912
+tirachinas;;5;999999911
+arco;;5;999999910
+ballesta;;5;999999909
+cometa de papel;;5;999999908
+juguete de arrastre;;5;999999907
+juguete de tirar;;5;999999906
+perrito de arrastre;;5;999999905
+caballito de madera;;5;999999904
+sonajero;;5;999999903
+móvil de cuna;;5;999999902
+muñeco de peluche;;5;999999901
+muñeca de porcelana;;5;999999900
+marioneta de ventrílocuo;;5;999999899
+polichinela;;5;999999898
+guiñol;;5;999999897
+acreditación de prensa;;5;999999896
+acreditación de congreso;;5;999999895
+pase VIP;;5;999999894
+pase de backstage;;5;999999893
+entrada de festival;;5;999999892
+pulsera de festival;;5;999999891
+credencial de peregrino;;5;999999890
+peregrino;;5;999999889
+concha del peregrino;;5;999999888
+bastón;;5;999999887
+silbato de socorrista;;5;999999886
+silbato de entrenador;;5;999999885
+entrenador;;5;999999884
+guardia de tráfico;;5;999999883
+guardia urbano;;5;999999882
+chupete de bebé;;5;999999881
+sonajero de cuna;;5;999999880
+mordedor;;5;999999879
+babero de cordón;;5;999999878
+gorrito de bebé;;5;999999877
+capota;;5;999999876
+carnet de la biblioteca;;5;999999875
+tarjeta de empleado;;5;999999874
+tarjeta de visitante;;5;999999873
+llave del cuarto;;5;999999872
+llave de taquilla;;5;999999871
+taquilla del gimnasio;;5;999999870
+pulsera de taquilla;;5;999999869
+pulsera de piscina;;5;999999868
+monje franciscano;;5;999999867
+monje capuchino;;5;999999866
+capuchino;;5;999999865
+monje benedictino;;5;999999864
+dominico;;5;999999863
+carmelita;;5;999999862
+monja;;5;999999861
+novicia;;5;999999860
+cofradía;;5;999999859
+hermandad;;5;999999858
+cordón de cofradía;;5;999999857
+cordón de oro de la Virgen;;5;999999856
+rosario;;5;999999855
+medalla de la Virgen;;5;999999854
+cordón umbilical del bebé;;5;999999853
+sangre de cordón;;5;999999852
+banco de cordón umbilical;;5;999999851
+cordón humano;;5;999999850
+cadena humana;;5;999999849
+policía antidisturbios;;5;999999848
+cordón montañoso;;5;999999847
+soldadura;cordón de soldadura;5;999999846
+soldador;;5;999999845
+silicona;cordón de silicona;5;999999844
+pistola de silicona;;5;999999843
+masilla;;5;999999842
+solomillo;;5;999999840
+cordon bleu;;5;999999839
+filete rebozado;;5;999999838
+lomo de cerdo atado;;5;999999837
+redondo de ternera;;5;999999836
+asado atado;;5;999999835
+pavo relleno;;5;999999834
+cochinillo;;5;999999833
+salchicha;;5;999999832
+sobrasada;;5;999999831
+butifarra;;5;999999830
+chistorra;;5;999999829
+morcón;;5;999999828
+botillo;;5;999999827
+cecina;;5;999999826
+cabeza de jabalí;;5;999999825
+teléfono antiguo;;5;999999824
+teléfono de cable;;5;999999823
+cable;;5;999999822
+cargador;;5;999999821
+cable del móvil;;5;999999820
+auriculares con cable;;5;999999819
+secador de pelo;;5;999999818
+plancha;;5;999999817
+aspiradora;;5;999999816
+cortacésped;;5;999999815
+motosierra;;5;999999814
+fueraborda;;5;999999813
+motor fueraborda;;5;999999812
+lancha;;5;999999811
+bote;;5;999999810
+moto de agua;;5;999999809
+cortacésped de tirar;;5;999999808
+generador de gasolina;;5;999999807
+desbrozadora;;5;999999806
+sopladora;;5;999999805
+motocultor;;5;999999804
+segadora;;5;999999803

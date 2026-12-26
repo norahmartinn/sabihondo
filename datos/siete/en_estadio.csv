@@ -1,0 +1,431 @@
+respuesta;alias;nivel;orden_a_mano
+césped;hierba|campo|terreno de juego;1;1000000000
+portería;porterías;1;999999999
+grada;gradas;1;999999998
+marcador;;1;999999997
+banquillo;banquillos;1;999999996
+vestuario;vestuarios;1;999999995
+focos;foco;1;999999994
+balón;pelota;1;999999993
+árbitro;;1;999999992
+aficionados;afición|público|hinchas|espectadores;1;999999991
+jugadores;futbolistas;1;999999990
+red;redes;1;999999989
+banderín de córner;bandera de córner|banderín;1;999999988
+asientos;butacas;1;999999987
+palco;;2;1000000000
+palco VIP;;2;999999999
+tribuna;;2;999999998
+fondo;fondo sur|fondo norte;2;999999997
+gol norte;;2;999999996
+gol sur;;2;999999995
+anfiteatro;;2;999999994
+túnel de vestuarios;túnel;2;999999993
+césped artificial;;2;999999992
+líneas;;2;999999991
+área;área grande;2;999999990
+área pequeña;;2;999999989
+círculo central;;2;999999988
+punto de penalti;;2;999999987
+medio campo;;2;999999986
+VAR;;2;999999985
+videomarcador;;2;999999984
+pantalla gigante;;2;999999983
+megafonía;altavoces;2;999999982
+speaker;locutor;2;999999981
+himno;;2;999999980
+cánticos;;2;999999979
+bufandas;bufanda;2;999999978
+banderas;bandera;2;999999977
+camisetas;camiseta;2;999999976
+tifo;;2;999999975
+pancartas;pancarta;2;999999974
+bombo;;2;999999973
+entradas;entrada;2;999999972
+taquillas;;2;999999971
+tornos;;2;999999970
+abonos;;2;999999969
+seguridad;vigilantes|guardias de seguridad;2;999999968
+policía;;2;999999967
+cacheo;;2;999999966
+bocadillos;bocata;2;999999965
+pipas;;2;999999964
+refrescos;;2;999999963
+cerveza;cerveza sin alcohol;2;999999962
+agua;;2;999999961
+bar;;2;999999960
+ambigú;;2;999999959
+perritos calientes;perritos;2;999999958
+palomitas;;2;999999957
+baños;servicios|aseos;2;999999956
+enfermería;;2;999999955
+ambulancia;;2;999999954
+sala de prensa;;2;999999953
+periodistas;;2;999999952
+cámaras;;2;999999951
+fotógrafos;;2;999999950
+comentaristas;;2;999999949
+cabina de prensa;;2;999999948
+recogepelotas;;2;999999947
+entrenador;míster;2;999999946
+cuarto árbitro;;2;999999945
+linier;juez de línea|asistente;2;999999944
+mascota;;2;999999943
+capitán;;2;999999942
+brazalete;;2;999999941
+tarjeta amarilla;;2;999999940
+tarjeta roja;;2;999999939
+silbato;;2;999999938
+dorsales;;2;999999937
+botas;;2;999999936
+espinilleras;;2;999999935
+guantes;;2;999999934
+portero;porteros;2;999999933
+suplentes;;2;999999932
+calentamiento;;2;999999931
+publicidad;vallas publicitarias;2;999999930
+cubierta;techo;2;999999929
+aspersores;;2;999999928
+tienda oficial;;2;999999927
+museo;;2;999999926
+reloj;;2;999999925
+cronómetro;;2;999999924
+ultras;;2;999999923
+peñas;;2;999999922
+socios;;2;999999921
+palco presidencial;;2;999999920
+presidente;;2;999999919
+utilero;;2;999999918
+fisio;fisioterapeuta;2;999999917
+médico;;2;999999916
+camilla;;2;999999915
+bengalas;;2;999999914
+humo;;2;999999913
+mosaico;;2;999999912
+ola;;2;999999911
+aplausos;;2;999999910
+pitos;;2;999999909
+gritos;;2;999999908
+goles;gol;2;999999907
+trofeo;;2;999999906
+copa;;2;999999905
+tarjetas;;2;999999904
+sustituciones;;2;999999903
+cartel de cambios;;2;999999902
+larguero;;2;999999901
+poste;palos;2;999999900
+travesaño;;2;999999899
+escaleras;;2;999999898
+pasillos;;2;999999897
+vomitorios;;2;999999896
+puertas;;2;999999895
+parking;aparcamiento;2;999999894
+pantallas;;2;999999893
+wifi;;2;999999892
+bebidas;;2;999999891
+comida;;2;999999890
+chucherías;;2;999999889
+gorras;;2;999999888
+guantes de portero;;2;999999887
+cojín;almohadilla;2;999999886
+prismáticos;;2;999999885
+bocinas;;2;999999884
+tambores;;2;999999883
+zona de prensa;;2;999999882
+zona mixta;;2;999999881
+banda;;2;999999880
+línea de banda;;2;999999879
+línea de fondo;;2;999999878
+área técnica;;2;999999877
+pizarra;;2;999999876
+botiquín;;2;999999875
+bidones;botellas de agua;2;999999874
+conos;;2;999999873
+petos;;2;999999872
+banquillo visitante;;2;999999871
+afición visitante;;2;999999870
+grada de animación;;2;999999869
+grada visitante;;2;999999868
+tribuna de prensa;;2;999999867
+palcos privados;;2;999999866
+cabinas de radio;;2;999999865
+cámaras de televisión;;2;999999864
+unidad móvil;;2;999999863
+drones;;2;999999862
+grúa;;2;999999861
+cámara araña;;2;999999860
+bandera del equipo;;2;999999859
+escudo;;2;999999858
+lona;;2;999999857
+vendedores;;2;999999856
+vendedor de pipas;;2;999999855
+azafatas;;2;999999854
+acomodadores;;2;999999853
+taquilleros;;2;999999852
+limpiadores;;2;999999851
+jardineros;;2;999999850
+cortacésped;;2;999999849
+goal-line technology;ojo de halcón|tecnología de línea de gol;3;1000000000
+sensores;;3;999999999
+chip en el balón;;3;999999998
+intercomunicadores;;3;999999997
+auricular del árbitro;;3;999999996
+spray del árbitro;espray|aerosol;3;999999995
+moneda del sorteo;;3;999999994
+tablilla de cambios;panel electrónico;3;999999993
+bandera del linier;;3;999999992
+banderín del linier;;3;999999991
+zona de calentamiento;;3;999999990
+zona de rehabilitación;;3;999999989
+gimnasio;;3;999999988
+sauna;;3;999999987
+jacuzzi;;3;999999986
+piscina de recuperación;;3;999999985
+bañeras de hielo;;3;999999984
+sala de masajes;;3;999999983
+sala de fisioterapia;;3;999999982
+consulta médica;;3;999999981
+antidopaje;control antidoping;3;999999980
+sala de control antidopaje;;3;999999979
+vestuario arbitral;;3;999999978
+vestuario local;;3;999999977
+vestuario visitante;;3;999999976
+capilla;;3;999999975
+oratorio;;3;999999974
+sala de trofeos;;3;999999973
+sala de juntas;;3;999999972
+oficinas;;3;999999971
+sede del club;;3;999999970
+tienda del club;;3;999999969
+museo del club;;3;999999968
+tour del estadio;;3;999999967
+restaurante;;3;999999966
+cafetería;;3;999999965
+zona VIP;;3;999999964
+palco de honor;;3;999999963
+sky box;palcos VIP;3;999999962
+business seats;;3;999999961
+hospitality;;3;999999960
+catering;;3;999999959
+barras de bar;;3;999999958
+food trucks;;3;999999957
+kioscos;;3;999999956
+puestos de comida;;3;999999955
+tienda de souvenirs;;3;999999954
+merchandising;;3;999999953
+punto de venta de entradas;;3;999999952
+carnés de socio;;3;999999951
+código QR;;3;999999950
+entrada digital;;3;999999949
+app del club;;3;999999948
+control de acceso;;3;999999947
+arco detector de metales;;3;999999946
+perros policía;;3;999999945
+antidisturbios;;3;999999944
+policía montada;;3;999999943
+cámaras de seguridad;;3;999999942
+sala de control;;3;999999941
+centro de control;;3;999999940
+puesto de mando;;3;999999939
+CCTV;;3;999999938
+megáfono;;3;999999937
+salidas de emergencia;;3;999999936
+extintores;;3;999999935
+desfibrilador;;3;999999934
+camillas;;3;999999933
+voluntarios de Cruz Roja;Cruz Roja;3;999999932
+protección civil;;3;999999931
+bomberos;;3;999999930
+socorristas;;3;999999929
+sanitarios;;3;999999928
+médicos;;3;999999927
+técnicos;;3;999999926
+utileros;;3;999999925
+auxiliares;;3;999999924
+delegado de campo;;3;999999923
+delegado del partido;;3;999999922
+comisario;;3;999999921
+observador arbitral;;3;999999920
+inspector;;3;999999919
+directivos;;3;999999918
+consejeros;;3;999999917
+alcalde;;3;999999916
+autoridades;;3;999999915
+reyes;;3;999999914
+famosos;;3;999999913
+celebridades;;4;1000000000
+cantantes;;4;999999999
+concierto;;4;999999998
+escenario;;4;999999997
+conciertos;;4;999999996
+artistas;;4;999999995
+DJ;;4;999999994
+animadoras;cheerleaders;4;999999993
+mascota del club;;4;999999992
+grada joven;;4;999999991
+curva;;4;999999990
+grada de pie;;4;999999989
+safe standing;;4;999999988
+vallas;;4;999999987
+foso;;4;999999986
+red de protección;;4;999999985
+redes antiobjetos;;4;999999984
+malla;;4;999999983
+alambrada;;4;999999982
+mampara;;4;999999981
+metacrilato;;4;999999980
+banquillos con calefacción;;4;999999979
+asientos calefactados;;4;999999978
+mantas;;4;999999977
+chubasquero;;4;999999976
+paraguas;;4;999999975
+ponchos;;4;999999974
+grada de sombra;;4;999999973
+grada de sol;;4;999999972
+marcadores electrónicos;;4;999999971
+reloj del estadio;;4;999999970
+cuenta atrás;;4;999999969
+iluminación LED;;4;999999968
+focos LED;;4;999999967
+torres de iluminación;;4;999999966
+torre de focos;;4;999999965
+mástil;;4;999999964
+banderas en mástil;;4;999999963
+bandera de la UEFA;;4;999999962
+bandera de la LaLiga;;4;999999961
+banderín de LaLiga;;4;999999960
+himno de la Champions;;4;999999959
+himno del club;;4;999999958
+minuto de silencio;;4;999999957
+homenaje;;4;999999956
+crespón negro;;4;999999955
+brazalete negro;;4;999999954
+pasillo de honor;;4;999999953
+saque de honor;;4;999999952
+sorteo de campos;;4;999999951
+foto de equipo;;4;999999950
+saludo;;4;999999949
+niños de la mano;niños acompañantes;4;999999948
+escoltas;;4;999999947
+abanderados;;4;999999946
+gaiteros;;4;999999945
+banda de música;;4;999999944
+charanga;;4;999999943
+fuegos artificiales;;4;999999942
+pirotecnia;;4;999999941
+confeti;;4;999999940
+serpentinas;;4;999999939
+globos;;4;999999938
+papel higiénico;;4;999999937
+almohadillas;;4;999999936
+mecheros;;4;999999935
+botellas;;4;999999934
+monedas;;4;999999933
+objetos lanzados;;4;999999932
+pancarta gigante;;4;999999931
+lona gigante;;4;999999930
+tifo gigante;;4;999999929
+mosaico de cartulinas;;4;999999928
+cartulinas;;4;999999927
+bufanda al viento;;4;999999926
+palmas;;4;999999925
+cánticos de la afición;;4;999999924
+himnos;;4;999999923
+coreografía;;4;999999922
+ola mexicana;;4;999999921
+hinchas radicales;;4;999999920
+barras bravas;;4;999999919
+capos;;4;999999918
+megáfono de capo;;4;999999917
+tambor de la grada;;4;999999916
+trompeta;;4;999999915
+bocina de aire;;4;999999914
+vuvuzela;;4;999999913
+matasuegras;;5;1000000000
+carraca;;5;999999999
+silbatos;;5;999999998
+pitada;;5;999999997
+abucheos;;5;999999996
+insultos;;5;999999995
+ovación;;5;999999994
+gritos de gol;;5;999999993
+celebración;;5;999999992
+gol del equipo;;5;999999991
+remontada;;5;999999990
+penaltis;;5;999999989
+tanda de penaltis;;5;999999988
+prórroga;;5;999999987
+descanso;;5;999999986
+minuto 90;;5;999999985
+tiempo de descuento;;5;999999984
+añadido;;5;999999983
+alineación;;5;999999982
+once inicial;;5;999999981
+convocatoria;;5;999999980
+hoja de alineaciones;;5;999999979
+acta del partido;;5;999999978
+cartel del partido;;5;999999977
+programa del partido;;5;999999976
+revista del club;;5;999999975
+pizarra táctica;;5;999999974
+tablet del entrenador;;5;999999973
+cámara táctica;;5;999999972
+analistas;;5;999999971
+ojeadores;;5;999999970
+representantes;;5;999999969
+agentes;;5;999999968
+periodistas deportivos;;5;999999967
+radio;radios;5;999999966
+transistor;;5;999999965
+auriculares;;5;999999964
+retransmisión;;5;999999963
+narrador;;5;999999962
+comentarista;;5;999999961
+rueda de prensa;;5;999999960
+photocall;;5;999999959
+micrófonos;;5;999999958
+alcachofas;;5;999999957
+trípodes;;5;999999956
+focos de televisión;;5;999999955
+cámara lenta;;5;999999954
+repetición;;5;999999953
+VAR room;sala VOR;5;999999952
+monitor del VAR;;5;999999951
+pantalla del VAR;;5;999999950
+césped híbrido;;5;999999949
+lámparas de crecimiento;lámparas para el césped;5;999999948
+riego;;5;999999947
+drenaje;;5;999999946
+calefacción del césped;;5;999999945
+rodillo;;5;999999944
+máquina de pintar líneas;;5;999999943
+cal;;5;999999942
+pintura blanca;;5;999999941
+tepes;;5;999999940
+parches de césped;;5;999999939
+red de portería;;5;999999938
+ganchos;;5;999999937
+anclajes;;5;999999936
+porterías portátiles;;5;999999935
+banquillo cubierto;;5;999999934
+cubierta retráctil;techo retráctil;5;999999933
+pantalla 360;;5;999999932
+marcador 360;;5;999999931
+pasarelas;;5;999999930
+ascensores;;5;999999929
+escaleras mecánicas;;5;999999928
+rampas;;5;999999927
+accesos para minusválidos;accesibilidad;5;999999926
+plazas reservadas;;5;999999925
+grada de discapacitados;;5;999999924
+lavabos;;5;999999923
+urinarios;;5;999999922
+fuentes de agua;;5;999999921
+máquinas expendedoras;;5;999999920
+cajeros automáticos;;5;999999919
+consigna;;5;999999918
+guardarropa;;5;999999917
+objetos perdidos;;5;999999916
+información;;5;999999915
+taquilla de devoluciones;;5;999999914
+punto de atención al socio;;5;999999913
