@@ -1,0 +1,212 @@
+respuesta;alias;nivel;orden_a_mano
+caballo;caballos|yegua|yeguas|potro|potra|potros|corcel|jaca|rocín|penco|jamelgo|semental|potranca|caballito;1;1000000000
+burro;burros|asno|asnos|borrico|pollino|burra|burrito|jumento;1;999999999
+camello;camellos;1;999999998
+elefante;elefantes;1;999999997
+dromedario;dromedarios;1;999999996
+mula;mulo|mulas|acémila;1;999999995
+poni;pony|poney|ponis|ponys;1;999999994
+avestruz;avestruces;1;999999993
+llama;llamas;1;999999992
+toro;toros;2;1000000000
+yak;yaks|yac;2;999999999
+búfalo;búfalos|búfalo de agua;2;999999998
+reno;renos|caribú;2;999999997
+delfín;delfines;2;999999996
+tortuga gigante;tortuga de Galápagos|tortuga;2;999999995
+cebra;cebras;2;999999994
+buey;bueyes;2;999999993
+vaca;vacas;2;999999992
+perro;perros;2;999999991
+cabra;cabras;2;999999990
+oveja;ovejas;2;999999989
+carabao;;2;999999988
+cebú;;2;999999987
+camello bactriano;bactriano;2;999999986
+elefante asiático;elefante indio;2;999999985
+elefante africano;;2;999999984
+caballo árabe;árabe;2;999999983
+caballo andaluz;pura raza española|PRE;2;999999982
+purasangre;purasangre inglés;2;999999981
+frisón;caballo frisón;2;999999980
+percherón;;2;999999979
+mustang;;2;999999978
+appaloosa;apalusa;2;999999977
+cuarto de milla;quarter horse;2;999999976
+poni shetland;shetland;2;999999975
+lipizano;;2;999999974
+lusitano;;2;999999973
+cartujano;;2;999999972
+asturcón;;2;999999971
+pottoka;potoka;2;999999970
+caballo de carreras;;2;999999969
+caballo de tiro;;2;999999968
+mulo de carga;;2;999999967
+burro de carga;;2;999999966
+alpaca;;2;999999965
+burdégano;;3;1000000000
+garañón;;3;999999999
+onagro;;3;999999998
+kiang;;3;999999997
+hemión;asno salvaje asiático;3;999999996
+burro zamorano-leonés;zamorano-leonés;3;999999995
+burro catalán;asno catalán;3;999999994
+burro andaluz;asno andaluz;3;999999993
+burro majorero;majorero;3;999999992
+burro mallorquín;;3;999999991
+asno de las Encartaciones;;3;999999990
+baudet du Poitou;burro de Poitou;3;999999989
+caballo islandés;islandés;3;999999988
+haflinger;;3;999999987
+fiordo;caballo de los fiordos|fjord;3;999999986
+connemara;;3;999999985
+poni galés;welsh;3;999999984
+dartmoor;;3;999999983
+exmoor;;3;999999982
+new forest;;3;999999981
+highland;;3;999999980
+irish cob;cob irlandés;3;999999979
+gypsy cob;tinker;3;999999978
+cob;;3;999999977
+clydesdale;;3;999999976
+shire;;3;999999975
+suffolk punch;;3;999999974
+bretón;caballo bretón;3;999999973
+ardenés;;3;999999972
+belga;caballo belga|brabante;3;999999971
+hannoveriano;;3;999999970
+holsteiner;;3;999999969
+trakehner;;3;999999968
+oldenburgo;;3;999999967
+westfaliano;;3;999999966
+KWPN;caballo holandés|caballo de deporte holandés;3;999999965
+silla francés;selle français;3;999999964
+hackney;;3;999999963
+morgan;;3;999999962
+paint horse;paint;3;999999961
+pinto;;3;999999960
+palomino;;3;999999959
+trotón;standardbred;3;999999958
+trotón francés;;3;999999957
+anglo-árabe;;3;999999956
+hispano-árabe;;3;999999955
+menorquín;caballo menorquín;3;999999954
+mallorquín;caballo mallorquín;3;999999953
+losino;;3;999999952
+monchino;;3;999999951
+jaca navarra;;3;999999950
+burguete;;3;999999949
+pura raza gallega;caballo gallego;3;999999948
+marismeño;;3;999999947
+retuertas;;3;999999946
+hispano-bretón;;3;999999945
+camargués;caballo de la Camarga;3;999999944
+kladruber;;3;999999943
+knabstrupper;;3;999999942
+noriker;;3;999999941
+akhal-teke;;3;999999940
+marwari;;3;999999939
+criollo;caballo criollo;3;999999938
+paso peruano;caballo de paso peruano;3;999999937
+paso fino;;3;999999936
+mangalarga;;3;999999935
+tennessee walker;;3;999999934
+saddlebred;;3;999999933
+sorraia;;3;999999932
+garrano;;3;999999931
+kathiawari;;4;1000000000
+caballo mongol;mongol;4;999999999
+caballo bashkir;;4;999999998
+caballo yakuto;;4;999999997
+caballo kazajo;;4;999999996
+caballo turcomano;;4;999999995
+caballo barb;berberisco;4;999999994
+caballo andaluz cartujano;;4;999999993
+caballo azteca;azteca;4;999999992
+caballo campolina;;4;999999991
+caballo crioulo;;4;999999990
+caballo chilote;;4;999999989
+caballo chileno;corralero;4;999999988
+caballo costarricense de paso;;4;999999987
+caballo de paso colombiano;;4;999999986
+caballo marchador;;4;999999985
+falabella;;4;999999984
+poni de las Landas;;4;999999983
+poni de Fell;fell;4;999999982
+dales;;4;999999981
+eriskay;;4;999999980
+poni de Java;;4;999999979
+poni de Timor;;4;999999978
+poni de Sumba;;4;999999977
+poni de Bali;;4;999999976
+brumby;;4;999999975
+caballo salvaje;;4;999999974
+potro salvaje;;4;999999973
+caballo cimarrón;;4;999999972
+caballo de polo;;4;999999971
+caballo de salto;;4;999999970
+caballo de doma;;4;999999969
+caballo vaquero;;4;999999968
+caballo de rejoneo;;4;999999967
+caballo de picador;;4;999999966
+caballo de la Guardia Real;;4;999999965
+caballo de policía;;4;999999964
+dromedario de carreras;;4;999999963
+camello de carreras;;4;999999962
+mehari;;4;999999961
+camello salvaje;;4;999999960
+híbrido de camello;tulu;4;999999959
+elefante de Sri Lanka;;4;999999958
+elefante de Sumatra;;4;999999957
+elefante tailandés;;4;999999956
+elefante de Borneo;;4;999999955
+búfalo asiático;;4;999999954
+búfalo murrah;;4;999999953
+yak doméstico;;4;999999952
+dzo;dzomo;4;999999951
+reno doméstico;;4;999999950
+reno de Laponia;;4;999999949
+vaca suiza;;4;999999948
+toro bravo;;4;999999947
+toro de rodeo;;4;999999946
+buey de tiro;;4;999999945
+cebú brahman;brahman;4;999999944
+banteng;;4;999999943
+gayal;mithun;4;999999942
+guanaco;;4;999999941
+llama de carga;;4;999999940
+avestruz de carreras;;5;1000000000
+avestruz de Oudtshoorn;;5;999999999
+ñandú;;5;999999998
+emú;;5;999999997
+tortuga de Aldabra;;5;999999996
+gran danés;;5;999999995
+terranova;;5;999999994
+san bernardo;;5;999999993
+mastín;;5;999999992
+cerdo;cerdos|chancho;5;999999991
+carnero;;5;999999990
+macho cabrío;;5;999999989
+poni de Shetland miniatura;;5;999999988
+mula de montaña;;5;999999987
+mula de silla;;5;999999986
+macho;macho mular;5;999999985
+mula andaluza;;5;999999984
+mula de Poitou;;5;999999983
+burdégana;;5;999999982
+asno somalí;asno salvaje africano;5;999999981
+zebroide;cebrasno|cebrallo;5;999999980
+zorse;;5;999999979
+Rocinante;;5;999999978
+Babieca;;5;999999977
+Bucéfalo;;5;999999976
+Platero;;5;999999975
+Marengo;;5;999999974
+Tornado;;5;999999973
+Spirit;;5;999999972
+Jolly Jumper;;5;999999971
+Artax;;5;999999970
+Silver;;5;999999969
+Trigger;;5;999999968
+Secretariat;;5;999999967
+Seabiscuit;;5;999999966

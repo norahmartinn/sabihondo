@@ -1,0 +1,322 @@
+respuesta;alias;nivel;orden_a_mano
+despertador;despertadores|reloj despertador;1;1000000000
+móvil;teléfono móvil|teléfono|smartphone|celular|iPhone;1;999999999
+coche;coches|automóvil|auto;1;999999998
+casa;casas|vivienda|hogar;1;999999997
+reloj;relojes|reloj de pulsera;1;999999996
+banco;bancos|sucursal;1;999999995
+tienda;tiendas;1;999999994
+joyería;joyerias;1;999999993
+reloj inteligente;smartwatch|Apple Watch;1;999999992
+edificio;edificios;1;999999991
+microondas;;1;999999990
+horno;;1;999999989
+museo;museos;1;999999988
+moto;motocicleta|motos;2;1000000000
+furgoneta;furgonetas;2;999999999
+camión;;2;999999998
+oficina;oficinas;2;999999997
+piso;pisos;2;999999996
+chalet;chalé;2;999999995
+local;locales;2;999999994
+comercio;comercios;2;999999993
+supermercado;super;2;999999992
+centro comercial;;2;999999991
+gasolinera;;2;999999990
+cajero automático;cajero;2;999999989
+caja fuerte;caja de seguridad;2;999999988
+farmacia;;2;999999987
+galería de arte;;2;999999986
+almacén;;2;999999985
+fábrica;;2;999999984
+nave industrial;;2;999999983
+garaje;;2;999999982
+parking;aparcamiento;2;999999981
+colegio;escuela;2;999999980
+hospital;;2;999999979
+aeropuerto;;2;999999978
+avión;;2;999999977
+tren;;2;999999976
+barco;;2;999999975
+nevera;frigorífico|frigo;2;999999974
+congelador;;2;999999973
+detector de humo;alarma de incendios|detector de incendios;2;999999972
+temporizador;;2;999999971
+tablet;tableta|iPad;2;999999970
+ordenador;ordenador portátil|portátil;2;999999969
+Alexa;altavoz inteligente|Google Home;2;999999968
+puerta;puertas;2;999999967
+ventana;;2;999999966
+bicicleta;bici;2;999999965
+patinete eléctrico;patinete;2;999999964
+autocaravana;caravana;2;999999963
+yate;;2;999999962
+cárcel;prisión;2;999999961
+comisaría;;2;999999960
+cuartel;;2;999999959
+base militar;;2;999999958
+central nuclear;;2;999999957
+ascensor;;2;999999956
+salida de emergencia;puerta de emergencia;2;999999955
+ropa;ropa de las tiendas|etiqueta antirrobo|chip de la ropa;2;999999954
+lavavajillas;;2;999999953
+lavadora;;2;999999952
+secadora;;2;999999951
+monitor de bebé;vigilabebés|escuchabebés;2;999999950
+reloj digital;;2;999999949
+radio despertador;radio reloj;2;999999948
+cocina de inducción;vitrocerámica;2;999999947
+Thermomix;;2;999999946
+freidora de aire;;2;999999945
+olla programable;;2;999999944
+embajada;;2;999999943
+Palacio Real;;2;999999942
+caja registradora;;2;999999941
+biblioteca;;2;999999940
+instituto;;2;999999939
+universidad;;2;999999938
+ayuntamiento;;2;999999937
+Congreso;;2;999999936
+gimnasio;;2;999999935
+discoteca;;2;999999934
+hotel;;2;999999933
+consulta;;2;999999932
+pulsera de actividad;Fitbit|Xiaomi Band;2;999999931
+Casio;;2;999999930
+Securitas Direct;Verisure;2;999999929
+Prosegur;;2;999999928
+ADT;;2;999999927
+detector de monóxido;detector de monóxido de carbono;3;1000000000
+detector de gas;;3;999999999
+sensor de movimiento;;3;999999998
+cámara de seguridad;;3;999999997
+monitor cardíaco;monitor de constantes|monitor;3;999999996
+respirador;;3;999999995
+bomba de insulina;;3;999999994
+medidor de glucosa;sensor de glucosa;3;999999993
+pastillero electrónico;;3;999999992
+incubadora;;3;999999991
+bomba de infusión;;3;999999990
+pulsioxímetro;;3;999999989
+máquina de diálisis;;3;999999988
+UCI;;3;999999987
+quirófano;;3;999999986
+cafetera programable;;3;999999985
+termómetro de cocina;;3;999999984
+termómetro de carne;;3;999999983
+cinturón de seguridad;;3;999999982
+sensor de aparcamiento;sensores de aparcamiento;3;999999981
+camión de transporte;;3;999999980
+furgón blindado;;3;999999979
+cámara acorazada;;3;999999978
+vitrina;;3;999999977
+cuadro;cuadros;3;999999976
+joyas;;3;999999975
+escaparate;;3;999999974
+submarino;;3;999999973
+nave espacial;;3;999999972
+estación espacial;;3;999999971
+cohete;;3;999999970
+búnker;;3;999999969
+piscina;alarma de piscina;3;999999968
+arco de seguridad;detector de metales;3;999999967
+antena antihurto;arco antirrobo|arco de la tienda;3;999999966
+candado con alarma;candado;3;999999965
+cadena de bici;;3;999999964
+maleta inteligente;maleta;3;999999963
+localizador de llaves;;3;999999962
+sensor de inundación;detector de agua|sensor de fugas;3;999999961
+cámara frigorífica;;3;999999960
+medidor de CO2;;3;999999959
+ordenador de buceo;;3;999999958
+variómetro;;3;999999957
+altímetro;;3;999999956
+busca;buscapersonas;3;999999955
+recordatorio;;3;999999954
+calendario;;3;999999953
+agenda electrónica;;3;999999952
+app de reloj;aplicación de reloj;3;999999951
+Google Calendar;;3;999999950
+Outlook;;3;999999949
+termostato;;3;999999948
+caldera;;3;999999947
+purificador de aire;;3;999999946
+trastero;;3;999999945
+nave;;3;999999944
+invernadero;;3;999999943
+granja;;3;999999942
+vehículo;;3;999999941
+autobús;;3;999999940
+metro;;3;999999939
+tranvía;;3;999999938
+avioneta;;3;999999937
+helicóptero;;3;999999936
+velero;;3;999999935
+lancha;;3;999999934
+centro de datos;CPD;3;999999933
+servidor;;3;999999932
+sala de servidores;;3;999999931
+estudio de grabación;;3;999999930
+plató;;3;999999929
+teatro;;3;999999928
+cine;;3;999999927
+iglesia;;3;999999926
+catedral;;3;999999925
+tienda de móviles;;3;999999924
+tienda de electrónica;;3;999999923
+concesionario;;3;999999922
+estanco;;3;999999921
+administración de lotería;;3;999999920
+casa de empeños;;3;999999919
+Cash Converters;;3;999999918
+gasolinera 24 horas;;3;999999917
+reloj Casio calculadora;;3;999999916
+detector de fatiga;;4;1000000000
+alerta de cambio de carril;;4;999999999
+asistente de frenada;;4;999999998
+sensor de ángulo muerto;;4;999999997
+cuadro de mandos;salpicadero;4;999999996
+inmovilizador;;4;999999995
+mando del coche;llave del coche;4;999999994
+llave con alarma;;4;999999993
+cerradura inteligente;;4;999999992
+timbre inteligente;videoportero;4;999999991
+Ring;;4;999999990
+Nest;;4;999999989
+Ajax;;4;999999988
+Somfy;;4;999999987
+Tyco;;4;999999986
+Blaupunkt;;4;999999985
+Hikvision;;4;999999984
+Ezviz;;4;999999983
+Movistar Prosegur Alarmas;;4;999999982
+Sector Alarm;;4;999999981
+central de alarmas;centralita de alarma|panel de alarma|teclado de alarma;4;999999980
+sirena exterior;;4;999999979
+contacto magnético;;4;999999978
+barrera de infrarrojos;;4;999999977
+botón del pánico;pulsador de pánico;4;999999976
+teleasistencia;botón de teleasistencia|pulsera de teleasistencia;4;999999975
+colgante de teleasistencia;;4;999999974
+collar GPS;;4;999999973
+GPS del perro;;4;999999972
+reloj para niños;reloj GPS para niños;4;999999971
+reloj para mayores;;4;999999970
+pulsera para mayores;;4;999999969
+desfibrilador;DEA;4;999999968
+montacargas;;4;999999967
+puerta automática;;4;999999966
+puerta de garaje;;4;999999965
+barrera de parking;;4;999999964
+torno de acceso;tornos;4;999999963
+control de acceso;;4;999999962
+cámara térmica;;4;999999961
+sensor de temperatura;;4;999999960
+data logger;;4;999999959
+nevera de vacunas;;4;999999958
+banco de sangre;;4;999999957
+laboratorio;;4;999999956
+farmacia de guardia;;4;999999955
+planta química;;4;999999954
+refinería;;4;999999953
+presa;;4;999999952
+central térmica;;4;999999951
+subestación eléctrica;;4;999999950
+torre de control;;4;999999949
+avión de pasajeros;;4;999999948
+cabina del avión;;4;999999947
+cabina del tren;;4;999999946
+locomotora;;4;999999945
+vagón;;4;999999944
+freno de emergencia;;4;999999943
+ferry;;4;999999942
+crucero;;4;999999941
+buque;;4;999999940
+petrolero;;4;999999939
+plataforma petrolífera;;4;999999938
+mina;;4;999999937
+túnel;;4;999999936
+puente levadizo;;4;999999935
+paso a nivel;;4;999999934
+ordenador de a bordo;;4;999999933
+GPS;;4;999999932
+navegador del coche;;4;999999931
+Tom Tom;;4;999999930
+Garmin;;4;999999929
+Polar;;4;999999928
+Suunto;;4;999999927
+Amazfit;;4;999999926
+Huawei Watch;;4;999999925
+Galaxy Watch;;4;999999924
+Pixel Watch;;4;999999923
+Mi Band;;4;999999922
+Tamagotchi;;5;1000000000
+temporizador de cocina;reloj de cocina|minutero;5;999999999
+temporizador de huevos;;5;999999998
+cronógrafo;;5;999999997
+reloj de buceo;;5;999999996
+reloj de alarma de viaje;despertador de viaje;5;999999995
+despertador de luz;despertador con luz;5;999999994
+despertador vibrador;;5;999999993
+almohada vibradora;;5;999999992
+despertador con ruedas;Clocky;5;999999991
+despertador de agujas;;5;999999990
+despertador de campanas;;5;999999989
+radio CD;;5;999999988
+minicadena;;5;999999987
+equipo de música;;5;999999986
+SAI;;5;999999985
+estación meteorológica;;5;999999984
+sismógrafo;;5;999999983
+sismómetro;;5;999999982
+sistema de alerta temprana;;5;999999981
+sirena de tsunami;;5;999999980
+alarma antiaérea;;5;999999979
+estación de bomberos;parque de bomberos;5;999999978
+centralita;;5;999999977
+cuartel de la Guardia Civil;;5;999999976
+Pentágono;;5;999999975
+Casa Blanca;;5;999999974
+Banco de España;;5;999999973
+Fábrica de Moneda y Timbre;;5;999999972
+casino;;5;999999971
+joyería Tous;;5;999999970
+Museo del Prado;Prado;5;999999969
+Louvre;;5;999999968
+galería;;5;999999967
+sala de exposiciones;;5;999999966
+archivo;;5;999999965
+notaría;;5;999999964
+despacho de abogados;;5;999999963
+clínica;;5;999999962
+residencia de ancianos;;5;999999961
+guardería;;5;999999960
+nave de un polígono;;5;999999959
+barco pesquero;;5;999999958
+embarcación;;5;999999957
+moto de agua;;5;999999956
+quad;;5;999999955
+remolque;;5;999999954
+contenedor marítimo;;5;999999953
+camión frigorífico;;5;999999952
+cisterna;;5;999999951
+tanque;;5;999999950
+caza;avión de combate;5;999999949
+carro de combate;;5;999999948
+sensor de vibración;;5;999999947
+sensor de rotura de cristal;;5;999999946
+detector de presencia;;5;999999945
+detector volumétrico;;5;999999944
+fotodetector;;5;999999943
+cámara con detección de movimiento;;5;999999942
+mirilla digital;;5;999999941
+cerrojo inteligente;;5;999999940
+enchufe inteligente;;5;999999939
+tensiómetro;;5;999999938
+termómetro digital;;5;999999937
+glucómetro;;5;999999936
+holter;;5;999999935
+marcapasos;;5;999999934
+monitor de apnea;;5;999999933
+CPAP;;5;999999932
+máquina de oxígeno;concentrador de oxígeno;5;999999931

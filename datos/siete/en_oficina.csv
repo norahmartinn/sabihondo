@@ -1,0 +1,450 @@
+respuesta;alias;nivel;orden_a_mano
+ordenador;ordenadores|PC|computadora|computador;1;1000000000
+mesa;mesas|escritorio|escritorios;1;999999999
+silla;sillas;1;999999998
+impresora;impresoras;1;999999997
+teléfono;teléfonos;1;999999996
+papel;papeles|folios|folio;1;999999995
+bolígrafo;boli|bolis|bolígrafos|lapicero;1;999999994
+grapadora;grapadoras;1;999999993
+jefe;jefes|jefa;1;999999992
+compañeros;compañero|compañeras|trabajadores|empleados|gente;1;999999991
+café;cafetera|máquina de café;1;999999990
+archivador;archivadores;1;999999989
+portátil;ordenador portátil|portátiles|laptop;1;999999988
+fotocopiadora;fotocopiadoras|fotocopias;1;999999987
+pantalla;monitor|pantallas|monitores;1;999999986
+teclado;teclados;2;1000000000
+ratón;ratones|mouse;2;999999999
+lápiz;lápices;2;999999998
+goma;goma de borrar;2;999999997
+sacapuntas;;2;999999996
+clips;clip;2;999999995
+carpetas;carpeta;2;999999994
+post-it;post-its|pósit|pósits;2;999999993
+calendario;;2;999999992
+agenda;;2;999999991
+calculadora;;2;999999990
+tijeras;;2;999999989
+cinta adhesiva;celo|cello|fixo;2;999999988
+subrayador;fluorescente|fosforito|marcador;2;999999987
+rotulador;rotuladores;2;999999986
+pizarra;pizarra blanca|pizarras;2;999999985
+sala de reuniones;;2;999999984
+reuniones;reunión;2;999999983
+proyector;;2;999999982
+ascensor;;2;999999981
+recepción;recepcionista;2;999999980
+cafetería;;2;999999979
+office;cocina;2;999999978
+microondas;;2;999999977
+nevera;frigorífico;2;999999976
+fuente de agua;dispensador de agua|agua;2;999999975
+máquina expendedora;vending|máquina de vending;2;999999974
+baño;aseo|servicio;2;999999973
+plantas;planta;2;999999972
+papelera;papeleras;2;999999971
+trituradora de papel;destructora de papel|trituradora|destructora;2;999999970
+escáner;;2;999999969
+fax;;2;999999968
+flexo;lámpara;2;999999967
+estantería;estanterías;2;999999966
+armario;armarios;2;999999965
+cajonera;cajones;2;999999964
+perchero;;2;999999963
+aire acondicionado;aire;2;999999962
+calefacción;;2;999999961
+ventanas;;2;999999960
+persianas;;2;999999959
+moqueta;;2;999999958
+cubículos;cubículo;2;999999957
+mampara;;2;999999956
+despacho;despachos;2;999999955
+becario;becarios|becaria;2;999999954
+secretaria;secretario;2;999999953
+contable;;2;999999952
+informático;;2;999999951
+limpiadora;limpieza;2;999999950
+conserje;;2;999999949
+seguridad;vigilante;2;999999948
+tarjeta de acceso;;2;999999947
+fichaje;máquina de fichar|fichar;2;999999946
+wifi;;2;999999945
+router;;2;999999944
+servidor;;2;999999943
+cables;;2;999999942
+regleta;;2;999999941
+enchufe;enchufes;2;999999940
+auriculares;cascos;2;999999939
+webcam;cámara;2;999999938
+sello;;2;999999937
+sobres;;2;999999936
+cartas;;2;999999935
+facturas;;2;999999934
+documentos;;2;999999933
+informes;;2;999999932
+expedientes;;2;999999931
+correo;;2;999999930
+cuaderno;libreta|libretas;2;999999929
+bloc de notas;bloc;2;999999928
+taza;tazas;2;999999927
+botella de agua;;2;999999926
+fotos;;2;999999925
+alfombrilla;;2;999999924
+reposapiés;;2;999999923
+estrés;;2;999999922
+ordenador de sobremesa;;2;999999921
+móvil de empresa;;2;999999920
+tablón de anuncios;;2;999999919
+horario;;2;999999918
+grapas;;3;1000000000
+quitagrapas;;3;999999999
+chinchetas;;3;999999998
+corcho;;3;999999997
+pinzas;;3;999999996
+gomas elásticas;gomillas|gomas;3;999999995
+perforadora;taladradora|agujereadora;3;999999994
+plastificadora;;3;999999993
+encuadernadora;;3;999999992
+guillotina;;3;999999991
+etiquetadora;;3;999999990
+etiquetas;;3;999999989
+típex;corrector|Tippex;3;999999988
+pegamento;cola|barra de pegamento|Pritt;3;999999987
+regla;;3;999999986
+cúter;cutter;3;999999985
+abrecartas;;3;999999984
+portalápices;cubilete|bote de lápices;3;999999983
+bandeja de documentos;bandeja;3;999999982
+separadores;;3;999999981
+fundas de plástico;fundas;3;999999980
+clasificador;;3;999999979
+archivador AZ;;3;999999978
+carpetas colgantes;;3;999999977
+cajas de archivo;;3;999999976
+cajas;;3;999999975
+cartuchos de tinta;tinta|cartucho;3;999999974
+tóner;;3;999999973
+papel reciclado;;3;999999972
+A4;;3;999999971
+rotuladores de pizarra;;3;999999970
+borrador;;3;999999969
+rotafolios;papelógrafo;3;999999968
+pantalla de proyección;;3;999999967
+videoconferencia;videollamada;3;999999966
+teléfono fijo;;3;999999965
+centralita;;3;999999964
+extensión;;3;999999963
+auriculares con micrófono;headset|diadema;3;999999962
+silla ergonómica;;3;999999961
+mesa elevable;standing desk;3;999999960
+reposamuñecas;;3;999999959
+elevador de monitor;;3;999999958
+segunda pantalla;doble pantalla;3;999999957
+docking station;dock;3;999999956
+cargador;cargadores;3;999999955
+alargador;alargadera;3;999999954
+bombillas;;3;999999953
+extintor;;3;999999952
+salida de emergencia;;3;999999951
+botiquín;;3;999999950
+cámara de seguridad;cámaras;3;999999949
+torno;tornos;3;999999948
+control de acceso;;3;999999947
+acreditación;tarjeta identificativa;3;999999946
+lanyard;cinta de la tarjeta;3;999999945
+traje;trajes;3;999999944
+corbata;;3;999999943
+recursos humanos;RRHH;3;999999942
+director;directora;3;999999941
+gerente;;3;999999940
+CEO;;3;999999939
+jefe de proyecto;;3;999999938
+administrativo;administrativa;3;999999937
+comercial;;3;999999936
+abogado;;3;999999935
+cliente;clientes;3;999999934
+visitas;;3;999999933
+proveedor;;3;999999932
+mensajero;;3;999999931
+repartidor;;3;999999930
+cartero;;3;999999929
+técnico de mantenimiento;;3;999999928
+cotilleos;chismes|cotilleo;3;999999927
+galletas;;3;999999926
+cumpleaños;;3;999999925
+tarta;;3;999999924
+cena de empresa;;3;999999923
+amigo invisible;;3;999999922
+lotería de Navidad;lotería;3;999999921
+cesta de Navidad;;3;999999920
+Excel;;3;999999919
+Word;;3;999999918
+PowerPoint;;3;999999917
+Outlook;;3;999999916
+Teams;;3;999999915
+Slack;;3;999999914
+Zoom;;3;999999913
+correo electrónico;email|emails|mails;3;999999912
+intranet;;3;999999911
+contraseñas;;3;999999910
+nómina;;3;999999909
+contrato;;3;999999908
+vacaciones;;3;999999907
+horas extra;;3;999999906
+trabajo;;3;999999905
+deadline;plazos;3;999999904
+ruido;;3;999999903
+aburrimiento;;3;999999902
+pausa para el café;descanso;3;999999901
+tuppers;táper|tupper|fiambrera;3;999999900
+comida;;3;999999899
+mesa compartida;;3;999999898
+hot desk;;3;999999897
+open space;espacio abierto;3;999999896
+sujetapapeles;pinza sujetapapeles;4;1000000000
+clip mariposa;;4;999999999
+grapas de colores;;4;999999998
+cajetín;;4;999999997
+archivo muerto;;4;999999996
+archivo;;4;999999995
+sala de archivo;;4;999999994
+biblioteca;;4;999999993
+sala de descanso;;4;999999992
+zona de descanso;;4;999999991
+futbolín;;4;999999990
+ping pong;;4;999999989
+mesa de ping pong;;4;999999988
+sofá;;4;999999987
+puf;pufs;4;999999986
+terraza;;4;999999985
+comedor;;4;999999984
+máquina de agua caliente;;4;999999983
+hervidor;;4;999999982
+tetera;;4;999999981
+té;;4;999999980
+infusiones;;4;999999979
+azucarillos;;4;999999978
+sacarina;;4;999999977
+cucharillas;;4;999999976
+vasos de plástico;;4;999999975
+vasos de papel;;4;999999974
+servilletas;;4;999999973
+máquina de cápsulas;Nespresso;4;999999972
+Dolce Gusto;;4;999999971
+leche;;4;999999970
+galletas María;;4;999999969
+bollería;;4;999999968
+fruta;;4;999999967
+cesta de fruta;;4;999999966
+botellón de agua;;4;999999965
+filtro de agua;;4;999999964
+purificador de aire;;4;999999963
+humidificador;;4;999999962
+ventilador;;4;999999961
+radiador;;4;999999960
+termostato;;4;999999959
+luz fluorescente;fluorescentes;4;999999958
+tubos fluorescentes;;4;999999957
+falso techo;;4;999999956
+suelo técnico;;4;999999955
+columna;;4;999999954
+pilar;;4;999999953
+escalera;;4;999999952
+escalera de incendios;;4;999999951
+puerta cortafuegos;;4;999999950
+detector de humo;;4;999999949
+aspersores;;4;999999948
+cartel de salida;;4;999999947
+plano de evacuación;;4;999999946
+punto de encuentro;;4;999999945
+simulacro;;4;999999944
+delegado de prevención;;4;999999943
+comité de empresa;;4;999999942
+sindicato;;4;999999941
+tablón sindical;;4;999999940
+buzón de sugerencias;;4;999999939
+cuadro;;4;999999938
+cuadros;;4;999999937
+póster;;4;999999936
+reloj de pared;;4;999999935
+reloj;;4;999999934
+calendario de pared;;4;999999933
+planning;planificador;4;999999932
+diagrama de Gantt;;4;999999931
+organigrama;;4;999999930
+KPI;;4;999999929
+objetivos;;4;999999928
+presentación;;4;999999927
+informe trimestral;;4;999999926
+presupuesto;;4;999999925
+albaranes;;4;999999924
+recibos;;4;999999923
+tickets;;4;999999922
+notas de gastos;;4;999999921
+tarjeta de empresa;;4;999999920
+coche de empresa;;4;999999919
+plaza de parking;parking|aparcamiento;4;999999918
+bicicletas;;4;999999917
+aparcabicis;;4;999999916
+taquillas;;4;999999915
+vestuario;;4;999999914
+ducha;;4;999999913
+gimnasio de empresa;;4;999999912
+sala de lactancia;;4;999999911
+enfermería;;4;999999910
+teletrabajo;;4;999999909
+VPN;;4;999999908
+portátil de empresa;;4;999999907
+ticket de soporte;;4;999999906
+help desk;soporte técnico;4;999999905
+impresora atascada;;4;999999904
+papel atascado;;4;999999903
+tinta agotada;;4;999999902
+wifi caído;;4;999999901
+reinicio;;4;999999900
+actualización de Windows;;4;999999899
+Windows;;4;999999898
+Mac;;4;999999897
+ratón inalámbrico;;4;999999896
+teclado inalámbrico;;4;999999895
+USB;pendrive|pincho;4;999999894
+disco duro;;4;999999893
+nube;;4;999999892
+Google Drive;;4;999999891
+Dropbox;;4;999999890
+SharePoint;;4;999999889
+OneDrive;;4;999999888
+Jira;;4;999999887
+Trello;;4;999999886
+Asana;;4;999999885
+Notion;;4;999999884
+SAP;;4;999999883
+ERP;;4;999999882
+CRM;;4;999999881
+grapadora de brazo largo;;5;1000000000
+grapadora eléctrica;;5;999999999
+perforadora de cuatro agujeros;;5;999999998
+sacapuntas eléctrico;;5;999999997
+guillotina de palanca;;5;999999996
+cizalla;;5;999999995
+cortadora de papel;;5;999999994
+plegadora;;5;999999993
+ensobradora;;5;999999992
+franqueadora;;5;999999991
+báscula de cartas;;5;999999990
+sellos de correos;;5;999999989
+tampón de tinta;;5;999999988
+sello de caucho;;5;999999987
+fechador;;5;999999986
+numerador;;5;999999985
+máquina de escribir;;5;999999984
+papel carbón;papel de calco;5;999999983
+papel continuo;;5;999999982
+papel de fax;;5;999999981
+dictáfono;;5;999999980
+grabadora;;5;999999979
+intercomunicador;;5;999999978
+interfono;;5;999999977
+telefonista;;5;999999976
+operadora;;5;999999975
+recepcionista virtual;;5;999999974
+mostrador;;5;999999973
+libro de visitas;;5;999999972
+registro de entradas;;5;999999971
+pase de visitante;;5;999999970
+tarjeta de visita;tarjetas de visita;5;999999969
+tarjetero;;5;999999968
+Rolodex;;5;999999967
+agenda de contactos;;5;999999966
+directorio;;5;999999965
+listín telefónico;;5;999999964
+pizarra de corcho;;5;999999963
+pizarra magnética;;5;999999962
+imanes;;5;999999961
+chinchetas de colores;;5;999999960
+banderitas adhesivas;;5;999999959
+marcapáginas;;5;999999958
+dossier;;5;999999957
+portafolios;portafolio;5;999999956
+carpeta de anillas;anillas;5;999999955
+carpeta con gomas;;5;999999954
+carpeta de proyectos;;5;999999953
+subcarpetas;;5;999999952
+índice;;5;999999951
+fichas;;5;999999950
+fichero;;5;999999949
+archivo de fichas;;5;999999948
+kárdex;;5;999999947
+cajón con llave;;5;999999946
+llave del despacho;;5;999999945
+caja fuerte;;5;999999944
+caja de caudales;;5;999999943
+caja chica;;5;999999942
+talonario;;5;999999941
+cheques;;5;999999940
+pagarés;;5;999999939
+libro de cuentas;;5;999999938
+libro diario;;5;999999937
+balance;;5;999999936
+cuenta de resultados;;5;999999935
+auditoría;;5;999999934
+auditor;;5;999999933
+asesor fiscal;;5;999999932
+gestor;;5;999999931
+gestoría;;5;999999930
+procurador;;5;999999929
+jefe de departamento;;5;999999928
+subdirector;;5;999999927
+mando intermedio;;5;999999926
+coordinador;;5;999999925
+analista;;5;999999924
+consultor;;5;999999923
+programador;;5;999999922
+desarrollador;;5;999999921
+diseñador;;5;999999920
+community manager;;5;999999919
+responsable de marketing;;5;999999918
+telefonista de centralita;;5;999999917
+ordenanza;;5;999999916
+botones;;5;999999915
+chófer;;5;999999914
+mantenimiento;;5;999999913
+empresa de limpieza;;5;999999912
+fumigación;;5;999999911
+fotocopiadora multifunción;multifunción;5;999999910
+plotter;;5;999999909
+impresora 3D;;5;999999908
+trituradora industrial;;5;999999907
+contenedor de reciclaje de papel;contenedor de papel;5;999999906
+papelera de reciclaje;;5;999999905
+pila de papeles;;5;999999904
+montaña de papeles;;5;999999903
+pila de expedientes;;5;999999902
+café frío;;5;999999901
+café de máquina;;5;999999900
+olor a café;;5;999999899
+tupper en el microondas;;5;999999898
+cola del microondas;;5;999999897
+cumpleaños con tarta;;5;999999896
+globos de cumpleaños;;5;999999895
+tarjeta de felicitación;;5;999999894
+regalo de despedida;;5;999999893
+despedida;;5;999999892
+jubilación;;5;999999891
+cena de Navidad;;5;999999890
+comida de Navidad;;5;999999889
+afterwork;;5;999999888
+viernes casual;;5;999999887
+dress code;;5;999999886
+uniforme;;5;999999885
+americana;;5;999999884
+camisa;;5;999999883
+tacones;;5;999999882
+zapatos;;5;999999881
+mocasines;;5;999999880
+maletín;;5;999999879
+mochila;;5;999999878
+bolso;;5;999999877
+paraguas;;5;999999876
+paragüero;;5;999999875
