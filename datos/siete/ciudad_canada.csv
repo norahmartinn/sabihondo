@@ -1,0 +1,363 @@
+respuesta;alias;nivel;orden_a_mano
+Toronto;;1;1000000000
+Montreal;;1;999999999
+Vancouver;;1;999999998
+Ottawa;Otawa;1;999999997
+Quebec;Ciudad de Quebec|Quebec City;1;999999996
+Calgary;;1;999999995
+Edmonton;;1;999999994
+Winnipeg;;1;999999993
+Halifax;;1;999999992
+Victoria;;1;999999991
+Niagara Falls;Niágara|Cataratas del Niágara;1;999999990
+Whistler;;1;999999989
+Banff;;1;999999988
+Hamilton;;2;1000000000
+Kitchener;;2;999999999
+Waterloo;;2;999999998
+London;London Ontario;2;999999997
+Windsor;;2;999999996
+Saskatoon;;2;999999995
+Regina;;2;999999994
+St. John's;San Juan de Terranova|Saint John's;2;999999993
+Charlottetown;;2;999999992
+Fredericton;;2;999999991
+Moncton;;2;999999990
+Saint John;San Juan;2;999999989
+Yellowknife;;2;999999988
+Whitehorse;;2;999999987
+Iqaluit;;2;999999986
+Mississauga;;2;999999985
+Brampton;;2;999999984
+Surrey;;2;999999983
+Burnaby;;2;999999982
+Laval;;2;999999981
+Gatineau;;2;999999980
+Longueuil;;2;999999979
+Markham;;2;999999978
+Vaughan;;2;999999977
+Oakville;;2;999999976
+Kingston;;2;999999975
+Sherbrooke;;2;999999974
+Trois-Rivières;Tres Ríos;2;999999973
+Kelowna;;2;999999972
+Kamloops;;2;999999971
+Nanaimo;;2;999999970
+Thunder Bay;;2;999999969
+Sudbury;Greater Sudbury;2;999999968
+Barrie;;2;999999967
+Oshawa;;2;999999966
+Guelph;;2;999999965
+Lethbridge;;2;999999964
+Red Deer;;2;999999963
+Jasper;;2;999999962
+Churchill;;2;999999961
+Dawson City;Dawson;2;999999960
+Richmond;;2;999999959
+Saguenay;Chicoutimi;2;999999958
+Lévis;;2;999999957
+Mont-Tremblant;Tremblant;2;999999956
+Lake Louise;;2;999999955
+Tofino;;2;999999954
+Canmore;;2;999999953
+Niagara-on-the-Lake;;2;999999952
+Coquitlam;;3;1000000000
+Abbotsford;;3;999999999
+Langley;;3;999999998
+Delta;;3;999999997
+Chilliwack;;3;999999996
+Prince George;;3;999999995
+Prince Rupert;;3;999999994
+Fort McMurray;;3;999999993
+Medicine Hat;;3;999999992
+Grande Prairie;;3;999999991
+Airdrie;;3;999999990
+Lloydminster;;3;999999989
+Moose Jaw;;3;999999988
+Prince Albert;;3;999999987
+Brandon;;3;999999986
+Thompson;;3;999999985
+Steinbach;;3;999999984
+St. Catharines;Saint Catharines;3;999999983
+Burlington;;3;999999982
+Ajax;;3;999999981
+Pickering;;3;999999980
+Whitby;;3;999999979
+Richmond Hill;;3;999999978
+Newmarket;;3;999999977
+Peterborough;;3;999999976
+Belleville;;3;999999975
+Cornwall;;3;999999974
+North Bay;;3;999999973
+Sault Ste. Marie;Sault Sainte Marie;3;999999972
+Timmins;;3;999999971
+Sarnia;;3;999999970
+Brantford;;3;999999969
+Cambridge;;3;999999968
+Rimouski;;3;999999967
+Drummondville;;3;999999966
+Granby;;3;999999965
+Saint-Jérôme;;3;999999964
+Terrebonne;;3;999999963
+Repentigny;;3;999999962
+Rouyn-Noranda;;3;999999961
+Val-d'Or;;3;999999960
+Gaspé;;3;999999959
+Tadoussac;;3;999999958
+Dartmouth;;3;999999957
+Sydney;;3;999999956
+Truro;;3;999999955
+Lunenburg;;3;999999954
+Corner Brook;;3;999999953
+Gander;;3;999999952
+Bathurst;;3;999999951
+Edmundston;;3;999999950
+Summerside;;3;999999949
+Inuvik;;3;999999948
+Tuktoyaktuk;;3;999999947
+Squamish;;3;999999946
+Penticton;;3;999999945
+Vernon;;3;999999944
+Nelson;;3;999999943
+Cranbrook;;3;999999942
+Revelstoke;;3;999999941
+Duncan;;3;999999940
+Courtenay;;3;999999939
+North Vancouver;;3;999999938
+West Vancouver;;3;999999937
+New Westminster;;3;999999936
+Port Coquitlam;;3;999999935
+Maple Ridge;;3;999999934
+Mission;;3;999999933
+Saint-Laurent;;3;999999932
+Brossard;;3;999999931
+Blainville;;3;999999930
+Mirabel;;3;999999929
+Saint-Hyacinthe;;3;999999928
+Joliette;;3;999999927
+Shawinigan;;3;999999926
+Victoriaville;;3;999999925
+Sept-Îles;;3;999999924
+Baie-Comeau;;3;999999923
+Alma;;3;999999922
+Magog;;3;999999921
+Mascouche;;3;999999920
+Châteauguay;;3;999999919
+Dorval;;3;999999918
+Pointe-Claire;;3;999999917
+Stratford;;4;1000000000
+Woodstock;;4;999999999
+St. Thomas;;4;999999998
+Chatham;;4;999999997
+Leamington;;4;999999996
+Orillia;;4;999999995
+Collingwood;;4;999999994
+Owen Sound;;4;999999993
+Midland;;4;999999992
+Huntsville;;4;999999991
+Bracebridge;;4;999999990
+Kenora;;4;999999989
+Dryden;;4;999999988
+Fort Frances;;4;999999987
+Elliot Lake;;4;999999986
+Kapuskasing;;4;999999985
+Kirkland Lake;;4;999999984
+Cobourg;;4;999999983
+Brockville;;4;999999982
+Pembroke;;4;999999981
+Orangeville;;4;999999980
+Milton;;4;999999979
+Caledon;;4;999999978
+Halton Hills;;4;999999977
+Georgetown;;4;999999976
+Welland;;4;999999975
+St. Albert;;4;999999974
+Sherwood Park;;4;999999973
+Spruce Grove;;4;999999972
+Leduc;;4;999999971
+Fort Saskatchewan;;4;999999970
+Okotoks;;4;999999969
+Cochrane;;4;999999968
+Cold Lake;;4;999999967
+Camrose;;4;999999966
+Brooks;;4;999999965
+Wetaskiwin;;4;999999964
+Hinton;;4;999999963
+Yorkton;;4;999999962
+Swift Current;;4;999999961
+North Battleford;;4;999999960
+Estevan;;4;999999959
+Weyburn;;4;999999958
+Portage la Prairie;;4;999999957
+Selkirk;;4;999999956
+Dauphin;;4;999999955
+Flin Flon;;4;999999954
+The Pas;;4;999999953
+Morden;;4;999999952
+Winkler;;4;999999951
+Port Alberni;;4;999999950
+Campbell River;;4;999999949
+Powell River;;4;999999948
+Salmon Arm;;4;999999947
+Fort St. John;;4;999999946
+Dawson Creek;;4;999999945
+Terrace;;4;999999944
+Kitimat;;4;999999943
+Williams Lake;;4;999999942
+Quesnel;;4;999999941
+Trail;;4;999999940
+Castlegar;;4;999999939
+Fernie;;4;999999938
+Golden;;4;999999937
+Osoyoos;;4;999999936
+Oliver;;4;999999935
+Parksville;;4;999999934
+Qualicum Beach;;4;999999933
+Ladysmith;;4;999999932
+Sidney;;4;999999931
+Saanich;;4;999999930
+Langford;;4;999999929
+Esquimalt;;4;999999928
+Oak Bay;;4;999999927
+White Rock;;4;999999926
+Pitt Meadows;;4;999999925
+Glace Bay;;4;999999924
+New Glasgow;;4;999999923
+Antigonish;;4;999999922
+Yarmouth;;4;999999921
+Kentville;;4;999999920
+Wolfville;;4;999999919
+Amherst;;4;999999918
+Miramichi;;4;999999917
+Dieppe;;4;999999916
+Riverview;;4;999999915
+Campbellton;;4;999999914
+Sackville;;4;999999913
+Mount Pearl;;4;999999912
+Paradise;;4;999999911
+Conception Bay South;;4;999999910
+Grand Falls-Windsor;;4;999999909
+Labrador City;;4;999999908
+Happy Valley-Goose Bay;;4;999999907
+Hay River;;4;999999906
+Fort Smith;;4;999999905
+Rankin Inlet;;4;999999904
+Cambridge Bay;;4;999999903
+Pond Inlet;;4;999999902
+Carcross;;4;999999901
+Thetford Mines;;5;1000000000
+Sainte-Agathe-des-Monts;;5;999999999
+Saint-Sauveur;;5;999999998
+Baie-Saint-Paul;;5;999999997
+La Malbaie;;5;999999996
+Matane;;5;999999995
+Amos;;5;999999994
+Chibougamau;;5;999999993
+Sorel-Tracy;;5;999999992
+Salaberry-de-Valleyfield;;5;999999991
+Vaudreuil-Dorion;;5;999999990
+Beloeil;;5;999999989
+Chambly;;5;999999988
+Saint-Jean-sur-Richelieu;;5;999999987
+Cowansville;;5;999999986
+Coaticook;;5;999999985
+Lac-Mégantic;;5;999999984
+Rivière-du-Loup;;5;999999983
+Montmagny;;5;999999982
+Sainte-Anne-de-Beaupré;;5;999999981
+Wendake;;5;999999980
+Kahnawake;;5;999999979
+Oka;;5;999999978
+Percé;;5;999999977
+Îles de la Madeleine;;5;999999976
+Caraquet;;5;999999975
+Shediac;;5;999999974
+St. Andrews;;5;999999973
+Sussex;;5;999999972
+Woodstock New Brunswick;;5;999999971
+Cavendish;;5;999999970
+Souris;;5;999999969
+Digby;;5;999999968
+Pictou;;5;999999967
+Baddeck;;5;999999966
+Cheticamp;;5;999999965
+Peggy's Cove;;5;999999964
+Twillingate;;5;999999963
+Bonavista;;5;999999962
+Trinity;;5;999999961
+Placentia;;5;999999960
+Channel-Port aux Basques;;5;999999959
+St. Anthony;;5;999999958
+L'Anse aux Meadows;;5;999999957
+Wabush;;5;999999956
+Churchill Falls;;5;999999955
+Moosonee;;5;999999954
+Attawapiskat;;5;999999953
+Sioux Lookout;;5;999999952
+Wawa;;5;999999951
+Marathon;;5;999999950
+Nipigon;;5;999999949
+Hearst;;5;999999948
+Cochrane Ontario;;5;999999947
+Gananoque;;5;999999946
+Picton;;5;999999945
+Perth;;5;999999944
+Smiths Falls;;5;999999943
+Carleton Place;;5;999999942
+Arnprior;;5;999999941
+Renfrew;;5;999999940
+Hawkesbury;;5;999999939
+Alexandria;;5;999999938
+Goderich;;5;999999937
+Kincardine;;5;999999936
+Port Elgin;;5;999999935
+Tobermory;;5;999999934
+Wasaga Beach;;5;999999933
+Grand Bend;;5;999999932
+Port Dover;;5;999999931
+Simcoe;;5;999999930
+Tillsonburg;;5;999999929
+Ingersoll;;5;999999928
+Aylmer;;5;999999927
+Kingsville;;5;999999926
+Amherstburg;;5;999999925
+Tecumseh;;5;999999924
+LaSalle;;5;999999923
+Drumheller;;5;999999922
+Pincher Creek;;5;999999921
+Waterton;;5;999999920
+Jasper Park Lodge;;5;999999919
+Field;;5;999999918
+Radium Hot Springs;;5;999999917
+Invermere;;5;999999916
+Kimberley;;5;999999915
+Nakusp;;5;999999914
+Rossland;;5;999999913
+Grand Forks;;5;999999912
+Princeton;;5;999999911
+Merritt;;5;999999910
+Hope;;5;999999909
+Harrison Hot Springs;;5;999999908
+Ucluelet;;5;999999907
+Sooke;;5;999999906
+Haida Gwaii;;5;999999905
+Masset;;5;999999904
+Atlin;;5;999999903
+Watson Lake;;5;999999902
+Haines Junction;;5;999999901
+Faro;;5;999999900
+Old Crow;;5;999999899
+Norman Wells;;5;999999898
+Aklavik;;5;999999897
+Alert;;5;999999896
+Resolute;;5;999999895
+Grise Fiord;;5;999999894
+Arviat;;5;999999893
+Baker Lake;;5;999999892
+Kugluktuk;;5;999999891
+Igloolik;;5;999999890
+Kuujjuaq;;5;999999889
+Kuujjuarapik;;5;999999888
+Puvirnituq;;5;999999887
+Chisasibi;;5;999999886
+Radisson;;5;999999885

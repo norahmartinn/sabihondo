@@ -1,0 +1,318 @@
+respuesta;alias;nivel;orden_a_mano
+sillón;sillón del dentista|silla|camilla;1;1000000000
+torno;taladro;1;999999999
+dentista;odontólogo|dentistas;1;999999998
+espejo;espejito;1;999999997
+lámpara;luz|foco;1;999999996
+babero;;1;999999995
+flúor;;1;999999994
+pasta de dientes;pasta dentífrica|dentífrico;1;999999993
+cepillo de dientes;cepillo;1;999999992
+anestesia;inyección|jeringuilla|pinchazo;1;999999991
+radiografía;rayos X|radiografías;1;999999990
+dientes;diente|muelas|muela;1;999999989
+enfermera;enfermero|auxiliar|higienista;1;999999988
+sala de espera;;1;999999987
+revistas;revista;1;999999986
+aspirador;aspirador de saliva|aspiradora|chupador|tubo para la saliva;1;999999985
+vaso;vaso de agua|enjuague;1;999999984
+hilo dental;seda dental;1;999999983
+brackets;aparato|ortodoncia;1;999999982
+empaste;empastes;2;1000000000
+caries;;2;999999999
+endodoncia;matar el nervio;2;999999998
+extracción;sacar una muela;2;999999997
+implante;implantes;2;999999996
+corona;;2;999999995
+funda;fundas;2;999999994
+puente;;2;999999993
+dentadura postiza;dentadura|prótesis|prótesis dental;2;999999992
+férula;férula de descarga;2;999999991
+retenedor;;2;999999990
+Invisalign;ortodoncia invisible;2;999999989
+blanqueamiento;;2;999999988
+limpieza;limpieza dental|limpieza bucal;2;999999987
+sarro;;2;999999986
+placa;placa bacteriana;2;999999985
+sonda;explorador;2;999999984
+pinzas;;2;999999983
+tenazas;fórceps;2;999999982
+gasas;gasa;2;999999981
+algodón;algodones|rollos de algodón;2;999999980
+guantes;;2;999999979
+mascarilla;;2;999999978
+gafas;gafas protectoras;2;999999977
+bata;;2;999999976
+gorro;;2;999999975
+escupidera;;2;999999974
+lavabo;;2;999999973
+agua;;2;999999972
+colutorio;enjuague bucal;2;999999971
+recepción;recepcionista;2;999999970
+cita;citas;2;999999969
+dolor;;2;999999968
+miedo;;2;999999967
+niños;;2;999999966
+maqueta de dientes;dentadura de plástico|boca de plástico;2;999999965
+póster de dientes;;2;999999964
+pegatinas;;2;999999963
+ordenador;;2;999999962
+factura;;2;999999961
+seguro dental;;2;999999960
+Sanitas;;2;999999959
+Adeslas;;2;999999958
+Vitaldent;;2;999999957
+Dentix;;2;999999956
+ortodoncista;;2;999999955
+cirujano maxilofacial;;2;999999954
+periodoncista;;2;999999953
+endodoncista;;2;999999952
+odontopediatra;;2;999999951
+higienista dental;;2;999999950
+auxiliar dental;;2;999999949
+protésico dental;;2;999999948
+encías;;2;999999947
+lengua;;2;999999946
+boca;;2;999999945
+saliva;;2;999999944
+sangre;;2;999999943
+aguja;agujas;2;999999942
+ruido;;2;999999941
+olor;;2;999999940
+música;;2;999999939
+televisión;tele;2;999999938
+acuario;pecera;2;999999937
+planta;plantas;2;999999936
+gel hidroalcohólico;;2;999999935
+folletos;folleto;2;999999934
+cepillo interdental;;2;999999933
+irrigador;;2;999999932
+muela del juicio;muelas del juicio;2;999999931
+dientes de leche;;2;999999930
+radiografía panorámica;ortopantomografía;2;999999929
+láser;;2;999999928
+autoclave;esterilizador;2;999999927
+bandeja;;2;999999926
+instrumental;;2;999999925
+fresa;fresas;2;999999924
+molde;moldes|impresiones|cubeta;2;999999923
+delantal de plomo;mandil de plomo;2;999999922
+pantalla;;2;999999921
+sillas;;2;999999920
+pieza de mano;;3;1000000000
+turbina;;3;999999999
+contraángulo;;3;999999998
+micromotor;;3;999999997
+jeringa de aire;jeringa triple|jeringa de agua;3;999999996
+lámpara de polimerizar;lámpara de fotocurado;3;999999995
+composite;;3;999999994
+amalgama;;3;999999993
+resina;;3;999999992
+cemento dental;cemento;3;999999991
+alginato;;3;999999990
+yeso;;3;999999989
+mordedor;;3;999999988
+abrebocas;;3;999999987
+separador de labios;separador;3;999999986
+cuña;;3;999999985
+matriz;;3;999999984
+dique de goma;;3;999999983
+limas;;3;999999982
+curetas;;3;999999981
+raspador;;3;999999980
+ultrasonidos;;3;999999979
+pedal;;3;999999978
+taburete;;3;999999977
+armario;;3;999999976
+cajones;;3;999999975
+títulos;diplomas;3;999999974
+protector de tiroides;;3;999999973
+escáner intraoral;;3;999999972
+cámara intraoral;;3;999999971
+monitor;;3;999999970
+TAC dental;escáner dental;3;999999969
+sensor de radiografía;;3;999999968
+aparato de rayos;;3;999999967
+porta-agujas;;3;999999966
+bisturí;;3;999999964
+sutura;puntos;3;999999963
+hilo de sutura;;3;999999962
+tijeras;;3;999999961
+elevador;botador;3;999999960
+pinzas de algodón;;3;999999959
+cánula;;3;999999958
+aspiración;;3;999999957
+escupidera giratoria;;3;999999956
+unidad dental;equipo dental;3;999999955
+carpule;jeringa carpule;3;999999954
+anestesia tópica;gel anestésico;3;999999953
+cartuchos de anestesia;;3;999999952
+pasta de profilaxis;;3;999999951
+copa de goma;;3;999999950
+cepillo de profilaxis;;3;999999949
+pulidora;;3;999999948
+flúor en gel;;3;999999947
+cubetas de flúor;;3;999999946
+selladores;;3;999999945
+sellado de fisuras;;3;999999944
+perno;;3;999999943
+carilla;carillas;3;999999942
+incrustación;;3;999999941
+inlay;;3;999999940
+onlay;;3;999999939
+ataches;;3;999999938
+microtornillos;;3;999999937
+arco;arcos;3;999999936
+gomas;gomitas;3;999999935
+ligas;;3;999999934
+alambre;;3;999999933
+retenedor fijo;;3;999999932
+expansor;;3;999999931
+disyuntor;;3;999999930
+aparato de quita y pon;;3;999999929
+placa de descarga;;3;999999928
+protector bucal;;3;999999927
+kit de blanqueamiento;;3;999999926
+odontograma;;3;999999925
+historia clínica;historial;3;999999924
+consentimiento informado;;3;999999923
+presupuesto;;3;999999922
+financiación;;3;999999921
+tarjeta de cita;;3;999999920
+agenda;;3;999999919
+teléfono;;3;999999918
+mostrador;;3;999999917
+perchero;;3;999999916
+papelera;;3;999999915
+contenedor de agujas;contenedor de residuos;3;999999914
+residuos biológicos;;3;999999913
+desinfectante;;3;999999912
+toallitas desinfectantes;;3;999999911
+mascarilla FFP2;;3;999999910
+pantalla facial;;3;999999909
+calzas;;3;999999908
+cofia;;3;999999907
+zuecos;;3;999999906
+pijama sanitario;;3;999999905
+uniforme;;3;999999904
+cartel de no comer antes;;3;999999903
+aire acondicionado;;3;999999902
+caramelos sin azúcar;;3;999999901
+regalito;juguete;3;999999900
+globo;;3;999999899
+diploma de valiente;;3;999999898
+chupachups;;3;999999897
+flemón;;3;999999896
+absceso;;3;999999895
+gingivitis;;3;999999894
+piorrea;periodontitis;3;999999893
+halitosis;mal aliento;3;999999892
+sensibilidad dental;;3;999999891
+bruxismo;;3;999999890
+ratoncito Pérez;;3;999999889
+mordida;;3;999999888
+maloclusión;;3;999999887
+negatoscopio;;4;1000000000
+revelador de radiografías;;4;999999999
+líquido revelador;;4;999999998
+película radiográfica;;4;999999997
+placa radiográfica;;4;999999996
+posicionador radiográfico;;4;999999995
+aleta de mordida;;4;999999994
+tubo de rayos X;;4;999999993
+dosímetro;;4;999999992
+amalgamador;;4;999999991
+vibrador de yeso;;4;999999990
+recortadora de modelos;;4;999999989
+articulador;;4;999999988
+arco facial;;4;999999987
+modelos de escayola;escayola;4;999999986
+cera;;4;999999985
+cera de ortodoncia;;4;999999984
+tiras de pulir;;4;999999983
+discos de pulir;;4;999999982
+gomas de pulir;;4;999999981
+papel de articular;;4;999999980
+loseta;;4;999999979
+espátula;;4;999999978
+espátula de cemento;;4;999999977
+atacador;;4;999999976
+bruñidor;;4;999999975
+obturador;;4;999999974
+condensador;;4;999999973
+excavador;;4;999999972
+cucharilla;;4;999999971
+sonda periodontal;;4;999999970
+sonda de caries;;4;999999969
+explorador de doble extremo;;4;999999968
+curetas de Gracey;;4;999999967
+cureta;;4;999999966
+periostótomo;;4;999999965
+legra;;4;999999964
+gubia;;4;999999963
+lima de hueso;;4;999999962
+pinza gubia;;4;999999961
+osteótomo;;4;999999960
+martillo quirúrgico;;4;999999959
+mazo;;4;999999958
+fórceps de molares;;4;999999957
+fórceps de cordales;;4;999999956
+botador recto;;4;999999955
+pinza mosquito;;4;999999954
+pinza de Adson;;4;999999953
+pinzas de disección;;4;999999952
+hemostático;;4;999999951
+esponja hemostática;;4;999999950
+membrana;;4;999999949
+injerto óseo;;5;1000000000
+biomaterial;;5;999999999
+hueso artificial;;5;999999998
+implante de titanio;;5;999999997
+pilar;;5;999999996
+aditamento;;5;999999995
+llave de carraca;;5;999999994
+carraca;;5;999999993
+motor de implantes;;5;999999992
+fisiodispensador;;5;999999991
+suero fisiológico;;5;999999990
+clorhexidina;;5;999999989
+agua oxigenada;;5;999999988
+hipoclorito;;5;999999987
+limas endodónticas;;5;999999986
+localizador de ápices;;5;999999985
+conos de gutapercha;gutapercha;5;999999984
+puntas de papel;;5;999999983
+cemento sellador;;5;999999982
+microscopio dental;;5;999999981
+lupas;;5;999999980
+lupas binoculares;;5;999999979
+frontoluz;;5;999999978
+lámpara frontal;;5;999999977
+abrebocas de Molt;;5;999999976
+tope de mordida;;5;999999975
+rollos de algodón salivares;;5;999999974
+eyector de saliva;;5;999999973
+aspirador quirúrgico;;5;999999972
+compresor;;5;999999971
+bomba de vacío;;5;999999970
+cubeta de ultrasonidos;;5;999999969
+termoselladora;;5;999999968
+bolsas de esterilización;;5;999999967
+cinta testigo;;5;999999966
+indicador químico;;5;999999965
+cajas de instrumental;;5;999999964
+casete;;5;999999963
+bandeja de instrumental;;5;999999962
+guantes de nitrilo;;5;999999961
+guantes de látex;;5;999999960
+baberos desechables;;5;999999959
+vasos desechables;;5;999999958
+servilletas;;5;999999957
+portababeros;cadena del babero;5;999999956
+funda del sillón;;5;999999955
+film protector;;5;999999954
+cabezal;;5;999999953
+reposacabezas;;5;999999952
+reposabrazos;;5;999999951
+mando de pie;;5;999999950
+brazo articulado;;5;999999949

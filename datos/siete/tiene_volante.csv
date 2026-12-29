@@ -1,0 +1,230 @@
+respuesta;alias;nivel;orden_a_mano
+coche;coches|automóvil|automóviles|auto;1;1000000000
+camión;camiones;1;999999999
+autobús;bus|autobuses;1;999999998
+furgoneta;furgonetas;1;999999997
+tractor;tractores;1;999999996
+kart;karts|karting|go-kart;1;999999995
+simulador;simulador de conducción;1;999999994
+autocar;;1;999999993
+taxi;;1;999999992
+ambulancia;;1;999999991
+barco;yate;1;999999990
+vestido de flamenca;traje de flamenca|flamenca;1;999999989
+falda;faldas;1;999999988
+bádminton;;1;999999987
+coche de choque;coches de choque|autos de choque;2;1000000000
+coche de pedales;;2;999999999
+camioneta;;2;999999998
+todoterreno;4x4;2;999999997
+buggy;;2;999999996
+carrito de golf;coche de golf;2;999999995
+cosechadora;;2;999999994
+grúa;;2;999999993
+hormigonera;camión hormigonera;2;999999992
+apisonadora;;2;999999991
+carretilla elevadora;toro;2;999999990
+barredora;;2;999999989
+camión de bomberos;;2;999999988
+coche de policía;coche patrulla;2;999999987
+autobús escolar;;2;999999986
+minibús;microbús;2;999999985
+autocaravana;caravana|camper;2;999999984
+limusina;;2;999999983
+coche de carreras;;2;999999982
+Fórmula 1;F1|coche de Fórmula 1;2;999999981
+coche de rally;;2;999999980
+monoplaza;;2;999999979
+Seiscientos;Seat 600;2;999999978
+lancha;lancha motora;2;999999977
+recreativa;máquina recreativa|arcade;2;999999976
+falda de volantes;;2;999999975
+vestido de volantes;;2;999999974
+blusa;blusa de volantes;2;999999973
+camisa de volantes;;2;999999972
+enagua;enaguas;2;999999971
+cortina;cortinas;2;999999970
+colcha;;2;999999969
+faldón;;2;999999968
+traje de sevillana;vestido de sevillana|sevillanas;2;999999967
+bata de cola;;2;999999966
+traje de gitana;gitana;2;999999965
+reloj;reloj mecánico;2;999999964
+motor;;2;999999963
+máquina de vapor;;2;999999962
+máquina de coser;;2;999999961
+jeep;;2;999999960
+furgón;;2;999999959
+trolebús;;2;999999958
+coche eléctrico;;2;999999957
+coche de autoescuela;autoescuela;2;999999956
+camión de la basura;;2;999999955
+quitanieves;máquina quitanieves;2;999999954
+tráiler;camión articulado;2;999999953
+retroexcavadora;;2;999999952
+avioneta;;2;999999951
+simulador de vuelo;;2;999999950
+partido de bádminton;;2;999999949
+Land Rover;;3;1000000000
+furgón policial;;3;999999999
+camión cisterna;;3;999999998
+dumper;;3;999999997
+motoniveladora;;3;999999996
+pala cargadora;;3;999999995
+cortacésped de asiento;tractor cortacésped;3;999999994
+Tesla;;3;999999993
+coche fúnebre;;3;999999992
+autobús articulado;;3;999999991
+cabeza tractora;;3;999999990
+coche de época;coche antiguo|coche clásico;3;999999989
+Escarabajo;Volkswagen Escarabajo;3;999999988
+Mini;;3;999999987
+Seat Panda;;3;999999986
+Renault 5;;3;999999985
+Dos Caballos;2CV;3;999999984
+Ferrari;;3;999999983
+Seat;;3;999999982
+BMW;;3;999999981
+Mercedes;;3;999999980
+Audi;;3;999999979
+Toyota;;3;999999978
+Renault;;3;999999977
+Peugeot;;3;999999976
+Citroën;;3;999999975
+Volkswagen;;3;999999974
+Porsche;;3;999999973
+Lamborghini;;3;999999972
+Ford;;3;999999971
+Fiat;;3;999999970
+Opel;;3;999999969
+Kia;;3;999999968
+Hyundai;;3;999999967
+Dacia;;3;999999966
+Skoda;;3;999999965
+Volvo;;3;999999964
+Nissan;;3;999999963
+Honda;;3;999999962
+Mazda;;3;999999961
+Jaguar;;3;999999960
+barco pesquero;pesquero;3;999999959
+remolcador;;3;999999958
+ferri;ferry;3;999999957
+crucero;transatlántico;3;999999956
+catamarán;;3;999999955
+avión;aviones;3;999999954
+Cessna;;3;999999953
+torno de alfarero;torno;3;999999952
+máquina de coser antigua;máquina de coser de pedal;3;999999951
+reloj de cuerda;;3;999999950
+reloj de bolsillo;;3;999999949
+reloj automático;;3;999999948
+traje de faralaes;faralaes;3;999999947
+traje de rociera;falda rociera;3;999999946
+vestido de novia;;3;999999945
+mantel;;3;999999944
+funda nórdica;;3;999999943
+cuna;;3;999999942
+canastilla;;3;999999941
+visillo;;3;999999940
+babero;;3;999999939
+braguitas de volantes;braguita de volantes;3;999999938
+bañador de volantes;;3;999999937
+bikini de volantes;;3;999999936
+top de volantes;;3;999999935
+camiseta de volantes;;3;999999934
+camisa;;3;999999933
+delantal;;3;999999932
+cojín;;3;999999931
+mesa camilla;;3;999999930
+taxi de Nueva York;;3;999999929
+Uber;VTC|Cabify;3;999999928
+coche oficial;;3;999999927
+coche de alquiler;;3;999999926
+papamóvil;;3;999999925
+carroza;;3;999999924
+autobús urbano;EMT;3;999999923
+autobús interurbano;;3;999999922
+coche eléctrico de juguete;coche infantil eléctrico;4;1000000000
+correpasillos;;4;999999999
+Batmóvil;;4;999999998
+DeLorean;;4;999999997
+KITT;el coche fantástico;4;999999996
+Herbie;;4;999999995
+coche de Barbie;;4;999999994
+vendimiadora;;4;999999993
+plataforma elevadora;;4;999999992
+manipulador telescópico;Manitou;4;999999991
+grúa móvil;grúa autopropulsada;4;999999990
+camión grúa;;4;999999989
+volquete;camión volquete;4;999999988
+camión frigorífico;;4;999999987
+camión de mudanzas;;4;999999986
+furgoneta de reparto;;4;999999985
+autobús de dos pisos;autobús turístico;4;999999984
+guagua;;4;999999983
+colectivo;;4;999999982
+ómnibus;;4;999999981
+patrullera;;4;999999980
+guardacostas;;4;999999979
+lancha de salvamento;;4;999999978
+buque;;4;999999977
+carguero;;4;999999976
+petrolero;;4;999999975
+avión comercial;;4;999999974
+Boeing;;4;999999973
+vestido de muñeca;;4;999999972
+cubrecanapé;;4;999999971
+rodapié de cama;;4;999999970
+faldón de mesa camilla;;4;999999969
+cortina de ducha;;4;999999968
+estor;;4;999999967
+cuello de volantes;;4;999999966
+manga de volante;mangas de volante;4;999999965
+camisa de pirata;;4;999999964
+blusa campesina;;4;999999963
+falda gitana;;4;999999962
+falda canastera;;4;999999961
+cancán;;4;999999960
+pantalla de lámpara;;4;999999959
+coche de NASCAR;;4;999999958
+coche de Le Mans;;4;999999957
+prototipo;;4;999999956
+dragster;;4;999999955
+monster truck;;4;999999954
+limusina presidencial;;4;999999953
+prensa;prensa de volante;5;1000000000
+máquina de Watt;;5;999999999
+afiladora;;5;999999998
+KERS;;5;999999997
+reloj de pulsera mecánico;;5;999999996
+Rolex;;5;999999995
+cronómetro mecánico;;5;999999994
+coche de hojalata;;5;999999993
+kart de pedales;;5;999999992
+coche de los Picapiedra;;5;999999991
+Mini de Mister Bean;;5;999999990
+Ecto-1;;5;999999989
+zamboni;pulidora de hielo;5;999999988
+baldeadora;;5;999999987
+camión cuba;;5;999999986
+pisanieves;máquina pisanieves|pisapistas|ratrac;5;999999985
+Pegaso;;5;999999984
+Iveco;;5;999999983
+Scania;;5;999999982
+MAN;;5;999999981
+DAF;;5;999999980
+Ebro;;5;999999979
+Barreiros;;5;999999978
+Santana;;5;999999977
+Simca 1000;;5;999999976
+Renault 4;cuatro latas;5;999999975
+Seat 124;;5;999999974
+Seat 127;;5;999999973
+Seat 1430;;5;999999972
+Biscúter;;5;999999971
+simulador de carreras;sim racing;5;999999970
+motor de explosión;;5;999999969
+faralá;;5;999999968
+mantel de volantes;;5;999999967
+vestido de bautizo;;5;999999966
+vestido de comunión;;5;999999965
