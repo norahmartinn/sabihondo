@@ -1,0 +1,545 @@
+respuesta;alias;nivel;orden_a_mano
+Santiago;Santiago de Chile;1;1000000000
+Valparaíso;;1;999999999
+Viña del Mar;;1;999999998
+Concepción;;1;999999997
+Antofagasta;;1;999999996
+La Serena;;1;999999995
+Punta Arenas;;1;999999994
+Puerto Montt;;1;999999993
+Temuco;;1;999999992
+Arica;;1;999999991
+Iquique;;1;999999990
+Valdivia;;1;999999989
+Rancagua;;1;999999988
+Talca;;1;999999987
+Coquimbo;;2;1000000000
+Chillán;;2;999999999
+Osorno;;2;999999998
+Calama;;2;999999997
+Copiapó;;2;999999996
+Puerto Natales;;2;999999995
+San Pedro de Atacama;;2;999999994
+Pucón;;2;999999993
+Puerto Varas;;2;999999992
+Talcahuano;;2;999999991
+Los Ángeles;;2;999999990
+Curicó;;2;999999989
+Ovalle;;2;999999988
+Quillota;;2;999999987
+San Antonio;;2;999999986
+Linares;;2;999999985
+Castro;;2;999999984
+Ancud;;2;999999983
+Coyhaique;Coihaique;2;999999982
+Puerto Aysén;;2;999999981
+Puerto Williams;;2;999999980
+Isla de Pascua;Hanga Roa|Rapa Nui;2;999999979
+Frutillar;;2;999999978
+Villarrica;;2;999999977
+Angol;;2;999999976
+Melipilla;;2;999999975
+Los Andes;;2;999999974
+San Felipe;;2;999999973
+Puente Alto;;2;999999972
+Maipú;;2;999999971
+Las Condes;;2;999999970
+Providencia;;2;999999969
+Ñuñoa;;2;999999968
+Vitacura;;2;999999967
+La Florida;;2;999999966
+Peñalolén;;2;999999965
+San Bernardo;;2;999999964
+Quilpué;;2;999999963
+Villa Alemana;;2;999999962
+Tocopilla;;2;999999961
+Mejillones;;2;999999960
+Taltal;;2;999999959
+Vallenar;;2;999999958
+Caldera;;2;999999957
+Chañaral;;2;999999956
+Illapel;;2;999999955
+Los Vilos;;2;999999954
+Constitución;;2;999999953
+Cauquenes;;2;999999952
+San Fernando;;2;999999951
+Santa Cruz;;2;999999950
+Pichilemu;;2;999999949
+Lota;;2;999999948
+Coronel;;2;999999947
+Tomé;;2;999999946
+Penco;;2;999999945
+San Pedro de la Paz;;2;999999944
+Chiguayante;;2;999999943
+Hualpén;;2;999999942
+Lebu;;2;999999941
+Cañete;;2;999999940
+Arauco;;2;999999939
+Mulchén;;2;999999938
+Nacimiento;;2;999999937
+Victoria;;2;999999936
+Lautaro;;2;999999935
+Padre Las Casas;;2;999999934
+Nueva Imperial;;2;999999933
+Pitrufquén;;2;999999932
+Loncoche;;2;999999931
+Panguipulli;;2;999999930
+La Unión;;2;999999929
+Río Bueno;;2;999999928
+Purranque;;2;999999927
+Puerto Octay;;2;999999926
+Calbuco;;2;999999925
+Chaitén;;2;999999924
+Quellón;;2;999999923
+Dalcahue;;2;999999922
+Chonchi;;2;999999921
+Futaleufú;;2;999999920
+Porvenir;;2;999999919
+Cochrane;;2;999999918
+Chile Chico;;2;999999917
+Puerto Cisnes;;2;999999916
+Putre;;2;999999915
+Pozo Almonte;;2;999999914
+Pica;;2;999999913
+Alto Hospicio;;2;999999912
+Andacollo;;2;999999911
+Vicuña;;2;999999910
+Pisco Elqui;;2;999999909
+Combarbalá;;2;999999908
+Salamanca;;2;999999907
+La Ligua;;2;999999906
+Zapallar;;2;999999905
+Papudo;;2;999999904
+Cartagena;;2;999999903
+Algarrobo;;2;999999902
+El Quisco;;2;999999901
+Isla Negra;;2;999999900
+Casablanca;;2;999999899
+Olmué;;2;999999898
+Limache;;2;999999897
+Concón;;2;999999896
+Quintero;;2;999999895
+Puchuncaví;;2;999999894
+Rengo;;2;999999893
+Machalí;;2;999999892
+Graneros;;2;999999891
+San Vicente de Tagua Tagua;;2;999999890
+Chimbarongo;;2;999999889
+Molina;;2;999999888
+Parral;;2;999999887
+San Javier;;2;999999886
+Bulnes;;2;999999885
+San Carlos;;2;999999884
+Yungay;;2;999999883
+Quirihue;;2;999999882
+Cobquecura;;2;999999881
+Dichato;;2;999999880
+Tirúa;;2;999999879
+Contulmo;;2;999999878
+Curacautín;;2;999999877
+Lonquimay;;2;999999876
+Collipulli;;2;999999875
+Traiguén;;2;999999874
+Purén;;2;999999873
+Estación Central;;3;1000000000
+La Reina;;3;999999999
+Lo Barnechea;;3;999999998
+Huechuraba;;3;999999997
+Recoleta;;3;999999996
+Independencia;;3;999999995
+Conchalí;;3;999999994
+Quilicura;;3;999999993
+Renca;;3;999999992
+Cerro Navia;;3;999999991
+Lo Prado;;3;999999990
+Pudahuel;;3;999999989
+Quinta Normal;;3;999999988
+Cerrillos;;3;999999987
+Pedro Aguirre Cerda;;3;999999986
+Lo Espejo;;3;999999985
+San Miguel;;3;999999984
+San Joaquín;;3;999999983
+Macul;;3;999999982
+La Granja;;3;999999981
+La Pintana;;3;999999980
+El Bosque;;3;999999979
+La Cisterna;;3;999999978
+San Ramón;;3;999999977
+Colina;;3;999999976
+Lampa;;3;999999975
+Tiltil;;3;999999974
+Buin;;3;999999973
+Paine;;3;999999972
+Calera de Tango;;3;999999971
+Pirque;;3;999999970
+San José de Maipo;;3;999999969
+Talagante;;3;999999968
+Peñaflor;;3;999999967
+El Monte;;3;999999966
+Isla de Maipo;;3;999999965
+Padre Hurtado;;3;999999964
+Curacaví;;3;999999963
+María Pinto;;3;999999962
+Alhué;;3;999999961
+San Pedro;;3;999999960
+La Calera;;3;999999959
+Hijuelas;;3;999999958
+La Cruz;;3;999999957
+Nogales;;3;999999956
+Llaillay;;3;999999955
+Catemu;;3;999999954
+Panquehue;;3;999999953
+Putaendo;;3;999999952
+Santa María;;3;999999951
+Rinconada;;3;999999950
+Calle Larga;;3;999999949
+San Esteban;;3;999999948
+Cabildo;;3;999999947
+Petorca;;3;999999946
+Juan Fernández;Isla Robinson Crusoe;3;999999945
+Santo Domingo;;3;999999944
+El Tabo;;3;999999943
+Codegua;;3;999999942
+Coinco;;3;999999941
+Coltauco;;3;999999940
+Doñihue;;3;999999939
+Las Cabras;;3;999999938
+Malloa;;3;999999937
+Mostazal;;3;999999936
+Olivar;;3;999999935
+Peumo;;3;999999934
+Pichidegua;;3;999999933
+Quinta de Tilcoco;;3;999999932
+Requínoa;;3;999999931
+Chépica;;3;999999930
+Lolol;;3;999999929
+Nancagua;;3;999999928
+Palmilla;;3;999999927
+Peralillo;;3;999999926
+Placilla;;3;999999925
+Pumanque;;3;999999924
+La Estrella;;3;999999923
+Litueche;;3;999999922
+Marchigüe;;3;999999921
+Navidad;;3;999999920
+Paredones;;3;999999919
+Hualañé;;3;999999918
+Licantén;;3;999999917
+Rauco;;3;999999916
+Romeral;;3;999999915
+Sagrada Familia;;3;999999914
+Teno;;3;999999913
+Vichuquén;;3;999999912
+Curepto;;3;999999911
+Empedrado;;3;999999910
+Maule;;3;999999909
+Pelarco;;3;999999908
+Pencahue;;3;999999907
+Río Claro;;3;999999906
+San Clemente;;3;999999905
+San Rafael;;3;999999904
+Colbún;;3;999999903
+Longaví;;3;999999902
+Retiro;;3;999999901
+Villa Alegre;;3;999999900
+Yerbas Buenas;;3;999999899
+Chanco;;3;999999898
+Pelluhue;;3;999999897
+Coihueco;;3;999999896
+Pinto;;3;999999895
+Ñiquén;;3;999999894
+San Fabián;;3;999999893
+San Nicolás;;3;999999892
+Ninhue;;3;999999891
+Portezuelo;;3;999999890
+Ránquil;;3;999999889
+Coelemu;;3;999999888
+Treguaco;;3;999999887
+Chillán Viejo;;3;999999886
+El Carmen;;3;999999885
+Pemuco;;3;999999884
+Quillón;;3;999999883
+San Ignacio;;3;999999882
+Hualqui;;3;999999880
+Santa Juana;;3;999999879
+Los Álamos;;3;999999878
+Curanilahue;;3;999999877
+Antuco;;3;999999876
+Cabrero;;3;999999875
+Laja;;3;999999874
+Negrete;;3;999999873
+Quilaco;;3;999999872
+Quilleco;;3;999999871
+San Rosendo;;3;999999870
+Santa Bárbara;;3;999999869
+Tucapel;;3;999999868
+Yumbel;;3;999999867
+Alto Biobío;;3;999999866
+Carahue;;3;999999865
+Cholchol;;3;999999864
+Cunco;;3;999999863
+Curarrehue;;3;999999862
+Freire;;3;999999861
+Galvarino;;3;999999860
+Gorbea;;3;999999859
+Melipeuco;;3;999999858
+Perquenco;;3;999999857
+Saavedra;;3;999999856
+Teodoro Schmidt;;3;999999855
+Toltén;;3;999999854
+Vilcún;;3;999999853
+Ercilla;;3;999999852
+Los Sauces;;3;999999851
+Lumaco;;3;999999850
+Renaico;;3;999999849
+Corral;;3;999999848
+Lanco;;3;999999847
+Los Lagos;;3;999999846
+Máfil;;3;999999845
+Mariquina;San José de la Mariquina;3;999999844
+Paillaco;;3;999999843
+Futrono;;3;999999842
+Lago Ranco;;3;999999841
+Fresia;;3;999999840
+Llanquihue;;3;999999839
+Los Muermos;;3;999999838
+Maullín;;3;999999837
+Cochamó;;3;999999836
+Curaco de Vélez;;3;999999835
+Puqueldón;;3;999999834
+Queilén;;3;999999833
+Quemchi;;3;999999832
+Quinchao;Achao;3;999999831
+Hualaihué;;3;999999830
+Palena;;3;999999829
+San Juan de la Costa;;3;999999828
+San Pablo;;3;999999827
+Puyehue;;3;999999826
+Río Negro;;3;999999825
+Lago Verde;;3;999999824
+Guaitecas;;3;999999823
+Río Ibáñez;;3;999999822
+Villa O'Higgins;O'Higgins;3;999999821
+Tortel;Caleta Tortel;3;999999820
+Laguna Blanca;;3;999999819
+Río Verde;;3;999999818
+San Gregorio;;3;999999817
+Primavera;;3;999999816
+Timaukel;;3;999999815
+Cabo de Hornos;;3;999999814
+Torres del Paine;;3;999999813
+Camarones;;3;999999812
+General Lagos;;3;999999811
+Huara;;3;999999810
+Camiña;;3;999999809
+Colchane;;3;999999808
+María Elena;;3;999999807
+Sierra Gorda;;3;999999806
+Ollagüe;;3;999999805
+Diego de Almagro;;3;999999804
+Tierra Amarilla;;3;999999803
+Alto del Carmen;;3;999999802
+Freirina;;3;999999801
+Huasco;;3;999999800
+La Higuera;;3;999999799
+Paihuano;;3;999999798
+Río Hurtado;;3;999999797
+Monte Patria;;3;999999796
+Punitaqui;;3;999999795
+Canela;;3;999999794
+Chuquicamata;;4;1000000000
+Humberstone;;4;999999999
+Santa Laura;;4;999999998
+Pisagua;;4;999999997
+Puerto Edén;;4;999999996
+Villa Cerro Castillo;;4;999999995
+Puerto Río Tranquilo;;4;999999994
+Puerto Guadal;;4;999999993
+Puerto Bertrand;;4;999999992
+Puerto Ingeniero Ibáñez;Puerto Ibáñez;4;999999991
+Puerto Chacabuco;;4;999999990
+Puerto Aguirre;;4;999999989
+Melinka;;4;999999988
+Raúl Marín Balmaceda;;4;999999987
+La Junta;;4;999999986
+Puyuhuapi;;4;999999985
+Villa Santa Lucía;;4;999999984
+Hornopirén;;4;999999983
+Contao;;4;999999982
+Puelo;;4;999999981
+Ralún;;4;999999980
+Ensenada;;4;999999979
+Petrohué;;4;999999978
+Peulla;;4;999999977
+Puerto Fuy;;4;999999976
+Choshuenco;;4;999999975
+Coñaripe;;4;999999974
+Liquiñe;;4;999999973
+Neltume;;4;999999972
+Licán Ray;;4;999999971
+Caburgua;;4;999999970
+Malalcahuello;;4;999999969
+Termas de Chillán;;4;999999968
+Las Trancas;;4;999999967
+Recinto;;4;999999966
+Farellones;;4;999999965
+La Parva;;4;999999964
+Valle Nevado;;4;999999963
+Portillo;;4;999999962
+El Volcán;;4;999999961
+Baños Morales;;4;999999960
+San Alfonso;;4;999999959
+Matanzas;;4;999999958
+Bucalemu;;4;999999957
+Cáhuil;;4;999999956
+Punta de Lobos;;4;999999955
+Iloca;;4;999999954
+Duao;;4;999999953
+Curanipe;;4;999999952
+Buchupureo;;4;999999951
+Lirquén;;4;999999950
+Cocholgüe;;4;999999949
+Llico;;4;999999948
+Quidico;;4;999999947
+Puerto Saavedra;;4;999999946
+Queule;;4;999999945
+Mehuín;;4;999999944
+Niebla;;4;999999943
+Los Molinos;;4;999999942
+Bahía Mansa;;4;999999941
+Maicolpué;;4;999999940
+Pucatrihue;;4;999999939
+Carelmapu;;4;999999938
+Pargua;;4;999999937
+Chacao;;4;999999936
+Cucao;;4;999999935
+Tenaún;;4;999999934
+Mechuque;;4;999999933
+Caleta Gonzalo;;4;999999932
+Cerro Sombrero;;4;999999931
+Cameron;;4;999999930
+Puerto Toro;;4;999999929
+Villa Las Estrellas;;4;999999928
+Toconao;;4;999999927
+Peine;;4;999999926
+Socaire;;4;999999925
+Chiu Chiu;;4;999999924
+Caspana;;4;999999923
+Ayquina;;4;999999922
+Baquedano;;4;999999921
+La Tirana;;4;999999920
+Matilla;;4;999999919
+Mamiña;;4;999999918
+Chusmiza;;4;999999917
+Codpa;;4;999999916
+Belén;;4;999999915
+Socoroma;;4;999999914
+Parinacota;;4;999999913
+Visviri;;4;999999912
+Huatacondo;;4;999999911
+Paposo;;4;999999910
+El Salvador;;4;999999909
+Inca de Oro;;4;999999908
+Bahía Inglesa;;4;999999907
+Carrizal Bajo;;4;999999906
+Totoral;;4;999999905
+Domeyko;;4;999999904
+Punta de Choros;;4;999999903
+Tongoy;;4;999999902
+Guanaqueros;;4;999999901
+Pichidangui;;4;999999900
+Montegrande;;4;999999899
+Diaguitas;;4;999999898
+Horcón;;4;999999897
+Maitencillo;;4;999999896
+Cachagua;;4;999999895
+Laguna Verde;;4;999999894
+Quintay;;4;999999893
+Tunquén;;4;999999892
+Las Cruces;;4;999999891
+Llolleo;;4;999999890
+Rocas de Santo Domingo;;4;999999889
+Lo Valdés;;4;999999888
+Quillagua;;5;1000000000
+Cobija;;5;999999999
+Michilla;;5;999999998
+Hornitos;;5;999999997
+Caleta Buena;;5;999999996
+Chanavaya;;5;999999995
+Cuya;;5;999999994
+Poconchile;;5;999999993
+Sora;;5;999999992
+Ticnamar;;5;999999991
+Guallatire;;5;999999990
+Caquena;;5;999999989
+Cariquima;;5;999999988
+Enquelga;;5;999999987
+Isluga;;5;999999986
+Cancosa;;5;999999985
+Tarapacá;;5;999999984
+Sibaya;;5;999999983
+Huaviña;;5;999999982
+Chapiquiña;;5;999999981
+Lasana;;5;999999980
+Toconce;;5;999999979
+Cupo;;5;999999978
+Talabre;;5;999999977
+Camar;;5;999999976
+Machuca;;5;999999975
+Potrerillos;;5;999999974
+Chollay;;5;999999973
+San Félix;;5;999999972
+Conay;;5;999999971
+Junta de Valeriano;;5;999999970
+Cachiyuyo;;5;999999969
+Incahuasi;;5;999999968
+Chungungo;;5;999999967
+Caleta Hornos;;5;999999966
+Gualliguaica;;5;999999965
+Rivadavia;;5;999999964
+Varillar;;5;999999963
+Alcohuaz;;5;999999962
+Samo Alto;;5;999999961
+Pichasca;;5;999999960
+Serón;;5;999999959
+Tulahuén;;5;999999958
+Chañaral Alto;;5;999999957
+Carén;;5;999999956
+Mincha;;5;999999955
+Huentelauquén;;5;999999954
+Cuncumén;;5;999999953
+Chalinga;;5;999999952
+Caimanes;;5;999999951
+Tilama;;5;999999950
+Quilimarí;;5;999999949
+Guangualí;;5;999999948
+Alicahue;;5;999999947
+Hierro Viejo;;5;999999946
+Chincolco;;5;999999945
+Pedegua;;5;999999944
+Longotoma;;5;999999943
+Pullally;;5;999999942
+Catapilco;;5;999999941
+Pucalán;;5;999999940
+Ocoa;;5;999999939
+Rabuco;;5;999999938
+Lliu Lliu;;5;999999937
+Colliguay;;5;999999936
+Lo Vásquez;;5;999999935
+Lo Orozco;;5;999999934
+Lo Abarca;;5;999999933
+Leyda;;5;999999932
+Malvilla;;5;999999931
+Pupuya;;5;999999930
+Rapel;;5;999999929
+La Boca;;5;999999928
+Topocalma;;5;999999927
+Pañul;;5;999999926
+Ciruelos;;5;999999925
+Cardonal;;5;999999924
+Boyeruca;;5;999999923
+Lipimávida;;5;999999922
+Putú;;5;999999921
+Junquillar;;5;999999920
+Loanco;;5;999999919
+Pullay;;5;999999918

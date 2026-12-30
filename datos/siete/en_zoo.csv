@@ -1,0 +1,559 @@
+respuesta;alias;nivel;orden_a_mano
+león;leones;1;1000000000
+elefante;elefantes;1;999999999
+jirafa;jirafas;1;999999998
+mono;monos;1;999999997
+tigre;tigres;1;999999996
+cebra;cebras;1;999999995
+oso;osos;1;999999994
+hipopótamo;hipopótamos;1;999999993
+animales;animal;1;999999992
+jaula;jaulas;1;999999991
+cuidador;cuidadores|cuidadora;1;999999990
+pingüino;pingüinos;1;999999989
+delfín;delfines;1;999999988
+rinoceronte;rinocerontes;1;999999987
+gorila;gorilas;1;999999986
+panda;oso panda;1;999999985
+foca;focas;1;999999984
+flamenco;flamencos;1;999999983
+leopardo;;2;1000000000
+guepardo;;2;999999999
+jaguar;;2;999999998
+pantera;;2;999999997
+puma;;2;999999996
+lince;;2;999999995
+lobo;;2;999999994
+zorro;;2;999999993
+hiena;;2;999999992
+suricata;suricatas;2;999999991
+mangosta;;2;999999990
+chimpancé;;2;999999989
+orangután;;2;999999988
+babuino;;2;999999987
+lémur;lémures;2;999999986
+mandril;;2;999999985
+capuchino;;2;999999984
+tití;;2;999999983
+oso polar;;2;999999982
+oso pardo;;2;999999981
+panda rojo;oso panda rojo;2;999999980
+koala;;2;999999979
+canguro;;2;999999978
+ualabí;;2;999999977
+camello;;2;999999976
+dromedario;;2;999999975
+llama;;2;999999974
+alpaca;;2;999999973
+ñu;;2;999999972
+búfalo;;2;999999971
+bisonte;;2;999999970
+antílope;;2;999999969
+gacela;;2;999999968
+ciervo;;2;999999967
+alce;;2;999999966
+reno;;2;999999965
+tapir;;2;999999964
+okapi;;2;999999963
+cocodrilo;;2;999999962
+caimán;;2;999999961
+serpiente;serpientes;2;999999960
+pitón;;2;999999959
+boa;;2;999999958
+cobra;;2;999999957
+tortuga;tortugas;2;999999956
+tortuga gigante;;2;999999955
+iguana;;2;999999954
+camaleón;;2;999999953
+lagarto;;2;999999952
+dragón de Komodo;;2;999999951
+rana;;2;999999950
+águila;;2;999999949
+búho;;2;999999948
+buitre;;2;999999947
+cóndor;;2;999999946
+loro;loros;2;999999945
+guacamayo;;2;999999944
+tucán;;2;999999943
+avestruz;;2;999999942
+emú;;2;999999941
+pavo real;;2;999999940
+pelícano;;2;999999939
+cisne;;2;999999938
+pato;;2;999999937
+garza;;2;999999936
+cigüeña;;2;999999935
+morsa;;2;999999934
+león marino;;2;999999933
+nutria;;2;999999932
+castor;;2;999999931
+mapache;;2;999999930
+perezoso;;2;999999929
+armadillo;;2;999999928
+oso hormiguero;;2;999999927
+puercoespín;;2;999999926
+erizo;;2;999999925
+murciélago;;2;999999924
+ardilla;;2;999999923
+conejo;;2;999999922
+cabra;;2;999999921
+oveja;;2;999999920
+burro;;2;999999919
+poni;;2;999999918
+cerdo;;2;999999917
+gallina;;2;999999916
+tiburón;;2;999999915
+raya;;2;999999914
+peces;pez;2;999999913
+medusa;;2;999999912
+acuario;;2;999999911
+pulpo;;2;999999910
+estrella de mar;;2;999999909
+tarántula;;2;999999908
+insectos;insectario;2;999999907
+mariposas;mariposario;2;999999906
+reptilario;;2;999999905
+aviario;;2;999999904
+terrario;;2;999999903
+granja;granja infantil;2;999999902
+foso;;2;999999901
+recinto;;2;999999900
+cristal;;2;999999899
+vallas;valla;2;999999898
+verja;;2;999999897
+mapa;plano;2;999999896
+taquilla;entradas|entrada;2;999999895
+cola;;2;999999894
+cartel;carteles;2;999999893
+espectáculo;espectáculo de delfines|delfinario;2;999999892
+exhibición de aves;aves rapaces;2;999999891
+veterinario;;2;999999890
+visitantes;;2;999999889
+niños;;2;999999888
+excursión;excursión del colegio;2;999999887
+tienda de recuerdos;tienda|souvenirs;2;999999886
+peluche;peluches;2;999999885
+cafetería;restaurante|bar;2;999999884
+helados;heladería;2;999999883
+palomitas;;2;999999882
+algodón de azúcar;;2;999999881
+máquina expendedora;;2;999999880
+bancos;banco;2;999999879
+papeleras;;2;999999878
+baños;aseos;2;999999877
+fuente;;2;999999876
+tren;trenecito;2;999999875
+comida de animales;comida;2;999999874
+pienso;;2;999999873
+carne;;2;999999872
+plátanos;;2;999999871
+heno;;2;999999870
+caca;excrementos;2;999999869
+olor;;2;999999868
+Zoo de Madrid;Zoo Aquarium de Madrid;2;999999867
+Bioparc;;2;999999866
+Loro Parque;;2;999999865
+Selwo;;2;999999864
+Cabárceno;;2;999999863
+Faunia;;2;999999862
+Zoo de Barcelona;;2;999999861
+Terra Natura;;2;999999860
+tigre de Bengala;;3;1000000000
+tigre blanco;;3;999999999
+tigre siberiano;;3;999999998
+león blanco;;3;999999997
+elefante asiático;;3;999999996
+elefante africano;;3;999999995
+hipopótamo pigmeo;;3;999999994
+rinoceronte blanco;;3;999999993
+rinoceronte negro;;3;999999992
+jirafa reticulada;;3;999999991
+cebra de Grevy;;3;999999990
+gorila de llanura;;3;999999989
+bonobo;;3;999999988
+gibón;;3;999999987
+macaco;;3;999999986
+mono araña;;3;999999985
+mono aullador;;3;999999984
+saimirí;;3;999999983
+tamarino;;3;999999982
+lémur de cola anillada;;3;999999981
+aye-aye;;3;999999980
+loris;;3;999999979
+gálago;;3;999999978
+oso malayo;;3;999999977
+oso de anteojos;;3;999999976
+oso negro;;3;999999975
+lobo ibérico;;3;999999974
+lobo ártico;;3;999999973
+licaón;perro salvaje africano;3;999999972
+chacal;;3;999999971
+fenec;;3;999999970
+zorro ártico;;3;999999969
+leopardo de las nieves;;3;999999968
+pantera nebulosa;;3;999999967
+ocelote;;3;999999966
+serval;;3;999999965
+caracal;;3;999999964
+lince ibérico;;3;999999963
+gato montés;;3;999999962
+binturong;;3;999999961
+civeta;;3;999999960
+gineta;;3;999999959
+coatí;;3;999999958
+kinkajú;;3;999999957
+tejón;;3;999999956
+glotón;;3;999999955
+nutria gigante;;3;999999954
+nutria asiática;;3;999999953
+manatí;;3;999999952
+beluga;;3;999999951
+orca;;3;999999950
+foca de puerto;;3;999999949
+foca gris;;3;999999948
+león marino de California;;3;999999947
+lobo marino;;3;999999946
+elefante marino;;3;999999945
+pingüino de Humboldt;;3;999999944
+pingüino emperador;;3;999999943
+pingüino rey;;3;999999942
+pingüino papúa;;3;999999941
+pingüino africano;;3;999999940
+frailecillo;;3;999999939
+gaviota;;3;999999938
+cormorán;;3;999999937
+flamenco rosa;;3;999999936
+ibis escarlata;;3;999999935
+espátula;;3;999999934
+marabú;;3;999999933
+grulla;;3;999999932
+casuario;;3;999999931
+ñandú;;3;999999930
+kiwi;;3;999999929
+cálao;;3;999999928
+turaco;;3;999999927
+cacatúa;;3;999999926
+periquito;;3;999999925
+lori arcoíris;;3;999999924
+colibrí;;3;999999923
+águila real;;3;999999922
+águila calva;;3;999999921
+halcón;;3;999999920
+cernícalo;;3;999999919
+lechuza;;3;999999918
+búho real;;3;999999917
+buitre leonado;;3;999999916
+quebrantahuesos;;3;999999915
+cebú;;3;999999914
+yak;;3;999999913
+kudú;;3;999999912
+órice;;3;999999911
+impala;;3;999999910
+springbok;;3;999999909
+addax;;3;999999908
+sitatunga;;3;999999907
+bongo;;3;999999906
+eland;;3;999999905
+nilgó;;3;999999904
+ciervo del padre David;;3;999999903
+muntíaco;;3;999999902
+corzo;;3;999999901
+gamo;;3;999999900
+muflón;;3;999999899
+íbice;cabra montés;3;999999898
+arruí;;3;999999897
+tapir malayo;;3;999999896
+pecarí;;3;999999895
+jabalí;;3;999999894
+facóquero;;3;999999893
+capibara;;3;999999892
+mara;;3;999999891
+paca;;3;999999890
+agutí;;3;999999889
+chinchilla;;3;999999888
+cobaya;;3;999999887
+wombat;;3;999999886
+demonio de Tasmania;;3;999999885
+equidna;;3;999999884
+oso hormiguero gigante;;3;999999883
+tamandúa;;3;999999882
+pangolín;;3;999999881
+cerdo hormiguero;;3;999999880
+damán;;3;999999879
+lobo de tierra;;3;999999878
+suricato;;3;999999877
+mangosta rayada;;3;999999876
+anaconda;;3;999999875
+mamba negra;;3;999999874
+víbora;;3;999999873
+serpiente de cascabel;;3;999999872
+crótalo;;3;999999871
+culebra;;3;999999870
+gavial;;3;999999869
+aligátor;;3;999999868
+tortuga de Galápagos;;3;999999867
+tortuga de Aldabra;;3;999999866
+monstruo de Gila;;3;999999865
+varano;;3;999999864
+basilisco;;3;999999863
+gecko;;3;999999862
+ajolote;;3;999999861
+salamandra;;3;999999860
+rana dardo;;3;999999859
+tiburón toro;;3;999999858
+tiburón martillo;;3;999999857
+tiburón nodriza;;3;999999856
+mantarraya;;3;999999855
+pez payaso;;3;999999854
+pez globo;;3;999999853
+pez león;;3;999999852
+caballito de mar;;3;999999851
+morena;;3;999999850
+piraña;;3;999999849
+anguila eléctrica;;3;999999848
+arowana;;3;999999847
+pez sierra;;3;999999846
+esturión;;3;999999845
+cangrejo;;3;999999844
+langosta;;3;999999843
+escorpión;;3;999999842
+mantis;;3;999999841
+insecto palo;;3;999999840
+cucaracha de Madagascar;;3;999999839
+hormigas cortadoras de hojas;;3;999999838
+abejas;;3;999999837
+lago;estanque;3;999999836
+isla de los monos;;3;999999835
+sabana;;3;999999834
+selva tropical;;3;999999833
+pabellón;;3;999999832
+casa de los reptiles;;3;999999831
+nocturama;;3;999999830
+cueva;;3;999999829
+túnel;túnel de tiburones;3;999999828
+observatorio;;3;999999827
+mirador;;3;999999826
+pasarela;;3;999999825
+cristalera;;3;999999824
+zona de picnic;;3;999999823
+parque infantil;columpios;3;999999822
+área de juegos;;3;999999821
+guía;;3;999999820
+monitor;;3;999999819
+educador;;3;999999818
+voluntario;;3;999999817
+biólogo;;3;999999816
+alimentación de los animales;hora de la comida;3;999999815
+charla;;3;999999814
+talleres;;3;999999813
+fotos;;3;999999812
+cámara;;3;999999811
+carrito de bebé;;3;999999810
+silla de paseo;;3;999999809
+alquiler de carritos;;3;999999808
+gorra;;3;999999807
+crema solar;;3;999999806
+mochila;;3;999999805
+folleto;;3;999999804
+audioguía;;3;999999803
+código QR;;3;999999802
+programa de cría;cría en cautividad|programa de conservación;3;999999801
+crías;bebés;3;999999800
+hospital veterinario;;3;999999799
+cuarentena;;3;999999798
+almacén de comida;;3;999999797
+enriquecimiento ambiental;;3;999999796
+aparcamiento;parking;3;999999795
+autobús;;3;999999794
+abono anual;socios;3;999999793
+cumpleaños;;3;999999792
+prohibido dar de comer;carteles de no dar de comer;3;999999791
+educación ambiental;;3;999999790
+especies en peligro de extinción;;3;999999789
+saola;;4;1000000000
+takín;;4;999999999
+goral;;4;999999998
+markhor;;4;999999997
+tahr;;4;999999996
+bharal;;4;999999995
+gaur;;4;999999994
+banteng;;4;999999993
+anoa;;4;999999992
+búfalo cafre;;4;999999991
+antílope sable;;4;999999990
+antílope ruano;;4;999999989
+cobo;;4;999999988
+cobo de agua;;4;999999987
+lechwe;;4;999999986
+dik-dik;;4;999999985
+duiker;;4;999999984
+gerenuk;;4;999999983
+kudú menor;;4;999999982
+kudú mayor;;4;999999981
+nyala;;4;999999980
+órix de Arabia;;4;999999979
+gacela dorcas;;4;999999978
+gacela de Thomson;;4;999999977
+cebra de montaña;;4;999999976
+asno salvaje;;4;999999975
+kiang;;4;999999974
+onagro;;4;999999973
+caballo de Przewalski;;4;999999972
+guanaco;;4;999999971
+vicuña;;4;999999970
+camello bactriano;;4;999999969
+jirafa de Rothschild;;4;999999968
+jirafa masái;;4;999999967
+babirusa;;4;999999966
+potamóquero;;4;999999965
+hilóquero;;4;999999964
+pecarí de collar;;4;999999963
+tapir amazónico;;4;999999962
+tapir de montaña;;4;999999961
+rinoceronte indio;;4;999999960
+rinoceronte de Sumatra;;4;999999959
+elefante de bosque;;4;999999958
+gorila de montaña;;4;999999957
+orangután de Borneo;;4;999999956
+orangután de Sumatra;;4;999999955
+siamang;;4;999999954
+colobo;;4;999999953
+langur;;4;999999952
+nasique;mono narigudo;4;999999951
+macaco de Gibraltar;;4;999999950
+macaco japonés;;4;999999949
+gelada;;4;999999948
+drill;;4;999999947
+mono de Brazza;;4;999999946
+cercopiteco;;4;999999945
+mangabey;;4;999999944
+uakari;;4;999999943
+sakí;;4;999999942
+tití emperador;;4;999999941
+tití pigmeo;;4;999999940
+tití león dorado;;4;999999939
+lémur de collar;;4;999999938
+lémur rufo;;4;999999937
+sifaka;;4;999999936
+indri;;4;999999935
+tarsero;;4;999999934
+loris perezoso;;4;999999933
+oso tibetano;;4;999999932
+oso bezudo;;4;999999931
+oso kodiak;;4;999999930
+oso grizzly;;4;999999929
+tigre de Sumatra;;4;999999928
+tigre de Amur;;4;999999927
+león asiático;;4;999999926
+leopardo de Amur;;4;999999925
+gato de Pallas;manul;4;999999924
+gato pescador;;4;999999923
+gato de arena;;4;999999922
+gato dorado;;4;999999921
+margay;;4;999999920
+jaguarundi;;4;999999919
+lince boreal;;4;999999918
+lobo de crin;;4;999999917
+lobo etíope;;4;999999916
+dingo;;4;999999915
+perro mapache;;4;999999914
+zorro volador;;4;999999913
+zorro rojo;;4;999999912
+zorro orejudo;;4;999999911
+panda gigante;;4;999999910
+fosa;;4;999999909
+mangosta enana;;4;999999908
+nutria marina;;4;999999907
+nutria europea;;4;999999906
+visón europeo;;4;999999905
+hurón de patas negras;;4;999999904
+foca monje;;4;999999903
+foca leopardo;;4;999999902
+oso marino;;4;999999901
+nutria de río;;4;999999900
+pingüino de Magallanes;;4;999999899
+pingüino saltarrocas;;4;999999898
+pingüino macaroni;;4;999999897
+pingüino azul;;4;999999896
+pingüino de las Galápagos;;4;999999895
+frailecillo atlántico;;4;999999894
+arao;;4;999999893
+alca común;;4;999999892
+kea;;5;1000000000
+hoatzín;;5;999999999
+cálao rinoceronte;;5;999999998
+cálao bicorne;;5;999999997
+cálao terrestre;;5;999999996
+picozapato;;5;999999995
+marabú africano;;5;999999994
+jabirú;;5;999999993
+tántalo;;5;999999992
+morito;;5;999999991
+ibis eremita;;5;999999990
+ibis sagrado;;5;999999989
+espátula rosada;;5;999999988
+grulla coronada;;5;999999987
+grulla de Manchuria;;5;999999986
+grulla siberiana;;5;999999985
+avutarda;;5;999999984
+sisón;;5;999999983
+ganga;;5;999999982
+ortega;;5;999999981
+pintada;gallina de Guinea;5;999999980
+faisán dorado;;5;999999979
+faisán de Lady Amherst;;5;999999978
+faisán argos;;5;999999977
+tragopán;;5;999999976
+lofóforo;;5;999999975
+gallo bankiva;;5;999999974
+pavo ocelado;;5;999999973
+pavo real congoleño;;5;999999972
+casuario común;;5;999999971
+ñandú de Darwin;;5;999999970
+tinamú;;5;999999969
+takahe;;5;999999968
+guacamayo jacinto;;5;999999967
+guacamayo azul y amarillo;;5;999999966
+guacamayo rojo;;5;999999965
+guacamayo escarlata;;5;999999964
+guacamayo de Spix;;5;999999963
+cacatúa de las palmas;;5;999999962
+cacatúa galah;;5;999999961
+ninfa;cacatúa ninfa;5;999999960
+lori de Swainson;;5;999999959
+inseparable;;5;999999958
+eclectus;;5;999999957
+loro gris africano;;5;999999956
+lorito senegalés;;5;999999955
+tucán toco;;5;999999954
+tucán pico iris;;5;999999953
+arasarí;;5;999999952
+ave del paraíso;;5;999999951
+tejedor;;5;999999950
+estornino soberbio;;5;999999949
+abejaruco carmín;;5;999999948
+martín cazador;;5;999999947
+cucaburra;kookaburra;5;999999946
+cóndor andino;;5;999999945
+cóndor de California;;5;999999944
+zopilote rey;;5;999999943
+buitre negro;;5;999999942
+buitre orejudo;;5;999999941
+alimoche;;5;999999940
+águila harpía;arpía;5;999999939
+águila de Filipinas;;5;999999938
+águila coronada;;5;999999937
+águila marcial;;5;999999936
+águila imperial;;5;999999935
+águila pescadora;;5;999999934
+pigargo;;5;999999933
+secretario;serpentario;5;999999932
+caracara;;5;999999931
+halcón peregrino;;5;999999930
+halcón sacre;;5;999999929
+gerifalte;;5;999999928
+búho nival;;5;999999927
+cárabo;;5;999999926
+mochuelo;;5;999999925
+autillo;;5;999999924
+lechuza común;;5;999999923
