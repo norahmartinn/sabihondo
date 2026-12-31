@@ -1,0 +1,210 @@
+respuesta;alias;nivel;orden_a_mano
+cárcel;;1;1000000000
+prisión;;1;999999999
+trena;;1;999999998
+talego;;1;999999997
+chirona;;1;999999996
+trullo;;1;999999995
+calabozo;calabozos;1;999999994
+celda;celdas;1;999999993
+penal;;1;999999992
+presidio;;1;999999991
+la sombra;estar a la sombra;1;999999990
+entre rejas;rejas;1;999999989
+centro penitenciario;penitenciario;1;999999988
+penitenciaría;;2;1000000000
+reformatorio;correccional|centro de menores;2;999999999
+mazmorra;mazmorras;2;999999998
+chabolo;;2;999999997
+jaula;;2;999999996
+maco;mako;2;999999995
+cana;;2;999999994
+el hoyo;;2;999999993
+Carabanchel;;2;999999992
+Alcatraz;;2;999999991
+Soto del Real;;2;999999990
+la Modelo;;2;999999989
+módulo;;2;999999988
+aislamiento;celda de aislamiento;2;999999987
+prisión preventiva;preventiva;2;999999986
+cadena perpetua;perpetua;2;999999985
+estar dentro;dentro;2;999999984
+encerrado;estar encerrado|encierro;2;999999983
+entrullado;;2;999999982
+enchironado;;2;999999981
+entalegado;;2;999999980
+estar preso;preso|presidiario|recluso;2;999999979
+cautiverio;cautividad;2;999999978
+galeras;galera;2;999999977
+centro de internamiento;CIE;2;999999976
+penal de Ocaña;Ocaña;2;999999975
+Dueso;;2;999999974
+Puerto de Santa María;el Puerto;2;999999973
+Topas;;2;999999972
+Alcalá Meco;Meco;2;999999971
+Picassent;;2;999999970
+Brians;;2;999999969
+Quatre Camins;;2;999999968
+Herrera de la Mancha;;2;999999967
+Fontcalent;;2;999999966
+Martutene;;2;999999965
+Basauri;;2;999999964
+prisión de máxima seguridad;máxima seguridad;2;999999963
+cárcel de mujeres;;2;999999962
+gayola;;3;1000000000
+estaribel;;3;999999999
+banasto;;3;999999998
+caponera;;3;999999997
+ergástula;ergástulo;3;999999996
+panóptico;;3;999999995
+Bastilla;;3;999999994
+gulag;;3;999999993
+campo de concentración;;3;999999992
+campo de prisioneros;;3;999999991
+campo de trabajo;;3;999999990
+presidio de Ceuta;;3;999999989
+prisión militar;calabozo militar;3;999999988
+arresto;arrestado;3;999999987
+arresto domiciliario;;3;999999986
+galera de presos;;3;999999985
+celda de castigo;;3;999999984
+chupando cárcel;chupar cárcel;3;999999983
+chupando trullo;;3;999999982
+cafúa;;3;999999981
+capacha;;3;999999980
+encanado;;3;999999979
+Valdemoro;;3;999999978
+Navalcarnero;;3;999999977
+Estremera;;3;999999976
+Villabona;;3;999999975
+Teixeiro;;3;999999974
+A Lama;;3;999999973
+Zuera;;3;999999972
+Daroca;;3;999999971
+Albolote;;3;999999970
+Botafuegos;;3;999999969
+Alhaurín de la Torre;Alhaurín;3;999999968
+Wad-Ras;;3;999999967
+Lledoners;;3;999999966
+Mas d'Enric;;3;999999965
+Zaballa;;3;999999964
+Dueñas;;3;999999963
+Villanubla;;3;999999962
+Monterroso;;3;999999961
+Bonxe;;3;999999960
+Pereiro de Aguiar;;3;999999959
+cárcel de Sing Sing;Sing Sing;4;1000000000
+Guantánamo;;4;999999999
+Rikers;Rikers Island;4;999999998
+San Quintín;;4;999999997
+Shawshank;;4;999999996
+Azkaban;;4;999999995
+Arkham;;4;999999994
+Sona;;4;999999993
+Fox River;;4;999999992
+la Torre de Londres;;4;999999991
+Château d'If;castillo de If;4;999999990
+isla del Diablo;;4;999999989
+Robben Island;;4;999999988
+Lecumberri;;4;999999987
+Spandau;;4;999999986
+Stammheim;;4;999999985
+Pentonville;;4;999999984
+Wormwood Scrubs;;4;999999983
+Folsom;;4;999999982
+Leavenworth;;4;999999981
+ADX Florence;;4;999999980
+Attica;;4;999999979
+cárcel de Mujeres de Ventas;Ventas;4;999999978
+cárcel Modelo;;4;999999976
+cárcel de Segovia;;4;999999975
+castillo de Montjuïc;Montjuïc;4;999999974
+castillo de Figueras;;4;999999973
+isla de Cabrera;Cabrera;4;999999972
+presidio de Alhucemas;;4;999999971
+galeote;galeotes;4;999999970
+forzado;;4;999999969
+condenado;;4;999999968
+convicto;;4;999999967
+recluido;;4;999999966
+reclusión;;4;999999965
+confinamiento;;4;999999964
+internamiento;;4;999999963
+privación de libertad;;4;999999962
+régimen cerrado;;4;999999961
+primer grado;;4;999999960
+segundo grado;;4;999999959
+tercer grado;;4;999999958
+libertad condicional;;4;999999957
+mazmorra subterránea;;4;999999956
+oubliette;;4;999999955
+calabozo de comisaría;;4;999999954
+depósito municipal;depósito;4;999999953
+enjaulado;;4;999999952
+encarcelado;encarcelar;4;999999951
+encerrar;;4;999999950
+apresado;;4;999999949
+aprisionado;;4;999999948
+cárcel de Carabanchel;prisión de Carabanchel;5;1000000000
+prisión provincial;;5;999999999
+cárcel del pueblo;;5;999999998
+cárcel real;;5;999999997
+cárcel de corte;;5;999999996
+cárcel de la Inquisición;;5;999999995
+cárcel secreta;;5;999999994
+cárcel eclesiástica;;5;999999993
+cárcel de Teruel;;5;999999992
+cárcel de Valladolid;;5;999999991
+cárcel de Huesca;;5;999999990
+cárcel de Torrero;;5;999999989
+prisión de Burgos;;5;999999988
+prisión de Ocaña;;5;999999987
+prisión de Ventas;;5;999999986
+prisión de Yeserías;Yeserías;5;999999985
+prisión de Porlier;Porlier;5;999999984
+prisión de San Antón;San Antón;5;999999983
+checa;checas;5;999999982
+campo de Miranda de Ebro;;5;999999981
+Albatera;;5;999999980
+penal de San Cristóbal;;5;999999979
+fuerte de San Cristóbal;;5;999999978
+Evin;;5;999999977
+Abu Ghraib;;5;999999976
+Bagram;;5;999999975
+Hoa Lo;Hanoi Hilton;5;999999974
+Lubianka;;5;999999973
+Butyrka;;5;999999972
+Kresty;;5;999999971
+Black Dolphin;;5;999999970
+Bang Kwang;;5;999999969
+La Santé;;5;999999968
+Fresnes;;5;999999967
+Poggioreale;;5;999999966
+Rebibbia;;5;999999965
+San Vittore;;5;999999964
+Regina Coeli;;5;999999963
+Bastøy;;5;999999962
+Halden;;5;999999961
+Lefortovo;;5;999999960
+Kilmainham;;5;999999959
+Long Kesh;Maze;5;999999958
+Holloway;;5;999999957
+Belmarsh;;5;999999956
+Newgate;;5;999999955
+Marshalsea;;5;999999954
+Fleet;;5;999999953
+Clink;The Clink;5;999999952
+Bridewell;;5;999999951
+Tombs;The Tombs;5;999999950
+Eastern State;;5;999999949
+prisión de Teixeiro;;5;999999948
+la nevera de la mili;;5;999999947
+Dirección General de Seguridad;DGS;5;999999946
+cárcel de Olmos;;5;999999945
+cárcel de Devoto;;5;999999944
+penal de Ushuaia;;5;999999943
+Carandiru;;5;999999942
+Bangu;;5;999999941
+Lurigancho;;5;999999940
+Tacumbú;;5;999999939
+a la sombra del trullo;;5;999999932

@@ -1,0 +1,307 @@
+respuesta;alias;nivel;orden_a_mano
+coche;coches;1;1000000000
+palanca de cambios;cambio de marchas|marchas|caja de cambios;1;999999999
+freno de mano;;1;999999998
+tragaperras;máquina tragaperras;1;999999997
+grifo;grifo monomando|monomando;1;999999996
+cisterna;váter|inodoro|retrete;1;999999995
+tostadora;;1;999999994
+sacacorchos;;1;999999993
+mando;joystick|palanca de mando;1;999999992
+avión;cabina del avión;1;999999991
+máquina;maquinaria;1;999999990
+grúa;;1;999999989
+excavadora;;1;999999988
+tractor;;1;999999987
+moto;motos;2;1000000000
+bicicleta;bici|palanca de freno|maneta;2;999999999
+cambio de bici;;2;999999998
+camión;;2;999999997
+autobús;;2;999999996
+tren;;2;999999995
+locomotora;;2;999999994
+tranvía;;2;999999993
+metro;;2;999999992
+barco;;2;999999991
+helicóptero;;2;999999990
+avioneta;;2;999999989
+carretilla elevadora;toro|carretilla;2;999999988
+apisonadora;;2;999999987
+bulldozer;pala excavadora;2;999999986
+máquina recreativa;recreativa|arcade|máquina arcade;2;999999985
+mando de la consola;consola;2;999999984
+simulador;;2;999999983
+volante de videojuego;;2;999999982
+gato;gato hidráulico;2;999999981
+palanca;pata de cabra|alzaprima;2;999999980
+balancín;columpio;2;999999979
+sube y baja;;2;999999978
+cafetera;cafetera exprés|máquina de café;2;999999977
+exprimidor;;2;999999976
+prensa;prensa de ajos;2;999999975
+abrelatas;;2;999999974
+cascanueces;;2;999999973
+grapadora;;2;999999972
+perforadora;;2;999999971
+guillotina;;2;999999970
+tijeras;;2;999999969
+alicates;;2;999999968
+tenazas;;2;999999967
+pinzas;;2;999999966
+cortaúñas;;2;999999965
+silla de oficina;silla|silla giratoria;2;999999964
+sillón reclinable;sillón;2;999999963
+camilla;;2;999999962
+cama de hospital;cama articulada;2;999999961
+sofá reclinable;;2;999999960
+cochecito;carrito de bebé;2;999999959
+puerta;manilla|pomo|picaporte;2;999999958
+ventana;ventana oscilobatiente;2;999999957
+fregona;cubo de fregona|escurridor;2;999999956
+pistola;arma|gatillo;2;999999955
+escopeta;;2;999999954
+rifle;;2;999999953
+ballesta;;2;999999952
+catapulta;;2;999999951
+trabuquete;;2;999999950
+tirachinas;;2;999999949
+máquina de gimnasio;máquinas del gimnasio|gimnasio;2;999999948
+jarra de cerveza;grifo de cerveza|tirador de cerveza;2;999999947
+surtidor;gasolinera;2;999999946
+bomba de agua;;2;999999945
+freno;;2;999999944
+embrague;;2;999999943
+intermitente;;2;999999942
+limpiaparabrisas;;2;999999941
+dispensador;dispensador de jabón;2;999999940
+máquina de chicles;;2;999999939
+máquina expendedora;máquina de vending;2;999999938
+futbolín;;2;999999937
+pinball;máquina de pinball;2;999999936
+barrera;barrera de parking;2;999999935
+paso a nivel;;2;999999934
+cambio de agujas;agujas|aguja;2;999999933
+señal ferroviaria;;2;999999932
+interruptor;;2;999999931
+palanca de luces;;2;999999930
+mesa de mezclas;mesa de DJ|crossfader;3;1000000000
+sintetizador;pitch bend;3;999999999
+guitarra eléctrica;palanca de trémolo|trémolo|whammy bar|puente flotante;3;999999998
+máquina de escribir;;3;999999997
+caja registradora;;3;999999996
+calculadora mecánica;;3;999999995
+telar;;3;999999994
+máquina de coser;;3;999999993
+máquina de café de bar;palanca de café;3;999999992
+embutidora;;3;999999991
+exprimidor de palanca;;3;999999990
+prensa de vino;lagar;3;999999989
+gato de coche;;3;999999988
+elevador;elevador de coches;3;999999987
+plataforma elevadora;;3;999999986
+polipasto;;3;999999985
+tractor cortacésped;cortacésped;3;999999984
+motosierra;;3;999999983
+desbrozadora;;3;999999982
+motocultor;;3;999999981
+segadora;;3;999999980
+cosechadora;;3;999999979
+transpaleta;;3;999999978
+máquina del gancho;gancho|máquina de peluches;3;999999977
+recreativos;;3;999999976
+Atari;;3;999999975
+mando de Atari;;3;999999974
+nave espacial;cohete;3;999999973
+submarino;periscopio;3;999999972
+tanque;;3;999999971
+barco de vapor;;3;999999970
+velero;;3;999999969
+lancha;;3;999999968
+moto de agua;;3;999999967
+excavadora de juguete;;3;999999966
+grúa de juguete;;3;999999965
+Scalextric;mando del Scalextric;3;999999964
+coche teledirigido;teledirigido|radiocontrol;3;999999963
+dron;;3;999999962
+mando de grúa;;3;999999961
+cabina del tren;;3;999999960
+cabina del camión;;3;999999959
+cabina de la grúa;;3;999999958
+caja de cambios automática;;3;999999957
+llave de paso;llave del agua;3;999999956
+llave del gas;;3;999999955
+válvula;;3;999999954
+compuerta;;3;999999953
+pistola de agua;;3;999999952
+pistola de silicona;;3;999999951
+pistola de pintura;;3;999999950
+pulverizador;;3;999999949
+rociador;;3;999999948
+sulfatadora;;3;999999947
+mochila de sulfatar;;3;999999946
+cizalla;;3;999999945
+remachadora;;3;999999944
+tenaza de remaches;;3;999999943
+grapadora industrial;;3;999999942
+taladro de columna;;3;999999941
+prensa hidráulica;;3;999999940
+torno;;3;999999939
+fresadora;;3;999999938
+guillotina de papel;;3;999999937
+cortadora de azulejos;cortador de azulejos;3;999999936
+ingletadora;;3;999999935
+palanca de emergencia;freno de emergencia;3;999999934
+alarma de incendios;;3;999999933
+salida de emergencia;barra antipánico;3;999999932
+puerta del metro;;3;999999931
+puerta del tren;;3;999999930
+puerta del avión;;3;999999929
+silla de ruedas;silla de ruedas manual;3;999999928
+tumbona;;3;999999927
+cascanueces de palanca;;3;999999926
+abrebotellas;abridor|abrebotellas de palanca;3;999999925
+palanca de la silla;;3;999999924
+palanca de altura;;3;999999923
+palanca del asiento;;3;999999922
+asiento del coche;asiento;3;999999921
+maletero;;3;999999920
+capó;palanca del capó;3;999999919
+depósito de gasolina;tapa de gasolina;3;999999918
+cuatriciclo;quad;3;999999917
+buggy;;3;999999916
+motocross;;3;999999915
+palanca del Atari;;4;1000000000
+palanca de la tragaperras del casino;bandido manco|bandido de un brazo;4;999999999
+slot;slot machine;4;999999998
+carillón;;4;999999997
+órgano;registros del órgano;4;999999996
+arpa;pedales del arpa;4;999999995
+timbal;timbales;4;999999994
+batería;pedal de bombo;4;999999993
+vibráfono;;4;999999992
+proyector antiguo;proyector de cine;4;999999991
+cámara antigua;cámara de fotos|palanca de arrastre;4;999999990
+tomavistas;;4;999999989
+gramófono;fonógrafo;4;999999988
+tocadiscos;brazo del tocadiscos;4;999999987
+telégrafo;manipulador;4;999999986
+imprenta;prensa de imprenta;4;999999985
+linotipia;;4;999999984
+minerva;;4;999999983
+encuadernadora;;4;999999982
+troqueladora;;4;999999981
+churrera;;4;999999980
+prensa de tortillas;;4;999999979
+prensa de hamburguesas;;4;999999978
+máquina de helados;;4;999999977
+máquina de granizado;;4;999999976
+grifo de refresco;;4;999999975
+surtidor de agua;fuente de agua;4;999999974
+bidé;;4;999999973
+ducha;mezclador de ducha;4;999999972
+fregadero;;4;999999971
+lavavajillas industrial;;4;999999970
+ballesta medieval;;4;999999969
+trabuco;;4;999999968
+arcabuz;;4;999999967
+mosquete;;4;999999966
+revólver;martillo;4;999999965
+lanzagranadas;;4;999999964
+granada;anilla de la granada;4;999999963
+palanca de cierre;cerrojo;4;999999962
+fusil;;4;999999961
+metralleta;;4;999999960
+ametralladora;;4;999999959
+bazooka;;4;999999958
+trampa;trampa para ratones|ratonera;4;999999957
+cepo;;4;999999956
+guillotina antigua;;4;999999955
+silla eléctrica;;4;999999954
+ascensor antiguo;montacargas antiguo;4;999999953
+carro;carreta;4;999999952
+carruaje;freno del carruaje;4;999999951
+diligencia;;4;999999950
+dirección de barco;caña del timón|caña;4;999999949
+palanca de tanque;;4;999999948
+palanca de avioneta;;4;999999947
+palanca de mando del avión;cuerno|yugo;4;999999946
+palanca de gases;acelerador|palanca de potencia;4;999999945
+palanca del tren de aterrizaje;tren de aterrizaje;4;999999944
+flaps;;4;999999943
+palanca del paracaídas;paracaídas|anilla del paracaídas;4;999999942
+asiento eyectable;;4;999999941
+palanca de vagón;;4;999999940
+dresina;;4;999999939
+guardagujas;;4;999999938
+enclavamiento;;4;999999937
+cigüeña;cigüeña de pozo;5;1000000000
+shaduf;;5;999999999
+fuelle;fuelle de fragua;5;999999998
+prensa de lagar;;5;999999997
+viga de lagar;;5;999999996
+trujal;;5;999999995
+gato de cremallera;;5;999999994
+gato de botella;;5;999999993
+tráctel;;5;999999992
+curvadora;;5;999999991
+plegadora;;5;999999990
+dobladora de tubos;;5;999999989
+terraja;;5;999999988
+cortapernos;;5;999999987
+tenaza de herrero;;5;999999986
+carraca;;5;999999985
+llave de carraca;;5;999999984
+llave dinamométrica;;5;999999983
+desmontable de neumáticos;desmontador;5;999999982
+sacabocados;;5;999999981
+remachadora de palanca;;5;999999980
+pistola de calafatear;;5;999999979
+pistola de grasa;engrasadora;5;999999978
+bomba de grasa;;5;999999977
+aceitera;;5;999999976
+palanca de volteo;;5;999999975
+barra de uña;uña;5;999999973
+sacaclavos;;5;999999972
+pie de cabra;;5;999999971
+palanqueta;;5;999999970
+barreta;;5;999999969
+volquete;;5;999999968
+dumper;;5;999999967
+retroexcavadora;;5;999999966
+mixta;;5;999999965
+pala cargadora;;5;999999964
+minicargadora;bobcat;5;999999963
+niveladora;motoniveladora;5;999999962
+grúa torre;;5;999999961
+grúa pórtico;;5;999999960
+grúa puente;;5;999999959
+grúa autopropulsada;;5;999999958
+pluma;;5;999999957
+armonio;;5;999999956
+acordeón;registros del acordeón;5;999999955
+pianola;;5;999999954
+báscula romana;;5;999999953
+balanza;balanza de brazos;5;999999952
+romana;;5;999999951
+palanca de Arquímedes;;5;999999950
+válvula de compuerta;;5;999999949
+válvula de mariposa;;5;999999948
+sistema de frenos de tren;;5;999999947
+regulador de vapor;;5;999999946
+inversor de marcha;;5;999999945
+palanca de regulador;;5;999999944
+palanca de cambio secuencial;;5;999999943
+levas;levas del volante;5;999999942
+palanca de cambio de moto;pedal de cambio;5;999999941
+estárter;;5;999999940
+cebador;;5;999999939
+palanca del estárter;;5;999999938
+palanca del choke;choke;5;999999937
+palanca de dirección de la silla;;5;999999936
+palanca del sillón de barbero;sillón de barbero;5;999999935
+sillón del dentista;;5;999999934
+falleba;;5;999999933
+cremona;;5;999999932
+españoleta;;5;999999931
+tablero de palancas;cuadro de palancas;5;999999930
+puesto de enclavamiento;;5;999999929

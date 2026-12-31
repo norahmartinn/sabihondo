@@ -1,0 +1,407 @@
+respuesta;alias;nivel;orden_a_mano
+cama;camas;1;1000000000
+almohada;almohadas;1;999999999
+armario;armarios;1;999999998
+mesita de noche;mesilla|mesita|mesilla de noche;1;999999997
+lámpara;lámparas;1;999999996
+sábanas;sábana;1;999999995
+colchón;;1;999999994
+edredón;nórdico|funda nórdica;1;999999993
+manta;mantas;1;999999992
+ropa;;1;999999991
+espejo;;1;999999990
+cómoda;;1;999999989
+despertador;;1;999999988
+cortinas;cortina;1;999999987
+persiana;;1;999999986
+ventana;;1;999999985
+escritorio;;1;999999984
+silla;;1;999999983
+alfombra;;1;999999982
+cabecero;;2;1000000000
+somier;;2;999999999
+canapé;;2;999999998
+colcha;;2;999999997
+cojín;cojines;2;999999996
+pijama;;2;999999995
+zapatillas;zapatillas de estar por casa|pantuflas;2;999999994
+perchas;percha;2;999999993
+cajones;cajón;2;999999992
+zapatero;;2;999999991
+galán de noche;;2;999999990
+sinfonier;;2;999999989
+tocador;;2;999999988
+butaca;sillón;2;999999987
+puf;;2;999999986
+baúl;;2;999999985
+estantería;estanterías;2;999999984
+libros;libro;2;999999983
+flexo;;2;999999982
+lámpara de techo;;2;999999981
+lámpara de mesa;;2;999999980
+luz;interruptor;2;999999979
+enchufe;;2;999999978
+cargador;;2;999999977
+móvil;;2;999999976
+televisión;tele;2;999999975
+ordenador;;2;999999974
+radio;;2;999999973
+peluche;peluches;2;999999972
+muñecos;;2;999999971
+juguetes;;2;999999970
+póster;pósters;2;999999969
+cuadros;cuadro;2;999999968
+fotos;foto;2;999999967
+reloj;;2;999999966
+calendario;;2;999999965
+planta;plantas;2;999999964
+ropa sucia;cesto de la ropa|cesto;2;999999963
+papelera;;2;999999962
+cortinas opacas;estor;2;999999961
+puerta;;2;999999960
+pared;;2;999999959
+techo;;2;999999958
+suelo;;2;999999957
+radiador;calefacción;2;999999956
+aire acondicionado;aire;2;999999955
+ventilador;;2;999999954
+humidificador;;2;999999953
+cuna;;2;999999952
+cama nido;;2;999999951
+litera;;2;999999950
+cama doble;cama de matrimonio;2;999999949
+sofá cama;;2;999999948
+protector de colchón;;2;999999947
+funda de almohada;;2;999999946
+sábana bajera;;2;999999945
+toalla;;2;999999944
+joyero;;2;999999943
+perfume;;2;999999942
+maquillaje;;2;999999941
+crema;;2;999999940
+gafas;;2;999999939
+libro de mesilla;;2;999999938
+agua;vaso de agua;2;999999937
+pañuelos;;2;999999936
+ambientador;;2;999999935
+vestidor;;2;999999934
+zapatos;;2;999999933
+bolso;;2;999999932
+mochila;;2;999999931
+maleta;;2;999999930
+pareja;;2;999999929
+gato;;2;999999928
+perro;;2;999999927
+mascota;;2;999999926
+cubrecanapé;;3;1000000000
+faldón;faldón de cama;3;999999999
+dosel;;3;999999998
+mosquitera;;3;999999997
+almohadón;;3;999999996
+cuadrante;;3;999999995
+plaid;;3;999999994
+manta eléctrica;;3;999999993
+bolsa de agua caliente;;3;999999992
+colchoneta;;3;999999991
+topper;;3;999999990
+cama articulada;;3;999999989
+cama plegable;;3;999999988
+cama abatible;;3;999999987
+carro de la ropa;;3;999999986
+burro;burro de ropa;3;999999985
+galán;;3;999999984
+chifonier;;3;999999983
+cómoda con espejo;;3;999999982
+banqueta;;3;999999981
+descalzadora;;3;999999980
+banco a los pies de la cama;;3;999999979
+armario empotrado;;3;999999978
+altillo;;3;999999977
+armario ropero;ropero;3;999999976
+cajonera;;3;999999975
+mesa auxiliar;;3;999999974
+sillón de lectura;;3;999999973
+lamparita;luz de noche|lucecita;3;999999972
+quitamiedos;;3;999999971
+guirnalda de luces;luces LED|tira LED;3;999999970
+lámpara de lava;;3;999999969
+aplique;;3;999999968
+lámpara de pie;;3;999999967
+plafón;;3;999999966
+ventilador de techo;;3;999999965
+termostato;;3;999999964
+estufa;;3;999999963
+brasero;;3;999999962
+despertador de cuerda;;3;999999961
+radio despertador;;3;999999960
+altavoz;altavoz inteligente|Alexa;3;999999959
+tablet;tableta;3;999999958
+portátil;;3;999999957
+consola;PlayStation|Play;3;999999956
+Nintendo;;3;999999955
+mando;;3;999999954
+auriculares;;3;999999953
+cascos;;3;999999952
+impresora;;3;999999951
+diario;;3;999999950
+agenda;;3;999999949
+libreta;;3;999999948
+bolis;bolígrafos;3;999999947
+estuche;;3;999999946
+apuntes;;3;999999945
+mochila del cole;;3;999999944
+uniforme;;3;999999943
+corcho;tablón de corcho;3;999999942
+pizarra;;3;999999941
+mapa;;3;999999940
+globo terráqueo;;3;999999939
+bandera;;3;999999938
+banderín;;3;999999937
+trofeos;trofeo;3;999999936
+medallas;;3;999999935
+hucha;;3;999999934
+caja de zapatos;;3;999999933
+caja fuerte;;3;999999932
+cajón de los calcetines;;3;999999931
+calcetines;;3;999999930
+bragas;;3;999999929
+calzoncillos;;3;999999928
+ropa interior;lencería;3;999999927
+bata;;3;999999926
+camisón;;3;999999925
+batín;;3;999999924
+chanclas;;3;999999923
+cepillo;peine;3;999999921
+secador;;3;999999920
+plancha del pelo;;3;999999919
+joyas;;3;999999918
+relojes;;3;999999917
+crema de manos;;3;999999916
+cacao;bálsamo labial;3;999999915
+tapones;tapones para los oídos;3;999999914
+antifaz;;3;999999913
+medicinas;;3;999999912
+termómetro;;3;999999911
+rosario;crucifijo|cruz;3;999999910
+estampita;;3;999999909
+Biblia;;3;999999908
+foto de boda;;3;999999907
+foto de familia;;3;999999906
+retrato;;3;999999905
+cortina de terciopelo;;3;999999904
+visillos;;3;999999903
+persiana veneciana;;3;999999902
+contraventana;;3;999999901
+balcón;;3;999999900
+terraza;;3;999999899
+lámpara de araña;;3;999999898
+espejo de cuerpo entero;;3;999999897
+espejo de pie;;3;999999896
+biombo;;3;999999895
+perchero;;3;999999894
+colgador;;3;999999893
+baúl de los juguetes;;3;999999892
+casita de muñecas;;3;999999891
+muñecas;;3;999999890
+Barbies;;3;999999889
+cochecitos;;3;999999888
+piezas de Lego;Lego;3;999999887
+puzle;;3;999999886
+polvo;;3;999999885
+pelusas;;3;999999884
+ropa en la silla;la silla de la ropa|silla con ropa;3;999999883
+cuarto de baño;baño en suite|baño;3;999999882
+ventana con vistas;;3;999999881
+mosquito;mosquitos;3;999999880
+enchufe antimosquitos;;3;999999879
+vela;velas;3;999999878
+incienso;;3;999999877
+difusor;;3;999999876
+flores;;3;999999875
+jarrón;;3;999999874
+cactus;;3;999999873
+mueble;;3;999999872
+mesilla de noche con cajón;;3;999999871
+papel pintado;;3;999999870
+gotelé;;3;999999869
+moqueta;;3;999999868
+parqué;;3;999999867
+tarima;;3;999999866
+zócalo;;3;999999865
+rodapié;;3;999999864
+caja de los recuerdos;;4;1000000000
+álbum de fotos;;4;999999999
+cartas;;4;999999998
+libros de texto;;4;999999997
+cómics;;4;999999996
+revistas;;4;999999995
+discos;vinilos;4;999999994
+tocadiscos;;4;999999993
+guitarra;;4;999999992
+teclado;;4;999999991
+ukelele;;4;999999990
+atril;;4;999999989
+caballete;;4;999999988
+pinturas;;4;999999987
+pesas;;4;999999986
+esterilla;esterilla de yoga;4;999999985
+bici estática;;4;999999984
+rueda de abdominales;;4;999999983
+comba;;4;999999982
+pecera;;4;999999981
+jaula del hámster;hámster;4;999999980
+jaula del pájaro;;4;999999979
+terrario;;4;999999978
+cama del perro;cama del gato|rascador;4;999999977
+vigilabebés;intercomunicador|monitor de bebé;4;999999976
+cambiador;;4;999999975
+móvil de cuna;;4;999999974
+chupete;;4;999999973
+biberón;;4;999999972
+pañales;;4;999999971
+mecedora;;4;999999970
+cuna de colecho;;4;999999969
+moisés;;4;999999968
+cuco;;4;999999967
+carrito;;4;999999966
+orinal;;4;999999965
+bacinilla;bacín|orinal debajo de la cama;4;999999964
+palangana;;4;999999963
+aguamanil;;4;999999962
+jofaina;;4;999999961
+palanganero;;4;999999960
+calientacamas;calentador de cama;4;999999959
+botijo;;4;999999958
+crucifijo encima de la cama;;4;999999957
+cuadro del Sagrado Corazón;;4;999999956
+almanaque;;4;999999955
+reloj de pared;;4;999999954
+reloj de cuco;;4;999999953
+máquina de coser;;4;999999952
+costurero;;4;999999951
+cesto de costura;;4;999999950
+plancha;;4;999999949
+tabla de planchar;;4;999999948
+burro de planchar;;4;999999947
+tendedero;;4;999999946
+ropa tendida;;4;999999945
+caja de condones;preservativos;4;999999944
+lubricante;;4;999999943
+juguetes eróticos;juguetes sexuales;4;999999942
+secreter;;4;999999941
+buró;;4;999999940
+escritorio con cajones;;4;999999939
+silla gaming;silla gamer;4;999999938
+monitor;;4;999999937
+torre del ordenador;;4;999999936
+router;;4;999999935
+regleta;;4;999999934
+alargador;;4;999999933
+cables;;4;999999932
+enchufe con USB;;4;999999931
+cargador inalámbrico;;4;999999930
+máscara de dormir;;4;999999929
+almohada cervical;;4;999999928
+almohada de embarazo;;4;999999927
+cojín de lectura;;4;999999926
+cortinas blackout;blackout;4;999999925
+ruido blanco;;4;999999924
+máquina de ruido blanco;;4;999999923
+purificador de aire;;4;999999922
+deshumidificador;;4;999999921
+naftalina;bolas de naftalina;4;999999920
+saquitos de lavanda;lavanda;4;999999919
+antipolillas;;4;999999918
+cama turca;;4;999999917
+diván;;4;999999916
+otomana;;4;999999915
+chaise longue;;4;999999914
+cama con dosel;;4;999999913
+cama de agua;;4;999999912
+futón;;4;999999911
+tatami;;4;999999910
+hamaca;;4;999999909
+cubrecama;;5;1000000000
+sobrecama;;5;999999999
+cubrepiés;;5;999999998
+almohadón cilíndrico;rulo;5;999999997
+travesaño;;5;999999996
+colchón de muelles;;5;999999995
+colchón de látex;;5;999999994
+colchón viscoelástico;;5;999999993
+colchón de lana;;5;999999992
+jergón;;5;999999991
+catre;;5;999999990
+camastro;;5;999999989
+cama de hierro;;5;999999988
+cama de forja;;5;999999987
+cabecero tapizado;;5;999999986
+piecero;;5;999999985
+mesilla de mármol;;5;999999984
+palanganero antiguo;;5;999999983
+lavamanos;;5;999999982
+tocador con taburete;;5;999999981
+coqueta;;5;999999980
+armario de luna;;5;999999979
+armario de tres cuerpos;;5;999999978
+armario de dos puertas;;5;999999977
+armario de puertas correderas;;5;999999976
+ropero empotrado;;5;999999975
+maletero;altillo del armario;5;999999974
+cómoda isabelina;;5;999999973
+cómoda de cajones;;5;999999972
+galán con pantalonera;;5;999999971
+zapatero de rejilla;;5;999999970
+perchero de pie;;5;999999969
+burro metálico;;5;999999968
+candelabro;;5;999999967
+palmatoria;;5;999999966
+quinqué;;5;999999965
+candil;;5;999999964
+lamparilla de aceite;;5;999999963
+espejo veneciano;;5;999999962
+espejo de mano;;5;999999961
+cepillo de plata;;5;999999960
+polvera;;5;999999959
+borla;;5;999999958
+reclinatorio;;5;999999957
+benditera;;5;999999956
+Virgen;;5;999999955
+imagen de la Virgen;;5;999999954
+santo;;5;999999953
+escapulario;;5;999999952
+radio de galena;;5;999999951
+transistor;;5;999999950
+radiocasete;;5;999999949
+walkman;;5;999999948
+discman;;5;999999947
+MP3;;5;999999946
+iPod;;5;999999945
+tamagotchi;;5;999999944
+póster de Leonardo DiCaprio;;5;999999943
+póster de los Backstreet Boys;;5;999999942
+póster de Take That;;5;999999941
+póster de futbolista;;5;999999940
+estrellas fluorescentes;estrellas que brillan en el techo;5;999999939
+proyector de estrellas;;5;999999938
+lámpara de sal;;5;999999937
+atrapasueños;;5;999999936
+mándala;;5;999999935
+tapiz;;5;999999934
+colgante de macramé;;5;999999933
+guirnalda;;5;999999932
+banderines;;5;999999931
+cortinas de cuentas;;5;999999930
+mosquitero de cama;;5;999999929
+celosía;;5;999999928
+estores enrollables;;5;999999927
+contraventanas de madera;;5;999999926
+joyero musical;caja de música;5;999999925
+bailarina;;5;999999924
+muñeca de porcelana;;5;999999923
+muñeca de Lladró;;5;999999922
+figuritas;;5;999999921
+trofeo de fútbol;;5;999999920
+orla;;5;999999919
+diploma;;5;999999918
+título universitario;;5;999999917
