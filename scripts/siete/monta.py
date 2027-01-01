@@ -634,6 +634,13 @@ PREGUNTAS = [
     ("Nombra una ciudad de Perú", "ciudad_peru"),
     ("Nombra un animal muy rápido", "animal_rapido"),
     ("Nombra algo que hay en un dormitorio", "en_dormitorio"),
+    ("Nombra una forma de decir «lío»", "forma_lio"),
+    ("Nombra algo que tenga bisagras", "tiene_bisagras"),
+    ("Nombra una canción de Maná", "cancion_mana"),
+    ("Nombra un personaje de Los Increíbles", "personaje_increibles"),
+    ("Nombra una ciudad de Cuba", "ciudad_cuba"),
+    ("Nombra un animal muy lento", "animal_lento"),
+    ("Nombra algo que hay en un avión", "en_avion"),
 ]
 
 # Desde el 31 de octubre de 2026 los niveles son más generosos: la gente veía casi imposible llegar a Muy raro y Sabihondo.

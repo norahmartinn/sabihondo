@@ -1,0 +1,417 @@
+respuesta;alias;nivel;orden_a_mano
+puerta;puertas;1;1000000000
+ventana;ventanas;1;999999999
+armario;armarios;1;999999998
+portátil;ordenador portátil|laptop;1;999999997
+gafas;;1;999999996
+caja;cajas;1;999999995
+cofre;;1;999999994
+baúl;;1;999999993
+nevera;frigorífico|frigo;1;999999992
+horno;;1;999999991
+tapa del váter;váter|inodoro;1;999999990
+mueble;muebles;1;999999989
+coche;puerta del coche;1;999999988
+maleta;;1;999999987
+lavavajillas;;1;999999986
+microondas;;1;999999985
+móvil plegable;teléfono plegable|móvil de tapa|móvil de concha|teléfono de concha|Galaxy Z Flip|Galaxy Z Fold;2;1000000000
+Nintendo DS;DS;2;999999999
+Nintendo 3DS;3DS;2;999999998
+Game Boy Advance SP;;2;999999997
+estuche;;2;999999996
+estuche de gafas;funda de gafas;2;999999995
+joyero;;2;999999994
+polvera;;2;999999993
+maletín;;2;999999992
+caja de herramientas;;2;999999991
+caja fuerte;;2;999999990
+capó;;2;999999989
+maletero;;2;999999988
+guantera;;2;999999987
+portón;;2;999999986
+verja;;2;999999985
+cancela;;2;999999984
+valla;;2;999999983
+puerta del jardín;;2;999999982
+buzón;;2;999999981
+lavadora;;2;999999980
+congelador;;2;999999979
+arcón;;2;999999978
+tapa del piano;piano;2;999999977
+armario de cocina;mueble de cocina;2;999999976
+cajón;;2;999999975
+mampara;mampara de ducha;2;999999974
+puerta de cristal;;2;999999973
+contraventana;;2;999999972
+postigo;;2;999999971
+trampilla;;2;999999970
+escotilla;;2;999999969
+claraboya;;2;999999968
+ataúd;féretro;2;999999967
+biombo;;2;999999966
+escalera de tijera;escalera;2;999999965
+mesa plegable;;2;999999964
+silla plegable;;2;999999963
+tabla de planchar;;2;999999962
+cama abatible;;2;999999961
+sofá cama;;2;999999960
+tumbona;;2;999999959
+cochecito;carrito de bebé;2;999999958
+cuna plegable;;2;999999957
+rodilla;;2;999999956
+codo;;2;999999955
+almeja;;2;999999954
+mejillón;;2;999999953
+ostra;;2;999999952
+concha;;2;999999951
+cascanueces;;2;999999950
+grapadora;;2;999999949
+sandwichera;;2;999999948
+gofrera;;2;999999947
+plancha de pelo;plancha;2;999999946
+barbacoa;;2;999999945
+cubo de basura;papelera;2;999999944
+contenedor;contenedor de basura;2;999999943
+mechero;Zippo;2;999999942
+reloj de bolsillo;;2;999999941
+guardapelo;medallón;2;999999940
+pitillera;;2;999999939
+cajita del anillo;caja de anillo;2;999999938
+libro;tapa;2;999999937
+cuaderno;;2;999999936
+puerta del horno;;2;999999935
+puerta de la nevera;;2;999999934
+puerta del armario;;2;999999933
+puerta del garaje;;2;999999932
+puerta de la calle;;2;999999931
+jaula;;2;999999930
+cancela del jardín;;2;999999929
+portería;;2;999999928
+casa de muñecas;;2;999999927
+avión;;2;999999926
+gatera;;2;999999925
+secreter;;3;1000000000
+bargueño;;3;999999999
+escritorio de tapa;;3;999999998
+mueble bar;;3;999999997
+aparador;;3;999999996
+vitrina;;3;999999995
+cómoda;;3;999999994
+taquilla;taquillas;3;999999993
+puerta batiente;puertas batientes;3;999999992
+puertas del saloon;saloon;3;999999991
+ventana abatible;;3;999999990
+velux;;3;999999989
+puerta corredera;;3;999999988
+tapa del contenedor;;3;999999987
+tapa de la barbacoa;;3;999999986
+tapa de la olla;;3;999999985
+olla exprés;olla express;3;999999984
+fiambrera;;3;999999983
+tartera;;3;999999982
+nasa;;3;999999981
+cesta de picnic;;3;999999980
+nevera portátil;;3;999999979
+termo;;3;999999978
+cantimplora;;3;999999977
+tapa del depósito;tapa de la gasolina;3;999999976
+cuarto de contadores;;3;999999975
+armario de contadores;;3;999999974
+caja de fusibles;cuadro eléctrico;3;999999973
+tapa de la alcantarilla;;3;999999972
+arqueta;;3;999999971
+puerta de la chimenea;chimenea;3;999999970
+estufa de leña;;3;999999969
+cámara de fotos;pantalla abatible;3;999999968
+videocámara;;3;999999967
+tablet con teclado;;3;999999966
+Surface;;3;999999965
+Kindle con funda;;3;999999964
+funda de libro;;3;999999963
+ordenador de sobremesa;;3;999999962
+tríptico;retablo;3;999999961
+espejo de tres hojas;;3;999999960
+marco de fotos;;3;999999959
+atril;;3;999999958
+caja de música;;3;999999957
+joyero musical;;3;999999956
+caja de puros;humidor;3;999999955
+estuche de violín;;3;999999954
+estuche de guitarra;;3;999999953
+prensa de ajos;;3;999999952
+exprimidor manual;;3;999999951
+tenacillas;;3;999999950
+grill;;3;999999949
+tostadora de sándwiches;;3;999999948
+perforadora;;3;999999947
+guillotina de papel;;3;999999946
+carpeta de anillas;;3;999999945
+mandíbula;;3;999999944
+dedo;dedos;3;999999943
+tobillo;;3;999999942
+articulación;;3;999999941
+charnela;;3;999999940
+escarabajo;élitros;3;999999939
+mariquita;;3;999999938
+puente levadizo;;3;999999937
+compuerta;;3;999999936
+esclusa;;3;999999935
+rampa;;3;999999934
+barrera;;3;999999933
+pasarela;;3;999999932
+puerta del avión;;3;999999931
+alerón;;3;999999930
+flaps;;3;999999929
+timón;;3;999999928
+escotilla del submarino;;3;999999927
+portón del ferri;;3;999999926
+cabina del camión;;3;999999925
+furgoneta;;3;999999924
+puerta trasera;;3;999999923
+portón trasero;;3;999999922
+puerta del autobús;;3;999999921
+tapa del motor;;3;999999920
+tapa de la batería;;3;999999919
+guardabarros;;3;999999918
+caseta del perro;;3;999999917
+conejera;;3;999999916
+gallinero;;3;999999915
+cuadra;;3;999999914
+portón del establo;;3;999999913
+pocilga;;3;999999912
+trampa para ratones;ratonera;3;999999911
+cepo;;3;999999910
+trampa;;3;999999909
+nasa de pesca;;3;999999908
+bolso de boquilla;;3;999999907
+monedero de boquilla;monedero;3;999999906
+caja registradora;;3;999999905
+hucha;;3;999999904
+urna;;3;999999903
+armario empotrado;;3;999999902
+zapatero;;3;999999901
+galán de noche;;3;999999900
+cabecero abatible;;3;999999899
+canapé;;3;999999898
+canapé abatible;;3;999999897
+mesa camilla;;3;999999896
+mesa de alas;mesa de libro;3;999999895
+ala de mesa;;3;999999894
+silla de director;;3;999999893
+hamaca;;3;999999892
+triciclo plegable;;3;999999891
+bici plegable;bicicleta plegable;3;999999890
+patinete plegable;patinete;3;999999889
+silla de ruedas;;3;999999888
+caja de aparejos;;3;999999887
+caja de costura;costurero;3;999999886
+caja de lápices;;3;999999885
+plumier;;3;999999884
+palé;;3;999999883
+caja de frutas;;3;999999882
+baúl de los juguetes;;3;999999881
+pinza de cocina;;4;1000000000
+pinzas de barbacoa;;4;999999999
+cascanueces de bisagra;;4;999999998
+rompenueces;;4;999999997
+exprimidor de limones;;4;999999996
+tapón de bisagra;tapón abatible;4;999999995
+bote de especias;;4;999999994
+salero de tapa;;4;999999993
+azucarero;;4;999999992
+mostacera;;4;999999991
+tarro de cierre hermético;tarro hermético|tarro de cristal|tarro de conserva;4;999999990
+botella de gaseosa;tapón de gaseosa;4;999999989
+botella de cerveza de tapón mecánico;Grolsch;4;999999988
+cajón de sastre;;4;999999987
+bolígrafo con tapa;;4;999999986
+reloj de tapa;saboneta;4;999999985
+portátil convertible;;4;999999984
+pantalla del portátil;;4;999999983
+consola portátil;;4;999999982
+Nintendo Switch;Switch;4;999999981
+teléfono público;cabina de teléfono;4;999999980
+cabina telefónica;;4;999999979
+fotomatón;;4;999999978
+confesionario;;4;999999977
+sagrario;;4;999999976
+custodia;;4;999999975
+relicario;;4;999999974
+púlpito;;4;999999973
+órgano;;4;999999972
+armario de escobas;;4;999999971
+armario ropero;;4;999999970
+aparador de cocina;;4;999999969
+alacena;;4;999999968
+despensa;;4;999999967
+fresquera;;4;999999966
+retrete de tapa;;4;999999965
+bidé;;4;999999964
+tapa del inodoro;;4;999999963
+asiento del váter;;4;999999962
+puerta del lavavajillas;;4;999999961
+puerta de la lavadora;;4;999999960
+ojo de buey;;4;999999959
+cortapuros;;4;999999958
+navaja mariposa;;4;999999957
+balisong;;4;999999956
+cajón de pesca;;4;999999955
+caja de cebo;;4;999999954
+cesto;;4;999999953
+canasta;;4;999999952
+portafolios;;4;999999951
+cartera de piel;;4;999999950
+maletín de ejecutivo;;4;999999949
+maletín de médico;;4;999999948
+maletín de maquillaje;;4;999999947
+estuche de maquillaje;;4;999999946
+paleta de sombras;;4;999999945
+polvos compactos;;4;999999944
+baúl de viaje;;4;999999943
+arca;;4;999999942
+arcón de la abuela;;4;999999941
+cofre del tesoro;;4;999999940
+biblioteca;;4;999999939
+libro antiguo con broche;;4;999999938
+misal;;4;999999937
+ventanuco;;4;999999936
+tragaluz;;4;999999935
+montante;;4;999999934
+persiana mallorquina;;4;999999933
+celosía;;4;999999932
+escalera plegable;;4;999999931
+escalera del desván;;4;999999930
+trampilla del desván;;4;999999929
+carro de la compra plegable;;4;999999928
+parque infantil;parque de bebé;4;999999927
+barrera de escalera;;4;999999926
+cerca;;4;999999925
+portillo;;4;999999924
+portezuela;;4;999999923
+cancilla;;4;999999922
+talanquera;;4;999999921
+tapa de piano de cola;;4;999999920
+clavicordio;;4;999999919
+atril plegable;;4;999999918
+cubo de fregona;;4;999999917
+mochila portabebés;;4;999999916
+silla de coche;;4;999999915
+trona;;4;999999914
+lámpara de brazo;flexo;4;999999913
+brazo articulado;;4;999999912
+lámpara de arquitecto;;4;999999911
+tablero de ajedrez plegable;;4;999999910
+tablero de backgammon;;4;999999909
+parchís plegable;;4;999999908
+tríptico publicitario;;4;999999907
+díptico;;4;999999906
+puerta giratoria;;4;999999905
+pernio;;5;1000000000
+gozne;goznes;5;999999999
+pomela;pomelas;5;999999998
+charnela de piano;;5;999999997
+bisagra de piano;;5;999999996
+bisagra de libro;;5;999999995
+bisagra de cazoleta;;5;999999994
+bisagra oculta;;5;999999993
+bisagra de resorte;;5;999999992
+bisagra de vaivén;;5;999999991
+bisagra invisible;;5;999999990
+anta;;5;999999989
+quicio;;5;999999988
+quicialera;;5;999999987
+pivote;;5;999999986
+tapa de la cisterna;;5;999999985
+registro;;5;999999984
+trampilla de registro;;5;999999983
+tapa de registro;;5;999999982
+puerta cortafuegos;;5;999999981
+puerta de emergencia;;5;999999980
+puerta de seguridad;;5;999999979
+puerta acorazada;;5;999999978
+puerta blindada;;5;999999977
+puerta del horno de leña;;5;999999976
+horno de pan;;5;999999975
+puerta de la caldera;;5;999999974
+caldera;;5;999999973
+calentador;;5;999999972
+cuadro de luces;;5;999999971
+caja de conexiones;;5;999999970
+armario rack;;5;999999969
+rack;;5;999999968
+servidor;;5;999999967
+portón del camión;;5;999999966
+trampilla del camión;;5;999999965
+volquete;;5;999999964
+bañera del volquete;;5;999999963
+compuerta de presa;;5;999999962
+compuerta de esclusa;;5;999999961
+puerta de esclusa;;5;999999960
+tajadera;;5;999999959
+bivalvo;bivalvos;5;999999958
+berberecho;;5;999999957
+navaja;navajas;5;999999956
+vieira;;5;999999955
+zamburiña;;5;999999954
+chirla;;5;999999953
+coquina;;5;999999952
+braquiópodo;;5;999999951
+escarabajo pelotero;;5;999999950
+mecanismo de charnela;;5;999999949
+junta de bisagra;;5;999999948
+articulación troclear;;5;999999947
+articulación en bisagra;;5;999999946
+gínglimo;;5;999999945
+falanges;;5;999999944
+articulación del codo;;5;999999943
+articulación de la rodilla;;5;999999942
+ventana de guillotina;;5;999999941
+ventana de celosía;;5;999999940
+ventana de batiente;;5;999999939
+ventana oscilobatiente;;5;999999938
+tragante;;5;999999937
+buzón de Correos;;5;999999936
+cofre de coche;;5;999999935
+baca;;5;999999934
+cofre de techo;;5;999999933
+caja de cerillas con tapa;;5;999999932
+librillo de cerillas;;5;999999931
+atlas plegable;;5;999999930
+mapa plegable;;5;999999929
+acordeón de papel;;5;999999928
+retablo flamenco;;5;999999927
+tríptico de El Bosco;;5;999999926
+Jardín de las Delicias;;5;999999925
+políptico;;5;999999924
+custodia procesional;;5;999999923
+arqueta medieval;;5;999999922
+arqueta de marfil;;5;999999921
+yelmo;yelmo con visera;5;999999920
+casco;visera del casco;5;999999919
+casco de moto;;5;999999918
+armadura;;5;999999917
+espejo retrovisor plegable;;5;999999916
+retrovisor;;5;999999915
+parasol;;5;999999914
+quitasol;;5;999999913
+tapa de la máquina de coser;;5;999999912
+máquina de coser;;5;999999911
+máquina de escribir portátil;;5;999999910
+tocadiscos;tapa del tocadiscos;5;999999909
+maleta de tocadiscos;;5;999999908
+radiocasete;;5;999999907
+walkman;tapa del walkman;5;999999906
+reproductor de CD;discman;5;999999905
+casete;caja del casete;5;999999904
+estuche de CD;caja de CD;5;999999903
+caja de DVD;;5;999999902
+estuche de lentillas;;5;999999901
+pastillero;;5;999999900
+cajita de pastillas;;5;999999899
+tabaquera;;5;999999898
+rapé;;5;999999897
+cajón de boticario;;5;999999896
+botiquín;;5;999999895
+armario de botiquín;;5;999999894
+armario del baño;;5;999999893

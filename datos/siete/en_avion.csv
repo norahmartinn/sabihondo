@@ -1,0 +1,429 @@
+respuesta;alias;nivel;orden_a_mano
+asientos;asiento|butacas;1;1000000000
+azafata;azafatas|azafato|auxiliar de vuelo;1;999999999
+piloto;pilotos;1;999999998
+ventanilla;ventanillas;1;999999997
+pasillo;;1;999999996
+cinturón;cinturón de seguridad|cinturones;1;999999995
+baño;baños|váter|lavabo|servicio;1;999999994
+alas;;1;999999993
+motores;motor;1;999999992
+maletas;equipaje;1;999999991
+pasajeros;gente;1;999999990
+cabina;cabina del piloto;1;999999989
+comida;;1;999999988
+chaleco salvavidas;chalecos salvavidas|salvavidas;1;999999987
+mascarillas de oxígeno;mascarilla de oxígeno|oxígeno;1;999999986
+copiloto;;1;999999985
+bandeja;mesita|mesa plegable;1;999999984
+carrito;carrito de comida|carrito de bebidas;2;1000000000
+equipaje de mano;maleta de mano;2;999999999
+compartimento superior;portaequipajes|maletero;2;999999998
+reposabrazos;;2;999999997
+manta;mantas;2;999999996
+almohada;cojín;2;999999995
+pantalla;pantallas;2;999999994
+auriculares;cascos;2;999999993
+revista;revistas|revista de la aerolínea;2;999999992
+bolsa para vomitar;bolsa de mareo|bolsa para el mareo;2;999999991
+tren de aterrizaje;ruedas;2;999999990
+caja negra;;2;999999989
+turbinas;turbina|reactor;2;999999988
+hélice;hélices;2;999999987
+cola;;2;999999986
+salida de emergencia;salidas de emergencia|puerta de emergencia;2;999999985
+tobogán;tobogán de emergencia|rampa;2;999999984
+señal de abrocharse el cinturón;señal del cinturón;2;999999983
+botón de llamada;botón para llamar a la azafata;2;999999982
+luz de lectura;luces;2;999999981
+reposacabezas;;2;999999980
+primera clase;;2;999999979
+business;clase business|preferente;2;999999978
+turista;clase turista;2;999999977
+cortina;;2;999999976
+sobrecargo;;2;999999975
+tripulación;tripulantes|TCP|tripulante de cabina;2;999999974
+bebés;bebé llorando|niños;2;999999973
+café;;2;999999972
+agua;;2;999999971
+zumo;;2;999999970
+refrescos;;2;999999969
+bebidas;;2;999999968
+bocadillos;sándwich;2;999999967
+galletas;;2;999999966
+cacahuetes;frutos secos;2;999999965
+duty free;venta a bordo|productos libres de impuestos;2;999999964
+perfume;;2;999999963
+tarjeta de embarque;;2;999999962
+pasaporte;;2;999999961
+aire acondicionado;aireador;2;999999960
+extintor;;2;999999959
+botiquín;;2;999999958
+desfibrilador;;2;999999957
+piloto automático;;2;999999956
+palanca de mando;mando|joystick|cuerno;2;999999955
+pedales;;2;999999954
+timón;;2;999999953
+flaps;;2;999999952
+alerones;alerón;2;999999951
+fuselaje;;2;999999950
+bodega;bodega de carga;2;999999949
+carga;;2;999999948
+mascotas;perros;2;999999947
+radio;;2;999999946
+instrumentos;panel de instrumentos|cuadro de mandos;2;999999945
+puerta;puertas;2;999999944
+escalerilla;;2;999999943
+ventana;;2;999999942
+persiana;cortinilla;2;999999941
+wifi;;2;999999940
+enchufe;enchufes|USB;2;999999939
+cargador;;2;999999938
+folleto de seguridad;tarjeta de seguridad|instrucciones de seguridad;2;999999937
+bolsa de basura;;2;999999936
+basura;;2;999999935
+papel higiénico;;2;999999934
+jabón;;2;999999933
+espejo;;2;999999932
+cambiador;cambiador de bebés;2;999999931
+luces de emergencia;;2;999999930
+luces del pasillo;;2;999999929
+megafonía;altavoces|megáfono;2;999999928
+anuncios;;2;999999927
+turbulencias;;2;999999926
+ruido;;2;999999925
+aviones;avión;2;999999924
+humo;detector de humo;2;999999923
+gafas;;2;999999922
+antifaz;;2;999999921
+tapones;;2;999999920
+comandante;;2;999999919
+capitán;;2;999999918
+primer oficial;;2;999999917
+ingeniero de vuelo;;2;999999916
+azafata jefa;;2;999999915
+asistencia especial;;2;999999914
+galley;cocina del avión|cocina;3;1000000000
+office;;3;999999999
+asiento de la tripulación;transportín;3;999999998
+trasportín;;3;999999997
+asiento del piloto;;3;999999996
+asiento reclinable;;3;999999995
+asiento de pasillo;;3;999999994
+asiento de ventanilla;;3;999999993
+asiento del medio;;3;999999992
+fila de emergencia;;3;999999991
+cama;cama plana|asiento cama;3;999999990
+suite;;3;999999989
+kit de aseo;neceser;3;999999988
+calcetines;;3;999999987
+zapatillas;;3;999999986
+toallitas;;3;999999985
+toallita caliente;;3;999999984
+menú;carta;3;999999983
+vino;;3;999999982
+cerveza;;3;999999981
+champán;cava;3;999999980
+gin tonic;;3;999999979
+whisky;;3;999999978
+refresco de cola;Coca-Cola;3;999999977
+té;;3;999999976
+leche;;3;999999975
+azúcar;;3;999999974
+hielo;;3;999999973
+vaso de plástico;vasos|vaso;3;999999972
+cubiertos;cubiertos de plástico;3;999999971
+servilleta;;3;999999970
+bandeja de comida;bandeja de catering;3;999999969
+pollo o pasta;pollo|pasta;3;999999968
+tortilla;;3;999999967
+pan;;3;999999966
+mantequilla;;3;999999965
+postre;;3;999999964
+yogur;;3;999999963
+fruta;;3;999999962
+chocolatina;;3;999999961
+carrito del duty free;;3;999999960
+tabaco;;3;999999959
+alcohol;;3;999999958
+joyas;;3;999999957
+relojes;;3;999999956
+sillita;silla de bebé;3;999999955
+cinturón de bebé;cinturón supletorio;3;999999954
+cuna;cuna para bebés|moisés;3;999999953
+silla de ruedas;;3;999999952
+muletas;;3;999999951
+cabina de pasajeros;;3;999999950
+cabina de mando;cockpit;3;999999949
+puerta blindada;;3;999999948
+mirilla;;3;999999947
+cámara;;3;999999946
+altímetro;;3;999999945
+velocímetro;anemómetro;3;999999944
+horizonte artificial;;3;999999943
+brújula;;3;999999942
+GPS;;3;999999941
+radar;radar meteorológico;3;999999940
+transpondedor;;3;999999939
+palanca de gases;aceleradores|gases;3;999999938
+palanca del tren de aterrizaje;;3;999999937
+palanca de flaps;;3;999999936
+pantallas de vuelo;pantalla de navegación;3;999999935
+ordenador de vuelo;;3;999999934
+auriculares del piloto;;3;999999933
+micrófono;;3;999999932
+lista de comprobación;checklist;3;999999931
+manuales;;3;999999930
+tablet del piloto;;3;999999929
+carta de navegación;mapas;3;999999928
+depósitos de combustible;depósito|queroseno|combustible;3;999999927
+APU;;3;999999926
+estabilizador;;3;999999925
+deriva;;3;999999924
+winglets;;3;999999923
+spoilers;aerofrenos;3;999999922
+slats;;3;999999921
+timón de profundidad;;3;999999920
+timón de dirección;;3;999999919
+luces de navegación;;3;999999918
+luces estroboscópicas;;3;999999917
+faro de aterrizaje;;3;999999916
+tubo de Pitot;pitot;3;999999915
+antena;;3;999999914
+parabrisas;;3;999999913
+limpiaparabrisas;;3;999999912
+tren delantero;;3;999999911
+neumáticos;;3;999999910
+frenos;;3;999999909
+inversores de empuje;;3;999999908
+escape;;3;999999907
+toma de aire;;3;999999906
+oxígeno portátil;;3;999999905
+bombona de oxígeno;;3;999999904
+hacha;;3;999999903
+linterna;;3;999999902
+megáfono de emergencia;;3;999999901
+balsa salvavidas;balsa;3;999999900
+localizador de emergencia;baliza;3;999999899
+grabadora de voz de cabina;CVR;3;999999898
+registrador de datos;FDR;3;999999897
+ceniceros;cenicero;3;999999896
+señal de no fumar;;3;999999895
+prohibido fumar;;3;999999894
+detector de humo del baño;;3;999999893
+cartel de ocupado;ocupado;3;999999892
+pestillo;;3;999999891
+grifo;;3;999999890
+secador de manos;;3;999999889
+desodorante;;3;999999888
+ambientador;;3;999999887
+aire;ventilación|ventilacion individual;3;999999886
+presurización;;3;999999885
+cabina presurizada;;3;999999884
+pasajero pesado;el de delante que reclina;3;999999883
+el que ronca;;3;999999882
+niño que da patadas;;3;999999881
+película;películas|entretenimiento a bordo;3;999999880
+series;;3;999999879
+música;;3;999999878
+juegos;;3;999999877
+mapa de vuelo;;3;999999876
+altura;altitud;3;999999875
+velocidad;;3;999999874
+temperatura exterior;;3;999999873
+hora de llegada;;3;999999872
+revista del duty free;;3;999999871
+catálogo;;3;999999870
+formulario de aduanas;tarjeta de aduanas|declaración de aduanas;3;999999869
+bolígrafo;;3;999999868
+policía aérea;sky marshal|agente de seguridad;3;999999867
+médico a bordo;;3;999999866
+nubes;;3;999999865
+vistas;;3;999999864
+sol;;3;999999863
+atardecer;;3;999999862
+ala por la ventanilla;;3;999999861
+jump seat;;4;1000000000
+crew rest;zona de descanso de la tripulación|litera de la tripulación|literas;4;999999999
+bar;bar a bordo;4;999999998
+ducha;;4;999999997
+spa;;4;999999996
+escaleras interiores;escalera|piso superior;4;999999995
+segundo piso;;4;999999994
+cubierta superior;;4;999999993
+Airbus;A320|A380|A350;4;999999992
+Boeing;737|747|787|Jumbo;4;999999991
+Embraer;;4;999999990
+Bombardier;;4;999999989
+ATR;;4;999999988
+bolsillo del asiento;bolsillo;4;999999987
+rejilla;;4;999999986
+percha;;4;999999985
+armario;;4;999999984
+armario de abrigos;ropero;4;999999983
+cajones del galley;;4;999999982
+hornos;;4;999999981
+cafetera;;4;999999980
+hervidor;;4;999999979
+nevera;;4;999999978
+carros;;4;999999977
+contenedores;;4;999999976
+extintor de halón;;4;999999975
+guantes ignífugos;;4;999999974
+capucha antihumo;capucha de protección respiratoria;4;999999973
+sistema de oxígeno;;4;999999972
+generador de oxígeno químico;;4;999999971
+máscaras caen;;4;999999970
+cinturón de extensión;extensor de cinturón;4;999999969
+cinturón de tres puntos;;4;999999968
+arnés;;4;999999967
+mando del asiento;;4;999999966
+botón para reclinar;;4;999999965
+pantalla táctil;;4;999999964
+mando del entretenimiento;mando a distancia;4;999999963
+toma de auriculares;jack;4;999999962
+puerto USB;;4;999999961
+toma de corriente;;4;999999960
+soporte para tablet;;4;999999959
+portavasos;;4;999999958
+ventanilla oscurecible;ventanas electrocrómicas;4;999999957
+portilla;;4;999999956
+ojo de buey;;4;999999955
+sistema de megafonía;;4;999999954
+interfono;;4;999999953
+teléfono de cabina;;4;999999952
+panel de la tripulación;;4;999999951
+panel de llamadas;;4;999999950
+piloto de relevo;;4;999999949
+segundo oficial;;4;999999948
+comandante instructor;;4;999999947
+observador;;4;999999946
+controlador;control aéreo;4;999999945
+yugo;;4;999999944
+sidestick;;4;999999943
+cuadrante de compás;;4;999999942
+radioaltímetro;;4;999999941
+variómetro;;4;999999940
+TCAS;;4;999999939
+ILS;;4;999999938
+VOR;;4;999999937
+FMS;;4;999999936
+EICAS;;4;999999935
+ECAM;;4;999999934
+pedales del timón;;4;999999933
+palanca de spoilers;;4;999999932
+freno de aparcamiento;;4;999999931
+rueda de compensación;trim;4;999999930
+interruptores;botones;4;999999929
+disyuntores;;4;999999928
+overhead panel;panel superior;4;999999927
+pedestal;;4;999999926
+rotor;;4;999999925
+cono de cola;;4;999999924
+góndola del motor;;4;999999923
+pilón;;4;999999922
+compresor;;4;999999921
+fan;ventilador del motor;4;999999920
+combustible de aviación;jet fuel;4;999999919
+aceite;;4;999999918
+líquido hidráulico;;4;999999917
+sistema hidráulico;;4;999999916
+baterías;;4;999999915
+paracaídas;;4;999999914
+asiento eyectable;;4;999999913
+contenedores de carga;ULD;4;999999912
+palés;;4;999999911
+jaulas de mascotas;;4;999999910
+correo;sacas de correo;4;999999909
+paquetería;;4;999999908
+animales en bodega;;4;999999907
+equipaje facturado;;4;999999906
+carretillas;;4;999999905
+retrete químico;váter de vacío;4;999999904
+depósito de aguas;;4;999999903
+agua potable;;4;999999902
+gente aplaudiendo;;4;999999901
+aplausos al aterrizar;;4;999999900
+pasajero borracho;;4;999999899
+pasajero nervioso;;4;999999898
+pasajero con miedo;;4;999999897
+enfermera;;4;999999896
+sacerdote;;4;999999895
+futbolistas;;4;999999894
+despedida de soltero;;4;999999893
+pitot estático;;5;1000000000
+sonda de ángulo de ataque;;5;999999999
+sensor de hielo;;5;999999998
+sistema antihielo;;5;999999997
+deshielo;;5;999999996
+calefacción de parabrisas;;5;999999995
+placas de identificación;;5;999999994
+número de registro;matrícula;5;999999993
+bandera;;5;999999992
+logotipo;;5;999999991
+librea;;5;999999990
+tabla de pesos;;5;999999989
+hoja de carga;;5;999999988
+plan de vuelo;;5;999999987
+libro técnico;;5;999999986
+diario de a bordo;cuaderno de bitácora;5;999999985
+bitácora;;5;999999984
+brújula de reserva;;5;999999983
+reloj de cabina;;5;999999982
+cronómetro;;5;999999981
+luz de emergencia del suelo;luces del suelo|iluminación del suelo;5;999999980
+tiras luminosas;;5;999999979
+flechas de salida;;5;999999978
+señal EXIT;EXIT;5;999999977
+panel de salida;;5;999999976
+manilla de la puerta;;5;999999975
+asa;;5;999999974
+palanca de la puerta;;5;999999973
+tobogán balsa;;5;999999972
+cuerda de escape;;5;999999971
+hacha de emergencia;;5;999999970
+kit de supervivencia;;5;999999969
+kit médico;;5;999999968
+kit de precaución universal;;5;999999967
+transmisor de emergencia;ELT;5;999999966
+baliza submarina;;5;999999965
+radiobaliza;;5;999999964
+acondicionador de aire;;5;999999963
+paquetes de aire acondicionado;packs;5;999999962
+válvula de salida;;5;999999961
+válvula de sangrado;;5;999999960
+filtro HEPA;;5;999999959
+humidificador;;5;999999958
+fregadero del galley;;5;999999957
+cafetera del galley;;5;999999956
+horno del galley;;5;999999955
+carrito del galley;;5;999999954
+contenedor de hielo;;5;999999953
+cortina del galley;;5;999999952
+cortina de clase;;5;999999951
+separador de clases;;5;999999950
+asiento del observador;;5;999999949
+asiento de tripulación plegable;;5;999999948
+tapa del cenicero;;5;999999947
+cenicero del baño;;5;999999946
+bolsa de emergencia;;5;999999945
+sobre de mareo;;5;999999944
+aspirina;;5;999999943
+antena de satélite;;5;999999942
+radomo;;5;999999941
+nariz del avión;morro;5;999999940
+quilla;;5;999999939
+larguero;;5;999999938
+costilla;;5;999999937
+cuaderna;;5;999999936
+remaches;;5;999999935
+compuerta de bodega;;5;999999934
+compuerta del tren;;5;999999933
+pozo del tren;;5;999999932
+amortiguador;;5;999999931
+cono de escape;;5;999999930
+toberas;;5;999999929
+reversa;;5;999999928
+alerones de punta de ala;;5;999999927
+sharklets;;5;999999926
+aletas;;5;999999925
